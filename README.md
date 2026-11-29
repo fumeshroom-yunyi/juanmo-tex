@@ -7,6 +7,7 @@
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
 [![Website](https://img.shields.io/badge/website-juanmo--tex.netlify.app-A8372A?style=flat-square)](https://juanmo-tex.netlify.app/)
+[![Version](https://img.shields.io/badge/version-v1.0001-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
@@ -54,6 +55,30 @@
 | [paper-01](examples/paper-01.png) ~ [paper-07](examples/paper-07.png) | 逐页 PNG（900 宽），网页与分享用 |
 
 题目按「图片题剔除 → 括号与 `$` 配对校验 → 解析完整性 → 近重复三元组去重 → 来源分散」五道过滤后随机抽取；组卷脚本在 `sample-paper/build/`（换随机种子即可重出一套）。
+
+## 公开题库（可直接用）
+
+`data/` 是作者资料库里的题块库，随仓库一起公开：
+
+| 路径 | 内容 |
+| --- | --- |
+| `data/试卷.tex` | 760 KB 题块库，一题一块；块首注释头写明「科目 #序号 \| 来源卷 \| 原卷第几题 题型 分值」 |
+| `data/图/` | 151 张题图，`<科目>-<序号>题图.<ext>`，与题块序号对应 |
+
+| 科目 | 题块数 | 科目 | 题块数 |
+| --- | --- | --- | --- |
+| 数学 | 466 | 英语 | 15（语篇块） |
+| 物理 | 138 | 生物 | 55 |
+| 化学 | 71 | | |
+
+**用法**：把 `data/` 整个拿走，自己建一个 `main.tex`（`\documentclass{exam}` + `\input{data/试卷.tex}` 不行——它只存题块），从里面复制题块到自己的卷子里即可。题图的相对路径是 `图/…`，所以在 `data/` 目录里编译才能直接引用。
+
+**说明**
+
+- 学生姓名已匿名化（`某同学`）；来源卷名保留，方便追溯出处
+- 题图统一压到长边 1600px（原图 90 MB → 12.6 MB），print 尺寸下够用；需要原始分辨率请向作者索取
+- 有 14 处题图在公开包里缺失，已就地标注 `%% [图缺失，原为 …]`
+- 这些卷子来自作者本人命制与复刻，**仅限教学使用**，请勿商用或二次售卖
 
 ## 装到本机
 

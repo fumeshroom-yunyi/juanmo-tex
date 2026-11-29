@@ -1,5 +1,6 @@
 ---
 name: tex
+version: "1.0001"
 description: >
   Write, edit, compile, and debug LaTeX/TeX documents (.tex), with a focus on
   Chinese high-school exam papers (高中数学/物理/化学/生物/英语). Use whenever a
