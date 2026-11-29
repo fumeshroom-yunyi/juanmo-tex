@@ -6,14 +6,11 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
-[![Website](https://img.shields.io/badge/website-juanmo--tex.netlify.app-A8372A?style=flat-square)](https://juanmo-tex.netlify.app/)
-[![Version](https://img.shields.io/badge/version-v1.0002-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0003-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
-### → [juanmo-tex.netlify.app](https://juanmo-tex.netlify.app/)
-
-[展示页](https://juanmo-tex.netlify.app/) · [GitHub Pages 镜像](https://fumeshroom-yunyi.github.io/juanmo-tex/) · [工作手册](skills/tex/SKILL.md) · [已知短板](#已知短板)
+[工作手册](skills/tex/SKILL.md) · [公开题库](data/) · [已知短板](#已知短板)
 
 </div>
 
@@ -42,9 +39,7 @@
 - **排版细节**：分值只标到题型层；题图不标图号（同题多图用 (1)(2) 小序号）；化学方程式按有无有机物分流（`→` / `=` / `⇌`）；中文路径下绕开 latexmk 直接用 xelatex 跑两遍。
 - **交付即归档**：每道题的代码按科目写进题库 `.tex`，题图按 `数学-1题图.png` 全库累加编号上传。
 
-## 样张：真跑出来的，不是示意图
-
-[![整卷总览](examples/paper-overview.png)](https://juanmo-tex.netlify.app/#paper)
+## 样张
 
 从资料库 466 个数学题块里随机抽 19 题（8 单选 + 3 多选 + 3 填空 + 5 解答），组的一份 7 页 150 分试卷：
 
@@ -52,7 +47,6 @@
 | --- | --- |
 | [juanmo-sample-paper.pdf](examples/juanmo-sample-paper.pdf) | 整卷成品，含答案与解析、逐题出处表 |
 | [juanmo-sample-paper.tex](examples/juanmo-sample-paper.tex) | 源文件，单文件自包含，`xelatex` 跑两遍即可重编 |
-| [paper-01](examples/paper-01.png) ~ [paper-07](examples/paper-07.png) | 逐页 PNG（900 宽），网页与分享用 |
 
 题目按「图片题剔除 → 括号与 `$` 配对校验 → 解析完整性 → 近重复三元组去重 → 来源分散」五道过滤后随机抽取；组卷脚本在 `sample-paper/build/`（换随机种子即可重出一套）。
 
@@ -91,16 +85,9 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 依赖：TeX Live 2024+（XeLaTeX、ctex、exam）、Python 3.10+、matplotlib、numpy。
 
-## 部署
+## 发布方式
 
-**主站（唯一对外地址）：<https://juanmo-tex.netlify.app/>**
-
-| 站点 | 地址 | 说明 |
-| --- | --- | --- |
-| **Netlify（主站）** | https://juanmo-tex.netlify.app/ | `netlify.toml` 声明无构建、根目录发布；自定义 404 生效；推 `main` 自动部署 |
-| GitHub Pages（镜像） | https://fumeshroom-yunyi.github.io/juanmo-tex/ | 推 `main` 自动重建（`.nojekyll` 跳过 Jekyll） |
-
-`canonical`、`og:url`、`og:image` 全部指向 Netlify 主站。若日后换主站，要同步改 `index.html` 头部这几行，否则分享卡片抓不到图。
+本仓库只发布源码与题库，**不托管网站**。需要预览版式时，把 `examples/juanmo-sample-paper.pdf` 下载下来看，或按上面「装到本机」装好技能自己编译。
 
 ## 目录
 
@@ -131,7 +118,7 @@ skills/tex/
 | **难度闭环校验** | 出卷后先做一轮"盲评"：按每题的构造手法反推得分率，与规划表比对，偏差超 0.1 就回改 | 多一轮生成，耗时约 +30% |
 | **本校锚点** | 让技能读你上一份卷子的实际得分率，作为下一份卷子的难度基准 | 需要历史成绩数据 |
 
-详细路线见 [展示页的「局限性」一节](https://juanmo-tex.netlify.app/#limits)。
+详细路线见下方「怎么补」小节。
 
 ## 边界
 
