@@ -84,7 +84,7 @@ a{color:inherit;text-decoration:none}
 .eyebrow::before{content:"";width:26px;height:1px;background:var(--line-2)}
 h1{font-family:var(--serif);font-size:60px;line-height:1.08;margin:20px 0 0;letter-spacing:.02em;font-weight:600}
 h1 .thin{display:block;font-size:26px;letter-spacing:.3em;color:var(--faint);font-weight:400;margin-top:14px}
-.lede{margin:26px 0 0;font-size:17.5px;line-height:1.85;color:var(--ink-2);max-width:34em}
+.lede{margin:26px 0 0;font-size:17.5px;line-height:1.85;color:var(--ink-2);max-width:min(34em,100%)}
 .lede b{font-weight:600;box-shadow:inset 0 -8px 0 rgba(168,55,42,.12)}
 .hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;font-size:14.5px;border-radius:2px;border:1px solid var(--ink);transition:.2s;letter-spacing:.02em}
@@ -122,7 +122,7 @@ section{padding:78px 0 0}
 .sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:38px}
 .num{font-family:var(--serif);font-size:15px;color:var(--ver);letter-spacing:.1em;border:1px solid var(--line-2);width:30px;height:30px;display:grid;place-items:center;border-radius:50%;flex:none}
 h2{font-family:var(--serif);font-size:29px;margin:0;font-weight:600;letter-spacing:.04em}
-.sec-head p{margin:0 0 0 auto;color:var(--muted);font-size:13.5px;max-width:26em;text-align:right}
+.sec-head p{margin:0 0 0 auto;color:var(--muted);font-size:13.5px;max-width:min(26em,100%);text-align:right}
 @media(max-width:760px){.sec-head p{display:none}}
 
 /* ability grid */
@@ -142,11 +142,11 @@ h2{font-family:var(--serif);font-size:29px;margin:0;font-weight:600;letter-spaci
 .step::before{content:"";position:absolute;left:-30px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ver)}
 .step h3{font-family:var(--serif);font-size:18px;margin:0 0 6px;font-weight:600;letter-spacing:.02em}
 .step h3 em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.16em;margin-left:10px}
-.step p{margin:0;font-size:14px;color:var(--ink-2);max-width:56em}
+.step p{margin:0;font-size:14px;color:var(--ink-2);max-width:min(56em,100%)}
 .step code,.inline-code{font-family:var(--mono);font-size:12.5px;background:#EFEAE0;border:1px solid var(--line);padding:1px 6px;border-radius:2px;color:#4A3F31}
 
 /* code block */
-pre{margin:16px 0 0;background:#1D1B18;color:#E8E2D6;padding:18px 20px;overflow:auto;font-family:var(--mono);font-size:12.8px;line-height:1.85;border-radius:2px;position:relative;border:1px solid #2C2822}
+pre{margin:16px 0 0;min-width:0;background:#1D1B18;color:#E8E2D6;padding:18px 20px;overflow:auto;font-family:var(--mono);font-size:12.8px;line-height:1.85;border-radius:2px;position:relative;border:1px solid #2C2822}
 pre .c{color:#8C8578}
 pre .k{color:#D9A15B}
 pre .s{color:#9BBF8F}
@@ -231,6 +231,10 @@ footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font
 .foot .s{margin-left:auto;font-family:var(--serif);letter-spacing:.08em;color:var(--faint)}
 
 /* reveal */
+.install-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px}
+.install-grid>*{min-width:0}
+@media(max-width:820px){.install-grid{grid-template-columns:1fr;gap:26px}}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -443,7 +447,7 @@ footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font
 <section id="install">
   <div class="wrap">
     <div class="sec-head rv"><span class="num">肆</span><h2>装到本机</h2><p>技能目录放进 WorkBuddy 的 skills 下即可，无需构建</p></div>
-    <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:34px" class="rv">
+    <div class="install-grid rv">
       <div>
         <pre><button class="copy" data-t="git clone https://github.com/fumeshroom-yunyi/juanmo-tex.git
 cp -r juanmo-tex/skills/tex ~/.workbuddy/skills/tex">COPY</button><span class="c"># 1. 取下来</span>
@@ -471,7 +475,7 @@ xelatex --version && kpsewhich ctex.sty exam.cls
     <div class="sec-head rv"><span class="num">伍</span><h2>已知短板</h2><p>写在这里，是因为它比优点更值得你先知道</p></div>
     <div class="limits rv">
       <p class="pull">它保证了「卷子长得像卷子」，<br>但保证不了<b>「题出得像真题」</b>。</p>
-      <p style="margin:0;color:var(--ink-2);font-size:14.5px;max-width:46em">排版、版式、答案、归档都已经稳定；真正的天花板在<strong>难度</strong>——同一份范围交出去，出来的题往往比目标卷容易一档，压轴题尤其明显。三个具体原因：</p>
+      <p style="margin:0;color:var(--ink-2);font-size:14.5px;max-width:min(46em,100%)">排版、版式、答案、归档都已经稳定；真正的天花板在<strong>难度</strong>——同一份范围交出去，出来的题往往比目标卷容易一档，压轴题尤其明显。三个具体原因：</p>
 
       <div class="reasons">
         <div class="reason">
@@ -536,7 +540,7 @@ xelatex --version && kpsewhich ctex.sty exam.cls
       </div>
     </div>
 
-    <table class="tbl rv" style="margin-top:38px">
+    <div class="tbl-wrap rv" style="margin-top:38px"><table class="tbl">
       <thead><tr><th>题源类型</th><th>能解决什么</th><th>接入成本</th><th>状态</th></tr></thead>
       <tbody>
         <tr><td>本校题库 / 历年真题 PDF</td><td>难度锚点最准，风格最贴</td><td>需先整理成结构化候选池</td><td><span class="pill next">建议先做</span></td></tr>
@@ -544,7 +548,7 @@ xelatex --version && kpsewhich ctex.sty exam.cls
         <tr><td>高考真题与省市级模拟卷</td><td>压轴题来源，权威性高</td><td>需处理版权与出处标注</td><td><span class="pill">规划中</span></td></tr>
         <tr><td>纯自编</td><td>覆盖冷门考点</td><td>无需外部依赖</td><td><span class="pill done">已支持</span></td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
