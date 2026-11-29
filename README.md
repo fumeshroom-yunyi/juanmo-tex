@@ -6,6 +6,12 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
+[![Website](https://img.shields.io/badge/website-juanmo--tex.netlify.app-A8372A?style=flat-square)](https://juanmo-tex.netlify.app/)
+[![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
+[![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
+
+### → [juanmo-tex.netlify.app](https://juanmo-tex.netlify.app/)
+
 [展示页](https://juanmo-tex.netlify.app/) · [GitHub Pages 镜像](https://fumeshroom-yunyi.github.io/juanmo-tex/) · [工作手册](skills/tex/SKILL.md) · [已知短板](#已知短板)
 
 </div>
@@ -48,15 +54,14 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 ## 部署
 
-同一个 `index.html` 同时挂在三处，改一次代码自动同步：
+**主站（唯一对外地址）：<https://juanmo-tex.netlify.app/>**
 
 | 站点 | 地址 | 说明 |
 | --- | --- | --- |
-| Netlify（主站） | https://juanmo-tex.netlify.app/ | `netlify.toml` 声明无构建、根目录发布；自定义 404 生效 |
-| GitHub Pages | https://fumeshroom-yunyi.github.io/juanmo-tex/ | 推 `main` 自动重建（`.nojekyll` 跳过 Jekyll） |
-| EdgeOne | https://juanmo-tex.zh-cn.edgeone.cool/ | 演示域名带平台横幅；长期使用需绑自有域名 |
+| **Netlify（主站）** | https://juanmo-tex.netlify.app/ | `netlify.toml` 声明无构建、根目录发布；自定义 404 生效；推 `main` 自动部署 |
+| GitHub Pages（镜像） | https://fumeshroom-yunyi.github.io/juanmo-tex/ | 推 `main` 自动重建（`.nojekyll` 跳过 Jekyll） |
 
-`og:image`、`canonical` 指向 Netlify 主站；换主站要同步改 `index.html` 头部这几行，否则分享卡片抓不到图。
+`canonical`、`og:url`、`og:image` 全部指向 Netlify 主站。若日后换主站，要同步改 `index.html` 头部这几行，否则分享卡片抓不到图。
 
 ## 目录
 
