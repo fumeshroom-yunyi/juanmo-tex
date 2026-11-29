@@ -6,7 +6,7 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
-[展示页](https://juanmo-tex.zh-cn.edgeone.cool/) · [GitHub Pages 镜像](https://fumeshroom-yunyi.github.io/juanmo-tex/) · [工作手册](skills/tex/SKILL.md) · [已知短板](#已知短板)
+[展示页](https://juanmo-tex.netlify.app/) · [GitHub Pages 镜像](https://fumeshroom-yunyi.github.io/juanmo-tex/) · [工作手册](skills/tex/SKILL.md) · [已知短板](#已知短板)
 
 </div>
 
@@ -46,6 +46,18 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 依赖：TeX Live 2024+（XeLaTeX、ctex、exam）、Python 3.10+、matplotlib、numpy。
 
+## 部署
+
+同一个 `index.html` 同时挂在三处，改一次代码自动同步：
+
+| 站点 | 地址 | 说明 |
+| --- | --- | --- |
+| Netlify（主站） | https://juanmo-tex.netlify.app/ | `netlify.toml` 声明无构建、根目录发布；自定义 404 生效 |
+| GitHub Pages | https://fumeshroom-yunyi.github.io/juanmo-tex/ | 推 `main` 自动重建（`.nojekyll` 跳过 Jekyll） |
+| EdgeOne | https://juanmo-tex.zh-cn.edgeone.cool/ | 演示域名带平台横幅；长期使用需绑自有域名 |
+
+`og:image`、`canonical` 指向 Netlify 主站；换主站要同步改 `index.html` 头部这几行，否则分享卡片抓不到图。
+
 ## 目录
 
 ```
@@ -75,7 +87,7 @@ skills/tex/
 | **难度闭环校验** | 出卷后先做一轮"盲评"：按每题的构造手法反推得分率，与规划表比对，偏差超 0.1 就回改 | 多一轮生成，耗时约 +30% |
 | **本校锚点** | 让技能读你上一份卷子的实际得分率，作为下一份卷子的难度基准 | 需要历史成绩数据 |
 
-详细路线见 [展示页的「局限性」一节](https://juanmo-tex.zh-cn.edgeone.cool/#limits)。
+详细路线见 [展示页的「局限性」一节](https://juanmo-tex.netlify.app/#limits)。
 
 ## 边界
 
