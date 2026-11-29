@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>卷墨 JUANMO · 把一份高中试卷变成一条指令</title>
 <meta name="description" content="卷墨是一个面向高中教师的 LaTeX 试卷技能：复刻原卷、按考点命题、选项自动三档排版、数学题图自绘、答案解析，交付即归档。">
+<link rel="canonical" href="https://juanmo-tex.zh-cn.edgeone.cool/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F6F3EC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="卷墨 JUANMO">
+<meta property="og:title" content="卷墨 JUANMO · 把一份高中试卷变成一条指令">
+<meta property="og:description" content="面向高中教师的 LaTeX 试卷技能：复刻原卷 · 按考点命题 · 选项自动三档排版 · 数学题图自绘 · 交付即归档。">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://juanmo-tex.zh-cn.edgeone.cool/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="卷墨 JUANMO · 高中试卷 LaTeX 技能">
+<meta name="twitter:description" content="复刻原卷 · 按考点命题 · 选项自动三档排版 · 数学题图自绘 · 交付即归档。">
+<meta name="twitter:image" content="og.png">
 <style>
 :root{
   --paper:#F6F3EC;
@@ -53,6 +68,14 @@ a{color:inherit;text-decoration:none}
 .nav-cta{font-size:13px;padding:7px 15px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:var(--paper);letter-spacing:.04em}
 .nav-cta:hover{background:var(--ver);border-color:var(--ver)}
 @media(max-width:860px){.nav-links{display:none}}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;font-size:13px;padding:6px 12px;border:1px solid var(--line-2);border-radius:2px;color:var(--ink-2);user-select:none}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav[open] summary{border-color:var(--ver);color:var(--ver)}
+.mnav-list{position:absolute;right:0;top:40px;background:var(--paper-2);border:1px solid var(--line);box-shadow:var(--shadow);min-width:170px;padding:6px 0;z-index:60}
+.mnav-list a{display:block;padding:9px 16px;font-size:14px;color:var(--ink-2)}
+.mnav-list a:hover{background:#fff;color:var(--ver)}
+@media(max-width:860px){.mnav{display:block;margin-left:auto}.nav-cta{margin-left:12px}}
 
 /* ---------- hero ---------- */
 .hero{padding:76px 0 0;position:relative}
@@ -225,6 +248,17 @@ footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font
       <a href="#limits">已知短板</a>
       <a href="#roadmap">Roadmap</a>
     </div>
+    <details class="mnav">
+      <summary>目录</summary>
+      <div class="mnav-list">
+        <a href="#ability">能力</a>
+        <a href="#flow">流水线</a>
+        <a href="#paper">卷面</a>
+        <a href="#limits">已知短板</a>
+        <a href="#fix">怎么补</a>
+        <a href="#roadmap">Roadmap</a>
+      </div>
+    </details>
     <a class="nav-cta" href="https://github.com/fumeshroom-yunyi/juanmo-tex" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </nav>
@@ -417,7 +451,11 @@ git clone https://github.com/fumeshroom-yunyi/juanmo-tex.git
 <span class="c"># 2. 放进技能目录（同名覆盖前先备份）</span>
 cp -r juanmo-tex/skills/tex ~/.workbuddy/skills/tex
 <span class="c"># 3. 验证编译器</span>
-xelatex --version && kpsewhich ctex.sty exam.cls</pre>
+xelatex --version && kpsewhich ctex.sty exam.cls
+
+<span class="c"># Windows（PowerShell）等价写法</span>
+<span class="k">git</span> clone https://github.com/fumeshroom-yunyi/juanmo-tex.git
+<span class="k">Copy-Item</span> -Recurse juanmo-tex\skills\tex $env:USERPROFILE\.workbuddy\skills\tex -Force</pre>
       </div>
       <div style="font-size:14px;color:var(--ink-2)">
         <p style="margin-top:0"><strong>依赖</strong>：TeX Live 2024+（XeLaTeX / ctex / exam）、Python 3.10+、matplotlib、numpy。缺宏包时技能只报告 <code class="inline-code">kpsewhich</code> 结果与安装命令，不擅自 <code class="inline-code">tlmgr install</code>。</p>
@@ -552,6 +590,7 @@ xelatex --version && kpsewhich ctex.sty exam.cls</pre>
     <a class="brand" href="#top"><span class="mk">卷</span>卷墨 <small>JUANMO</small></a>
     <span style="color:var(--faint)">MIT License</span>
     <a href="https://github.com/fumeshroom-yunyi/juanmo-tex" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line-2)">github.com/fumeshroom-yunyi/juanmo-tex</a>
+    <span style="color:var(--faint)">同源部署于 GitHub Pages 与 EdgeOne</span>
     <span class="s">出卷如水墨，一笔成型</span>
   </div>
 </footer>
