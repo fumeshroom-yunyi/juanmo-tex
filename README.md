@@ -7,7 +7,7 @@
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
 [![Website](https://img.shields.io/badge/website-juanmo--tex.netlify.app-A8372A?style=flat-square)](https://juanmo-tex.netlify.app/)
-[![Version](https://img.shields.io/badge/version-v1.0001-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0002-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
@@ -67,9 +67,9 @@
 
 | 科目 | 题块数 | 科目 | 题块数 |
 | --- | --- | --- | --- |
-| 数学 | 466 | 英语 | 24（语篇块） |
+| 数学 | 468 | 英语 | 24（语篇块） |
 | 物理 | 138 | 生物 | 55 |
-| 化学 | 107 | **合计** | **790** |
+| 化学 | 107 | **合计** | **792** |
 
 **用法**：把 `data/` 整个拿走，自己建一个 `main.tex`（`\documentclass{exam}` + `\input{data/试卷.tex}` 不行——它只存题块），从里面复制题块到自己的卷子里即可。题图的相对路径是 `图/…`，所以在 `data/` 目录里编译才能直接引用。
 
