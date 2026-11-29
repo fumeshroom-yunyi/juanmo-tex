@@ -155,17 +155,27 @@ pre .v{color:#C97B6E}
 .copy:hover{color:#fff;border-color:#5A5145}
 
 /* paper section */
-.paper-real{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-.paper-real figure{margin:0}
-.paper-real img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(60,45,25,.06),0 14px 34px -18px rgba(60,45,25,.28);transition:.3s;cursor:zoom-in}
-.paper-real img:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(60,45,25,.08),0 20px 40px -18px rgba(60,45,25,.34)}
-.paper-real figcaption{margin-top:12px;text-align:center;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
-.paper-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:30px}
+.paper-viewer{max-width:760px;margin:0 auto}
+.stage{position:relative;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(60,45,25,.06),0 18px 44px -22px rgba(60,45,25,.3);overflow:hidden;cursor:grab;touch-action:pan-y}
+.stage.dragging{cursor:grabbing}
+.stage img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;transition:opacity .18s ease}
+.stage.switching img{opacity:.35}
+.stage-hint{position:absolute;right:12px;bottom:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--faint);background:rgba(255,253,248,.86);border:1px solid var(--line);padding:2px 8px;pointer-events:none}
+.stage-bar{display:flex;align-items:center;gap:12px;margin-top:14px}
+.sbtn{width:34px;height:34px;border:1px solid var(--line-2);background:var(--paper-2);color:var(--ink-2);font-size:16px;line-height:1;cursor:pointer;border-radius:2px;transition:.2s}
+.sbtn:hover{border-color:var(--ver);color:var(--ver)}
+.stage-label{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.zoom{margin-left:auto;font-size:13px;color:var(--ver);border-bottom:1px solid rgba(168,55,42,.35);padding-bottom:1px;cursor:pointer;background:none;border-top:0;border-left:0;border-right:0}
+.zoom:hover{color:var(--ink);border-color:var(--ink)}
+.paper-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:26px;justify-content:center}
 .pa-note{font-size:12.5px;color:var(--faint);letter-spacing:.02em}
-.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:28px}
-.thumbs img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);cursor:zoom-in;transition:.25s;opacity:.92}
-.thumbs img:hover{opacity:1;transform:translateY(-3px);box-shadow:0 10px 22px -12px rgba(60,45,25,.35)}
-@media(max-width:820px){.paper-real{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(4,1fr)}}
+.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:26px}
+.thumbs figure{margin:0;position:relative}
+.thumbs img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);cursor:pointer;transition:.22s;opacity:.72}
+.thumbs img:hover{opacity:1;transform:translateY(-2px)}
+.thumbs img.active{opacity:1;border-color:var(--ver);box-shadow:0 0 0 1px var(--ver),0 8px 18px -10px rgba(168,55,42,.5)}
+.thumbs figcaption{font-size:10.5px;color:var(--faint);text-align:center;margin-top:5px;font-family:var(--mono);letter-spacing:.06em}
+@media(max-width:820px){.thumbs{grid-template-columns:repeat(4,1fr)}.stage-hint{display:none}}
 
 /* lightbox */
 #lb{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:rgba(22,19,16,.94);padding:24px}
@@ -409,16 +419,18 @@ footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font
 
 <section id="paper">
   <div class="wrap">
-    <div class="sec-head rv"><span class="num">叁</span><h2>卷面长什么样</h2><p>这不是示意图：下面每一页都是脚本真跑出来的 PDF，可以放大、可以下载</p></div>
-    <div class="paper-real rv">
-      <figure>
-        <img src="examples/paper-01.png" alt="样卷题目页" loading="lazy">
-        <figcaption>题目页 · 选项按实际宽度自动分三档，顶格对齐</figcaption>
-      </figure>
-      <figure>
-        <img src="examples/paper-04.png" alt="样卷答案页" loading="lazy">
-        <figcaption>答案页 · 另起一页，每题一句解析</figcaption>
-      </figure>
+    <div class="sec-head rv"><span class="num">叁</span><h2>卷面长什么样</h2><p>这不是示意图：点缩略图切页，页面上可以直接左右拖动翻页</p></div>
+    <div class="paper-viewer rv">
+      <div class="stage" id="stage">
+        <img id="stageImg" src="examples/paper-01.png" alt="样卷页面">
+        <span class="stage-hint">← 拖动翻页 →</span>
+      </div>
+      <div class="stage-bar">
+        <button class="sbtn" id="prevPage" aria-label="上一页">‹</button>
+        <button class="sbtn" id="nextPage" aria-label="下一页">›</button>
+        <span class="stage-label" id="stageLabel">第 1 页 · 题目页</span>
+        <button class="zoom" id="zoomBtn">查看大图 ↗</button>
+      </div>
     </div>
 
     <div class="paper-actions rv">
@@ -428,13 +440,13 @@ footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font
     </div>
 
     <div class="thumbs rv">
-        <img src="examples/paper-01.png" alt="样卷第 1 页" loading="lazy">
-        <img src="examples/paper-02.png" alt="样卷第 2 页" loading="lazy">
-        <img src="examples/paper-03.png" alt="样卷第 3 页" loading="lazy">
-        <img src="examples/paper-04.png" alt="样卷第 4 页" loading="lazy">
-        <img src="examples/paper-05.png" alt="样卷第 5 页" loading="lazy">
-        <img src="examples/paper-06.png" alt="样卷第 6 页" loading="lazy">
-        <img src="examples/paper-07.png" alt="样卷第 7 页" loading="lazy">
+        <figure><img src="examples/paper-01.png" alt="第 1 页" data-page="1" loading="lazy"><figcaption>1</figcaption></figure>
+        <figure><img src="examples/paper-02.png" alt="第 2 页" data-page="2" loading="lazy"><figcaption>2</figcaption></figure>
+        <figure><img src="examples/paper-03.png" alt="第 3 页" data-page="3" loading="lazy"><figcaption>3</figcaption></figure>
+        <figure><img src="examples/paper-04.png" alt="第 4 页" data-page="4" loading="lazy"><figcaption>4</figcaption></figure>
+        <figure><img src="examples/paper-05.png" alt="第 5 页" data-page="5" loading="lazy"><figcaption>5</figcaption></figure>
+        <figure><img src="examples/paper-06.png" alt="第 6 页" data-page="6" loading="lazy"><figcaption>6</figcaption></figure>
+        <figure><img src="examples/paper-07.png" alt="第 7 页" data-page="7" loading="lazy"><figcaption>7</figcaption></figure>
     </div>
   </div>
 </section>
@@ -630,55 +642,89 @@ const spy=new IntersectionObserver((es)=>{
 },{threshold:.2,rootMargin:"-20% 0px -60% 0px"});
 secs.forEach(s=>spy.observe(s));
 
-// 试卷大图预览（事件委托，避免作用域问题）
+// 试卷展示区：点缩略图切页 · 拖动翻页 · 可放大
 (function () {
+  var TOTAL = 7;
+  function src(n) { return 'examples/paper-' + (n < 10 ? '0' + n : n) + '.png'; }
+  var stage = document.getElementById('stage');
+  var stageImg = document.getElementById('stageImg');
+  var label = document.getElementById('stageLabel');
+  var thumbs = [].slice.call(document.querySelectorAll('.thumbs img'));
   var lb = document.getElementById('lb');
-  var bigImg = lb.querySelector('img');
-  var cap = lb.querySelector('.cap');
-  var idx = 0;
-  function pages() {
-    var seen = {}, out = [];
-    [].slice.call(document.querySelectorAll('img[src^="examples/paper-"]')).forEach(function (im) {
-      if (im.closest('#lb')) return;
-      var src = im.getAttribute('src');
-      if (!seen[src]) { seen[src] = 1; out.push(src); }
-    });
-    return out.sort();
+  var lbImg = lb.querySelector('img');
+  var lbCap = lb.querySelector('.cap');
+  var idx = 1, lbIdx = 1;
+
+  function labelText(n) { return '第 ' + n + ' 页 · ' + (n <= 3 ? '题目页' : '答案页'); }
+
+  function render(n, animate) {
+    idx = Math.min(TOTAL, Math.max(1, n));
+    stageImg.src = src(idx);
+    stageImg.alt = '样卷第 ' + idx + ' 页';
+    label.textContent = labelText(idx);
+    thumbs.forEach(function (t) { t.classList.toggle('active', +t.dataset.page === idx); });
+    if (animate) {
+      stage.classList.add('switching');
+      setTimeout(function () { stage.classList.remove('switching'); }, 120);
+    }
   }
-  function show(n) {
-    var list = pages();
-    if (!list.length) return;
-    idx = (n + list.length) % list.length;
-    bigImg.src = list[idx];
-    cap.textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 页 · 点击空白处关闭';
+
+  thumbs.forEach(function (t) {
+    t.addEventListener('click', function () { render(+t.dataset.page, true); });
+  });
+  document.getElementById('prevPage').addEventListener('click', function () { render(idx - 1, true); });
+  document.getElementById('nextPage').addEventListener('click', function () { render(idx + 1, true); });
+
+  var startX = null, dx = 0;
+  stage.addEventListener('pointerdown', function (e) {
+    startX = e.clientX; dx = 0;
+    stage.classList.add('dragging');
+    if (stage.setPointerCapture) { try { stage.setPointerCapture(e.pointerId); } catch (err) {} }
+  });
+  stage.addEventListener('pointermove', function (e) {
+    if (startX === null) return;
+    dx = e.clientX - startX;
+    stageImg.style.transform = 'translateX(' + (dx * 0.35) + 'px)';
+  });
+  function endDrag() {
+    if (startX === null) return;
+    stage.classList.remove('dragging');
+    stageImg.style.transform = '';
+    if (Math.abs(dx) > 60) { render(idx + (dx < 0 ? 1 : -1), true); }
+    startX = null; dx = 0;
   }
-  function open(src) {
-    var list = pages();
-    var k = list.indexOf(src);
-    show(k < 0 ? 0 : k);
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+  stage.addEventListener('pointerleave', endDrag);
+
+  function openLb(n) {
+    lbIdx = n;
+    lbImg.src = src(lbIdx);
+    lbCap.textContent = labelText(lbIdx) + ' · 点击空白处关闭';
     lb.classList.add('on');
     document.body.style.overflow = 'hidden';
   }
-  function close() {
-    lb.classList.remove('on');
-    document.body.style.overflow = '';
-  }
-  document.addEventListener('click', function (e) {
-    var t = e.target;
-    if (!t) return;
-    if (t.tagName === 'IMG' && (t.getAttribute('src') || '').indexOf('examples/paper-') === 0 && !t.closest('#lb')) {
-      open(t.getAttribute('src')); return;
-    }
-    if (t.closest('#lb .next')) { show(idx + 1); return; }
-    if (t.closest('#lb .prev')) { show(idx - 1); return; }
-    if (t === lb || t.closest('#lb .x')) { close(); }
-  });
+  function closeLb() { lb.classList.remove('on'); document.body.style.overflow = ''; }
+
+  document.getElementById('zoomBtn').addEventListener('click', function () { openLb(idx); });
+  stage.addEventListener('dblclick', function () { openLb(idx); });
+  lb.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); openLb(Math.max(1, lbIdx - 1)); });
+  lb.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); openLb(Math.min(TOTAL, lbIdx + 1)); });
+  lb.querySelector('.x').addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+
   document.addEventListener('keydown', function (e) {
-    if (!lb.classList.contains('on')) return;
-    if (e.key === 'Escape') close();
-    if (e.key === 'ArrowLeft') show(idx - 1);
-    if (e.key === 'ArrowRight') show(idx + 1);
+    if (lb.classList.contains('on')) {
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') openLb(Math.max(1, lbIdx - 1));
+      if (e.key === 'ArrowRight') openLb(Math.min(TOTAL, lbIdx + 1));
+      return;
+    }
+    if (e.key === 'ArrowRight') render(idx + 1, true);
+    if (e.key === 'ArrowLeft') render(idx - 1, true);
   });
+
+  render(1, false);
 })();
 </script>
 
