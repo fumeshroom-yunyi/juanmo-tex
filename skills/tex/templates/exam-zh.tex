@@ -1,0 +1,340 @@
+% 高中数学试卷模板（exam + ctex）
+% 规则见 SKILL.md §0、§4—§6。
+% 默认只出一份「题目 + 答案」PDF：答案在 \end{questions} 之后另起一页。
+% 学生版仅在用户明确要求时另出：删除答案页并重新编译，不要在同一份 PDF 里留答案。
+% 编译：python <skill>/scripts/texbuild.py exam-zh.tex
+\documentclass[11pt,a4paper]{exam}
+\usepackage[UTF8]{ctex}
+\usepackage[english]{babel}      % 英语完形填空断字需要
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{lastpage}
+\usepackage{geometry}
+\geometry{top=2.2cm,bottom=2.2cm,left=2.2cm,right=2.2cm}
+
+% ---------- 试卷样式 ----------
+\pointname{分}
+\renewcommand{\choicelabel}{\Alph{choice}.}
+\renewcommand{\partlabel}{(\arabic{partno})}
+\renewcommand{\solutiontitle}{\noindent\textbf{解：}\par}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\linespread{1.15}
+
+% ---------- 页眉页脚（exam 自带机制，不要用 fancyhdr） ----------
+\pagestyle{headandfoot}
+\header{\small 2025—2026 学年第一学期期末考试}{}{\small 数学试卷}
+\footer{}{\small 第 \thepage 页\quad 共 \pageref{LastPage} 页}{}
+\headrule
+\footrule
+
+% =====================================================================
+% 选择题选项：自动 N 个一行 / 两行 / 每行 1 个
+% 用法：
+%   \begin{choiceblock} ... \end{choiceblock}      自动判断
+%   \begin{choiceblock}[4] ... \end{choiceblock}   强制 4 个一行
+%   \begin{choiceblock}[2] ... \end{choiceblock}   强制 2 个一行
+%   \begin{choiceblock}[1] ... \end{choiceblock}   强制每行 1 个
+% =====================================================================
+\makeatletter
+\newcounter{choiceblock@n}
+\newcount\choiceblock@idxnum
+\newcount\choiceblock@rownum
+\newcount\choiceblock@colnum
+\newcount\choiceblock@Nnum
+\newcount\choiceblock@colsnum
+\newcount\choiceblock@rowsnum
+\newcount\choiceblock@halfnum
+\newcount\choiceblock@tmpnum
+\newlength{\choiceblock@maxwd}
+\newlength{\choiceblock@tmpwd}
+\newlength{\choiceblock@boxwd}
+\newlength{\choiceblock@gap}
+\setlength{\choiceblock@gap}{1.5em}
+\def\choiceblock@auto{auto}
+\def\choiceblock@layout{auto}
+
+\newcommand{\citem}[1]{%
+  \stepcounter{choiceblock@n}%
+  \expandafter\def\csname choiceblock@\arabic{choiceblock@n}\endcsname{#1}%
+  \settowidth{\choiceblock@tmpwd}{\Alph{choiceblock@n}.\enspace#1}%
+  \ifdim\choiceblock@tmpwd>\choiceblock@maxwd
+    \setlength{\choiceblock@maxwd}{\choiceblock@tmpwd}%
+  \fi
+}
+
+\newenvironment{choiceblock}[1][auto]{%
+  \par\noindent
+  \setcounter{choiceblock@n}{0}%
+  \setlength{\choiceblock@maxwd}{0pt}%
+  \def\choiceblock@layout{#1}%
+}{%
+  \choiceblock@typeset
+}
+
+\def\choiceblock@loop{%
+  \ifnum\choiceblock@idxnum<\numexpr\choiceblock@rowsnum*\choiceblock@colsnum\relax
+    \let\choiceblock@next\choiceblock@body
+  \else
+    \let\choiceblock@next\relax
+  \fi
+  \choiceblock@next
+}
+
+\def\choiceblock@body{%
+  \advance\choiceblock@idxnum by 1
+  % 行号 = floor((idx-1)/列数)+1；必须用 \divide（截断），
+  % 不能用 \numexpr 的 /（四舍五入，会把 1/2 算成 1）。
+  \choiceblock@rownum=\choiceblock@idxnum
+  \advance\choiceblock@rownum by -1
+  \divide\choiceblock@rownum by \choiceblock@colsnum
+  \advance\choiceblock@rownum by 1
+  % 列号 = (idx-1) - (行号-1)*列数 + 1
+  \choiceblock@tmpnum=\choiceblock@rownum
+  \advance\choiceblock@tmpnum by -1
+  \multiply\choiceblock@tmpnum by \choiceblock@colsnum
+  \choiceblock@colnum=\choiceblock@idxnum
+  \advance\choiceblock@colnum by -1
+  \advance\choiceblock@colnum by -\choiceblock@tmpnum
+  \advance\choiceblock@colnum by 1
+  \ifnum\choiceblock@colnum>1\relax
+    \hspace{\choiceblock@gap}%
+  \fi
+  \ifnum\choiceblock@idxnum>\choiceblock@Nnum\relax
+    \parbox[t]{\choiceblock@boxwd}{}%
+  \else
+    \parbox[t]{\choiceblock@boxwd}{\raggedright
+      \@Alph\choiceblock@idxnum.\enspace\csname choiceblock@\the\choiceblock@idxnum\endcsname}%
+  \fi
+  \ifnum\choiceblock@rownum<\choiceblock@rowsnum\relax
+    \ifnum\choiceblock@colnum=\choiceblock@colsnum\relax
+      \par\vspace{0.15em}\noindent
+    \fi
+  \fi
+  \choiceblock@loop
+}
+
+\newcommand{\choiceblock@typeset}{%
+  \begingroup
+  \choiceblock@Nnum=\value{choiceblock@n}\relax
+  \ifnum\choiceblock@Nnum>0\relax
+    \choiceblock@colsnum=1
+    \ifx\choiceblock@layout\choiceblock@auto
+      % 先试 N 个一行
+      \setlength{\choiceblock@tmpwd}{\choiceblock@maxwd}%
+      \multiply\choiceblock@tmpwd by \choiceblock@Nnum
+      \choiceblock@tmpnum=\choiceblock@Nnum
+      \advance\choiceblock@tmpnum by -1
+      \advance\choiceblock@tmpwd by \choiceblock@tmpnum\choiceblock@gap
+      \ifdim\choiceblock@tmpwd<\linewidth
+        \choiceblock@colsnum=\choiceblock@Nnum
+      \else
+        % 再试 ceil(N/2) 个一行
+        \choiceblock@halfnum=\choiceblock@Nnum
+        \advance\choiceblock@halfnum by 1
+        \divide\choiceblock@halfnum by 2
+        \setlength{\choiceblock@tmpwd}{\choiceblock@maxwd}%
+        \multiply\choiceblock@tmpwd by \choiceblock@halfnum
+        \choiceblock@tmpnum=\choiceblock@halfnum
+        \advance\choiceblock@tmpnum by -1
+        \advance\choiceblock@tmpwd by \choiceblock@tmpnum\choiceblock@gap
+        \ifdim\choiceblock@tmpwd<\linewidth
+          \choiceblock@colsnum=\choiceblock@halfnum
+        \else
+          \choiceblock@colsnum=1
+        \fi
+      \fi
+    \else
+      \choiceblock@colsnum=\choiceblock@layout\relax
+    \fi
+    % 行数 = ceil(N / 列数)
+    \choiceblock@rowsnum=\choiceblock@Nnum
+    \advance\choiceblock@rowsnum by \choiceblock@colsnum
+    \advance\choiceblock@rowsnum by -1
+    \divide\choiceblock@rowsnum by \choiceblock@colsnum
+    % 每个选项盒子的宽度 = (行宽 - 列间空隙) / 列数
+    \setlength{\choiceblock@boxwd}{\linewidth}%
+    \choiceblock@tmpnum=\choiceblock@colsnum
+    \advance\choiceblock@tmpnum by -1
+    \advance\choiceblock@boxwd by -\choiceblock@tmpnum\choiceblock@gap
+    \divide\choiceblock@boxwd by \choiceblock@colsnum
+    \par\noindent
+    \choiceblock@idxnum=0
+    \choiceblock@loop
+    \par
+  \fi
+  \endgroup
+}
+\makeatother
+
+% ---------- 英语完形填空：题号与选项同一行，选项不顶格 ----------
+\newlength{\clozeboxwd}
+\newcommand{\clozerow}[4]{%
+  \begingroup
+  \selectlanguage{english}%
+  \setlength{\clozeboxwd}{\dimexpr(\linewidth-\labelwidth-3em)/4\relax}%
+  \parbox[t]{\clozeboxwd}{\raggedright A.~#1}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright B.~#2}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright C.~#3}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright D.~#4}%
+  \endgroup}
+
+\begin{document}
+
+% ---------- 标题区 ----------
+\begin{center}
+  {\zihao{3}\heiti 2025—2026 学年第一学期期末考试}\\[6pt]
+  {\zihao{4}\heiti 数学试卷}\\[6pt]
+  {\small 考试时间：120 分钟\quad 满分：150 分}
+\end{center}
+
+\vspace{0.2em}
+\noindent
+姓名：\underline{\hspace{2.6cm}}\hfill
+班级：\underline{\hspace{2.6cm}}\hfill
+考号：\underline{\hspace{3.2cm}}\hfill
+座位号：\underline{\hspace{1.8cm}}
+
+\vspace{0.3em}
+\noindent\textbf{注意事项：}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=0pt, topsep=0.2em]
+  \item 答题前，请将姓名、班级、考号填写清楚。
+  \item 选择题用 2B 铅笔填涂，非选择题用黑色签字笔作答。
+  \item 考试结束后，将试卷和答题卡一并交回。
+\end{enumerate}
+
+\vspace{0.5em}
+\hrule
+\vspace{0.5em}
+
+% ---------- 试题 ----------
+\begin{questions}
+
+% ===== 一、选择题 =====
+% 选择题、填空题的分数只写在题型标题里，题号旁不写分值（SKILL.md §0 第 11 条 / R8）
+\section*{一、选择题（本题共 4 小题，每小题 5 分，共 20 分）}
+
+\question 已知集合 $A=\{1,2,3\}$，$B=\{2,3,4\}$，则 $A\cap B=$
+\begin{choiceblock}
+  \citem{$\{1\}$}
+  \citem{$\{2,3\}$}
+  \citem{$\{1,4\}$}
+  \citem{$\{1,2,3,4\}$}
+\end{choiceblock}
+
+\question 下列函数中，在 $(0,+\infty)$ 上单调递增的是
+\begin{choiceblock}
+  \citem{$y=-x$}
+  \citem{$y=x^2$}
+  \citem{$y=\dfrac{1}{x}$}
+  \citem{$y=2^{-x}$}
+\end{choiceblock}
+
+% 中等长度选项：自动两行两列
+\question 下列关于函数奇偶性的说法，正确的是
+\begin{choiceblock}
+  \citem{奇函数的图象关于 $y$ 轴对称}
+  \citem{偶函数的图象关于原点对称}
+  \citem{奇函数的图象关于原点对称}
+  \citem{偶函数的图象关于直线 $y=x$ 对称}
+\end{choiceblock}
+
+% 长选项：自动每行一个
+\question 某同学用如图所示的装置探究加速度与力、质量的关系，下列说法正确的是
+\begin{choiceblock}
+  \citem{实验前需要平衡摩擦力，且每次改变小车质量后都要重新平衡摩擦力，直到小车做匀速直线运动}
+  \citem{实验中应保证砂和砂桶的总质量远小于小车的质量，这样才能近似认为小车所受的拉力等于砂和砂桶的总重力}
+  \citem{处理数据时，应以加速度 $a$ 为横坐标、以拉力 $F$ 为纵坐标作图像，通过图像的斜率求出小车的质量}
+  \citem{若用图像法处理数据，发现图像不过原点，则一定是因为没有满足砂和砂桶总质量远小于小车质量的条件}
+\end{choiceblock}
+
+% ===== 二、填空题 =====
+\section*{二、填空题（本题共 2 小题，每小题 5 分，共 10 分）}
+
+\question 计算：$\log_2 8=\underline{\hspace{2.5cm}}$。
+
+\question 已知等差数列 $\{a_n\}$ 中，$a_1=1$，公差 $d=2$，则 $a_5=\underline{\hspace{2.5cm}}$。
+
+% ===== 三、解答题 =====
+\section*{三、解答题（本题共 2 小题，共 30 分）}
+
+% 解答题只在题号旁标该题总分；各小问不标分（用 \part，不写 \part[分值]）
+\question[12] 已知函数 $f(x)=x^2-4x+3$。
+\begin{parts}
+  \part 求函数 $f(x)$ 的对称轴和顶点坐标；
+  \part 求 $f(x)$ 在区间 $[0,3]$ 上的最大值和最小值。
+\end{parts}
+\vspace{6cm}
+
+\question[18] 如图，在 $\triangle ABC$ 中，$AB=AC=5$，$BC=6$。
+\begin{parts}
+  \part 求 $\triangle ABC$ 的面积；
+  \part 求 $\sin A$ 的值。
+\end{parts}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (6,0);
+  \coordinate (A) at (3,4);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (3,0) {$6$};
+  \node[left] at (1.5,2) {$5$};
+  \node[right] at (4.5,2) {$5$};
+\end{tikzpicture}
+\end{center}
+\vspace{4cm}
+
+\end{questions}
+
+% ---------- 答案页：必须另起一页 ----------
+\newpage
+\section*{参考答案}
+
+\noindent\textbf{一、选择题（每小题 5 分）}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=0.4em]
+  \item B\\
+        {\bfseries 【解析】}$A=\{1,2,3\}$ 与 $B=\{2,3,4\}$ 的公共元素是 $2,3$，故 $A\cap B=\{2,3\}$。A 漏了 $3$，C 含 $4$，D 把两集合并了起来。
+  \item B\\
+        {\bfseries 【解析】}在 $(0,+\infty)$ 上逐个判断：$y=-x$ 递减，$y=x^2$ 递增，$y=\dfrac{1}{x}$ 递减，$y=2^{-x}$ 递减，只有 B 符合。
+  \item C\\
+        {\bfseries 【解析】}奇函数满足 $f(-x)=-f(x)$，图象关于原点对称；偶函数才关于 $y$ 轴对称。A、B 把两者说反，D 中偶函数的对称轴是 $y$ 轴，不是 $y=x$。
+  \item B\\
+        {\bfseries 【解析】}平衡摩擦力只需在木板倾角不变时做一次，改变小车质量后不必重新平衡，A 错；只有砂和砂桶总质量远小于小车质量时，绳的拉力才近似等于砂和砂桶的总重力，B 对；应作 $a$-$F$ 图象，斜率表示 $\dfrac{1}{M}$，C 把横纵坐标说反；图象不过原点还可能是未平衡摩擦力，D 中“一定”过强。
+\end{enumerate}
+
+\noindent\textbf{二、填空题（每小题 5 分）}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=5, itemsep=0.4em]
+  \item $3$\\
+        {\bfseries 【解析】}设 $2^{x}=8$，由 $2^{3}=8$ 得 $\log_{2}8=3$。也可用 $\log_{2}8=\log_{2}2^{3}=3$。
+  \item $9$\\
+        {\bfseries 【解析】}$a_{5}=a_{1}+4d=1+4\times 2=9$。等差数列通项 $a_{n}=a_{1}+(n-1)d$ 是本题唯一依据。
+\end{enumerate}
+
+\noindent\textbf{三、解答题}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=7]
+  \item （1）对称轴 $x=2$，顶点 $(2,-1)$。\\
+        （2）$f(x)$ 在 $[0,2]$ 上递减，在 $[2,3]$ 上递增；\\
+        最小值 $f(2)=-1$，最大值 $f(0)=3$。
+  \item （1）作 $AD\perp BC$ 于 $D$，$BD=3$，$AD=4$，\\
+        面积 $S=\dfrac{1}{2}\times 6\times 4=12$。\\
+        （2）$\sin A=2\sin\dfrac{A}{2}\cos\dfrac{A}{2}
+        =2\cdot\dfrac{3}{5}\cdot\dfrac{4}{5}=\dfrac{24}{25}$。
+\end{enumerate}
+
+% 复刻卷：把上面的“参考答案”改成“参考答案与评分标准”，按原卷补全分步得分点；原卷只给答案时补【解析】。
+% 新出卷：保持“参考答案”，每题给答案 + 【解析】（选择题写选项分析、填空题写关键步骤），不写分步评分。
+
+\end{document}

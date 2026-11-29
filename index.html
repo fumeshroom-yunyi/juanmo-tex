@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卷墨 JUANMO · 把一份高中试卷变成一条指令</title>
+<meta name="description" content="卷墨是一个面向高中教师的 LaTeX 试卷技能：复刻原卷、按考点命题、选项自动三档排版、数学题图自绘、答案解析，交付即归档。">
+<style>
+:root{
+  --paper:#F6F3EC;
+  --paper-2:#FFFDF8;
+  --card:#FFFEFA;
+  --ink:#1A1815;
+  --ink-2:#3C3730;
+  --muted:#776E63;
+  --faint:#9A9083;
+  --line:#E2D9C9;
+  --line-2:#CFC3AE;
+  --ver:#A8372A;
+  --ver-soft:#F3E6E1;
+  --jade:#2C6656;
+  --jade-soft:#E4EEE9;
+  --gold:#9A7B41;
+  --serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"Cascadia Code","JetBrains Mono","Consolas","Courier New",monospace;
+  --shadow:0 1px 2px rgba(60,45,25,.05),0 12px 32px -12px rgba(60,45,25,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(circle at 12% 8%,rgba(168,55,42,.045),transparent 42%),
+    radial-gradient(circle at 88% 2%,rgba(44,102,86,.05),transparent 38%),
+    repeating-linear-gradient(0deg,rgba(120,100,70,.018) 0 1px,transparent 1px 3px);
+}
+::selection{background:rgba(168,55,42,.16)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px) saturate(1.1);background:rgba(246,243,236,.82);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1060px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;letter-spacing:.06em}
+.brand .mk{width:26px;height:26px;border:1.5px solid var(--ver);border-radius:3px;display:grid;place-items:center;color:var(--ver);font-size:12px;font-weight:700;line-height:1;transform:rotate(-4deg)}
+.brand small{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--faint);font-weight:400}
+.nav-links{margin-left:auto;display:flex;gap:24px;font-size:14px;color:var(--ink-2)}
+.nav-links a{padding:4px 0;border-bottom:1px solid transparent;transition:.2s}
+.nav-links a:hover{border-color:var(--ver);color:var(--ver)}
+.nav-cta{font-size:13px;padding:7px 15px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:var(--paper);letter-spacing:.04em}
+.nav-cta:hover{background:var(--ver);border-color:var(--ver)}
+@media(max-width:860px){.nav-links{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:76px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;color:var(--faint);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--line-2)}
+h1{font-family:var(--serif);font-size:60px;line-height:1.08;margin:20px 0 0;letter-spacing:.02em;font-weight:600}
+h1 .thin{display:block;font-size:26px;letter-spacing:.3em;color:var(--faint);font-weight:400;margin-top:14px}
+.lede{margin:26px 0 0;font-size:17.5px;line-height:1.85;color:var(--ink-2);max-width:34em}
+.lede b{font-weight:600;box-shadow:inset 0 -8px 0 rgba(168,55,42,.12)}
+.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;font-size:14.5px;border-radius:2px;border:1px solid var(--ink);transition:.2s;letter-spacing:.02em}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--ver);border-color:var(--ver);transform:translateY(-1px)}
+.btn.ghost:hover{border-color:var(--ver);color:var(--ver)}
+.hero-meta{margin-top:34px;display:flex;gap:30px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.hero-meta b{font-family:var(--serif);font-size:21px;color:var(--ink);font-weight:600;margin-right:6px}
+
+/* paper card */
+.paper-card{position:relative;background:var(--paper-2);border:1px solid var(--line);box-shadow:var(--shadow);padding:30px 26px 26px;transform:rotate(-1.1deg)}
+.paper-card::after{content:"";position:absolute;inset:9px;border:1px solid var(--line);pointer-events:none;opacity:.55}
+.pc-head{text-align:center;font-family:var(--serif);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}
+.pc-head .t1{font-size:13px;letter-spacing:.08em;color:var(--ink-2)}
+.pc-head .t2{font-size:20px;letter-spacing:.14em;margin-top:4px;font-weight:600}
+.pc-sec{font-size:11.5px;letter-spacing:.06em;color:var(--ink-2);margin:12px 0 8px;font-family:var(--serif)}
+.pc-q{font-family:var(--serif);font-size:12.5px;line-height:1.95;color:#241F19}
+.pc-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 10px;font-family:var(--serif);font-size:12px;color:#2B261F;margin:5px 0 2px;padding-left:2px}
+.pc-opts.two{grid-template-columns:repeat(2,1fr)}
+.pc-fig{margin:10px auto 4px;display:block;width:170px;height:auto}
+.seal{position:absolute;right:-14px;bottom:-18px;width:74px;height:74px;border:2px solid var(--ver);color:var(--ver);border-radius:3px;display:grid;place-items:center;transform:rotate(7deg);background:rgba(255,253,248,.72);font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.1;letter-spacing:.06em;text-align:center;box-shadow:0 2px 10px rgba(168,55,42,.14);mix-blend-mode:multiply}
+.seal span{display:block;font-size:8px;letter-spacing:.18em;font-family:var(--mono);margin-top:3px;font-weight:400}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px}h1{font-size:46px}.paper-card{transform:none}}
+
+/* strip */
+.strip{margin-top:64px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:20px 6px 20px 0;border-right:1px solid var(--line)}
+.strip div:last-child{border:0}
+.strip b{display:block;font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.02em}
+.strip span{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+@media(max-width:700px){.strip{grid-template-columns:repeat(2,1fr)}.strip div:nth-child(2){border-right:0}}
+
+/* sections */
+section{padding:78px 0 0}
+.sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:38px}
+.num{font-family:var(--serif);font-size:15px;color:var(--ver);letter-spacing:.1em;border:1px solid var(--line-2);width:30px;height:30px;display:grid;place-items:center;border-radius:50%;flex:none}
+h2{font-family:var(--serif);font-size:29px;margin:0;font-weight:600;letter-spacing:.04em}
+.sec-head p{margin:0 0 0 auto;color:var(--muted);font-size:13.5px;max-width:26em;text-align:right}
+@media(max-width:760px){.sec-head p{display:none}}
+
+/* ability grid */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.grid3 > div{background:var(--card);padding:26px 24px 28px;transition:.25s}
+.grid3 > div:hover{background:#fff;box-shadow:inset 0 -2px 0 var(--ver)}
+.grid3 h3{font-family:var(--serif);font-size:17.5px;margin:14px 0 8px;font-weight:600;letter-spacing:.03em}
+.grid3 p{margin:0;font-size:13.8px;color:var(--muted);line-height:1.8}
+.ico{width:30px;height:30px;stroke:var(--ver);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:860px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid3{grid-template-columns:1fr}}
+
+/* flow */
+.flow{position:relative;padding-left:34px}
+.flow::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--line-2),var(--line))}
+.step{position:relative;padding-bottom:34px}
+.step::before{content:"";position:absolute;left:-30px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ver)}
+.step h3{font-family:var(--serif);font-size:18px;margin:0 0 6px;font-weight:600;letter-spacing:.02em}
+.step h3 em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.16em;margin-left:10px}
+.step p{margin:0;font-size:14px;color:var(--ink-2);max-width:56em}
+.step code,.inline-code{font-family:var(--mono);font-size:12.5px;background:#EFEAE0;border:1px solid var(--line);padding:1px 6px;border-radius:2px;color:#4A3F31}
+
+/* code block */
+pre{margin:16px 0 0;background:#1D1B18;color:#E8E2D6;padding:18px 20px;overflow:auto;font-family:var(--mono);font-size:12.8px;line-height:1.85;border-radius:2px;position:relative;border:1px solid #2C2822}
+pre .c{color:#8C8578}
+pre .k{color:#D9A15B}
+pre .s{color:#9BBF8F}
+pre .v{color:#C97B6E}
+.copy{position:absolute;top:8px;right:8px;font-size:11px;font-family:var(--mono);letter-spacing:.08em;color:#B9B1A2;background:#2A2620;border:1px solid #3A352C;padding:3px 9px;cursor:pointer;border-radius:2px}
+.copy:hover{color:#fff;border-color:#5A5145}
+
+/* paper section */
+.paper-exhibit{display:grid;grid-template-columns:1.15fr .85fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.pane{background:var(--paper-2);padding:30px 30px 34px}
+.pane h4{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--faint);margin:0 0 18px;font-weight:400}
+.q-block{font-family:var(--serif);font-size:14px;line-height:2;color:#221D17;padding:12px 0;border-bottom:1px dashed var(--line)}
+.q-block:last-child{border:0}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--ver);background:var(--ver-soft);padding:1px 7px;margin-bottom:6px;border-radius:1px}
+.opts{display:grid;gap:2px 18px;margin-top:4px}
+.opts.o4{grid-template-columns:repeat(4,1fr)}
+.opts.o2{grid-template-columns:repeat(2,1fr)}
+.opts.o1{grid-template-columns:1fr}
+.ans{font-family:var(--serif);font-size:13.5px;line-height:1.95;color:#2B261F}
+.ans .k2{color:var(--ver);font-weight:600}
+.ans .lb{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--jade);display:block;margin:14px 0 4px}
+@media(max-width:900px){.paper-exhibit{grid-template-columns:1fr}}
+
+/* limits */
+.limits{background:linear-gradient(180deg,#FBF7F1,#F6F0E6);border:1px solid var(--line);padding:44px 44px 48px;margin-top:8px;position:relative;overflow:hidden}
+.limits::before{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border:1px solid rgba(168,55,42,.14);border-radius:50%}
+.pull{font-family:var(--serif);font-size:34px;line-height:1.45;margin:0 0 8px;letter-spacing:.02em;font-weight:600}
+.pull b{color:var(--ver)}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px}
+.reason{position:relative;padding-top:16px;border-top:2px solid var(--ver)}
+.reason i{font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.16em;color:var(--ver)}
+.reason h4{font-family:var(--serif);font-size:16px;margin:6px 0 8px;font-weight:600}
+.reason p{margin:0;font-size:13.6px;color:var(--ink-2);line-height:1.85}
+@media(max-width:860px){.reasons{grid-template-columns:1fr}.pull{font-size:26px}.limits{padding:32px 26px 34px}}
+
+/* bars */
+.bars{margin-top:42px;display:grid;gap:20px;max-width:640px}
+.bar-row{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.bar-row .lb{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.bar{display:flex;height:26px;border:1px solid var(--line-2);background:#fff;overflow:hidden}
+.bar span{display:grid;place-items:center;font-size:11px;font-family:var(--mono);color:#fff;letter-spacing:.02em;white-space:nowrap;overflow:hidden}
+.b1{background:#8E8779}
+.b2{background:#B7A98D}
+.b3{background:var(--ver)}
+.bar-note{font-size:12px;color:var(--faint);margin-top:6px;max-width:640px}
+
+/* fix cards */
+.fix-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.fix{border:1px solid var(--line);background:var(--card);padding:24px 24px 22px;transition:.25s;position:relative}
+.fix:hover{border-color:var(--line-2);box-shadow:var(--shadow);transform:translateY(-2px)}
+.fix .hd{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fix .dot{width:6px;height:6px;background:var(--jade);border-radius:50%;flex:none}
+.fix h4{font-family:var(--serif);font-size:16.5px;margin:0;font-weight:600;letter-spacing:.02em}
+.fix p{margin:0 0 12px;font-size:13.6px;color:var(--ink-2);line-height:1.85}
+.fix .cost{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--faint);border-top:1px solid var(--line);padding-top:10px;display:block}
+@media(max-width:760px){.fix-grid{grid-template-columns:1fr}}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:13.8px;margin-top:6px}
+.tbl th,.tbl td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--faint);font-weight:400;border-bottom:1px solid var(--line-2)}
+.tbl td:first-child{font-family:var(--serif);font-size:14.5px;color:var(--ink);white-space:nowrap}
+.tbl tr:hover td{background:#FFFCF6}
+.pill{display:inline-block;font-size:11px;font-family:var(--mono);letter-spacing:.06em;padding:2px 8px;border:1px solid var(--line-2);border-radius:20px;color:var(--muted)}
+.pill.done{border-color:rgba(44,102,86,.4);color:var(--jade);background:var(--jade-soft)}
+.pill.next{border-color:rgba(168,55,42,.35);color:var(--ver);background:var(--ver-soft)}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.road > div{background:var(--card);padding:26px 24px}
+.road h4{font-family:var(--serif);font-size:16px;margin:0 0 4px;font-weight:600}
+.road .ver-tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--faint);display:block;margin-bottom:14px}
+.road ul{list-style:none;margin:0;padding:0;font-size:13.6px;color:var(--ink-2)}
+.road li{padding:6px 0 6px 20px;position:relative;line-height:1.7}
+.road li::before{content:"—";position:absolute;left:0;color:var(--faint)}
+.road li.now::before{content:"✓";color:var(--jade)}
+@media(max-width:860px){.road{grid-template-columns:1fr}}
+
+/* footer */
+footer{margin-top:86px;border-top:1px solid var(--line);padding:34px 0 46px;font-size:13px;color:var(--muted)}
+.foot{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.foot .s{margin-left:auto;font-family:var(--serif);letter-spacing:.08em;color:var(--faint)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="mk">卷</span>卷墨 <small>JUANMO</small></a>
+    <div class="nav-links">
+      <a href="#ability">能力</a>
+      <a href="#flow">流水线</a>
+      <a href="#paper">卷面</a>
+      <a href="#limits">已知短板</a>
+      <a href="#roadmap">Roadmap</a>
+    </div>
+    <a class="nav-cta" href="https://github.com/fumeshroom-yunyi" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">LaTeX · 高中试卷 · Agent Skill</div>
+        <h1>卷墨<span class="thin">Juanmo</span></h1>
+        <p class="lede">跟它说一句「按这个范围出一套高二数学卷」，或者甩一张原卷照片说「复刻这份」。它在你的文件夹里建 <b>.tex</b>、自己画题图、编译、自查，最后交一份能直接印的 PDF——顺带把每道题归档进题库。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/fumeshroom-yunyi" target="_blank" rel="noopener">看仓库 ↗</a>
+          <a class="btn ghost" href="#install">三行装到本机</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>1,100</b>行工作手册</span>
+          <span><b>17</b>条硬规则</span>
+          <span><b>5</b>个学科</span>
+          <span><b>6</b>份参考手册</span>
+        </div>
+      </div>
+
+      <div class="paper-card" aria-hidden="true">
+        <div class="pc-head">
+          <div class="t1">2026—2027 学年第一学期期中考试</div>
+          <div class="t2">高二数学试卷</div>
+        </div>
+        <div class="pc-sec">一、单项选择题（每小题 5 分，共 40 分）</div>
+        <div class="pc-q">3．已知集合 A = {x | x² − 3x + 2 &lt; 0}，B = {x | x ≥ 1}，则 A ∩ B =</div>
+        <div class="pc-opts">
+          <span>A．(1, 2)</span><span>B．[1, 2)</span><span>C．(1, 2]</span><span>D．[1, 2]</span>
+        </div>
+        <div class="pc-q" style="margin-top:10px">7．设 F₁、F₂ 是椭圆 C：x²/25 + y²/9 = 1 的两个焦点，P 在 C 上，则 |PF₁| + |PF₂| =</div>
+        <svg class="pc-fig" viewBox="0 0 170 96" fill="none" stroke="#3C3730" stroke-width="1">
+          <ellipse cx="85" cy="48" rx="62" ry="38"/>
+          <line x1="12" y1="48" x2="158" y2="48" stroke-width=".7"/>
+          <line x1="85" y1="6" x2="85" y2="90" stroke-width=".7"/>
+          <circle cx="43" cy="48" r="2.4" fill="#A8372A" stroke="none"/>
+          <circle cx="127" cy="48" r="2.4" fill="#A8372A" stroke="none"/>
+          <circle cx="85" cy="10.6" r="2.2" fill="#3C3730" stroke="none"/>
+          <text x="36" y="62" font-size="8" fill="#3C3730" font-family="Georgia,serif">F₁</text>
+          <text x="122" y="62" font-size="8" fill="#3C3730" font-family="Georgia,serif">F₂</text>
+          <text x="88" y="12" font-size="8" fill="#3C3730" font-family="Georgia,serif">P</text>
+        </svg>
+        <div class="pc-opts two">
+          <span>A．6</span><span>B．8</span>
+          <span>C．10</span><span>D．14</span>
+        </div>
+        <div class="seal">卷墨<span>SEAL</span></div>
+      </div>
+    </div>
+
+    <div class="strip rv">
+      <div><b>复刻</b><span>照片 → 结构清单 → 逐页比对</span></div>
+      <div><b>命题</b><span>范围 → 蓝图 → 规划表 → 成卷</span></div>
+      <div><b>排版</b><span>选项三档 · 顶格 · 自动测宽</span></div>
+      <div><b>交付</b><span>.tex + .pdf + 题图 + 归档</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="ability">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">壹</span><h2>它具体替你干哪些活</h2><p>不是一套模板，是一份「遇到什么情况怎么办」的工作手册 + 工具链</p></div>
+    <div class="grid3 rv">
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 8h18M8 8v13"/><path d="M11 12h7M11 16h5"/></svg>
+        <h3>复刻原卷</h3>
+        <p>先出结构清单（题号×题型×分值×题干×选项×图×答案），再量版式：纸张、边距、字号、行距、断页、密封线。图号照抄，不重新编号。</p>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 20l6-1 9-9-5-5-9 9-1 6z"/><path d="M14 5l5 5"/><path d="M4 20l4-4"/></svg>
+        <h3>按考点命题</h3>
+        <p>8 件事问清后出蓝图，再落成规划表：每题带难度系数、构造手法、预计得分率。压轴题必须能说出用了什么手法，说不出的重出。</p>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 19c4-1 5-9 9-9s5 8 9 9"/><path d="M3 5v14M21 5v14"/><circle cx="12" cy="10" r="1.4" fill="currentColor" stroke="none"/></svg>
+        <h3>数学题图自绘</h3>
+        <p>函数图象、圆锥曲线、立体几何用 matplotlib + numpy 出 400 dpi 白底 PNG。图宽按最终印刷宽度给，字号锁死五号——缩放会让图里的字比卷面小一号。</p>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5"/><path d="M8 13h8M8 16h5"/></svg>
+        <h3>答案与解析</h3>
+        <p>答案另起一页。选择题写「为什么选、其余错在哪」，填空写关键推导，解答写完整过程。复刻卷按原卷评分标准抄全，不并分。</p>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>
+        <h3>排版细节</h3>
+        <p>选项顶格、按实际宽度分三档；分值只标到题型层；题图不标图号；化学方程式按有无有机物分流 <code class="inline-code">→</code> / <code class="inline-code">=</code> / <code class="inline-code">⇌</code>。</p>
+      </div>
+      <div>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 7l8-3 8 3v6c0 5-4 8-8 9-4-1-8-4-8-9z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>交付即归档</h3>
+        <p>每道题的代码按数学→物理→化学→英语写进题库 <code class="inline-code">.tex</code>，题图按「科目-序号题图」全库累加编号上传，序号不按原卷题号。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">贰</span><h2>一次出卷的完整流水线</h2><p>数学新卷固定四步，不跳步；复刻卷走另一条线</p></div>
+    <div class="flow rv">
+      <div class="step">
+        <h3>定工作文件夹<em>STEP 01</em></h3>
+        <p>你指定的文件夹就是唯一战场：有 <code>.tex</code> 就在里面接着写（不改名、不另建），没有就建一个。中间产物丢 <code>build/</code>，收尾只留 <code>.tex</code> + <code>.pdf</code> + 题图。</p>
+      </div>
+      <div class="step">
+        <h3>问清范围，出蓝图<em>STEP 02</em></h3>
+        <p>学科、章节范围、满分时长、题型结构、难度锚点（对标哪份联考）、要不要图、要不要答题卡、卷型。没给就用默认蓝图，但绝不沉默地出一份「中等难度」。</p>
+      </div>
+      <div class="step">
+        <h3>命题规划表<em>STEP 03</em></h3>
+        <p>一题一行：题号 · 题型 · 分值 · 考点 · 难度系数 · 构造手法 · 预计得分率 · 图 · 答案要点。表头先写整卷难度目标与基础/中档/难题配比。</p>
+      </div>
+      <div class="step">
+        <h3>自绘题图<em>STEP 04</em></h3>
+        <p>把「图」列标了自绘的题抽出来，逐张定死 8 项参数（引用方式/题号/图形类型/画布/几何参数/标注/虚实线/文件名）再动笔，出图后逐张自查，不合格改参数重画。</p>
+      </div>
+      <div class="step">
+        <h3>写 TeX、编译、比对<em>STEP 05</em></h3>
+        <pre><button class="copy" data-t="python3 scripts/texbuild.py build/卷子.tex">COPY</button><span class="c"># 中文路径下 latexmk 会挂，直接 xelatex 跑两遍</span>
+<span class="k">xelatex</span> -interaction=nonstopmode 高二数学期中卷.tex
+<span class="k">xelatex</span> -interaction=nonstopmode 高二数学期中卷.tex
+<span class="k">python3</span> scripts/logscan.py 高二数学期中卷.log
+<span class="k">python3</span> scripts/pdfpreview.py 高二数学期中卷.pdf <span class="v">--pages</span> 1-4 <span class="v">--dpi</span> 110</pre>
+      </div>
+      <div class="step" style="padding-bottom:0">
+        <h3>答案页 + 归档<em>STEP 06</em></h3>
+        <p>答案另起一页，解析逐题写全；然后把每题代码追加进题库、题图传进图库。交付只报路径与改动摘要——<strong>不往对话里贴整份源码</strong>，因为渲染层会把 <code>$...$</code> 改成 <code>$$</code>，复制回去必编译失败。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="paper">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">叁</span><h2>卷面长什么样</h2><p>左边是题目页，右边是答案页——同一份题的两种形态</p></div>
+    <div class="paper-exhibit rv">
+      <div class="pane">
+        <h4>题目页 · 选项三档自动排</h4>
+        <div class="q-block">
+          <span class="tag">4 / 行</span>
+          <div>3．已知集合 A = {x | x² − 3x + 2 &lt; 0}，B = {x | x ≥ 1}，则 A ∩ B =</div>
+          <div class="opts o4"><span>A．(1, 2)</span><span>B．[1, 2)</span><span>C．(1, 2]</span><span>D．[1, 2]</span></div>
+        </div>
+        <div class="q-block">
+          <span class="tag">2 / 行</span>
+          <div>7．设 F₁、F₂ 是椭圆 C：x²/25 + y²/9 = 1 的两个焦点，点 P 在 C 上，则 |PF₁| + |PF₂| =</div>
+          <div class="opts o2"><span>A．6</span><span>B．8</span><span>C．10</span><span>D．14</span></div>
+        </div>
+        <div class="q-block">
+          <span class="tag">1 / 行</span>
+          <div>11．已知函数 f(x) = x³ − 3ax 在区间 (0, 1) 上单调递减，则实数 a 的取值范围是</div>
+          <div class="opts o1">
+            <span>A．a ≥ 1，且 f(x) 在 x = 1 处取得极小值</span>
+            <span>B．0 &lt; a &lt; 1，且 f(x) 在区间 (0, 1) 内存在唯一零点</span>
+            <span>C．a ≤ 0，且 f(x) 在区间 (0, 1) 上恒为负值</span>
+            <span>D．a ≥ 1/3，且 f(x) 的极小值点落在区间 (1, +∞)</span>
+          </div>
+        </div>
+        <div class="q-block" style="border:0;padding-bottom:0">
+          <div style="font-size:12.5px;color:var(--muted)">宏在编译时量「最宽选项 + A. 标签」的实际宽度：放得下就一行 N 个，放不下两行等分，再放不下每行一个。同一份卷子不同题可以不同档。</div>
+        </div>
+      </div>
+      <div class="pane">
+        <h4>答案页 · 另起一页</h4>
+        <div class="ans">
+          <span class="lb">参考答案</span>
+          <div><span class="k2">3．B</span>　【解析】A = (1, 2)，B = [1, +∞)，取交集得 [1, 2)。A 漏了左端点 1，C、D 把端点方向写反。</div>
+          <div style="margin-top:12px"><span class="k2">7．C</span>　【解析】a = 5，b = 3，c = 4。由椭圆定义 |PF₁| + |PF₂| = 2a = 10。选 A 是把 b 当半长轴，选 D 是把焦距当长轴。</div>
+          <div style="margin-top:12px"><span class="k2">11．A</span>　【解析】f′(x) = 3x² − 3a，在 (0, 1) 上恒 ≤ 0 需 a ≥ 1。此时 x = 1 为极小值点。B 忽略了端点可取，C 把 a 的范围缩到了 a ≤ 0。</div>
+          <span class="lb">难度自评（可删）</span>
+          <div style="font-size:13px;color:var(--muted)">难题占比 30% · 用到 5 类构造手法 · 压轴末问预计得分率 0.35</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">肆</span><h2>装到本机</h2><p>技能目录放进 WorkBuddy 的 skills 下即可，无需构建</p></div>
+    <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:34px" class="rv">
+      <div>
+        <pre><button class="copy" data-t="git clone https://github.com/fumeshroom-yunyi/juanmo.git
+cp -r juanmo/skills/tex ~/.workbuddy/skills/tex">COPY</button><span class="c"># 1. 取下来</span>
+git clone https://github.com/fumeshroom-yunyi/juanmo.git
+<span class="c"># 2. 放进技能目录（同名覆盖前先备份）</span>
+cp -r juanmo/skills/tex ~/.workbuddy/skills/tex
+<span class="c"># 3. 验证编译器</span>
+xelatex --version && kpsewhich ctex.sty exam.cls</pre>
+      </div>
+      <div style="font-size:14px;color:var(--ink-2)">
+        <p style="margin-top:0"><strong>依赖</strong>：TeX Live 2024+（XeLaTeX / ctex / exam）、Python 3.10+、matplotlib、numpy。缺宏包时技能只报告 <code class="inline-code">kpsewhich</code> 结果与安装命令，不擅自 <code class="inline-code">tlmgr install</code>。</p>
+        <p><strong>怎么用</strong>：直接说人话——「按人教A版选择性必修一（到椭圆）出一套高二期中数学卷，150 分 120 分钟」，或者「复刻这份，图我放在同目录了」。</p>
+        <p style="margin-bottom:0"><strong>不适合</strong>：Typst（<code class="inline-code">.typ</code>）、Word / PPT 排版——那些走对应技能。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">伍</span><h2>已知短板</h2><p>写在这里，是因为它比优点更值得你先知道</p></div>
+    <div class="limits rv">
+      <p class="pull">它保证了「卷子长得像卷子」，<br>但保证不了<b>「题出得像真题」</b>。</p>
+      <p style="margin:0;color:var(--ink-2);font-size:14.5px;max-width:46em">排版、版式、答案、归档都已经稳定；真正的天花板在<strong>难度</strong>——同一份范围交出去，出来的题往往比目标卷容易一档，压轴题尤其明显。三个具体原因：</p>
+
+      <div class="reasons">
+        <div class="reason">
+          <i>REASON 01</i>
+          <h4>难度系数是自报的</h4>
+          <p>规划表里那一列「0.45 / 0.70」由模型自己填，背后没有真题得分率做锚。写 0.45 和写 0.75，落到的题可能一样难。</p>
+        </div>
+        <div class="reason">
+          <i>REASON 02</i>
+          <h4>自编题天然偏保守</h4>
+          <p>没有外部题源约束时，模型倾向出「代公式就有答案」的题。压轴末问常常停在求值，而不是证明存在性、探究参数范围。</p>
+        </div>
+        <div class="reason">
+          <i>REASON 03</i>
+          <h4>难度结构靠自觉</h4>
+          <p>蓝图要求基础 ≤30% / 中档 ≈40% / 难题 ≥30%，但生成后没有校验环节，实际产出容易滑向「基础过半、难题个位数」。</p>
+        </div>
+      </div>
+
+      <div class="bars">
+        <div class="bar-row">
+          <span class="lb">目标结构</span>
+          <div class="bar">
+            <span class="b1" style="width:30%">基础 30%</span><span class="b2" style="width:40%">中档 40%</span><span class="b3" style="width:30%">难题 30%</span>
+          </div>
+        </div>
+        <div class="bar-row">
+          <span class="lb">v1.0 实际</span>
+          <div class="bar">
+            <span class="b1" style="width:55%">基础 55%</span><span class="b2" style="width:38%">中档 38%</span><span class="b3" style="width:7%">7%</span>
+          </div>
+        </div>
+      </div>
+      <p class="bar-note">示意：按三份自编卷的题目逐题反推得分率估算，非严格统计；用来说明偏差方向——难题被系统性压低。</p>
+    </div>
+  </div>
+</section>
+
+<section id="fix">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">陆</span><h2>怎么补：把外部题源接进来</h2><p>难点不在生成，在「拿到一批带真实难度标记的题」</p></div>
+    <div class="fix-grid rv">
+      <div class="fix">
+        <div class="hd"><span class="dot"></span><h4>① 接自己的题库</h4></div>
+        <p>把学校题库、历年真题 PDF、组卷平台导出的题目做成本地候选池（题干 + 答案 + 考点 + 难度标签）。出卷时先按「考点 × 题型 × 难度」检索，命中后改编成卷，没有命中才自编。</p>
+        <span class="cost">代价：需要一次性整理题源；有登录的站点要处理会话</span>
+      </div>
+      <div class="fix">
+        <div class="hd"><span class="dot"></span><h4>② 压轴题必须改编自真题</h4></div>
+        <p>给规划表加一条硬约束：解答题最后两问不许凭空命制，必须标注「改编自 20XX 年 XX 卷 第 X 题」，并在解析里写清改了哪一问、换了什么条件。</p>
+        <span class="cost">代价：依赖可检索的真题库；改编质量仍需人工过一遍</span>
+      </div>
+      <div class="fix">
+        <div class="hd"><span class="dot"></span><h4>③ 难度闭环校验</h4></div>
+        <p>成卷后加一轮「盲评」：遮住规划表，按每题实际构造手法反推得分率，与规划值比对；偏差超过 0.1 就回改该题，改完再重算整卷难度系数。</p>
+        <span class="cost">代价：多一轮生成，耗时约 +30%</span>
+      </div>
+      <div class="fix">
+        <div class="hd"><span class="dot"></span><h4>④ 用本校成绩当锚点</h4></div>
+        <p>读上一份卷子的逐题得分率，算出你学校的「实际难度曲线」，作为下一份卷子的基准。比任何形容词和联考名头都准。</p>
+        <span class="cost">代价：需要历史成绩数据；涉及学生数据时要脱敏</span>
+      </div>
+    </div>
+
+    <table class="tbl rv" style="margin-top:38px">
+      <thead><tr><th>题源类型</th><th>能解决什么</th><th>接入成本</th><th>状态</th></tr></thead>
+      <tbody>
+        <tr><td>本校题库 / 历年真题 PDF</td><td>难度锚点最准，风格最贴</td><td>需先整理成结构化候选池</td><td><span class="pill next">建议先做</span></td></tr>
+        <tr><td>组卷平台导出</td><td>题目量大、带难度标签</td><td>导出格式要归一化（题干/选项/公式）</td><td><span class="pill">规划中</span></td></tr>
+        <tr><td>高考真题与省市级模拟卷</td><td>压轴题来源，权威性高</td><td>需处理版权与出处标注</td><td><span class="pill">规划中</span></td></tr>
+        <tr><td>纯自编</td><td>覆盖冷门考点</td><td>无需外部依赖</td><td><span class="pill done">已支持</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="num">柒</span><h2>Roadmap</h2><p>先补难度，再补题型；排版这一层已经够用</p></div>
+    <div class="road rv">
+      <div>
+        <h4>v1.0 · 现在</h4>
+        <span class="ver-tag">SHIPPED</span>
+        <ul>
+          <li class="now">复刻 / 新出卷两条完整流水线</li>
+          <li class="now">选项三档自动排版宏</li>
+          <li class="now">数学题图自绘 + 自查清单</li>
+          <li class="now">答案解析、分值口径、化学符号规则</li>
+          <li class="now">编译脚本与日志扫描</li>
+        </ul>
+      </div>
+      <div>
+        <h4>v1.1 · 外部题源</h4>
+        <span class="ver-tag">NEXT</span>
+        <ul>
+          <li>候选池接口：考点 + 题型 + 难度三键检索</li>
+          <li>压轴题强制标注改编出处</li>
+          <li>题干 / 公式归一化（HTML、PDF、图片三种来源）</li>
+        </ul>
+      </div>
+      <div>
+        <h4>v1.2 · 难度闭环</h4>
+        <span class="ver-tag">LATER</span>
+        <ul>
+          <li>成卷难度盲评与回改</li>
+          <li>按本校历史得分率校准</li>
+          <li>双向细目表自动生成与配分检查</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><span class="mk">卷</span>卷墨 <small>JUANMO</small></a>
+    <span style="color:var(--faint)">MIT License</span>
+    <a href="https://github.com/fumeshroom-yunyi" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line-2)">github.com/fumeshroom-yunyi</a>
+    <span class="s">出卷如水墨，一笔成型</span>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((es)=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
+},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+document.querySelectorAll('.copy').forEach(btn=>{
+  btn.addEventListener('click',async()=>{
+    const t=btn.dataset.t||btn.parentElement.innerText.replace(/^COPY\s*/,'');
+    try{ await navigator.clipboard.writeText(t); btn.textContent='COPIED'; }
+    catch(e){ btn.textContent='CTRL+C'; }
+    setTimeout(()=>btn.textContent='COPY',1200);
+  });
+});
+
+const links=[...document.querySelectorAll('.nav-links a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const spy=new IntersectionObserver((es)=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(l=>l.style.color='');
+      const l=links.find(l=>l.getAttribute('href')==='#'+e.target.id);
+      if(l) l.style.color='var(--ver)';
+    }
+  });
+},{threshold:.2,rootMargin:"-20% 0px -60% 0px"});
+secs.forEach(s=>spy.observe(s));
+</script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+% 高中英语试卷模板（exam + ctex）
+% 规则见 SKILL.md §0、§4—§6。
+% 关键区别：
+%   1. 听力 3 选项、阅读 4 选项，仍按“选项另起一行、顶格、N→两行→每行 1 个”。
+%   2. 完形填空是唯一例外：题号与选项同一行，选项不顶格，四列等分。
+%   3. 七选五 A—G 是共享选项框，不套用 4/2/1。
+%   4. 答案另起一页；复刻卷保留详细评分标准，新出卷只给标准答案。
+% 编译：python <skill>/scripts/texbuild.py exam-en.tex
+\documentclass[11pt,a4paper]{exam}
+\usepackage[UTF8]{ctex}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{enumitem}
+\usepackage{lastpage}
+\usepackage{geometry}
+\geometry{top=2.2cm,bottom=2.2cm,left=2.2cm,right=2.2cm}
+
+% ---------- 试卷样式 ----------
+\pointname{分}
+\renewcommand{\choicelabel}{\Alph{choice}.}
+\renewcommand{\partlabel}{(\arabic{partno})}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\linespread{1.15}
+
+% ---------- 页眉页脚（exam 自带机制，不要用 fancyhdr） ----------
+\pagestyle{headandfoot}
+\header{\small 2025—2026 学年第一学期期末考试}{}{\small 英语试卷}
+\footer{}{\small 第 \thepage 页\quad 共 \pageref{LastPage} 页}{}
+\headrule
+\footrule
+
+% =====================================================================
+% 选择题选项：自动 N 个一行 / 两行 / 每行 1 个
+% =====================================================================
+\makeatletter
+\newcounter{choiceblock@n}
+\newcount\choiceblock@idxnum
+\newcount\choiceblock@rownum
+\newcount\choiceblock@colnum
+\newcount\choiceblock@Nnum
+\newcount\choiceblock@colsnum
+\newcount\choiceblock@rowsnum
+\newcount\choiceblock@halfnum
+\newcount\choiceblock@tmpnum
+\newlength{\choiceblock@maxwd}
+\newlength{\choiceblock@tmpwd}
+\newlength{\choiceblock@boxwd}
+\newlength{\choiceblock@gap}
+\setlength{\choiceblock@gap}{1.5em}
+\def\choiceblock@auto{auto}
+\def\choiceblock@layout{auto}
+
+\newcommand{\citem}[1]{%
+  \stepcounter{choiceblock@n}%
+  \expandafter\def\csname choiceblock@\arabic{choiceblock@n}\endcsname{#1}%
+  \settowidth{\choiceblock@tmpwd}{\Alph{choiceblock@n}.\enspace#1}%
+  \ifdim\choiceblock@tmpwd>\choiceblock@maxwd
+    \setlength{\choiceblock@maxwd}{\choiceblock@tmpwd}%
+  \fi
+}
+
+\newenvironment{choiceblock}[1][auto]{%
+  \par\noindent
+  \setcounter{choiceblock@n}{0}%
+  \setlength{\choiceblock@maxwd}{0pt}%
+  \def\choiceblock@layout{#1}%
+}{%
+  \choiceblock@typeset
+}
+
+\def\choiceblock@loop{%
+  \ifnum\choiceblock@idxnum<\numexpr\choiceblock@rowsnum*\choiceblock@colsnum\relax
+    \let\choiceblock@next\choiceblock@body
+  \else
+    \let\choiceblock@next\relax
+  \fi
+  \choiceblock@next
+}
+
+\def\choiceblock@body{%
+  \advance\choiceblock@idxnum by 1
+  \choiceblock@rownum=\choiceblock@idxnum
+  \advance\choiceblock@rownum by -1
+  \divide\choiceblock@rownum by \choiceblock@colsnum
+  \advance\choiceblock@rownum by 1
+  \choiceblock@tmpnum=\choiceblock@rownum
+  \advance\choiceblock@tmpnum by -1
+  \multiply\choiceblock@tmpnum by \choiceblock@colsnum
+  \choiceblock@colnum=\choiceblock@idxnum
+  \advance\choiceblock@colnum by -1
+  \advance\choiceblock@colnum by -\choiceblock@tmpnum
+  \advance\choiceblock@colnum by 1
+  \ifnum\choiceblock@colnum>1\relax
+    \hspace{\choiceblock@gap}%
+  \fi
+  \ifnum\choiceblock@idxnum>\choiceblock@Nnum\relax
+    \parbox[t]{\choiceblock@boxwd}{}%
+  \else
+    \parbox[t]{\choiceblock@boxwd}{\raggedright
+      \@Alph\choiceblock@idxnum.\enspace\csname choiceblock@\the\choiceblock@idxnum\endcsname}%
+  \fi
+  \ifnum\choiceblock@rownum<\choiceblock@rowsnum\relax
+    \ifnum\choiceblock@colnum=\choiceblock@colsnum\relax
+      \par\vspace{0.15em}\noindent
+    \fi
+  \fi
+  \choiceblock@loop
+}
+
+\newcommand{\choiceblock@typeset}{%
+  \begingroup
+  \choiceblock@Nnum=\value{choiceblock@n}\relax
+  \ifnum\choiceblock@Nnum>0\relax
+    \choiceblock@colsnum=1
+    \ifx\choiceblock@layout\choiceblock@auto
+      \setlength{\choiceblock@tmpwd}{\choiceblock@maxwd}%
+      \multiply\choiceblock@tmpwd by \choiceblock@Nnum
+      \choiceblock@tmpnum=\choiceblock@Nnum
+      \advance\choiceblock@tmpnum by -1
+      \advance\choiceblock@tmpwd by \choiceblock@tmpnum\choiceblock@gap
+      \ifdim\choiceblock@tmpwd<\linewidth
+        \choiceblock@colsnum=\choiceblock@Nnum
+      \else
+        \choiceblock@halfnum=\choiceblock@Nnum
+        \advance\choiceblock@halfnum by 1
+        \divide\choiceblock@halfnum by 2
+        \setlength{\choiceblock@tmpwd}{\choiceblock@maxwd}%
+        \multiply\choiceblock@tmpwd by \choiceblock@halfnum
+        \choiceblock@tmpnum=\choiceblock@halfnum
+        \advance\choiceblock@tmpnum by -1
+        \advance\choiceblock@tmpwd by \choiceblock@tmpnum\choiceblock@gap
+        \ifdim\choiceblock@tmpwd<\linewidth
+          \choiceblock@colsnum=\choiceblock@halfnum
+        \else
+          \choiceblock@colsnum=1
+        \fi
+      \fi
+    \else
+      \choiceblock@colsnum=\choiceblock@layout\relax
+    \fi
+    \choiceblock@rowsnum=\choiceblock@Nnum
+    \advance\choiceblock@rowsnum by \choiceblock@colsnum
+    \advance\choiceblock@rowsnum by -1
+    \divide\choiceblock@rowsnum by \choiceblock@colsnum
+    \setlength{\choiceblock@boxwd}{\linewidth}%
+    \choiceblock@tmpnum=\choiceblock@colsnum
+    \advance\choiceblock@tmpnum by -1
+    \advance\choiceblock@boxwd by -\choiceblock@tmpnum\choiceblock@gap
+    \divide\choiceblock@boxwd by \choiceblock@colsnum
+    \par\noindent
+    \choiceblock@idxnum=0
+    \choiceblock@loop
+    \par
+  \fi
+  \endgroup
+}
+\makeatother
+
+% ---------- 英语完形填空：题号与选项同一行，选项不顶格 ----------
+\newlength{\clozeboxwd}
+\newcommand{\clozerow}[4]{%
+  \begingroup
+  \selectlanguage{english}%
+  \setlength{\clozeboxwd}{\dimexpr(\linewidth-\labelwidth-3em)/4\relax}%
+  \parbox[t]{\clozeboxwd}{\raggedright A.~#1}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright B.~#2}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright C.~#3}%
+  \hspace{1em}%
+  \parbox[t]{\clozeboxwd}{\raggedright D.~#4}%
+  \endgroup}
+
+\begin{document}
+
+% ---------- 标题区 ----------
+\begin{center}
+  {\zihao{3}\heiti 2025—2026 学年第一学期期末考试}\\[6pt]
+  {\zihao{4}\heiti 英语试卷}\\[6pt]
+  {\small 考试时间：120 分钟\quad 满分：150 分}
+\end{center}
+
+\vspace{0.2em}
+\noindent
+姓名：\underline{\hspace{2.6cm}}\hfill
+班级：\underline{\hspace{2.6cm}}\hfill
+考号：\underline{\hspace{3.2cm}}
+
+\vspace{0.5em}
+\hrule
+\vspace{0.5em}
+
+\begin{questions}
+
+% ===== 第一部分 听力 =====
+\section*{第一部分 听力（共 5 小题，每小题 1.5 分，满分 7.5 分）}
+
+\question What will the woman do this weekend?
+\begin{choiceblock}
+  \citem{Visit her parents.}
+  \citem{Go to the cinema.}
+  \citem{Stay at home.}
+\end{choiceblock}
+
+\question How does the man go to work?
+\begin{choiceblock}
+  \citem{By train.}
+  \citem{By bus.}
+  \citem{On foot.}
+\end{choiceblock}
+
+% ===== 第二部分 阅读 =====
+\section*{第二部分 阅读（共 4 小题，每小题 2.5 分，满分 10 分）}
+
+\question What is the main purpose of the passage?
+\begin{choiceblock}
+  \citem{To introduce a new study.}
+  \citem{To explain a natural phenomenon.}
+  \citem{To compare two different cultures.}
+  \citem{To encourage readers to travel.}
+\end{choiceblock}
+
+\question Why did the researchers carry out the experiment?
+\begin{choiceblock}
+  \citem{To test a widely accepted theory about memory and sleep.}
+  \citem{To find out whether students could improve their grades.}
+  \citem{To compare the learning habits of different age groups.}
+  \citem{To prove that physical exercise is more important than sleep.}
+\end{choiceblock}
+
+% ===== 第三部分 语言运用 =====
+\section*{第三部分 语言运用}
+\subsection*{第一节 完形填空（共 4 小题，每小题 1 分，满分 4 分）}
+
+% 注意：完形填空不要用 \question[分值]，分值写在上面 section 标题里。
+\question \clozerow{truth}{adventure}{companionship}{knowledge}
+\question \clozerow{new}{familiar}{wrong}{different}
+\question \clozerow{brave}{careful}{honest}{patient}
+\question \clozerow{accept}{refuse}{ignore}{repeat}
+
+\subsection*{第二节 语法填空（共 2 小题，每小题 1.5 分，满分 3 分）}
+
+\question The library \underline{\hspace{2cm}} (build) in 1998 and has served the town ever since.
+
+\question She was so tired that she fell asleep \underline{\hspace{2cm}} (immediate) after dinner.
+
+% ===== 第四部分 七选五 =====
+\section*{第四部分 七选五（共 5 小题，每小题 2.5 分，满分 12.5 分）}
+
+\noindent
+Read the passage and choose the best sentence for each blank.\\
+36. \underline{\hspace{2.2cm}}\quad 37. \underline{\hspace{2.2cm}}\quad
+38. \underline{\hspace{2.2cm}}\\
+39. \underline{\hspace{2.2cm}}\quad 40. \underline{\hspace{2.2cm}}
+
+\vspace{0.5em}
+\noindent
+\begin{minipage}[t]{0.48\linewidth}
+A. \quad Start with a small goal.\\
+B. \quad Share your progress with a friend.\\
+C. \quad Do not be afraid of making mistakes.\\
+D. \quad Review what you have learned every week.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+E. \quad Try to connect new ideas with old ones.\\
+F. \quad Give yourself enough time to rest.\\
+G. \quad Ask questions when you are unsure.
+\end{minipage}
+
+\end{questions}
+
+% ===== 第五部分 写作 =====
+\section*{第五部分 写作（满分 25 分）}
+
+假定你是李华，你的英国朋友 Chris 想了解你校的社团活动。请你给他写一封邮件，内容包括：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=0pt, topsep=0.2em]
+  \item 你参加的社团；
+  \item 社团的主要活动；
+  \item 邀请他下学期来参加。
+\end{enumerate}
+\vspace{8cm}
+
+% ---------- 答案页：必须另起一页 ----------
+\newpage
+\section*{参考答案}
+
+\noindent\textbf{第一部分 听力}
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+  \item B \quad 2. C
+\end{enumerate}
+
+\noindent\textbf{第二部分 阅读}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=3]
+  \item A \quad 4. A
+\end{enumerate}
+
+\noindent\textbf{第三部分 语言运用}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=5]
+  \item B \quad 6. D \quad 7. C \quad 8. A
+\end{enumerate}
+
+\noindent\textbf{第一节 语法填空}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=9]
+  \item was built \quad 10. immediately
+\end{enumerate}
+
+\noindent\textbf{第四部分 七选五}
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=36]
+  \item A \quad 37. C \quad 38. E \quad 39. B \quad 40. G
+\end{enumerate}
+
+\noindent\textbf{第五部分 写作}\par
+One possible version:\par
+Dear Chris,\\
+I'm writing to tell you about the clubs in our school. I have joined the English Club, where we read English novels and practise speaking every Friday afternoon. We also invite foreign teachers to give talks. I would be glad if you could join us next term.\\
+Yours,\\
+Li Hua
+
+% 复刻卷：把上面的“参考答案”改成“参考答案与评分标准”，按原卷补全分步得分点。
+% 新出卷：保持“参考答案”，不写评分标准。
+
+\end{document}

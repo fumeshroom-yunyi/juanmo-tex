@@ -1,0 +1,90 @@
+% !TEX program = xelatex
+% 中文 Beamer 起点：16:9，Madrid 主题，可按需换主题。
+\documentclass[UTF8,aspectratio=169,11pt]{ctexbeamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}[numbered]
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+\title[短标题]{演示文稿标题}
+\subtitle{副标题}
+\author[作者]{作者姓名}
+\institute[单位]{单位名称}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{目录}
+  \tableofcontents
+\end{frame}
+
+\section{问题}
+
+\begin{frame}{研究背景}
+  \begin{itemize}
+    \item 第一点，使用 \alert{强调} 标出关键信息。
+    \item 第二点，保持每页一个核心观点。
+  \end{itemize}
+  \pause
+  \begin{block}{核心问题}
+    如何在不增加成本的前提下提升效果？
+  \end{block}
+\end{frame}
+
+\section{方法}
+
+\begin{frame}{方法概览}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{enumerate}
+        \item 数据准备
+        \item 模型训练
+        \item 结果评估
+      \end{enumerate}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{equation*}
+        \mathcal{L} = \frac{1}{N}\sum_{i=1}^{N} \ell(y_i, \hat{y}_i)
+      \end{equation*}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\section{结果}
+
+\begin{frame}{主要结果}
+  \begin{table}
+    \centering
+    \begin{tabular}{lrr}
+      \toprule
+      方法 & 准确率 & 耗时 \\
+      \midrule
+      基线 & 85.2\% & 10\,s \\
+      本文 & \textbf{91.7\%} & 9\,s \\
+      \bottomrule
+    \end{tabular}
+    \caption{对比结果}
+  \end{table}
+\end{frame}
+
+\begin{frame}{结论}
+  \begin{itemize}
+    \item 结论一。
+    \item 结论二。
+  \end{itemize}
+  \vfill
+  \centering
+  \Large 谢谢！\\[6pt]
+  \normalsize \texttt{author@example.com}
+\end{frame}
+
+\end{document}

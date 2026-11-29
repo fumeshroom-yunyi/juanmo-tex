@@ -1,0 +1,123 @@
+% !TEX program = xelatex
+% 中文 article 起点：复制到项目里改名使用，按需删减。
+% 编译：python <skill>/scripts/texbuild.py main.tex
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+
+% ---------- 页面 ----------
+\usepackage{geometry}
+\geometry{top=2.5cm, bottom=2.5cm, left=2.8cm, right=2.8cm}
+
+% ---------- 数学 ----------
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{amsthm}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{definition}[theorem]{定义}
+\renewcommand{\proofname}{证明}
+
+% ---------- 图表与排版 ----------
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!40!black},
+  stringstyle=\color{red!60!black},
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  frame=single,
+  breaklines=true,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+}
+
+% ---------- 超链接（放在大多数宏包之后） ----------
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  urlcolor=teal,
+  citecolor=green!50!black,
+  pdftitle={论文标题},
+  pdfauthor={作者},
+}
+\usepackage{cleveref}   % 必须放在 hyperref 之后
+
+% ---------- 参考文献（二选一，取消注释后需要 bib 文件） ----------
+% \usepackage[backend=biber,style=numeric]{biblatex}
+% \addbibresource{refs.bib}
+% 或者传统方式：\bibliographystyle{plain} + \bibliography{refs}
+
+\title{论文标题}
+\author{作者姓名\\[2pt]\small 单位名称}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+这里写摘要。摘要应当独立成段，说明问题、方法与主要结论，不引用未出现的图表。
+\end{abstract}
+
+\tableofcontents
+
+\section{引言}\label{sec:intro}
+
+本文研究……。行内公式示例如 $E = mc^2$，行间公式见 \cref{eq:main}。
+
+\begin{equation}\label{eq:main}
+  \int_{0}^{1} x^{2}\,\mathrm{d}x = \frac{1}{3}.
+\end{equation}
+
+\section{方法}\label{sec:method}
+
+\begin{definition}[示例定义]\label{def:example}
+  设 $f\colon \mathbb{R} \to \mathbb{R}$ 连续，若……
+\end{definition}
+
+\begin{theorem}\label{thm:main}
+  在 \cref{def:example} 的条件下，结论成立。
+\end{theorem}
+
+\begin{proof}
+  由 \cref{eq:main} 及连续性可得。
+\end{proof}
+
+\section{结果}\label{sec:results}
+
+\begin{table}[htbp]
+  \centering
+  \caption{示例表格}\label{tab:example}
+  \begin{tabular}{lrr}
+    \toprule
+    项目 & 数值 & 占比 \\
+    \midrule
+    甲   & 12   & 30\% \\
+    乙   & 28   & 70\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+如 \cref{tab:example} 所示……。
+
+\begin{lstlisting}[language=Python, caption={示例代码}, label={lst:example}]
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
+\end{lstlisting}
+
+\section{结论}\label{sec:conclusion}
+
+总结全文。
+
+% ---------- 参考文献 ----------
+% \printbibliography            % biblatex
+% \bibliographystyle{plain}     % BibTeX
+% \bibliography{refs}
+
+\end{document}

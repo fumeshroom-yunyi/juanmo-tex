@@ -1,0 +1,25 @@
+% !TEX program = xelatex
+% 独立 TikZ 图：编译后得到紧边界的 PDF，可直接 \includegraphics 进正文。
+% 编译：python <skill>/scripts/texbuild.py figure.tex --outdir .
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{ctex}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,fit,backgrounds}
+
+\begin{document}
+\begin{tikzpicture}[
+  node distance=12mm and 16mm,
+  box/.style={draw, rounded corners=2pt, align=center,
+              minimum width=28mm, minimum height=9mm, fill=blue!5},
+  arrow/.style={-{Stealth[length=2.2mm]}, thick},
+]
+  \node[box] (input) {输入};
+  \node[box, right=of input] (model) {模型};
+  \node[box, right=of model] (output) {输出};
+
+  \draw[arrow] (input) -- (model);
+  \draw[arrow] (model) -- (output);
+
+  \node[draw, dashed, rounded corners=4pt, fit=(input)(output),
+        inner xsep=5mm, inner ysep=3mm, label={[font=\small]below:处理流程}] {};
+\end{tikzpicture}
+\end{document}
