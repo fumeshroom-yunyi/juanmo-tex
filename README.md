@@ -41,6 +41,20 @@
 - **排版细节**：分值只标到题型层；题图不标图号（同题多图用 (1)(2) 小序号）；化学方程式按有无有机物分流（`→` / `=` / `⇌`）；中文路径下绕开 latexmk 直接用 xelatex 跑两遍。
 - **交付即归档**：每道题的代码按科目写进题库 `.tex`，题图按 `数学-1题图.png` 全库累加编号上传。
 
+## 样张：真跑出来的，不是示意图
+
+[![整卷总览](examples/paper-overview.png)](https://juanmo-tex.netlify.app/#paper)
+
+从资料库 466 个数学题块里随机抽 19 题（8 单选 + 3 多选 + 3 填空 + 5 解答），组的一份 7 页 150 分试卷：
+
+| 文件 | 说明 |
+| --- | --- |
+| [juanmo-sample-paper.pdf](examples/juanmo-sample-paper.pdf) | 整卷成品，含答案与解析、逐题出处表 |
+| [juanmo-sample-paper.tex](examples/juanmo-sample-paper.tex) | 源文件，单文件自包含，`xelatex` 跑两遍即可重编 |
+| [paper-01](examples/paper-01.png) ~ [paper-07](examples/paper-07.png) | 逐页 PNG（900 宽），网页与分享用 |
+
+题目按「图片题剔除 → 括号与 `$` 配对校验 → 解析完整性 → 近重复三元组去重 → 来源分散」五道过滤后随机抽取；组卷脚本在 `sample-paper/build/`（换随机种子即可重出一套）。
+
 ## 装到本机
 
 ```bash
