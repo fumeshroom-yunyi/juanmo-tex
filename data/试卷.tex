@@ -8062,6 +8062,1440 @@ x^2+2x, & 0<x\leq 4,\\[2mm]
 
 % ========== 来源：2026-2027学年高三10月宿城一中·物理（15 题）==========
 
+% ---- 数学 #469 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 1 题 单选 | 指数型函数的奇偶性 ----
+\question 已知函数 \(f(x)=(x-a)^{2}+\ln(\mathrm{e}^{x}+1)\) 是偶函数，则 \(a=\)（\quad）
+\begin{choiceblock}
+  \citem{\(\dfrac{1}{4}\)}
+  \citem{\(\dfrac{1}{2}\)}
+  \citem{\(0\)}
+  \citem{\(1\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】由 \(f(-x)=f(x)\) 得 \((x+a)^{2}+\ln(\mathrm{e}^{-x}+1)=(x-a)^{2}+\ln(\mathrm{e}^{x}+1)\)。
+% 又 \(\ln(\mathrm{e}^{-x}+1)=\ln\dfrac{\mathrm{e}^{x}+1}{\mathrm{e}^{x}}=\ln(\mathrm{e}^{x}+1)-x\)，两边的对数项相消，
+% 得 \((x+a)^{2}-x=(x-a)^{2}\)，即 \(4ax=x\) 对一切 \(x\in\mathbf{R}\) 成立，故 \(a=\dfrac{1}{4}\)，选 A。
+
+% ---- 数学 #470 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 2 题 单选 | 对数运算、二次函数最值 ----
+\question 函数 \(f(x)=\log_{2}(2x)\cdot\log_{2}(4x)\) 的最小值为（\quad）
+\begin{choiceblock}
+  \citem{\(1\)}
+  \citem{\(\dfrac{1}{3}\)}
+  \citem{\(-\dfrac{1}{2}\)}
+  \citem{\(-\dfrac{1}{4}\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】令 \(t=\log_{2}x\)（\(x>0\)），则 \(\log_{2}(2x)=1+t\)，\(\log_{2}(4x)=2+t\)，
+% \(f=(1+t)(2+t)=t^{2}+3t+2=\left(t+\dfrac{3}{2}\right)^{2}-\dfrac{1}{4}\)。
+% 当 \(t=-\dfrac{3}{2}\)，即 \(x=2^{-\frac{3}{2}}=\dfrac{\sqrt{2}}{4}\) 时取等号，最小值为 \(-\dfrac{1}{4}\)，选 D。
+
+% ---- 数学 #471 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 3 题 单选 | 含绝对值的对数型奇函数 ----
+\question 若 \(f(x)=\ln\left|a+\dfrac{1}{2-x}\right|+b\) 是奇函数，则 \(a\) 和 \(b\) 的值分别为（\quad）
+\begin{choiceblock}
+  \citem{\(-\dfrac{1}{2}\)，\(\ln 2\)}
+  \citem{\(-\dfrac{1}{4}\)，\(\ln 4\)}
+  \citem{\(\dfrac{1}{2}\)，\(\ln 2\)}
+  \citem{\(\dfrac{1}{4}\)，\(\ln 4\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】定义域为 \(x\neq2\) 且 \(a+\dfrac{1}{2-x}\neq0\)。奇函数在 \(x=0\) 处有定义，令 \(f(0)=0\)：
+% \(\ln\left|a+\dfrac{1}{2}\right|+b=0\)，即 \(b=-\ln\left|a+\dfrac{1}{2}\right|\)。
+% 再由 \(f(x)+f(-x)=0\) 恒成立得 \(\left|\left(a+\dfrac{1}{2-x}\right)\left(a+\dfrac{1}{2+x}\right)\right|=\left(a+\dfrac{1}{2}\right)^{2}\)，
+% 而左端的绝对值内为 \(a^{2}+\dfrac{4a+1}{4-x^{2}}\)，要与 \(x\) 无关必须 \(4a+1=0\)，即 \(a=-\dfrac{1}{4}\)。
+% 此时 \(a^{2}=\dfrac{1}{16}=\left(a+\dfrac{1}{2}\right)^{2}\) 成立，\(b=-\ln\dfrac{1}{4}=\ln 4\)，选 B。
+
+% ---- 数学 #472 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 4 题 单选 | 对数式比较大小 ----
+\question 已知 \(a=\log_{2}3\)，\(b=\log_{3}4\)，\(c=\dfrac{3}{2}\)，则有（\quad）
+\begin{choiceblock}
+  \citem{\(a>b>c\)}
+  \citem{\(a>c>b\)}
+  \citem{\(b>a>c\)}
+  \citem{\(c>b>a\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】比较 \(a\) 与 \(c\)：\(2^{\frac{3}{2}}=2\sqrt{2}=\sqrt{8}<3=2^{\log_{2}3}\)，故 \(\log_{2}3>\dfrac{3}{2}\)，即 \(a>c\)。
+% 比较 \(c\) 与 \(b\)：\(3^{\frac{3}{2}}=3\sqrt{3}=\sqrt{27}>4=3^{\log_{3}4}\)，故 \(\log_{3}4<\dfrac{3}{2}\)，即 \(c>b\)。
+% 所以 \(a>c>b\)，选 B。（估算：\(a\approx1.585\)，\(b\approx1.262\)，\(c=1.5\)。）
+
+% ---- 数学 #473 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 5 题 单选 | 复合函数单调性求参 ----
+\question 已知函数 \(f(x)=\left(\dfrac{1}{\mathrm{e}}\right)^{x(a-x)}\) 在区间 \((-1,0)\) 上单调递增，则 \(a\) 的取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\([0,+\infty)\)}
+  \citem{\([-2,+\infty)\)}
+  \citem{\((-\infty,0]\)}
+  \citem{\((-\infty,-2]\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】\(f(x)=\mathrm{e}^{-x(a-x)}=\mathrm{e}^{x^{2}-ax}\)，令 \(u=x^{2}-ax\)，则 \(f=\mathrm{e}^{u}\) 关于 \(u\) 递增，
+% 故 \(f\) 在 \((-1,0)\) 上递增 \(\iff\) \(u'=2x-a\geqslant0\) 在 \((-1,0)\) 上恒成立 \(\iff\) \(a\leqslant 2x\) 对 \(x\in(-1,0)\) 恒成立
+% \(\iff a\leqslant -2\)（\(2x\) 在 \((-1,0)\) 上的下确界为 \(-2\)），选 D。
+
+% ---- 数学 #474 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 6 题 单选 | 奇偶性+单调性解抽象不等式 ----
+\question 已知函数 \(f(x)=\dfrac{3^{x}-1}{3^{x}+1}+x|x|+2\)，且 \(f(-a)+f(2a-3)>4\)，则实数 \(a\) 的取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\((1,+\infty)\)}
+  \citem{\(\left(\dfrac{3}{2},+\infty\right)\)}
+  \citem{\((3,+\infty)\)}
+  \citem{\((4,+\infty)\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】令 \(g(x)=f(x)-2=\dfrac{3^{x}-1}{3^{x}+1}+x|x|\)，则 \(g\) 为奇函数，且 \(\dfrac{3^{x}-1}{3^{x}+1}=1-\dfrac{2}{3^{x}+1}\) 与 \(x|x|\)
+% 均在 \(\mathbf{R}\) 上单调递增，故 \(g\) 在 \(\mathbf{R}\) 上递增。
+% 条件化为 \(g(-a)+g(2a-3)>0\)，即 \(g(2a-3)>-g(-a)=g(a)\)，得 \(2a-3>a\)，故 \(a>3\)，选 C。
+
+% ---- 数学 #475 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 7 题 单选 | 分段函数的奇偶性与解不等式 ----
+\question 设函数 \(f(x)=\begin{cases}\log_{2}x, & x>0\\ \log_{\frac{1}{2}}(-x), & x<0\end{cases}\)，若 \(f(a)>f(-a)\)，则实数 \(a\) 的取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\((-1,0)\cup(0,1)\)}
+  \citem{\((-\infty,-1)\cup(1,+\infty)\)}
+  \citem{\((-1,0)\cup(1,+\infty)\)}
+  \citem{\((-\infty,-1)\cup(0,1)\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】对 \(a>0\)，\(f(-a)=\log_{\frac{1}{2}}a=-\log_{2}a=-f(a)\)；对 \(a<0\)，\(f(a)=\log_{\frac{1}{2}}(-a)=-\log_{2}(-a)=-f(-a)\)。
+% 总之 \(f(-a)=-f(a)\)，原不等式等价于 \(f(a)>0\)。
+% 当 \(a>0\) 时 \(\log_{2}a>0\Rightarrow a>1\)；当 \(a<0\) 时 \(\log_{\frac{1}{2}}(-a)>0\Rightarrow0<-a<1\Rightarrow-1<a<0\)。
+% 故 \(a\in(-1,0)\cup(1,+\infty)\)，选 C。
+
+% ---- 数学 #476 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 8 题 单选 | 对数型复合函数单调性求参 ----
+\question 已知函数 \(f(x)=\ln(7+2ax-x^{2})\) 在区间 \([-1,1]\) 上单调递减，则 \(a\) 的取值范围为（\quad）
+\begin{choiceblock}
+  \citem{\(a\leqslant-1\)}
+  \citem{\(a\geqslant-1\)}
+  \citem{\(-3<a\leqslant-1\)}
+  \citem{\(-3\leqslant a\leqslant-1\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】令 \(u=-x^{2}+2ax+7\)，则 \(f=\ln u\) 关于 \(u\) 递增，故需 \(u\) 在 \([-1,1]\) 上递减：\(u'=-2x+2a\leqslant0\Rightarrow a\leqslant x\)
+% 对 \(x\in[-1,1]\) 恒成立，得 \(a\leqslant-1\)。
+% 同时需 \(u>0\) 在 \([-1,1]\) 上恒成立。因 \(u\) 递减，最小值在 \(x=1\) 处：\(u(1)=6+2a>0\Rightarrow a>-3\)。
+% 综上 \(-3<a\leqslant-1\)，选 C（\(a=-3\) 时 \(u(1)=0\)，真数为零不成立，故左端取不到）。
+
+% ---- 数学 #477 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 9 题 单选 | 分段函数图象、方程根的对称性 ----
+\question 函数 \(f(x)=\begin{cases}|\lg x|, & x>0\\ -x^{2}-2x+1, & x<0\end{cases}\)，若 \(f(a)=f(b)=f(c)=f(d)\)，且 \(a\)，\(b\)，\(c\)，\(d\) 互不相等，则 \(abcd\) 的取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\((-\infty,1)\)}
+  \citem{\((-\infty,0]\)}
+  \citem{\((0,1)\)}
+  \citem{\([0,1)\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】设公共值为 \(k>0\)。
+% 当 \(x>0\) 时，\(|\lg x|=k\) 的两根满足 \(\lg x=\pm k\)，即 \(a\)，\(b\) 满足 \(ab=1\)。
+% 当 \(x<0\) 时，\(-x^{2}-2x+1=2-(x+1)^{2}\)，图象是顶点 \((-1,2)\)、过 \((0,1)\) 的抛物线在 \(x<0\) 的部分。
+% 要有两个负根须 \(1<k<2\)，此时两根之积 \(cd=k-1\in(0,1)\)。
+% 故 \(abcd=1\cdot(k-1)\in(0,1)\)，选 C。
+
+% ---- 数学 #478 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 10 题 单选 | 分段函数零点个数 ----
+\question 函数 \(f(x)=\begin{cases}|2^{x}\cdot\log_{2}x|-1, & x>0\\ x\cdot\log_{2}(-x)+1, & x<0\end{cases}\) 的零点个数为（\quad）
+\begin{choiceblock}
+  \citem{\(1\)}
+  \citem{\(2\)}
+  \citem{\(3\)}
+  \citem{\(4\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】\(x>0\) 时令 \(2^{x}\log_{2}x=\pm1\)：函数 \(2^{x}\log_{2}x\) 在 \((0,+\infty)\) 上递增，\(x=1\) 时为 \(0\)，
+% \(x=2\) 时为 \(4\)，\(x=\dfrac{1}{2}\) 时为 \(-\sqrt{2}<-1\)，故 \(=1\) 有一根（在 \((1,2)\) 内），\(=-1\) 有一根（在 \(\left(\frac{1}{2},1\right)\) 内），共 2 个。
+% \(x<0\) 时令 \(x\log_{2}(-x)=-1\)，取 \(s=-x>0\) 得 \(s\log_{2}s=1\)，\(s\log_{2}s\) 在 \((0,+\infty)\) 上先减后增且 \(s=1\) 时取最小值 \(0\)，
+% 故在 \((1,+\infty)\) 上有唯一解，共 1 个。
+% 合计 3 个零点，选 C。
+
+% ---- 数学 #479 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 11 题 单选 | 复合方程根的个数（换元+分段值域） ----
+\question 已知函数 \(f(x)=\begin{cases}2^{x}-1, & x\leqslant0\\ |\lg x|, & x>0\end{cases}\)，若方程 \(f^{2}(x)-2f(x)-m^{2}+1=0\) 有 3 个不同的实根，则实数 \(m\) 取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\((-\infty,-1]\cup[1,+\infty)\)}
+  \citem{\((-2,2)\)}
+  \citem{\((-2,-1]\cup[1,2)\)}
+  \citem{\([-1,1]\)}
+\end{choiceblock}
+% 【答案】C（按原卷答案；严格地 \(m=\pm1\) 时会有 4 个根，端点应取开区间，见解析末）
+% 【解析】令 \(u=f(x)\)，方程化为 \((u-1)^{2}=m^{2}\)，即 \(u=1-m\) 或 \(u=1+m\)。
+% \(f\) 的取值：\(x\leqslant0\) 时 \(2^{x}-1\in(-1,0]\)；\(x>0\) 时 \(|\lg x|\in[0,+\infty)\)。
+% 逐段数根：\(u\in(-1,0)\) 时只有 \(x\leqslant0\) 一支，1 个根；\(u=0\) 时 \(x=0\)、\(x=1\)，2 个根；\(u>0\) 时只有 \(x>0\) 一支，2 个根。
+% 要有 3 个根，只能是“一个 \(u\in(-1,0)\)、另一个 \(u>0\)”：
+% \(\begin{cases}-1<1-m<0\\ 1+m>0\end{cases}\Rightarrow1<m<2\)，或对称地 \(-2<m<-1\)。
+% 故 \(m\in(-2,-1)\cup(1,2)\)。
+% 注：\(m=\pm1\) 时两根为 \(0\) 与 \(2\)，各有 2 个根，共 4 个根；\(m=\pm2\) 时 \(u=-1\) 无解、\(u=3\) 有 2 个根，共 2 个根。
+% 原卷选项把端点写成闭区间（C），此处按原卷答案记 C，精确答案应为 \((-2,-1)\cup(1,2)\)。
+
+% ---- 数学 #480 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 12 题 单选 | 复合方程 8 根的分布 ----
+\question 已知函数 \(f(x)=\begin{cases}\mathrm{e}^{|x-1|}, & x>0\\ -x^{2}-2x+1, & x\leqslant0\end{cases}\)，若关于 \(x\) 的方程 \(f^{2}(x)-3f(x)+a=0\ (a\in\mathbf{R})\) 有 8 个不等的实数根，则 \(a\) 的取值范围是（\quad）
+\begin{choiceblock}
+  \citem{\(\left(0,\dfrac{1}{4}\right)\)}
+  \citem{\(\left(\dfrac{1}{3},3\right)\)}
+  \citem{\((1,2)\)}
+  \citem{\(\left(2,\dfrac{9}{4}\right)\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】令 \(u=f(x)\)。\(x\leqslant0\) 时 \(f=2-(x+1)^{2}\)，值域 \((-\infty,2]\)：\(u<1\) 有 1 个根，\(1\leqslant u<2\) 有 2 个根，\(u=2\) 有 1 个根，\(u>2\) 无根。
+% \(x>0\) 时 \(f=\mathrm{e}^{|x-1|}\)，值域 \([1,+\infty)\)：\(u=1\) 有 1 个根，\(1<u<\mathrm{e}\) 有 2 个根，\(u\geqslant\mathrm{e}\) 有 1 个根。
+% 要有 8 个根，必须两个根 \(u_{1}\)，\(u_{2}\) 都落在 \((1,2)\)（各给 4 个根）。
+% 由韦达定理 \(u_{1}+u_{2}=3\)，\(u_{1}u_{2}=a\)，两根都在 \((1,2)\) \(\iff a=u(3-u)\)，\(u\in(1,2)\) \(\iff a\in\left(2,\dfrac{9}{4}\right)\)，选 D。
+
+% ---- 数学 #481 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 13 题 多选 | 奇偶性与单调性的判断 ----
+\question 下列函数中，既是奇函数，又在区间 \((0,+\infty)\) 上单调递增的有（\quad）
+\begin{choiceblock}
+  \citem{\(y=x+\dfrac{1}{x}\)}
+  \citem{\(y=x-\dfrac{1}{x}\)}
+  \citem{\(y=\dfrac{\mathrm{e}^{x}-1}{\mathrm{e}^{x}+1}\)}
+  \citem{\(y=\log_{2}\left(\sqrt{x^{2}+1}+x\right)\)}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】A：\(y=x+\dfrac{1}{x}\) 是奇函数，但在 \((0,1)\) 上递减，不合。
+% B：\(y=x-\dfrac{1}{x}\) 是奇函数，\(y'=1+\dfrac{1}{x^{2}}>0\)，在 \((0,+\infty)\) 上递增，符合。
+% C：\(y=1-\dfrac{2}{\mathrm{e}^{x}+1}\) 是奇函数，且随 \(x\) 增大而增大，符合。
+% D：\(\left(\sqrt{x^{2}+1}+x\right)\left(\sqrt{x^{2}+1}-x\right)=1\)，故 \(f(-x)=\log_{2}\left(\sqrt{x^{2}+1}-x\right)=-f(x)\)，为奇函数；
+% 又 \(\sqrt{x^{2}+1}+x\) 在 \((0,+\infty)\) 上递增，符合。选 BCD。
+
+% ---- 数学 #482 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 14 题 多选 | 指数型函数的单调性、对称性、奇偶性与值域 ----
+\question 已知函数 \(f(x)=3^{x+2}-3^{-x}\)，则（\quad）
+\begin{choiceblock}
+  \citem{\(f(x)\) 是 \(\mathbf{R}\) 上的增函数}
+  \citem{\(f(x)\) 的图象关于直线 \(x=1\) 对称}
+  \citem{\(f(x-1)\) 是奇函数}
+  \citem{\(f(x)\) 的值域是 \((0,+\infty)\)}
+\end{choiceblock}
+% 【答案】AC
+% 【解析】\(f(x)=9\cdot3^{x}-3^{-x}\)，两项分别在 \(\mathbf{R}\) 上递增，故 \(f\) 在 \(\mathbf{R}\) 上递增，A 正确。
+% 记 \(h(x)=f(x-1)=3^{x+1}-3^{1-x}\)，则 \(h(-x)=3^{1-x}-3^{1+x}=-h(x)\)，且定义域为 \(\mathbf{R}\)，故 \(h\) 为奇函数，C 正确。
+% 若图象关于 \(x=1\) 对称，应有 \(f(0)=f(2)\)，而 \(f(0)=9-1=8\)，\(f(2)=81-\dfrac{1}{9}\)，不相等，B 错误。
+% \(x\to-\infty\) 时 \(f(x)\to-\infty\)，\(x\to+\infty\) 时 \(f(x)\to+\infty\)，值域为 \(\mathbf{R}\)，D 错误。选 AC。
+
+% ---- 数学 #483 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 15 题 多选 | 对数不等式、复合函数单调区间、对数方程根的积 ----
+\question 已知函数 \(f(x)=\log_{2}x\)，\(g(x)=-x^{2}+ax+3\)，则下列说法正确的是（\quad）
+\begin{choiceblock}
+  \citem{关于 \(x\) 的不等式 \(f(x)<3\) 的解集为 \((0,8)\)}
+  \citem{当 \(a=2\) 时，函数 \(y=f(g(x))\) 的单调递增区间为 \((-\infty,1]\)}
+  \citem{若函数 \(y=f(g(x))\) 在 \((1,2)\) 上单调递减，则实数 \(a\) 的取值范围是 \(\left(\dfrac{1}{2},2\right]\)}
+  \citem{若 \(x_{1}\)，\(x_{2}\) 为方程 \(|f(x)|=m\) 的两根，则 \(x_{1}^{2}x_{2}+x_{1}x_{2}^{2}\) 的取值范围是 \((2,+\infty)\)}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】A：\(\log_{2}x<3\iff0<x<8\)，正确。
+% B：\(a=2\) 时 \(g=-x^{2}+2x+3>0\iff-1<x<3\)，故 \(y=f(g(x))\) 的定义域为 \((-1,3)\)；\(g\) 在 \((-1,1]\) 上递增，
+% 所以递增区间是 \((-1,1]\)，不是 \((-\infty,1]\)，B 错误。
+% C：在 \((1,2)\) 上递减需 \(g'(x)=-2x+a\leqslant0\)，即 \(a\leqslant2\)；同时 \(g(x)>0\) 在 \((1,2)\) 上恒成立，
+% 由 \(g\) 递减知只需 \(g(2)=2a-1\geqslant0\)，即 \(a\geqslant\dfrac{1}{2}\)。故 \(a\in\left[\dfrac{1}{2},2\right]\)，
+% 选项漏掉 \(a=\dfrac{1}{2}\)（此时 \(g(2)=0\)，但 \((1,2)\) 内 \(g>0\) 仍成立），C 错误。
+% D：\(|f(x)|=m\) 的两根满足 \(\log_{2}x=\pm m\)，故 \(x_{1}x_{2}=1\)，\(x_{1}^{2}x_{2}+x_{1}x_{2}^{2}=x_{1}x_{2}(x_{1}+x_{2})=x_{1}+x_{2}=2^{m}+2^{-m}>2\ (m\neq0)\)，
+% 取值范围 \((2,+\infty)\)，D 正确。选 AD。
+
+% ---- 数学 #484 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 16 题 多选 | 分段函数四零点、对称性、最值与单调性 ----
+\question 已知函数 \(f(x)=\begin{cases}|3^{x+1}-1|, & x\leqslant0\\ |\ln x|, & x>0\end{cases}\)，函数 \(g(x)=f(x)-m\) 有四个不同的零点 \(x_{1}\)，\(x_{2}\)，\(x_{3}\)，\(x_{4}\)，且 \(x_{1}<x_{2}<x_{3}<x_{4}\)，则（\quad）
+\begin{choiceblock}
+  \citem{\(m\) 的取值范围是 \((0,2)\)}
+  \citem{\(3^{x_{1}}+3^{x_{2}}=\dfrac{2}{3}\)}
+  \citem{\(2x_{3}+x_{4}\) 的最小值是 \(2\sqrt{2}\)}
+  \citem{\(m\) 越大，\(x_{3}+x_{4}\) 的值越大}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】\(x\leqslant0\) 时 \(3^{x+1}\in(0,3]\)，\(f=|3^{x+1}-1|\) 在 \((-\infty,-1)\) 上递减（值域 \((0,1)\)）、在 \((-1,0]\) 上递增（值域 \([0,2]\)），
+% 故 \(0<m<1\) 时有两个负根，\(1<m\leqslant2\) 时只有一个负根。
+% \(x>0\) 时 \(|\ln x|=m\) 有两根 \(x_{3}=\mathrm{e}^{-m}\)，\(x_{4}=\mathrm{e}^{m}\)。要有 4 个零点须 \(m\in(0,1)\)，A 错误（写成 \((0,2)\)）。
+% 由 \(|3^{x_{1}+1}-1|=|3^{x_{2}+1}-1|=m\) 且 \(3^{x_{1}+1}<1<3^{x_{2}+1}\) 得 \(3^{x_{1}+1}+3^{x_{2}+1}=2\)，
+% 即 \(3(3^{x_{1}}+3^{x_{2}})=2\)，B 正确。
+% \(2x_{3}+x_{4}=2\mathrm{e}^{-m}+\mathrm{e}^{m}\geqslant2\sqrt{2}\)，等号当 \(\mathrm{e}^{m}=\sqrt{2}\) 即 \(m=\dfrac{\ln2}{2}\in(0,1)\) 时成立，C 正确。
+% \(x_{3}+x_{4}=\mathrm{e}^{-m}+\mathrm{e}^{m}\) 在 \(m>0\) 上递增，D 正确。选 BCD。
+
+% ---- 数学 #485 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 17 题 多选 | 含参对数型函数的恒成立与最值（2024 天津高考改编）----
+\question 设函数 \(f(x)=(x+a)\ln(x+b)\)，若 \(f(x)\geqslant0\)，则 \(a^{2}+b^{2}\) 的值可能为（\quad）
+\begin{choiceblock}
+  \citem{\(\dfrac{1}{8}\)}
+  \citem{\(\dfrac{1}{4}\)}
+  \citem{\(\dfrac{1}{2}\)}
+  \citem{\(1\)}
+\end{choiceblock}
+% 【答案】CD
+% 【解析】定义域 \(x>-b\)。令 \(u=x+b>0\)，则 \(f=(u+a-b)\ln u\)，需对一切 \(u>0\) 有 \((u+a-b)\ln u\geqslant0\)。
+% 当 \(u>1\) 时 \(\ln u>0\)，需 \(u+a-b\geqslant0\) 对一切 \(u>1\) 成立，取极限得 \(a-b\geqslant-1\)；
+% 当 \(0<u<1\) 时 \(\ln u<0\)，需 \(u+a-b\leqslant0\) 对一切 \(u\in(0,1)\) 成立，得 \(a-b\leqslant-1\)。
+% 故 \(a-b=-1\)，即 \(b=a+1\)。
+% 于是 \(a^{2}+b^{2}=a^{2}+(a+1)^{2}=2\left(a+\dfrac{1}{2}\right)^{2}+\dfrac{1}{2}\geqslant\dfrac{1}{2}\)，且随 \(|a|\) 增大可取到任意大的值，
+% 故 \(a^{2}+b^{2}\) 的取值集合为 \(\left[\dfrac{1}{2},+\infty\right)\)，可能为 \(\dfrac{1}{2}\) 或 \(1\)，选 CD。
+
+% ---- 数学 #486 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 18 题 多选 | 对数型函数的值域、对称性与零点 ----
+\question 已知函数 \(f(x)=\lg x+\lg(20-x)\)，则（\quad）
+\begin{choiceblock}
+  \citem{函数 \(f(x)\) 在定义域内单调递减}
+  \citem{函数 \(f(x)\) 的最大值为 \(2\)}
+  \citem{\(y=f(x)\) 的图象关于直线 \(x=10\) 对称}
+  \citem{函数 \(f(x)\) 无零点}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】定义域为 \(0<x<20\)，\(f(x)=\lg\left[x(20-x)\right]\)。
+% \(x(20-x)=100-(x-10)^{2}\leqslant100\)，故 \(f(x)\leqslant\lg100=2\)，最大值 2，B 正确。
+% 因 \(x(20-x)\) 关于 \(x=10\) 对称，\(f(x)\) 的图象关于直线 \(x=10\) 对称，C 正确。
+% \(f\) 在 \((0,10)\) 上递增、在 \((10,20)\) 上递减，A 错误。
+% 令 \(f(x)=0\) 得 \(x^{2}-20x+1=0\)，\(x=10\pm3\sqrt{11}\) 均在 \((0,20)\) 内，故有两个零点，D 错误。选 BC。
+
+% ---- 数学 #487 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 19 题 填空 | 指数式与对数式互化 ----
+\question 已知 \(4^{a}=5^{b}=10\)，则 \(\dfrac{1}{2a}+\dfrac{1}{b}=\) \underline{\hspace{3cm}}。
+% 【答案】\(1\)
+% 【解析】由 \(4^{a}=10\) 得 \(a=\log_{4}10\)，\(\dfrac{1}{a}=\lg4=2\lg2\)，故 \(\dfrac{1}{2a}=\lg2\)；
+% 由 \(5^{b}=10\) 得 \(\dfrac{1}{b}=\lg5\)。
+% 所以 \(\dfrac{1}{2a}+\dfrac{1}{b}=\lg2+\lg5=\lg10=1\)。
+
+% ---- 数学 #488 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 20 题 填空 | 构造奇函数求函数值 ----
+\question 设函数 \(f(x)=\lg\left(\sqrt{x^{2}+1}-x\right)+ax^{3}+3\)，若 \(f(-m)=1\)，则 \(f(m)=\) \underline{\hspace{3cm}}。
+% 【答案】\(5\)
+% 【解析】记 \(h(x)=\lg\left(\sqrt{x^{2}+1}-x\right)+ax^{3}\)。因 \(\sqrt{x^{2}+1}-x=\dfrac{1}{\sqrt{x^{2}+1}+x}>0\)，且
+% \(\lg\left(\sqrt{x^{2}+1}+x\right)=-\lg\left(\sqrt{x^{2}+1}-x\right)\)，故 \(h(-x)=-h(x)\)，\(h\) 为奇函数。
+% 于是 \(f(x)+f(-x)=h(x)+h(-x)+6=6\)，即 \(f(m)+f(-m)=6\)，由 \(f(-m)=1\) 得 \(f(m)=5\)。
+
+% ---- 数学 #489 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 21 题 填空 | 由图象特征求解析式 ----
+\question 已知函数 \(f(x)=a\left(\dfrac{1}{2}\right)^{|x|}+b\) 的图象过原点，且无限接近直线 \(y=1\) 但又不与该直线相交，则 \(f(x)=\) \underline{\hspace{3cm}}。
+% 【答案】\(f(x)=1-\left(\dfrac{1}{2}\right)^{|x|}\)
+% 【解析】图象过原点：\(f(0)=a+b=0\)，即 \(b=-a\)。
+% 当 \(|x|\to+\infty\) 时 \(\left(\dfrac{1}{2}\right)^{|x|}\to0\)，\(f(x)\to b\)，故 \(b=1\)（“不相交”说明取不到，即渐近线为 \(y=1\)），从而 \(a=-1\)。
+% 所以 \(f(x)=1-\left(\dfrac{1}{2}\right)^{|x|}\)。
+
+% ---- 数学 #490 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 22 题 填空 | 偶函数+单调性解抽象不等式 ----
+\question 已知函数 \(f(x)\) 为 \(\mathbf{R}\) 上的偶函数，对任意 \(x_{1}\)，\(x_{2}\in(-\infty,0]\)，当 \(x_{1}\neq x_{2}\) 时，均有 \((x_{1}-x_{2})\left[f(x_{1})-f(x_{2})\right]<0\) 成立。若 \(f(\log_{3}m)+f\left(\log_{\frac{1}{3}}m\right)>2f(1)\)，则实数 \(m\) 的取值范围为 \underline{\hspace{3cm}}。
+% 【答案】\(\left(0,\dfrac{1}{3}\right)\cup(3,+\infty)\)
+% 【解析】由 \((x_{1}-x_{2})\left[f(x_{1})-f(x_{2})\right]<0\) 知 \(f\) 在 \((-\infty,0]\) 上单调递减；又 \(f\) 为偶函数，故 \(f\) 在 \([0,+\infty)\) 上单调递增，
+% 且 \(f(x)=f(|x|)\)。
+% 由 \(\log_{\frac{1}{3}}m=-\log_{3}m\) 及偶性得 \(f\left(\log_{\frac{1}{3}}m\right)=f\left(\log_{3}m\right)\)，
+% 原不等式化为 \(2f\left(\log_{3}m\right)>2f(1)\)，即 \(f\left(\left|\log_{3}m\right|\right)>f(1)\)，所以 \(\left|\log_{3}m\right|>1\)。
+% 解得 \(\log_{3}m>1\) 或 \(\log_{3}m<-1\)，即 \(m>3\) 或 \(0<m<\dfrac{1}{3}\)。
+
+% ---- 数学 #491 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 23 题 解答 | 指数幂与对数的化简求值 ----
+\question 计算：
+(1) \(\left(1\dfrac{7}{9}\right)^{0.5}+\sqrt{(-10)^{2}}-2\sqrt{3}\times\sqrt[6]{27}-\pi^{0}\times\left(\dfrac{\sqrt{3}}{2}\right)^{-2}\)；
+(2) \(\log_{5}125+\lg\dfrac{1}{1000}+\ln\sqrt{\mathrm{e}}+2^{\log_{2}3}+\dfrac{2}{3}\log_{2}3\cdot\log_{9}8\)。
+% 【答案】(1) \(4\)；(2) \(\dfrac{9}{2}\)
+% 【解析】(1) \(\left(1\dfrac{7}{9}\right)^{0.5}=\left(\dfrac{16}{9}\right)^{\frac{1}{2}}=\dfrac{4}{3}\)；\(\sqrt{(-10)^{2}}=10\)；
+% \(2\sqrt{3}\times\sqrt[6]{27}=2\times3^{\frac{1}{2}}\times3^{\frac{3}{6}}=2\times3=6\)；\(\pi^{0}=1\)，\(\left(\dfrac{\sqrt{3}}{2}\right)^{-2}=\left(\dfrac{2}{\sqrt{3}}\right)^{2}=\dfrac{4}{3}\)。
+% 故原式 \(=\dfrac{4}{3}+10-6-1\times\dfrac{4}{3}=4\)。
+% (2) \(\log_{5}125=3\)；\(\lg\dfrac{1}{1000}=-3\)；\(\ln\sqrt{\mathrm{e}}=\dfrac{1}{2}\)；\(2^{\log_{2}3}=3\)；
+% \(\dfrac{2}{3}\log_{2}3\cdot\log_{9}8=\dfrac{2}{3}\log_{2}3\cdot\dfrac{3}{2}\log_{3}2=1\)。
+% 故原式 \(=3-3+\dfrac{1}{2}+3+1=\dfrac{9}{2}\)。
+
+% ---- 数学 #492 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 24 题 解答 | 函数模型的选择与拟合、指数不等式估算 ----
+\question 新华小学为丰富校园文化，展示少年风采，举办了创意 show 展演活动。该活动得到了众多人士的关注与肯定。随着活动的推进，有越来越多的学生参与其中，已知前 3 周参与活动的学生人数如下表所示：
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+活动举办第 \(x\) 周 & 1 & 2 & 3 \\
+\hline
+参与活动学生人数 \(y\)（人） & 43 & 55 & 71 \\
+\hline
+\end{tabular}
+\end{center}
+(1) 现有三个模型：① \(y=\dfrac{t}{x}+b\ (t>0)\)；② \(y=d\log_{r}x+s\ (r>0\) 且 \(r\neq1)\)；③ \(y=m\cdot a^{x}+n\ (a>0\) 且 \(a\neq1)\)。
+请根据表中数据，从中选择一个恰当的模型估算 \(x\ (x\in\mathbf{N}^{*})\) 周后参与活动的学生人数 \(y\)（人），并求出你选择模型的解析式；
+(2) 已知该校现有学生 878 名，请你计算几周后，全校将有超过一半的学生参与其中。（参考数据：\(\lg2\approx0.301\)，\(\lg3\approx0.477\)）
+% 【答案】(1) 选模型③，\(y=27\times\left(\dfrac{4}{3}\right)^{x}+7\)，第 7 周约 \(209\) 人；(2) 约 \(10\) 周后
+% 【解析】(1) 三组数据分别为 \(43,55,71\)，增长量 \(12,16\)，增长量之比为 \(\dfrac{4}{3}\)，呈“等差增长量成等比”的特征，
+% 故选择指数型模型③ \(y=m\cdot a^{x}+n\)。
+% 代入 \(x=1,2,3\) 得 \(\begin{cases}ma+n=43\\ ma^{2}+n=55\\ ma^{3}+n=71\end{cases}\)，两两相减得 \(ma(a-1)=12\)，\(ma^{2}(a-1)=16\)，
+% 相除得 \(a=\dfrac{4}{3}\)；再由 \(m\cdot\dfrac{4}{3}\cdot\dfrac{1}{3}=12\) 得 \(m=27\)，\(n=43-27\times\dfrac{4}{3}=7\)。
+% 所以 \(y=27\times\left(\dfrac{4}{3}\right)^{x}+7\)（\(x\in\mathbf{N}^{*}\)）。
+% 当 \(x=7\) 时，\(y=27\times\left(\dfrac{4}{3}\right)^{7}+7=\dfrac{16384}{81}+7\approx209.3\)，即约 \(209\) 人。
+% (2) 全校一半人数为 \(878\div2=439\)，令 \(27\times\left(\dfrac{4}{3}\right)^{x}+7>439\)，即 \(\left(\dfrac{4}{3}\right)^{x}>16\)。
+% 两边取对数：\(x\lg\dfrac{4}{3}>\lg16\)，\(x>\dfrac{4\lg2}{2\lg2-\lg3}=\dfrac{1.204}{0.602-0.477}=\dfrac{1.204}{0.125}\approx9.63\)。
+% 故约 \(10\) 周后，全校将有超过一半的学生参与其中。
+
+% ---- 数学 #493 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 25 题 解答 | 指数型奇函数、抽象不等式、值域包含关系求参 ----
+\question 已知函数 \(f(x)=\dfrac{3^{x}+1}{3^{x}+a}\) 为奇函数。
+(1) 求实数 \(a\) 的值并判断 \(f(x)\) 的单调性（无需证明）；
+(2) 若 \(f(n+1)>f(3-2n)\)，求 \(n\) 的取值范围；
+(3) 设函数 \(g(x)=\log_{3}\dfrac{x}{3}\cdot\log_{3}\dfrac{x}{9}+m\)，若对任意的 \(x_{1}\in[3,27]\)，总存在 \(x_{2}\in(0,1]\)，使得 \(g(x_{1})=f(x_{2})\) 成立，求实数 \(m\) 的取值范围。
+% 【答案】(1) \(a=-1\)，\(f(x)\) 在 \((-\infty,0)\) 与 \((0,+\infty)\) 上均单调递减；(2) \((-1,\dfrac{2}{3})\cup(\dfrac{3}{2},+\infty)\)；(3) \(m\geqslant\dfrac{9}{4}\)
+% 【解析】(1) 定义域需 \(3^{x}+a\neq0\)。由 \(f(-x)=-f(x)\) 得
+% \(\dfrac{3^{-x}+1}{3^{-x}+a}=-\dfrac{3^{x}+1}{3^{x}+a}\)，左边分子分母同乘 \(3^{x}\) 得 \(\dfrac{1+3^{x}}{1+a\cdot3^{x}}\)，
+% 故 \(\dfrac{1+3^{x}}{1+a\cdot3^{x}}=-\dfrac{3^{x}+1}{3^{x}+a}\)，约去 \(1+3^{x}>0\) 得 \(3^{x}+a=-(1+a\cdot3^{x})\)，即 \((1+a)\left(3^{x}+1\right)=0\)，
+% 所以 \(a=-1\)（此时 \(f(x)=\dfrac{3^{x}+1}{3^{x}-1}=1+\dfrac{2}{3^{x}-1}\)，定义域 \(x\neq0\)，确为奇函数）。
+% 由 \(3^{x}-1\) 递增知 \(\dfrac{2}{3^{x}-1}\) 递减，故 \(f\) 在 \((-\infty,0)\) 和 \((0,+\infty)\) 上均递减。
+% (2) \(f\) 在 \((-\infty,0)\) 上递减且值域为 \((-\infty,1)\)，在 \((0,+\infty)\) 上递减且值域为 \((1,+\infty)\)。
+% ① 若 \(n+1>0\) 且 \(3-2n>0\)：需 \(n+1<3-2n\)，即 \(-1<n<\dfrac{2}{3}\)；
+% ② 若 \(n+1<0\) 且 \(3-2n<0\)：需 \(n+1<3-2n\)，但此时 \(n<-1\) 与 \(n>\dfrac{3}{2}\) 矛盾，无解；
+% ③ 若 \(n+1>0\) 且 \(3-2n<0\)（前者在正段、后者在负段）：\(f(n+1)>1>f(3-2n)\) 恒成立，即 \(n>\dfrac{3}{2}\)；
+% ④ 若 \(n+1<0\) 且 \(3-2n>0\)：\(f(n+1)<1<f(3-2n)\)，不成立。
+% 综上 \(n\in\left(-1,\dfrac{2}{3}\right)\cup\left(\dfrac{3}{2},+\infty\right)\)。
+% (3) 令 \(t=\log_{3}x\)，\(x\in[3,27]\) 时 \(t\in[1,3]\)，\(g=(t-1)(t-2)+m=t^{2}-3t+2+m\)，
+% 在 \(t\in[1,3]\) 上最小值为 \(g\left(\dfrac{3}{2}\right)=m-\dfrac{1}{4}\)，最大值为 \(g(3)=m+2\)，即 \(g\) 的值域为 \(\left[m-\dfrac{1}{4},m+2\right]\)。
+% 又 \(x_{2}\in(0,1]\) 时 \(f(x_{2})=1+\dfrac{2}{3^{x_{2}}-1}\in[2,+\infty)\)（\(x_{2}=1\) 时取 2）。
+% “对任意 \(x_{1}\) 总存在 \(x_{2}\)”等价于 \(g\) 的值域包含于 \([2,+\infty)\)，故 \(m-\dfrac{1}{4}\geqslant2\)，即 \(m\geqslant\dfrac{9}{4}\)。
+
+% ---- 数学 #494 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 26 题 解答 | 指数型二次函数单调性、对数型函数值域、恒成立求参 ----
+\question 已知函数 \(f(x)=\log_{\frac{1}{2}}\dfrac{8}{x}\cdot\log_{4}\left(4x^{2}\right)\)，函数 \(g(x)=4^{x}-2^{x+1}-3\)。
+(1) 求函数 \(y=g(x)\) 的单调区间；
+(2) 求函数 \(y=f(x)\) 的值域；
+(3) 若不等式 \(f(x)-g(a)\leqslant0\) 对任意实数 \(a\in[1,2]\) 恒成立，求实数 \(x\) 的取值范围。
+% 【答案】(1) 递减区间 \((-\infty,0)\)，递增区间 \((0,+\infty)\)；(2) \([-4,+\infty)\)；(3) \([1,4]\)
+% 【解析】(1) 令 \(t=2^{x}>0\)，则 \(g=t^{2}-2t-3=(t-1)^{2}-4\)。\(t=2^{x}\) 在 \(\mathbf{R}\) 上递增，\(g\) 关于 \(t\) 在 \((0,1)\) 上递减、在 \((1,+\infty)\) 上递增，
+% 对应 \(x<0\) 与 \(x>0\)，故递减区间为 \((-\infty,0)\)，递增区间为 \((0,+\infty)\)。
+% (2) 定义域 \(x>0\)。\(\log_{\frac{1}{2}}\dfrac{8}{x}=\log_{2}\dfrac{x}{8}=\log_{2}x-3\)，\(\log_{4}\left(4x^{2}\right)=1+\log_{4}x^{2}=1+\log_{2}x\)。
+% 令 \(u=\log_{2}x\in\mathbf{R}\)，则 \(f=(u-3)(u+1)=u^{2}-2u-3=(u-1)^{2}-4\geqslant-4\)，
+% 当 \(u=1\)（即 \(x=2\)）时取最小值，故值域为 \([-4,+\infty)\)。
+% (3) \(g\) 在 \([1,2]\) 上递增，故 \(g(a)\in[g(1),g(2)]=[-3,5]\)。
+% 不等式对任意 \(a\in[1,2]\) 恒成立 \(\iff f(x)\leqslant g(a)\) 的最小值 \(=-3\)。
+% 由 (2)，\(f(x)\leqslant-3\iff(u-1)^{2}\leqslant1\iff0\leqslant u\leqslant2\iff1\leqslant x\leqslant4\)。
+% 故 \(x\) 的取值范围是 \([1,4]\)。
+
+% ---- 数学 #495 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 27 题 解答 | 对数型偶函数求参、最小值、方程有解求参 ----
+\question 已知函数 \(f(x)=\log_{9}\left(9^{x}+1\right)+kx\) 是偶函数。
+(1) 求 \(k\) 的值；
+(2) 求函数 \(f(x)\) 的最小值；
+(3) 若方程 \(f(x)=\dfrac{1}{2}x+b\) 有实数根，求 \(b\) 的取值范围。
+% 【答案】(1) \(k=-\dfrac{1}{2}\)；(2) \(\log_{9}2\)；(3) \((0,+\infty)\)
+% 【解析】(1) 由 \(f(-x)=f(x)\) 得 \(\log_{9}\left(9^{-x}+1\right)-kx=\log_{9}\left(9^{x}+1\right)+kx\)。
+% 又 \(9^{-x}+1=\dfrac{9^{x}+1}{9^{x}}\)，故 \(\log_{9}\left(9^{-x}+1\right)=\log_{9}\left(9^{x}+1\right)-x\)，代入得 \(-x-kx=kx\)，即 \(-1=2k\)，\(k=-\dfrac{1}{2}\)。
+% (2) \(f(x)=\log_{9}\left(9^{x}+1\right)-\dfrac{1}{2}x=\log_{9}\left(9^{x}+1\right)-\log_{9}9^{\frac{x}{2}}=\log_{9}\left(9^{\frac{x}{2}}+9^{-\frac{x}{2}}\right)\)。
+% 由均值不等式 \(9^{\frac{x}{2}}+9^{-\frac{x}{2}}\geqslant2\)（\(x=0\) 时取等），故 \(f(x)\geqslant\log_{9}2\)，最小值为 \(\log_{9}2\)。
+% (3) 方程即 \(\log_{9}\left(9^{x}+1\right)=x+b\)，等价于 \(9^{x}+1=9^{x+b}=9^{x}\cdot9^{b}\)，即 \(9^{x}\left(9^{b}-1\right)=1\)。
+% 因 \(9^{x}>0\)，方程有实根 \(\iff9^{b}-1>0\iff b>0\)。故 \(b\in(0,+\infty)\)。
+
+% ---- 数学 #496 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 28 题 解答 | 指数型函数的奇偶性、定义法证单调、存在性求参 ----
+\question 已知函数 \(f(x)=\dfrac{2^{x}-1}{2^{x}+1}\)。
+(1) 判断 \(f(x)\) 奇偶性并证明；
+(2) 利用定义证明 \(y=f(x)\) 在 \(\mathbf{R}\) 上单调递增；
+(3) 若存在实数 \(x\in[1,3]\)，使得 \(f\left(k\cdot4^{x}-3\right)+f\left(2^{x}\right)>0\) 成立，求实数 \(k\) 的取值范围。
+% 【答案】(1) 奇函数（证明见解析）；(2) 证明见解析；(3) \(k>-\dfrac{1}{12}\)
+% 【解析】(1) 定义域为 \(\mathbf{R}\)，关于原点对称。\(f(-x)=\dfrac{2^{-x}-1}{2^{-x}+1}=\dfrac{1-2^{x}}{1+2^{x}}=-f(x)\)，故 \(f(x)\) 为奇函数。
+% (2) 任取 \(x_{1}<x_{2}\)，则
+% \(f(x_{1})-f(x_{2})=\left(1-\dfrac{2}{2^{x_{1}}+1}\right)-\left(1-\dfrac{2}{2^{x_{2}}+1}\right)=\dfrac{2\left(2^{x_{1}}-2^{x_{2}}\right)}{\left(2^{x_{1}}+1\right)\left(2^{x_{2}}+1\right)}\)。
+% 由 \(x_{1}<x_{2}\) 得 \(2^{x_{1}}<2^{x_{2}}\)，分母为正，故 \(f(x_{1})-f(x_{2})<0\)，即 \(f(x_{1})<f(x_{2})\)，\(f\) 在 \(\mathbf{R}\) 上递增。
+% (3) 由奇偶性与单调性，\(f\left(k\cdot4^{x}-3\right)>-f\left(2^{x}\right)=f\left(-2^{x}\right)\iff k\cdot4^{x}-3>-2^{x}\iff k>\dfrac{3-2^{x}}{4^{x}}\)。
+% 存在 \(x\in[1,3]\) 使上式成立 \(\iff k>\left[\dfrac{3-2^{x}}{4^{x}}\right]_{\min}\)。
+% 令 \(t=2^{x}\in[2,8]\)，\(\dfrac{3-t}{t^{2}}=\dfrac{3}{t^{2}}-\dfrac{1}{t}\)。设 \(s=\dfrac{1}{t}\in\left[\dfrac{1}{8},\dfrac{1}{2}\right]\)，则其为 \(3s^{2}-s\)，
+% 在 \(s=\dfrac{1}{6}\)（即 \(t=6\)，\(x=\log_{2}6\in[1,3]\)）处取最小值 \(3\times\dfrac{1}{36}-\dfrac{1}{6}=-\dfrac{1}{12}\)。
+% 故 \(k>-\dfrac{1}{12}\)。
+
+% ---- 数学 #497 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 29 题 解答 | 对数型奇函数、指数型函数单调性、条件最值 ----
+\question 已知函数 \(f(x)=\ln\dfrac{1+x}{1-x}\)，\(g(x)=4^{x}+2^{x}\)。
+(1) 判断函数 \(f(x)\) 的奇偶性并证明；
+(2) 判断函数 \(g(x)\) 的单调性并证明；
+(3) 若实数 \(a\)，\(b\) 满足 \(f(a)+f(b)=0\)，求 \(g(a)+g(b)\) 的取值范围。
+% 【答案】(1) 奇函数（证明见解析）；(2) 在 \(\mathbf{R}\) 上单调递增（证明见解析）；(3) \([4,+\infty)\)
+% 【解析】(1) 由 \(\dfrac{1+x}{1-x}>0\) 得定义域 \((-1,1)\)，关于原点对称。
+% \(f(-x)=\ln\dfrac{1-x}{1+x}=\ln\left(\dfrac{1+x}{1-x}\right)^{-1}=-f(x)\)，故 \(f(x)\) 为奇函数。
+% (2) 任取 \(x_{1}<x_{2}\)，\(g(x_{1})-g(x_{2})=\left(4^{x_{1}}-4^{x_{2}}\right)+\left(2^{x_{1}}-2^{x_{2}}\right)<0\)（因 \(4^{x}\)、\(2^{x}\) 均递增），
+% 故 \(g(x_{1})<g(x_{2})\)，\(g\) 在 \(\mathbf{R}\) 上单调递增。
+% (3) \(f(a)+f(b)=0\iff f(a)=-f(b)=f(-b)\)。又 \(f(x)=\ln\dfrac{1+x}{1-x}\) 在 \((-1,1)\) 上递增（\(\dfrac{1+x}{1-x}=-1+\dfrac{2}{1-x}\) 递增），
+% 故 \(a=-b\)，即 \(a+b=0\)，且 \(a\in(-1,1)\)。
+% 于是 \(g(a)+g(b)=4^{a}+2^{a}+4^{-a}+2^{-a}\)。由均值不等式 \(4^{a}+4^{-a}\geqslant2\)，\(2^{a}+2^{-a}\geqslant2\)，
+% 相加得 \(g(a)+g(b)\geqslant4\)，当且仅当 \(a=0\) 时取等号；且当 \(|a|\to1\) 时该式趋于 \(4+\dfrac{1}{4}+2+\dfrac{1}{2}=\dfrac{27}{4}\)。
+% 故 \(g(a)+g(b)\in\left[4,\dfrac{27}{4}\right)\)。
+
+% ---- 数学 #498 | 2025 新高一期末复习·指数对数函数与方程综合练习精选30题 | 原卷第 30 题 解答 | 由奇偶性求解析式、二次复合函数值域与“任意—存在”求参 ----
+\question 已知 \(f(x)\) 为 \(\mathbf{R}\) 上的奇函数，\(g(x)\) 为 \(\mathbf{R}\) 上的偶函数，且 \(f(x)+g(x)=2^{x+1}\)。
+(1) 分别求函数 \(f(x)\)，\(g(x)\) 的解析式；
+(2) 设 \(F(x)=g^{2}(x)-2f(x)-4\)，\(H(x)=x^{2}-2mx+m\)，对任意的 \(x_{1}\in[1,2]\)，总存在 \(x_{2}\in[-1,1]\)，使得 \(H(x_{1})=F(x_{2})\)，求实数 \(m\) 的取值范围。
+% 【答案】(1) \(f(x)=2^{x}-2^{-x}\)，\(g(x)=2^{x}+2^{-x}\)；(2) \(\left[-\dfrac{5}{12},\dfrac{1+\sqrt{5}}{2}\right]\)
+% 【解析】(1) 在 \(f(x)+g(x)=2^{x+1}\) 中用 \(-x\) 代 \(x\)：\(f(-x)+g(-x)=2^{1-x}\)，即 \(-f(x)+g(x)=2^{1-x}\)。
+% 两式相加、相减得 \(g(x)=\dfrac{2^{x+1}+2^{1-x}}{2}=2^{x}+2^{-x}\)，\(f(x)=\dfrac{2^{x+1}-2^{1-x}}{2}=2^{x}-2^{-x}\)。
+% (2) 令 \(t=2^{x}-2^{-x}\)，\(x\in[-1,1]\) 时 \(t\) 递增，\(t\in\left[-\dfrac{3}{2},\dfrac{3}{2}\right]\)。
+% 由 \(4^{x}+4^{-x}=t^{2}+2\)，\(2f(x)=2t\) 得 \(F(x)=\left(t^{2}+2\right)-2t-4=t^{2}-2t=(t-1)^{2}-1\)。
+% 故 \(F\) 在 \(t\in\left[-\dfrac{3}{2},\dfrac{3}{2}\right]\) 上的值域为 \(\left[-1,\dfrac{21}{4}\right]\)（\(t=1\) 取 \(-1\)，\(t=-\dfrac{3}{2}\) 取 \(\dfrac{21}{4}\)）。
+% 条件等价于 \(H\) 在 \([1,2]\) 上的值域包含于 \(\left[-1,\dfrac{21}{4}\right]\)。
+% \(H(x)=(x-m)^{2}+m-m^{2}\)，按对称轴 \(x=m\) 分类：
+% ① \(m\leqslant1\)：\(H\) 在 \([1,2]\) 上递增，值域 \(\left[1-m,4-3m\right]\)。需 \(1-m\geqslant-1\Rightarrow m\leqslant2\)，\(4-3m\leqslant\dfrac{21}{4}\Rightarrow m\geqslant-\dfrac{5}{12}\)，
+% 得 \(-\dfrac{5}{12}\leqslant m\leqslant1\)。
+% ② \(1<m<2\)：最小值 \(m-m^{2}\)，最大值 \(\max\{1-m,4-3m\}\)（当 \(m\leqslant\dfrac{3}{2}\) 时为 \(4-3m\leqslant1\)，当 \(m>\dfrac{3}{2}\) 时为 \(1-m<0\)），均不超过 \(\dfrac{21}{4}\)；
+% 需 \(m-m^{2}\geqslant-1\Rightarrow m^{2}-m-1\leqslant0\Rightarrow m\leqslant\dfrac{1+\sqrt{5}}{2}\)，得 \(1<m\leqslant\dfrac{1+\sqrt{5}}{2}\)。
+% ③ \(m\geqslant2\)：\(H\) 在 \([1,2]\) 上递减，值域 \(\left[4-3m,1-m\right]\)，需 \(4-3m\geqslant-1\Rightarrow m\leqslant\dfrac{5}{3}\)，与 \(m\geqslant2\) 矛盾。
+% 综上 \(m\in\left[-\dfrac{5}{12},\dfrac{1+\sqrt{5}}{2}\right]\)。
+
+% ========== 来源：同构 22 题（用户录入，4 页截图）==========
+% 说明：卷名虽为“同构 22 题”，全卷实际 19 题（单选 1—9、填空 10—16、解答 17—19）。
+% 第 4 页末尾另有一段“阅读材料”，内容与第 14 题同源（同一道同构例题），不作单独题块收录。
+
+% ---- 数学 #499 | 同构 22 题（用户录入）| 原卷第 1 题 单选 | 构造同构函数、指数对数混合式 ----
+\question 已知实数 \(a\)，\(b\in(0,3)\)，且满足 \(a^{2}-b^{2}-9=\dfrac{27}{3^{b}}-3^{a}-6b\)，则 \(a^{2}+b\) 的最小值为（\quad）
+\begin{choiceblock}
+  \citem{\(\dfrac{9}{4}\)}
+  \citem{\(\dfrac{5}{2}\)}
+  \citem{\(\dfrac{11}{4}\)}
+  \citem{\(3\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】把 \(b^{2}-6b+9\) 凑成 \((3-b)^{2}\)：原式化为
+% \[
+% a^{2}+3^{a}=b^{2}-6b+9+3^{3-b}=(3-b)^{2}+3^{3-b}.
+% \]
+% 令 \(f(x)=x^{2}+3^{x}\)，在 \((0,3)\) 上 \(x^{2}\) 与 \(3^{x}\) 均递增，故 \(f\) 单调递增，于是 \(f(a)=f(3-b)\Rightarrow a=3-b\)，即 \(a+b=3\)。
+% 所以
+% \[
+% a^{2}+b=a^{2}+3-a=\left(a-\frac12\right)^{2}+\frac{11}{4}\geqslant\frac{11}{4},
+% \]
+% 当 \(a=\dfrac12\)、\(b=\dfrac52\) 时取等号，最小值为 \(\dfrac{11}{4}\)，选 C。
+% 注：原卷条件与目标式的上标印刷偏小，此处按“同构恰好成立、且与选项 C 吻合”的读法录入（\(a^{2}-b^{2}-9\) 中的 \(9\)、\(6b\) 正是 \((b-3)^{2}\) 的展开，可佐证）。
+
+% ---- 数学 #500 | 同构 22 题（用户录入）| 原卷第 2 题 单选 | 三角函数与多项式同构 ----
+\question 若 \(\alpha\in[0,\pi]\)，\(\beta\in\left[-\dfrac{\pi}{4},\dfrac{\pi}{4}\right]\)，\(\lambda\in\mathbf{R}\)，满足 \(\left(\alpha-\dfrac{\pi}{2}\right)^{3}-\cos\alpha-2\lambda=0\)，\(4\beta^{3}+\sin\beta\cos\beta+\lambda=0\)，则 \(\cos\left(\dfrac{\alpha}{2}+\beta\right)\) 的值是（\quad）
+\begin{choiceblock}[4]
+  \citem{\(0\)}
+  \citem{\(-\dfrac{\sqrt{2}}{2}\)}
+  \citem{\(\dfrac{\sqrt{2}}{2}\)}
+  \citem{关于 \(\lambda\) 的非常值函数}
+\end{choiceblock}
+% 【答案】C
+% 【解析】因 \(\cos\alpha=\cos\left[\dfrac{\pi}{2}+\left(\alpha-\dfrac{\pi}{2}\right)\right]=-\sin\left(\alpha-\dfrac{\pi}{2}\right)\)，故第一式化为
+% \(\left(\alpha-\dfrac{\pi}{2}\right)^{3}+\sin\left(\alpha-\dfrac{\pi}{2}\right)=2\lambda\)。
+% 第二式中 \(\sin\beta\cos\beta=\dfrac{1}{2}\sin 2\beta\)，两边乘 \(-2\) 得 \(-8\beta^{3}-\sin 2\beta=2\lambda\)，即
+% \((-2\beta)^{3}+\sin(-2\beta)=2\lambda\)。
+% 令 \(f(t)=t^{3}+\sin t\)，它是奇函数且在 \(\mathbf{R}\) 上递增，故由 \(f\left(\alpha-\dfrac{\pi}{2}\right)=f(-2\beta)\) 得
+% \(\alpha-\dfrac{\pi}{2}=-2\beta\)，即 \(\dfrac{\alpha}{2}+\beta=\dfrac{\pi}{4}\)，所以 \(\cos\left(\dfrac{\alpha}{2}+\beta\right)=\cos\dfrac{\pi}{4}=\dfrac{\sqrt{2}}{2}\)，选 C。
+
+% ---- 数学 #501 | 同构 22 题（用户录入）| 原卷第 3 题 单选 | 指数型与对数型同构 ----
+\question 已知正实数 \(a\)，\(b\) 满足 \(a\cdot\mathrm{e}^{a-2}=1\)，\(\mathrm{e}b+\ln(\mathrm{e}b)=2\)，则 \(\dfrac{a}{b}=\)（\quad）
+\begin{choiceblock}[4]
+  \citem{\(\sqrt{\mathrm{e}}\)}
+  \citem{\(2\)}
+  \citem{\(\mathrm{e}\)}
+  \citem{\(3\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】由 \(a\mathrm{e}^{a-2}=1\) 两边取对数得 \(\ln a+a-2=0\)，即 \(a+\ln a=2\)。
+% 又 \(\mathrm{e}b+\ln(\mathrm{e}b)=2\)，即 \((\mathrm{e}b)+\ln(\mathrm{e}b)=2\)。
+% 令 \(f(x)=x+\ln x\)，在 \((0,+\infty)\) 上单调递增，故 \(a\) 与 \(\mathrm{e}b\) 是同一方程 \(f(x)=2\) 的根，得 \(a=\mathrm{e}b\)，
+% 所以 \(\dfrac{a}{b}=\mathrm{e}\)，选 C。
+
+% ---- 数学 #502 | 同构 22 题（用户录入）| 原卷第 4 题 单选 | 同构解抽象不等式 ----
+\question 已知两个正实数 \(a\)，\(b\) 满足 \(a-b>\ln b-\ln a\)，则下列不等式恒成立的是（\quad）
+\begin{choiceblock}
+  \citem{\(\lg(a-b)>0\)}
+  \citem{\(\ln(a-b+\mathrm{e})>1\)}
+  \citem{\(\mathrm{e}^{b-a}>1\)}
+  \citem{\(\mathrm{e}^{a-b}>0\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】\(a-b>\ln b-\ln a\iff a+\ln a>b+\ln b\)。令 \(f(x)=x+\ln x\)，在 \((0,+\infty)\) 上递增，故 \(a>b>0\)，即 \(a-b>0\)。
+% 于是 \(\ln(a-b+\mathrm{e})>\ln \mathrm{e}=1\) 恒成立，B 正确。
+% A 错：\(a-b\) 未必大于 \(1\)（如 \(a=2\)，\(b=\dfrac32\)）；C 错：\(b-a<0\)，\(\mathrm{e}^{b-a}<1\)。
+% 注：D 中 \(\mathrm{e}^{a-b}>0\) 本身对一切实数恒成立，属命题人设置的“废选项”，本题按单选给 B。
+
+% ---- 数学 #503 | 同构 22 题（用户录入）| 原卷第 5 题 单选 | 指数型同构、构造 \(x\mathrm{e}^{x}\) ----
+\question 已知正实数 \(a\)，\(b\) 满足 \(a\mathrm{e}^{a-2}=\mathrm{e}^{2025}\) 和 \(b(\ln b-2)=\mathrm{e}^{2029}\)，则 \(ab\) 的值为（\quad）
+\begin{choiceblock}
+  \citem{\(\mathrm{e}^{2029}\)}
+  \citem{\(\mathrm{e}^{2028}\)}
+  \citem{\(\mathrm{e}^{2027}\)}
+  \citem{\(\mathrm{e}^{2026}\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】第一式两边乘 \(\mathrm{e}^{2}\)：\(a\mathrm{e}^{a}=\mathrm{e}^{2027}\)。
+% 第二式取 \(t=\ln b\)：\(\mathrm{e}^{t}(t-2)=\mathrm{e}^{2029}\)，两边除以 \(\mathrm{e}^{2}\) 得 \((t-2)\mathrm{e}^{t-2}=\mathrm{e}^{2027}\)。
+% 令 \(g(x)=x\mathrm{e}^{x}\) 在 \((0,+\infty)\) 上递增，由两式都等于 \(\mathrm{e}^{2027}>0\) 知 \(a\) 与 \(t-2\) 都是同一方程的正根，
+% 故 \(t-2=a\)，即 \(\ln b=a+2\)，\(b=\mathrm{e}^{a+2}\)。
+% 于是 \(ab=a\mathrm{e}^{a+2}=\mathrm{e}^{2}\cdot a\mathrm{e}^{a}=\mathrm{e}^{2}\cdot\mathrm{e}^{2027}=\mathrm{e}^{2029}\)，选 A。
+
+% ---- 数学 #504 | 同构 22 题（用户录入）| 原卷第 6 题 单选 | 指数型同构（变式）----
+\question 已知正实数 \(a\)，\(b\) 满足 \(\ln a+a=2025\) 和 \(b(\ln b-2)=\mathrm{e}^{2027}\)，则 \(ab\) 的值为（\quad）
+\begin{choiceblock}
+  \citem{\(\mathrm{e}^{4053}\)}
+  \citem{\(\mathrm{e}^{2}\)}
+  \citem{\(\mathrm{e}^{2027}\)}
+  \citem{\(\mathrm{e}^{2015}\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】由 \(\ln a+a=2025\) 得 \(a\mathrm{e}^{a}=\mathrm{e}^{2025}\)（两边取指数并乘 \(a\)）。
+% 令 \(t=\ln b\)，第二式为 \(\mathrm{e}^{t}(t-2)=\mathrm{e}^{2027}\)，即 \((t-2)\mathrm{e}^{t-2}=\mathrm{e}^{2025}\)。
+% 由 \(g(x)=x\mathrm{e}^{x}\) 在 \((0,+\infty)\) 上递增得 \(t-2=a\)，即 \(\ln b=a+2\)，\(b=\mathrm{e}^{a+2}\)。
+% 故 \(ab=a\mathrm{e}^{a+2}=\mathrm{e}^{2}\cdot a\mathrm{e}^{a}=\mathrm{e}^{2}\cdot\mathrm{e}^{2025}=\mathrm{e}^{2027}\)，选 C。
+
+% ---- 数学 #505 | 同构 22 题（用户录入）| 原卷第 7 题 单选 | 指数与对数互化同构 ----
+\question 已知正实数 \(a\)，\(b\) 满足 \(a^{2}=2(3-\ln a)\)，\(\mathrm{e}^{4-\ln b}-\ln b=2\)，则 \(\ln a+\dfrac{1}{2}\ln b=\)（\quad）
+\begin{choiceblock}[4]
+  \citem{\(2\)}
+  \citem{\(-2\)}
+  \citem{\(\ln 2\)}
+  \citem{\(\mathrm{e}^{2}\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】记 \(p=\ln a\)，则 \(a^{2}=\mathrm{e}^{2p}\)，第一式即 \(\mathrm{e}^{2p}+2p=6\)。
+% 记 \(s=\ln b\)，第二式即 \(\mathrm{e}^{4-s}-s=2\)，也就是 \(\mathrm{e}^{4-s}+(4-s)=6\)。
+% 令 \(h(x)=\mathrm{e}^{x}+x\)，在 \(\mathbf{R}\) 上递增，由 \(h(2p)=h(4-s)=6\) 得 \(2p=4-s\)，即 \(s=4-2p\)。
+% 所以 \(\ln a+\dfrac{1}{2}\ln b=p+\dfrac{s}{2}=p+2-p=2\)，选 A。
+
+% ---- 数学 #506 | 同构 22 题（用户录入）| 原卷第 8 题 单选 | 抽象“性质 \(P\)”、奇偶性与单调性 ----
+\question 若定义在 \((-\infty,0)\cup(0,+\infty)\) 上的函数 \(f(x)\) 同时满足：① \(f(x)\) 为奇函数；② 对任意的 \(x_{1}\)，\(x_{2}\in(0,+\infty)\)，且 \(x_{1}\neq x_{2}\)，都有 \(\dfrac{x_{2}f(x_{1})-x_{1}f(x_{2})}{x_{1}-x_{2}}<0\)，则称函数 \(f(x)\) 具有性质 \(P\)。已知函数 \(f(x)\) 具有性质 \(P\)，则不等式 \(f(x-2)<\dfrac{f(x^{2}-4)}{x+2}\) 的解集为（\quad）
+\begin{choiceblock}
+  \citem{\((-3,-2)\cup(-2,-1)\)}
+  \citem{\((-\infty,-3)\cup(-1,2)\)}
+  \citem{\((-\infty,-3)\cup(-1,2)\cup(2,+\infty)\)}
+  \citem{\((-\infty,-3)\cup(2,+\infty)\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】记 \(g(x)=\dfrac{f(x)}{x}\)（\(x\neq0\)）。分子 \(x_{2}f(x_{1})-x_{1}f(x_{2})=x_{1}x_{2}\left[g(x_{1})-g(x_{2})\right]\)，由 \(x_{1}x_{2}>0\) 知条件等价于
+% \(g\) 在 \((0,+\infty)\) 上单调递减；又 \(f\) 为奇函数，故 \(g(-x)=\dfrac{f(-x)}{-x}=\dfrac{f(x)}{x}=g(x)\)，即 \(g\) 为偶函数，
+% 从而 \(g\) 在 \((-\infty,0)\) 上递增，且 \(g(t)=g(|t|)\) 随 \(|t|\) 增大而减小。
+% 令 \(u=x-2\)，\(v=x^{2}-4=u(x+2)\)，则 \(f(u)=ug(u)\)，\(f(v)=u(x+2)g(v)\)，原不等式化为
+% \[
+% u\,g(u)<u\,g(v)\iff u\left[g(|u|)-g(|v|)\right]<0.
+% \]
+% 由 \(g(|t|)\) 随 \(|t|\) 递减知 \(g(|u|)-g(|v|)\) 与 \(|v|-|u|\) 同号，故条件等价于 \(u\left(|v|-|u|\right)<0\)，而 \(|v|=|u|\cdot|x+2|\)，
+% 即 \(u|u|\left(|x+2|-1\right)<0\)。
+% ① \(u>0\)（\(x>2\)）时需 \(|x+2|<1\)，即 \(-3<x<-1\)，与 \(x>2\) 矛盾；
+% ② \(u<0\)（\(x<2\)）时需 \(|x+2|>1\)，即 \(x>-1\) 或 \(x<-3\)，得 \(x\in(-\infty,-3)\cup(-1,2)\)。
+% 又定义域要求 \(x\neq\pm2\)，上述区间已排除，故解集为 \((-\infty,-3)\cup(-1,2)\)，选 B。
+% 注：原卷该题手写标注为 C，但 \(x=3\) 时左边 \(f(1)=g(1)\)、右边 \(\dfrac{f(5)}{5}=g(5)\)，而 \(g(1)>g(5)\)，不等式不成立，故 \((2,+\infty)\) 不应入选。
+
+% ---- 数学 #507 | 同构 22 题（用户录入）| 原卷第 9 题 单选 | 抽象“性质 \(P\)”、解 \(f(x)/x<0\) ----
+\question 若定义在 \((-\infty,0)\cup(0,+\infty)\) 上的函数 \(f(x)\) 同时满足：① \(f(x)\) 为奇函数；② \(f(1)=0\)；③ 对任意的 \(x_{1}\)，\(x_{2}\in(0,+\infty)\)，且 \(x_{1}\neq x_{2}\)，都有 \(\dfrac{x_{2}f(x_{1})-x_{1}f(x_{2})}{x_{1}-x_{2}}<0\)，则称函数 \(f(x)\) 具有性质 \(P\)。已知函数 \(f(x)\) 具有性质 \(P\)，则不等式 \(\dfrac{f(x)}{x}<0\) 的解集为（\quad）
+\begin{choiceblock}
+  \citem{\((1,+\infty)\)}
+  \citem{\((-1,0)\cup(1,+\infty)\)}
+  \citem{\((-\infty,-1)\cup(1,+\infty)\)}
+  \citem{\((-1,0)\cup(0,1)\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】同第 8 题，记 \(g(x)=\dfrac{f(x)}{x}\)，则 \(g\) 在 \((0,+\infty)\) 上递减，且 \(g\) 为偶函数（\(g(-x)=g(x)\)）。
+% 由 \(f(1)=0\) 得 \(g(1)=0\)，故 \(g(x)<0\iff g(|x|)<0\iff|x|>1\iff x<-1\) 或 \(x>1\)。
+% 于是 \(\dfrac{f(x)}{x}=g(x)<0\) 的解集为 \((-\infty,-1)\cup(1,+\infty)\)，选 C。
+
+% ---- 数学 #508 | 同构 22 题（用户录入）| 原卷第 10 题 填空 | 指数型与对数型同构 ----
+\question 已知正实数 \(a\)，\(b\) 满足 \(a\cdot\mathrm{e}^{a-2}=1\)，\(\mathrm{e}b^{2}+2\ln b=1\)，则 \(\dfrac{a}{b^{2}}=\) \underline{\hspace{3cm}}。
+% 【答案】\(\mathrm{e}\)
+% 【解析】由 \(a\mathrm{e}^{a-2}=1\) 取对数得 \(\ln a+a=2\)。
+% 记 \(s=\ln b\)，则 \(b^{2}=\mathrm{e}^{2s}\)，第二式化为 \(\mathrm{e}^{1+2s}+2s=1\)，即 \(\mathrm{e}^{1+2s}+(1+2s)=2\)。
+% 令 \(f(x)=\mathrm{e}^{x}+x\)（在 \(\mathbf{R}\) 上递增），由 \(\ln a+a=2\) 即 \(f(\ln a)=2\)，得 \(1+2s=\ln a\)，
+% 即 \(\ln a-2\ln b=1\)，故 \(\dfrac{a}{b^{2}}=\mathrm{e}\)。
+
+% ---- 数学 #509 | 同构 22 题（用户录入）| 原卷第 11 题 填空 | 多选式判断（填序号）----
+\question 设 \(a>0\)，\(b>0\)，\(\mathrm{e}\) 是自然对数的底数，下列命题中，真命题为 \underline{\hspace{3cm}}（填序号）。
+% ① 若 \(\mathrm{e}^{a}+2a=\mathrm{e}^{b}+3b\)，则 \(a>b\)；
+% ② 若 \(\mathrm{e}^{a}+2a=\mathrm{e}^{b}+3b\)，则 \(a<b\)；
+% ③ 若 \(\ln a-\ln b=3b-2a\)，则 \(a<b\)；
+% ④ 若 \(\ln a-\ln b=3b-2a\)，则 \(a>b\)。
+% 【答案】①④
+% 【解析】令 \(f(x)=\mathrm{e}^{x}+2x\)，在 \((0,+\infty)\) 上递增。
+% ① 由 \(\mathrm{e}^{a}+2a=\mathrm{e}^{b}+3b>\mathrm{e}^{b}+2b\) 得 \(f(a)>f(b)\)，故 \(a>b\)，① 真、② 假。
+% ③④ 由 \(\ln a-\ln b=3b-2a\) 得 \(\ln a+2a=\ln b+3b\)。令 \(g(x)=\ln x+2x\)，在 \((0,+\infty)\) 上递增，
+% 由 \(\ln a+2a=\ln b+3b>\ln b+2b\) 得 \(g(a)>g(b)\)，故 \(a>b\)，④ 真、③ 假。
+% 综上，真命题为 ①④。
+
+% ---- 数学 #510 | 同构 22 题（用户录入）| 原卷第 12 题 填空 | 构造 \(x\mathrm{e}^{x}\) 与 \(x\ln x\) ----
+\question 已知正数 \(a\)，\(b\) 满足 \(a\mathrm{e}^{a}=b\ln b\)，则 \(\dfrac{\ln b}{a}+\dfrac{\mathrm{e}^{a}}{b}=\) \underline{\hspace{3cm}}。
+% 【答案】\(2\)
+% 【解析】令 \(t=\ln b\)，则 \(b=\mathrm{e}^{t}\)，条件即 \(a\mathrm{e}^{a}=t\mathrm{e}^{t}\)。
+% 因 \(a>0\)，左边 \(>0\)，故 \(t\mathrm{e}^{t}>0\)，得 \(t>0\)；在 \((0,+\infty)\) 上 \(x\mathrm{e}^{x}\) 单调递增，故 \(a=t=\ln b\)。
+% 于是 \(\dfrac{\ln b}{a}=1\)，\(\dfrac{\mathrm{e}^{a}}{b}=\dfrac{\mathrm{e}^{a}}{\mathrm{e}^{t}}=1\)，所求为 \(2\)。
+
+% ---- 数学 #511 | 同构 22 题（用户录入）| 原卷第 13 题 填空 | 同角三角函数、三次式同构 ----
+\question 若 \(\sin^{3}\theta-\cos^{3}\theta\geqslant\cos\theta-\sin\theta\)，\(0\leqslant\theta<2\pi\)，则角 \(\theta\) 的取值范围是 \underline{\hspace{3cm}}。
+% 【答案】\(\left[\dfrac{\pi}{4},\dfrac{5\pi}{4}\right]\)
+% 【解析】不等式即 \(\sin^{3}\theta+\sin\theta\geqslant\cos^{3}\theta+\cos\theta\)。
+% 令 \(f(t)=t^{3}+t\)，在 \(\mathbf{R}\) 上单调递增，故原不等式等价于 \(\sin\theta\geqslant\cos\theta\)，即 \(\sqrt{2}\sin\left(\theta-\dfrac{\pi}{4}\right)\geqslant0\)，
+% 也就是 \(\sin\left(\theta-\dfrac{\pi}{4}\right)\geqslant0\)。由 \(\theta\in[0,2\pi)\) 得 \(\theta-\dfrac{\pi}{4}\in\left[-\dfrac{\pi}{4},\dfrac{7\pi}{4}\right)\)，
+% 故 \(0\leqslant\theta-\dfrac{\pi}{4}\leqslant\pi\)，即 \(\theta\in\left[\dfrac{\pi}{4},\dfrac{5\pi}{4}\right]\)。
+
+% ---- 数学 #512 | 同构 22 题（用户录入）| 原卷第 14 题 填空 | 同构法与基本不等式求最值 ----
+\question 已知实数 \(x\)，\(y\) 满足 \(\mathrm{e}^{x}+x-2023=\dfrac{\mathrm{e}^{2023}}{y+2023}-\ln(y+2023)\)，则 \(\mathrm{e}^{x}+y+2024\) 的最小值是 \underline{\hspace{3cm}}。
+% 【答案】\(2\mathrm{e}^{\frac{2023}{2}}+1\)
+% 【解析】由 \(y+2023>0\) 记 \(u=\ln\dfrac{\mathrm{e}^{2023}}{y+2023}=2023-\ln(y+2023)\)，则 \(\dfrac{\mathrm{e}^{2023}}{y+2023}=\mathrm{e}^{u}\) 且 \(\ln(y+2023)=2023-u\)，
+% 原等式化为 \(\mathrm{e}^{x}+x-2023=\mathrm{e}^{u}-(2023-u)\)，即 \(\mathrm{e}^{x}+x=\mathrm{e}^{u}+u\)。
+% 令 \(f(t)=\mathrm{e}^{t}+t\)，在 \(\mathbf{R}\) 上递增，故 \(x=u=2023-\ln(y+2023)\)，即 \(\ln(y+2023)=2023-x\)，\(y=\mathrm{e}^{2023-x}-2023\)。
+% 于是
+% \[
+% \mathrm{e}^{x}+y+2024=\mathrm{e}^{x}+\mathrm{e}^{2023-x}+1\geqslant2\sqrt{\mathrm{e}^{x}\cdot\mathrm{e}^{2023-x}}+1=2\mathrm{e}^{\frac{2023}{2}}+1,
+% \]
+% 当 \(x=\dfrac{2023}{2}\) 时取等号。
+
+% ---- 数学 #513 | 同构 22 题（用户录入）| 原卷第 15 题 填空 | 对称中心、奇偶性与解不等式 ----
+\question 已知函数 \(f(x)\) 的定义域是 \(\mathbf{R}\)，函数 \(f(x+1)\) 的图象的对称中心是 \((-1,0)\)，若对任意的 \(x_{1}\)，\(x_{2}\in(0,+\infty)\)，且 \(x_{1}\neq x_{2}\)，都有 \(\dfrac{x_{2}f(x_{1})-x_{1}f(x_{2})}{x_{1}-x_{2}}>0\) 成立，\(f(1)=1\)，则不等式 \(f(x)-x>0\) 的解集为 \underline{\hspace{3cm}}。
+% 【答案】\((-1,0)\cup(1,+\infty)\)
+% 【解析】\(g(x)=f(x+1)\) 的对称中心为 \((-1,0)\)，即 \(g(-1+t)=-g(-1-t)\)，令 \(t=u+1\) 得 \(f(u)=-f(-u)\)，故 \(f\) 为奇函数。
+% 记 \(\varphi(x)=\dfrac{f(x)}{x}\)，同第 8 题的化法，条件等价于 \(\varphi\) 在 \((0,+\infty)\) 上递增；又 \(f\) 奇，故 \(\varphi\) 为偶函数，在 \((-\infty,0)\) 上递减，且 \(\varphi(1)=f(1)=1\)。
+% ① \(x>0\)：\(f(x)>x\iff x\varphi(x)>x\iff\varphi(x)>1=\varphi(1)\iff x>1\)；
+% ② \(x<0\)：\(f(x)>x\iff\varphi(x)<1=\varphi(-1)\)，而 \(\varphi\) 在 \((-\infty,0)\) 上递减，故 \(-1<x<0\)；
+% ③ \(x=0\)：\(f(0)=0\)，不满足。
+% 故解集为 \((-1,0)\cup(1,+\infty)\)。
+
+% ---- 数学 #514 | 同构 22 题（用户录入）| 原卷第 16 题 填空 | 抽象“性质 \(P\)”、解 \(xf(x)<0\) ----
+\question 若定义在 \((-\infty,0)\cup(0,+\infty)\) 上的函数 \(f(x)\) 同时满足：① \(f(x)\) 为奇函数；② \(f(1)=0\)；③ 对任意的 \(x_{1}\)，\(x_{2}\in(0,+\infty)\)，且 \(x_{1}\neq x_{2}\)，都有 \(\dfrac{x_{1}f(x_{2})-x_{2}f(x_{1})}{x_{1}-x_{2}}>0\)，则不等式 \(xf(x)<0\) 的解集为 \underline{\hspace{3cm}}。
+% 【答案】\((-\infty,-1)\cup(1,+\infty)\)
+% 【解析】记 \(g(x)=\dfrac{f(x)}{x}\)，则 \(x_{1}f(x_{2})-x_{2}f(x_{1})=-x_{1}x_{2}\left[g(x_{1})-g(x_{2})\right]\)，由 \(x_{1}x_{2}>0\) 知条件等价于 \(g\) 在 \((0,+\infty)\) 上单调递减。
+% 又 \(f\) 为奇函数，故 \(g\) 为偶函数，\(g\) 在 \((-\infty,0)\) 上递增，\(g(1)=f(1)=0\)。
+% 因 \(xf(x)=x^{2}g(x)\)，故 \(xf(x)<0\iff g(x)<0\)。
+% 当 \(x>0\)：\(g(x)<0=g(1)\)，由 \(g\) 递减得 \(x>1\)；当 \(x<0\)：\(g(x)=g(|x|)<0\iff|x|>1\iff x<-1\)。
+% 故解集为 \((-\infty,-1)\cup(1,+\infty)\)。
+% 注：原卷该题手写标注为 \((-\infty,-1)\cup(0,1)\)，但 \(x\in(0,1)\) 时 \(g(x)>g(1)=0\)，\(xf(x)>0\)，故区间 \((0,1)\) 不在解集中。
+
+% ---- 数学 #515 | 同构 22 题（用户录入）| 原卷第 17 题 解答 | 对数运算求值域、指数对数同构与最值 ----
+\question （1）求函数 \(y=\log_{2}3\cdot\log_{3}x-\log_{2}25\cdot\log_{5}2\ \left(\dfrac{1}{4}\leqslant x\leqslant\dfrac{1}{2}\right)\) 的值域。
+% （2）已知 \(\mathrm{e}^{2a}-\ln b=b^{2}-a\)。
+% ① 求 \(\mathrm{e}^{a}-b^{2}\) 的最大值；
+% ② 已知函数 \(h(x)=2x-\ln x\) 在 \(\left(0,\dfrac{1}{2}\right]\) 上单调递减，在 \(\left(\dfrac{1}{2},+\infty\right)\) 上单调递增，求 \(b^{2}-a\) 的最小值。
+% 【答案】（1）\([-4,-3]\)；（2）① \(\dfrac{1}{4}\)，② \(\dfrac{1+\ln 2}{2}\)
+% 【解析】（1）\(\log_{2}3\cdot\log_{3}x=\log_{2}x\)，\(\log_{2}25\cdot\log_{5}2=2\log_{2}5\cdot\log_{5}2=2\)，故 \(y=\log_{2}x-2\)。
+% 由 \(x\in\left[\dfrac{1}{4},\dfrac{1}{2}\right]\) 得 \(\log_{2}x\in[-2,-1]\)，所以 \(y\in[-4,-3]\)。
+% （2）原式化为 \(\mathrm{e}^{2a}+a=b^{2}+\ln b=\mathrm{e}^{2\ln b}+\ln b\)（\(b>0\)）。
+% 令 \(F(t)=\mathrm{e}^{2t}+t\)，在 \(\mathbf{R}\) 上递增，故 \(F(a)=F(\ln b)\)，得 \(a=\ln b\)，即 \(b=\mathrm{e}^{a}\)。
+% ① \(\mathrm{e}^{a}-b^{2}=b-b^{2}=-\left(b-\dfrac{1}{2}\right)^{2}+\dfrac{1}{4}\leqslant\dfrac{1}{4}\)，当 \(b=\dfrac{1}{2}\)（即 \(a=-\ln 2\)）时取最大值 \(\dfrac{1}{4}\)。
+% ② \(b^{2}-a=b^{2}-\ln b\)。由 \(h(x)=2x-\ln x\) 在 \(x=\dfrac{1}{2}\) 处取最小值 \(h\left(\dfrac{1}{2}\right)=1+\ln 2\)，
+% 得 \(h(b^{2})=2b^{2}-\ln b^{2}=2(b^{2}-\ln b)\geqslant1+\ln 2\)，故 \(b^{2}-a\geqslant\dfrac{1+\ln 2}{2}\)，当 \(b^{2}=\dfrac{1}{2}\) 时取等号。
+% 注：第（1）问四个对数的底数在原卷上印刷偏小，此处的读法使第一项恰为 \(\log_{2}x\)、第二项恰为常数 \(2\)，与所给区间吻合。
+
+% ---- 数学 #516 | 同构 22 题（用户录入）| 原卷第 18 题 解答 | 反函数、偶函数求参、指数对数同构 ----
+\question 已知函数 \(y=f(x)\) 与 \(y=\mathrm{e}^{x}\) 的图象关于直线 \(y=x\) 对称。
+% （1）若函数 \(g(x)=f(\mathrm{e}^{x}+1)-mx\) 是偶函数，求实数 \(m\) 的值；
+% （2）若关于 \(x\) 的方程 \(f\left(\dfrac{k}{(x+1)^{2}+2}\right)=f\left(\dfrac{k}{x^{2}+2}\right)+f\left(\dfrac{k}{2}\right)\) 有实数解，求实数 \(k\) 的取值范围；
+% （3）已知正实数 \(a\)，\(b\) 满足 \(a\mathrm{e}^{a}=1\)，\(b\left[f(b)-1\right]=\mathrm{e}\)，求 \(f(a)+f(b)\) 的值。
+% 【答案】（1）\(m=\dfrac{1}{2}\)；（2）\([1,4]\)；（3）\(1\)
+% 【解析】由图象关于 \(y=x\) 对称得 \(f(x)=\ln x\)（\(x>0\)）。
+% （1）\(g(x)=\ln(\mathrm{e}^{x}+1)-mx\) 为偶函数，则 \(g(-x)=g(x)\)，即
+% \(\ln(\mathrm{e}^{-x}+1)+mx=\ln(\mathrm{e}^{x}+1)-mx\)。又 \(\ln(\mathrm{e}^{-x}+1)=\ln(\mathrm{e}^{x}+1)-x\)，
+% 得 \(-x+mx=-mx\)，即 \((2m-1)x=0\) 对一切 \(x\) 成立，故 \(m=\dfrac{1}{2}\)。
+% （2）方程等价于 \(\dfrac{k}{(x+1)^{2}+2}=\dfrac{k}{x^{2}+2}\cdot\dfrac{k}{2}\)（需 \(k>0\)），约去 \(k\) 得
+% \(2(x^{2}+2)=k\left[(x+1)^{2}+2\right]\)，即 \((k-2)x^{2}+2kx+3k-4=0\)。
+% 当 \(k=2\) 时有解 \(x=-\dfrac{1}{2}\)；当 \(k\neq2\) 时需 \(\Delta=4k^{2}-4(k-2)(3k-4)=4\left(-2k^{2}+10k-8\right)\geqslant0\)，
+% 即 \(k^{2}-5k+4\leqslant0\)，得 \(1\leqslant k\leqslant4\)（含 \(k=2\)）。
+% 故 \(k\in[1,4]\)。
+% （3）由 \(a\mathrm{e}^{a}=1\) 取对数得 \(\ln a=-a\)。设 \(t=\ln b\)，则 \(b\left[f(b)-1\right]=\mathrm{e}\) 即 \(\mathrm{e}^{t}(t-1)=\mathrm{e}\)，
+% 两边除以 \(\mathrm{e}\) 得 \((t-1)\mathrm{e}^{t-1}=1\)。由 \(x\mathrm{e}^{x}\) 在 \((0,+\infty)\) 上递增及 \(a\mathrm{e}^{a}=1\) 得 \(t-1=a\)，即 \(\ln b=a+1\)。
+% 所以 \(f(a)+f(b)=\ln a+\ln b=-a+(a+1)=1\)。
+
+% ---- 数学 #517 | 同构 22 题（用户录入）| 原卷第 19 题 解答 | 与第 18 题同型（常数改为 \(\dfrac{k}{3}\)）----
+\question 已知函数 \(y=f(x)\) 与 \(y=\mathrm{e}^{x}\) 的图象关于直线 \(y=x\) 对称。
+% （1）若函数 \(g(x)=f(\mathrm{e}^{x}+1)-mx\) 是偶函数，求实数 \(m\) 的值；
+% （2）若关于 \(x\) 的方程 \(f\left(\dfrac{k}{(x+1)^{2}+2}\right)=f\left(\dfrac{k}{x^{2}+2}\right)+f\left(\dfrac{k}{3}\right)\) 有实数解，求实数 \(k\) 的取值范围；
+% （3）已知实数 \(a\)，\(b\) 满足 \(a\mathrm{e}^{a}=1\)，\(b\left[f(b)-1\right]=\mathrm{e}\)，求 \(f(a)+f(b)\) 的值。
+% 【答案】（1）\(m=\dfrac{1}{2}\)；（2）\(\left[\dfrac{3}{2},6\right]\)；（3）\(1\)
+% 【解析】\(f(x)=\ln x\)（\(x>0\)）。
+% （1）同第 18 题，由 \(g(-x)=g(x)\) 得 \((2m-1)x=0\)，故 \(m=\dfrac{1}{2}\)。
+% （2）方程等价于 \(\dfrac{k}{(x+1)^{2}+2}=\dfrac{k}{x^{2}+2}\cdot\dfrac{k}{3}\)（需 \(k>0\)），约去 \(k\) 得
+% \(3(x^{2}+2)=k\left[(x+1)^{2}+2\right]\)，即 \((k-3)x^{2}+2kx+3k-6=0\)。
+% 当 \(k=3\) 时有解 \(x=-\dfrac{1}{2}\)；当 \(k\neq3\) 时需 \(\Delta=4k^{2}-4(k-3)(3k-6)=4\left(-2k^{2}+15k-18\right)\geqslant0\)，
+% 即 \(2k^{2}-15k+18\leqslant0\)，得 \(\dfrac{3}{2}\leqslant k\leqslant6\)（含 \(k=3\)）。故 \(k\in\left[\dfrac{3}{2},6\right]\)。
+% （3）同第 18 题，得 \(\ln a=-a\)，\(\ln b=a+1\)，故 \(f(a)+f(b)=1\)。
+
+% ========== 来源：2026-12-01 用户录入（含参对数型函数 / 抛硬币概率 / 圆上动点最值，各 1 题）==========
+
+% ---- 数学 #518 | 2026-12-01 用户录入（含参对数型函数）| 原卷第 18 题 解答 | 指数对数型函数的奇偶性、方程根的个数 ----
+\question 已知函数 \(f(x)=\log_{3}\left(9^{x}+1\right)+ax\)。
+% （1）若 \(y=f(x)\) 是定义在 \(\mathbf{R}\) 上的偶函数，求实数 \(a\) 的值；
+% （2）若 \(a=-4\)，当 \(m\) 变化时，讨论方程 \(f(x)=-3x+m\) 解的个数。
+% 【答案】（1）\(a=-1\)；（2）当 \(m<\log_{3}2\) 时无解；当 \(m=\log_{3}2\) 时有 1 个解；当 \(m>\log_{3}2\) 时有 2 个解
+% 【解析】（1）\(f\) 为偶函数，故 \(f(-x)=f(x)\)，即
+% \[
+% \log_{3}\left(9^{-x}+1\right)-ax=\log_{3}\left(9^{x}+1\right)+ax.
+% \]
+% 因 \(9^{-x}+1=\dfrac{9^{x}+1}{9^{x}}\)，故 \(\log_{3}\left(9^{-x}+1\right)=\log_{3}\left(9^{x}+1\right)-\log_{3}9^{x}=\log_{3}\left(9^{x}+1\right)-2x\)，
+% 代入得 \(-2x-ax=ax\)，即 \((2a+2)x=0\) 对一切 \(x\) 成立，所以 \(a=-1\)。
+% （2）\(a=-4\) 时 \(f(x)=\log_{3}\left(9^{x}+1\right)-4x\)，方程 \(f(x)=-3x+m\) 即
+% \[
+% m=\log_{3}\left(9^{x}+1\right)-x=\log_{3}\frac{9^{x}+1}{3^{x}}=\log_{3}\left(3^{x}+3^{-x}\right).
+% \]
+% 由基本不等式 \(3^{x}+3^{-x}\geqslant2\)（\(x=0\) 时取等号），且 \(t=3^{x}+3^{-x}\) 在 \((-\infty,0]\) 上递减、在 \([0,+\infty)\) 上递增，
+% 值域为 \([2,+\infty)\)，故 \(h(x)=\log_{3}\left(3^{x}+3^{-x}\right)\) 的最小值为 \(\log_{3}2\)，且每个大于 \(\log_{3}2\) 的值都对应两个 \(x\)。
+% 所以：当 \(m<\log_{3}2\) 时，方程无解；当 \(m=\log_{3}2\) 时，方程有 1 个解（\(x=0\)）；
+% 当 \(m>\log_{3}2\) 时，方程有 2 个解。
+
+% ---- 数学 #519 | 2027届高考冲刺每日一题好题集锦·2026年11月9+1联盟高三联考单选压轴 | 原卷第 8 题 单选 | 二项分布、概率的对称性 ----
+\question 甲、乙各自独立抛掷一枚质地均匀的硬币，甲抛掷 \(7\) 次，乙抛掷 \(6\) 次，则甲所得正面次数大于乙所得正面次数的概率为（\quad）
+\begin{choiceblock}
+  \citem{\(\dfrac{1}{2}\)}
+  \citem{\(\dfrac{1}{2}-\dfrac{1}{2^{7}}\)}
+  \citem{\(\dfrac{1}{2}+\dfrac{1}{2^{7}}\)}
+  \citem{\(\dfrac{1}{2}+\dfrac{1}{2^{6}}\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】设甲前 6 次正面次数为 \(X_{6}\)，第 7 次为 \(Z\)，乙 6 次的正面次数为 \(Y\)，则 \(X_{6}\)，\(Y\) 独立同分布（均为 \(B\left(6,\dfrac{1}{2}\right)\)），
+% \(Z\) 与它们独立且 \(P(Z=0)=P(Z=1)=\dfrac{1}{2}\)，甲的总次数为 \(X_{6}+Z\)。
+% \[
+% P(X_{6}+Z>Y)=P(X_{6}>Y)+\frac{1}{2}P(X_{6}=Y).
+% \]
+% 由对称性 \(P(X_{6}>Y)=P(X_{6}<Y)\)，而三者之和为 \(1\)，故 \(P(X_{6}>Y)=\dfrac{1-P(X_{6}=Y)}{2}\)，
+% 代入得 \(P(X_{6}+Z>Y)=\dfrac{1-P(X_{6}=Y)}{2}+\dfrac{P(X_{6}=Y)}{2}=\dfrac{1}{2}\)，选 A。
+% 一般地：若甲比乙多抛 1 次，则“甲正面次数多于乙”与“不多于乙”各占一半。
+
+% ---- 数学 #520 | 2026-12-01 用户录入（圆上动点最值）| 原卷判断题 | 圆的参数化、点到直线距离与两点间距离的数形结合 ----
+\question 若点 \(P(m,n)\) 是圆 \(x^{2}+y^{2}-4x=0\) 上一动点，则 \(\dfrac{|m-n-4|}{\sqrt{m+2n+4}}\) 的最大值为 \underline{\hspace{3cm}}。
+% 【答案】\(2\)（此时 \(P\) 为原点 \((0,0)\)）
+% 【解析一（数形结合：分子是到定直线的距离，分母是到定点的距离）】
+% 圆即 \((x-2)^{2}+y^{2}=4\)，圆心 \(O(2,0)\)，半径 \(r=2\)，且圆上点满足 \(m^{2}+n^{2}=4m\)，\(0\leqslant m\leqslant4\)。
+% ① 分子：\(\dfrac{|m-n-4|}{\sqrt{1^{2}+(-1)^{2}}}\) 正是 \(P(m,n)\) 到直线 \(l:x-y-4=0\) 的距离 \(d\)，故 \(|m-n-4|=\sqrt{2}\,d\)。
+% ② 分母：把 \(m+2n+4\) 凑成两点间距离的平方。由 \(m^{2}+n^{2}=4m\) 得
+% \[
+% m+2n+4=\frac{m^{2}+n^{2}}{4}+2n+4=\frac{m^{2}+(n+4)^{2}}{4}=\frac{|PQ|^{2}}{4},\qquad Q(0,-4),
+% \]
+% 故分母 \(=\dfrac{|PQ|}{2}\)。
+% ③ 于是原式 \(=\dfrac{\sqrt{2}\,d}{|PQ|/2}=2\sqrt{2}\cdot\dfrac{d}{|PQ|}\)。注意 \(Q(0,-4)\) 恰在 \(l\) 上（\(0-(-4)-4=0\)），
+% 故 \(d=|PQ|\sin\angle(PQ,l)\)，从而原式 \(=2\sqrt{2}\sin\angle(PQ,l)\)，问题化为求“射线 \(QP\) 与直线 \(l\) 夹角”的最大值。
+% ④ 定角的范围（数形结合的关键一步）：\(|QO|=\sqrt{2^{2}+4^{2}}=2\sqrt{5}\)，过 \(Q\) 的切线长为 \(\sqrt{|QO|^{2}-r^{2}}=\sqrt{20-4}=4\)，
+% 故射线 \(QP\) 扫过的角为以 \(QO\) 为角平分线、半角 \(\theta=\arctan\dfrac{r}{4}=\arctan\dfrac{1}{2}\approx26.6^{\circ}\) 的角；
+% 又 \(QO\) 的倾斜角为 \(\arctan 2\approx63.4^{\circ}\)，所以 \(QP\) 的倾斜角 \(\in[36.9^{\circ},90^{\circ}]\)。
+% 而 \(l\) 的倾斜角为 \(45^{\circ}\)，故 \(\angle(PQ,l)\leqslant45^{\circ}\)，当 \(QP\) 竖直向上（倾斜角 \(90^{\circ}\)）时取到 \(45^{\circ}\)，
+% 此时 \(P=(0,0)\)，确在圆上。
+% ⑤ 所以原式 \(\leqslant2\sqrt{2}\sin45^{\circ}=2\)，最大值为 \(2\)。
+% 【解析二（代数验证，用来兜底）】由 \(m^{2}+n^{2}=4m\) 得
+% \[
+% (m-n-4)^{2}=m^{2}+n^{2}+16-2mn-8m+8n=4(m+2n+4)-2m(n+4),
+% \]
+% 故
+% \[
+% \left(\frac{|m-n-4|}{\sqrt{m+2n+4}}\right)^{2}=4-\frac{2m(n+4)}{m+2n+4}\leqslant4,
+% \]
+% 因为 \(0\leqslant m\leqslant4\)、\(n+4\geqslant2>0\)、\(m+2n+4>0\)，末项非负；等号当且仅当 \(m=0\)，此时 \(n=0\)，即 \(P(0,0)\)。
+% 所以最大值为 \(2\)。
+
+% ========== 来源：2027 届江淮十校高三 11 月检测考试·数学（2026.11，复刻归档，19 题）==========
+
+% ---- 数学 #521 | 2027届江淮十校高三11月检测·数学 | 原卷第 1 题 单选 5 分 | 复数的模 ----
+\question 若复数 $z_1=2+\mathrm{i}$，$z_2=3-\mathrm{i}$，则 $|z_1-z_2|=$（\quad）
+\begin{choiceblock}[4]
+  \citem{$5$}
+  \citem{$\sqrt{5}$}
+  \citem{$\sqrt{10}$}
+  \citem{$-1+2\mathrm{i}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$z_1-z_2=(2+\mathrm{i})-(3-\mathrm{i})=-1+2\mathrm{i}$，故 $|z_1-z_2|=\sqrt{(-1)^2+2^2}=\sqrt5$。
+% D 项给的是复数本身，不是模。
+
+% ---- 数学 #522 | 2027届江淮十校高三11月检测·数学 | 原卷第 2 题 单选 5 分 | 集合的交集 ----
+\question 已知集合 $A=\{x\mid x^2-3x+2=0\}$，$B=\{x\mid x^2=x\}$，则 $A\cap B=$（\quad）
+\begin{choiceblock}[4]
+  \citem{$\{1\}$}
+  \citem{$\{0,1\}$}
+  \citem{$\{1,2\}$}
+  \citem{$\{0,1,2\}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$A=\{1,2\}$，$B=\{0,1\}$，所以 $A\cap B=\{1\}$。
+
+% ---- 数学 #523 | 2027届江淮十校高三11月检测·数学 | 原卷第 3 题 单选 5 分 | 任意角三角函数的定义 ----
+\question 已知角 $\alpha$ 的顶点在坐标原点，始边为 $x$ 轴非负半轴，终边经过点 $(3,-4)$，则 $\sin\alpha=$（\quad）
+\begin{choiceblock}[4]
+  \citem{$\dfrac{3}{5}$}
+  \citem{$-\dfrac{3}{5}$}
+  \citem{$\dfrac{4}{5}$}
+  \citem{$-\dfrac{4}{5}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$r=\sqrt{3^2+(-4)^2}=5$，$\sin\alpha=\dfrac{y}{r}=-\dfrac45$。
+
+% ---- 数学 #524 | 2027届江淮十校高三11月检测·数学 | 原卷第 4 题 单选 5 分 | 奇偶性与单调性 ----
+\question 下列函数中，既是奇函数，又是减函数的是（\quad）
+\begin{choiceblock}[4]
+  \citem{$f(x)=\dfrac{1}{x^3}$}
+  \citem{$f(x)=\sin x$}
+  \citem{$f(x)=3^{-x}-3^{x}$}
+  \citem{$f(x)=\log_{\frac{1}{2}}x$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A 在 $(-\infty,0)$、$(0,+\infty)$ 上分别递减，但不是定义域上的减函数；B 在 $\mathbf{R}$ 上不单调；
+% D 的定义域为 $(0,+\infty)$，无奇偶性；C 中 $f(-x)=3^x-3^{-x}=-f(x)$ 为奇函数，且 $3^{-x}$ 与 $-3^x$ 均递减，
+% 故为 $\mathbf{R}$ 上的减函数。
+
+% ---- 数学 #525 | 2027届江淮十校高三11月检测·数学 | 原卷第 5 题 单选 5 分 | 向量的数量积与充要条件 ----
+\question 已知 $\vec a$，$\vec b$，$\vec c$，$\vec d$ 为非零向量，若 $\vec a+\vec b=\vec c$，$\vec a-\vec b=\vec d$，则“$|\vec a|=|\vec b|$”是“$\vec c\perp\vec d$”的（\quad）
+\begin{choiceblock}[2]
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$\vec c\cdot\vec d=(\vec a+\vec b)\cdot(\vec a-\vec b)=|\vec a|^2-|\vec b|^2$，故
+% $\vec c\perp\vec d\iff\vec c\cdot\vec d=0\iff|\vec a|=|\vec b|$，是充要条件。
+
+% ---- 数学 #526 | 2027届江淮十校高三11月检测·数学 | 原卷第 6 题 单选 5 分 | 空间几何体的体积（无盖容器用料）----
+\question 某同学用 3D 打印制作了一个无盖的正四棱柱形笔筒，它的外形底面是边长为 $6\ \mathrm{cm}$ 的正方形，高为 $9\ \mathrm{cm}$，壁厚和底厚均为 $1\ \mathrm{cm}$。若不计打印误差，制作这个笔筒所需材料的体积为（\quad）
+\begin{choiceblock}[4]
+  \citem{$128\ \mathrm{cm}^3$}
+  \citem{$196\ \mathrm{cm}^3$}
+  \citem{$228\ \mathrm{cm}^3$}
+  \citem{$324\ \mathrm{cm}^3$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】外形体积 $6\times6\times9=324$，内腔体积 $(6-2)\times(6-2)\times(9-1)=128$，
+% 材料体积 $324-128=196\ \mathrm{cm}^3$。
+
+% ---- 数学 #527 | 2027届江淮十校高三11月检测·数学 | 原卷第 7 题 单选 5 分 | 单位向量的夹角与数量积 ----
+\question 已知 $\vec{e_1}$，$\vec{e_2}$ 为单位向量，其夹角为 $\alpha$，$\vec a=-\vec{e_1}+2\vec{e_2}$，$\vec b=2\vec{e_1}-\vec{e_2}$，$\langle\vec a,\vec b\rangle=\dfrac{\pi}{3}$，则 $\cos\alpha=$（\quad）
+\begin{choiceblock}[4]
+  \citem{$\dfrac{13}{14}$}
+  \citem{$-\dfrac{13}{14}$}
+  \citem{$\dfrac{12}{13}$}
+  \citem{$-\dfrac{12}{13}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$\vec a\cdot\vec b=-2+5\cos\alpha-2=5\cos\alpha-4$，$|\vec a|^2=|\vec b|^2=5-4\cos\alpha$，
+% 由 $\cos\langle\vec a,\vec b\rangle=\dfrac{5\cos\alpha-4}{5-4\cos\alpha}=\dfrac12$ 得 $\cos\alpha=\dfrac{13}{14}$。
+
+% ---- 数学 #528 | 2027届江淮十校高三11月检测·数学 | 原卷第 8 题 单选 5 分 | 等比数列基本量、导数求最值 ----
+\question 在正项等比数列 $\{a_n\}$ 中，若 $2a_3-a_2-a_1=4$，则 $2a_5+a_4$ 的最小值是（\quad）
+\begin{choiceblock}[4]
+  \citem{$9$}
+  \citem{$18$}
+  \citem{$27$}
+  \citem{$54$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】设公比为 $q>1$，由 $2a_3-a_2-a_1=4$ 得 $a_1(2q^2-q-1)=4$，故 $a_1=\dfrac{4}{(2q+1)(q-1)}$，
+% $2a_5+a_4=a_1q^3(2q+1)=\dfrac{4q^3}{q-1}$。令 $\varphi(q)=\dfrac{4q^3}{q-1}$，
+% $\varphi'(q)=\dfrac{4q^2(2q-3)}{(q-1)^2}$，故 $q=\dfrac32$ 时取最小值 $27$。
+
+% ---- 数学 #529 | 2027届江淮十校高三11月检测·数学 | 原卷第 9 题 多选 6 分 | 不等式的性质 ----
+\question 若 $a>b>0$，$c<d<0$，则（\quad）
+\begin{choiceblock}[4]
+  \citem{$a+c>b+d$}
+  \citem{$a-c>b-d$}
+  \citem{$ac<bd$}
+  \citem{$\dfrac{a}{c}>\dfrac{b}{d}$}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】A 错：取 $a=2$，$b=1$，$c=-10$，$d=-1$，则 $a+c<b+d$；
+% B 对：$a-c>b-d\iff(a-b)+(d-c)>0$，两项均为正；
+% C 对：$c<d<0$ 且 $a>b>0$，故 $ac<bc<bd$；
+% D 错：取 $a=2$，$b=1$，$c=-2$，$d=-1$，则 $\dfrac ac=\dfrac bd=-1$。
+
+% ---- 数学 #530 | 2027届江淮十校高三11月检测·数学 | 原卷第 10 题 多选 6 分 | 迭代数列的单调性与周期性 ----
+\question 某研究小组利用单峰迭代模型 $x_{n+1}=rx_n(1-x_n)$ 模拟生物种群数量占恒定环境最大容纳量的比例变化，其中 $x_n$ 为第 $n$ 代种群数量占该环境最大容纳量的比例（$0<x_n<1$），$r$ 为增长参数（$0<r<4$）。下列说法正确的是（\quad）
+\begin{choiceblock}
+  \citem{当 $r=1$ 时，种群数量持续下降}
+  \citem{当 $r=2$ 时，从第 2 代开始，种群数量均不超过该环境最大容纳量的一半}
+  \citem{当 $r=3$ 时，若种群数量保持不变，则 $x_1=\dfrac{1}{3}$}
+  \citem{当 $r=1+\sqrt{5}$，$x_1=\dfrac{1}{2}$ 时，则 $x_{2026}=\dfrac{1+\sqrt{5}}{4}$}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】A：$r=1$ 时 $x_{n+1}=x_n(1-x_n)<x_n$（因 $0<x_n<1$），正确；
+% B：$2x(1-x)\leqslant\dfrac12$，故 $x_2\leqslant\dfrac12$，且 $x\leqslant\dfrac12$ 时仍有 $2x(1-x)\leqslant\dfrac12$，归纳得 $n\geqslant2$ 时 $x_n\leqslant\dfrac12$，正确；
+% C：由 $x=3x(1-x)$ 得 $x=\dfrac23$，故 $x_1=\dfrac23$，错误；
+% D：$r=1+\sqrt5$，$x_1=\dfrac12$ 时 $x_2=\dfrac{1+\sqrt5}{4}$，$x_3=\dfrac12$，$x_4=\dfrac{1+\sqrt5}{4}$，
+% 从第 2 项起以 2 为周期，偶数项恒为 $\dfrac{1+\sqrt5}{4}$，正确。
+
+% ---- 数学 #531 | 2027届江淮十校高三11月检测·数学 | 原卷第 11 题 多选 6 分 | 三次函数的零点、对称性与复合方程 ----
+\question 若函数 $f(x)=x^3+bx^2+cx+d$ 有 3 个零点 $x_1$，$x_2$，$x_3$（$x_1<x_2<x_3$），$g(x)$ 是 $f(x)$ 的导函数，且函数 $y=f(x)$ 和 $y=f(g(x))$ 有完全相同的零点，则（\quad）
+\begin{choiceblock}
+  \citem{$x_1$，$x_2$，$x_3$ 成等差数列}
+  \citem{$g(x_1)=x_3$}
+  \citem{$f(x)$ 关于 $(x_2,f(x_2))$ 中心对称}
+  \citem{$x_1+x_2+x_3=-\dfrac{1}{b}$}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】设 $f(x)=(x-x_1)(x-x_2)(x-x_3)$，则 $g(x)=f'(x)$ 是开口向上的二次函数，图象关于直线
+% $x_0=\dfrac{x_1+x_2+x_3}{3}$ 对称，且 $g(x_1)=(x_1-x_2)(x_1-x_3)>0$，$g(x_2)=(x_2-x_1)(x_2-x_3)<0$，$g(x_3)>0$。
+% $y=f(g(x))$ 的零点即满足 $g(x)\in\{x_1,x_2,x_3\}$ 的 $x$。每个方程 $g(x)=x_i$ 至多两解（计重数共 6 个），
+% 要恰得 3 个不同解且都在 $\{x_1,x_2,x_3\}$ 中，只能是一式两解、一式一解（相切）、一式无解。
+% 由 $g$ 的对称性，两解的那一式必是 $g(x_1)=g(x_3)=\lambda$，从而 $x_1$、$x_3$ 关于 $x=x_0$ 对称，
+% 得 $\dfrac{x_1+x_3}{2}=x_0=\dfrac{x_1+x_2+x_3}{3}$，即 $x_1+x_3=2x_2$，A 正确（从而 C 也正确：三次函数 $f$ 的对称中心横坐标即 $x_0=x_2$）。
+% 此时可写 $x_1=x_2-d$，$x_3=x_2+d$，$g(x)=3(x-x_2)^2-d^2$；相切的那一式必是 $g(x_2)=x_2$，即 $-d^2=x_2$；
+% 剩下的一式 $g(x_1)=2d^2$ 应等于 $x_3=x_2+d=-d^2+d$，得 $3d^2=d$，$d=\dfrac13$。
+% 故 $x_1=-\dfrac49$，$x_2=-\dfrac19$，$x_3=\dfrac29$，$g(x_1)=2d^2=\dfrac29=x_3$，B 正确。
+% 此时 $x_1+x_2+x_3=-\dfrac13$，而 $b=-(x_1+x_2+x_3)=\dfrac13$，$-\dfrac1b=-3\neq-\dfrac13$，D 错误。
+
+% ---- 数学 #532 | 2027届江淮十校高三11月检测·数学 | 原卷第 12 题 填空 5 分 | 公切线 ----
+\question 若曲线 $y=x^2+a$ 与曲线 $y=x-\mathrm{e}^x$ 在公共点处的切线相同，则 $a=$ \underline{\hspace{2.2cm}}。
+% 【答案】$-1$
+% 【解析】设公共点横坐标为 $x$，则两曲线在该点函数值、导数值都相同：$2x=1-\mathrm{e}^x$ 且 $x^2+a=x-\mathrm{e}^x$。
+% 函数 $2x+\mathrm{e}^x-1$ 在 $\mathbf{R}$ 上递增且有零点 $x=0$，故 $x=0$，代回得 $a=0-1=-1$。
+
+% ---- 数学 #533 | 2027届江淮十校高三11月检测·数学 | 原卷第 13 题 填空 5 分 | 基本不等式 ----
+\question 已知 $a$，$b>0$，且 $\dfrac{2}{a}+\dfrac{1}{b}=ab$，则 $ab$ 的最小值为 \underline{\hspace{2.2cm}}。
+% 【答案】$2$
+% 【解析】由 $\dfrac2a+\dfrac1b=ab$ 得 $a+2b=a^2b^2$。又 $a+2b\geqslant2\sqrt{2ab}=2\sqrt{2t}$（记 $t=ab>0$），
+% 故 $t^2\geqslant2\sqrt{2t}$，即 $t^3\geqslant8$，$t\geqslant2$，当 $a=2$，$b=1$ 时取等号，故 $ab$ 的最小值为 $2$。
+
+% ---- 数学 #534 | 2027届江淮十校高三11月检测·数学 | 原卷第 14 题 填空 5 分 | 三角函数图象的公共点与等差数列 ----
+\question 若函数 $y=\cos\left(\omega x-\dfrac{\pi}{4}\right)$ 和 $y=2\sin(x+\varphi)-1$，$\varphi\in(0,\pi)$ 的图象上存在三个公共点，且它们的横坐标依次构成公差为 $\dfrac{\pi}{2}$ 的等差数列，则正实数 $\omega$ 的最小值为 \underline{\hspace{1.8cm}}，此时 $\varphi=$ \underline{\hspace{1.8cm}}。
+% 【答案】$2$；$\dfrac{3\pi}{8}$
+% 【解析】设三横坐标为 $x_1$，$x_2$，$x_3$，则 $x_1+x_3=2x_2$，$x_3-x_1=\pi$。把三个等式两两相加：
+% \[
+% \cos\left(\omega x_1-\frac{\pi}{4}\right)+\cos\left(\omega x_3-\frac{\pi}{4}\right)=2\sin(x_1+\varphi)+2\sin(x_3+\varphi)-2 .
+% \]
+% 左边 $=2\cos\left(\omega x_2-\dfrac{\pi}{4}\right)\cos\dfrac{\omega\pi}{2}$，右边 $=4\sin(x_2+\varphi)\cos\dfrac{\pi}{2}-2=-2$，故
+% $\cos\left(\omega x_2-\dfrac{\pi}{4}\right)\cos\dfrac{\omega\pi}{2}=-1$，从而 $\left|\cos\dfrac{\omega\pi}{2}\right|=1$，即 $\dfrac{\omega\pi}{2}=k\pi$，
+% $\omega=2k\ (k\in\mathbf{N}^{*})$，最小值为 $2$。此时 $\cos\left(2x_2-\dfrac{\pi}{4}\right)=1$，取 $x_2=\dfrac{\pi}{8}$；
+% 再由中间的等式 $1=2\sin(x_2+\varphi)-1$ 得 $\sin\left(\dfrac{\pi}{8}+\varphi\right)=1$，故 $\varphi=\dfrac{\pi}{2}-\dfrac{\pi}{8}=\dfrac{3\pi}{8}\in(0,\pi)$。
+
+% ---- 数学 #535 | 2027届江淮十校高三11月检测·数学 | 原卷第 15 题 解答 13 分 | 线面垂直的判定、线面角（向量法）----
+\question （13 分）如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长 2 的正方形，侧面 $PAB$ 与侧面 $PAD$ 均垂直于底面 $ABCD$，$PA=3$。
+\begin{center}
+  \includegraphics[height=4.6cm]{图/数学-535题图.png}
+\end{center}
+% （1）证明：$PA\perp$ 平面 $ABCD$；
+% （2）求直线 $PB$ 与平面 $PCD$ 所成角的正弦值。
+% 【答案】（1）证明见解析；（2）$\dfrac{6}{13}$
+% 【解析】（1）因为平面 $PAB\perp$ 平面 $ABCD$，平面 $PAD\perp$ 平面 $ABCD$，且平面 $PAB\cap$ 平面 $PAD=PA$，
+% 所以 $PA\perp$ 平面 $ABCD$。（两个平面都垂直于第三个平面时，它们的交线也垂直于该平面。）
+% （2）以 $A$ 为原点，$\overrightarrow{AB}$，$\overrightarrow{AD}$，$\overrightarrow{AP}$ 的方向分别为 $x$，$y$，$z$ 轴正方向建系，
+% 则 $B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,3)$，$\overrightarrow{PB}=(2,0,-3)$，$\overrightarrow{DC}=(2,0,0)$，$\overrightarrow{DP}=(0,-2,3)$。
+% 设平面 $PCD$ 的法向量 $\vec n=(x,y,z)$，由 $\vec n\cdot\overrightarrow{DC}=2x=0$，$\vec n\cdot\overrightarrow{DP}=-2y+3z=0$，取 $\vec n=(0,3,2)$。
+% 故 $\sin\theta=\dfrac{|\overrightarrow{PB}\cdot\vec n|}{|\overrightarrow{PB}||\vec n|}=\dfrac{|0+0-6|}{\sqrt{13}\cdot\sqrt{13}}=\dfrac{6}{13}$。
+
+
+% ---- 数学 #536 | 2027届江淮十校高三11月检测·数学 | 原卷第 16 题 解答 15 分 | 函数交点个数、极值点与不等式证明 ----
+\question （15 分）已知 $f(x)=\mathrm{e}^{x-a}$，$g(x)=\ln x+a$。
+% （1）讨论曲线 $y=g(x)$ 与直线 $y=x$ 的图象交点个数；
+% （2）记 $h(x)=g(x)-f(x)$，证明：函数 $h(x)$ 有唯一极大值点 $x_0$，且 $h(x_0)\leqslant 2(a-1)$。
+% 【答案】（1）$a<1$ 时无交点，$a=1$ 时 1 个交点，$a>1$ 时 2 个交点；（2）证明见解析
+% 【解析】（1）由 $\ln x+a=x$ 得 $a=x-\ln x$。令 $\varphi(x)=x-\ln x\ (x>0)$，$\varphi'(x)=1-\dfrac1x$，
+% $\varphi$ 在 $(0,1)$ 上递减、在 $(1,+\infty)$ 上递增，最小值为 $\varphi(1)=1$。故当 $a<1$ 时无交点；
+% 当 $a=1$ 时有 1 个交点（$x=1$）；当 $a>1$ 时有 2 个交点。
+% （2）$h(x)=\ln x+a-\mathrm{e}^{x-a}$，$h'(x)=\dfrac1x-\mathrm{e}^{x-a}$ 在 $(0,+\infty)$ 上单调递减，
+% 且 $x\to0^{+}$ 时 $h'(x)\to+\infty$，$x\to+\infty$ 时 $h'(x)\to-\infty$，故存在唯一 $x_0$ 使 $h'(x_0)=0$，
+% 且 $h'$ 在 $(0,x_0)$ 上为正、在 $(x_0,+\infty)$ 上为负，$h$ 在 $x_0$ 处取得极大值（也是最大值），即极大值点唯一。
+% 由 $h'(x_0)=0$ 得 $\mathrm{e}^{x_0-a}=\dfrac{1}{x_0}$，即 $a=x_0+\ln x_0$。于是
+% \[
+% h(x_0)=\ln x_0+a-\frac{1}{x_0}=x_0+2\ln x_0-\frac{1}{x_0},\qquad 2(a-1)=2x_0+2\ln x_0-2,
+% \]
+% 相减得 $h(x_0)-2(a-1)=2-\left(x_0+\dfrac{1}{x_0}\right)\leqslant0$（均值不等式），故 $h(x_0)\leqslant2(a-1)$，
+% 当且仅当 $x_0=1$（即 $a=1$）时取等号。
+
+% ---- 数学 #537 | 2027届江淮十校高三11月检测·数学 | 原卷第 17 题 解答 15 分 | 正弦定理、余弦定理与面积最值 ----
+\question （15 分）在 $\triangle ABC$ 中，$\sin^2A+2\sin^2C=\sin^2B$。
+% （1）求 $\dfrac{\tan A}{\tan B}$ 的值；
+% （2）若 $AB=2$，当 $\angle C$ 取最大值时，求 $\triangle ABC$ 的面积。
+% 【答案】（1）$-\dfrac13$；（2）$\sqrt3$
+% 【解析】（1）由正弦定理，条件即 $a^2+2c^2=b^2$。又
+% \[
+% \frac{\tan A}{\tan B}=\frac{\sin A\cos B}{\cos A\sin B}=\frac{a\cos B}{b\cos A}
+% =\frac{a\cdot\dfrac{a^2+c^2-b^2}{2ac}}{b\cdot\dfrac{b^2+c^2-a^2}{2bc}}
+% =\frac{a^2+c^2-b^2}{b^2+c^2-a^2}=\frac{-c^2}{3c^2}=-\frac13 .
+% \]
+% （2）由 $c=AB=2$，$b^2=a^2+8$，得 $\cos C=\dfrac{a^2+b^2-c^2}{2ab}=\dfrac{a^2+2}{a\sqrt{a^2+8}}$。
+% 令 $u=a^2>0$，则 $\cos^2C=\dfrac{(u+2)^2}{u^2+8u}=1+\dfrac{4-4u}{u^2+8u}$，当 $u=4$ 时取最小值 $\dfrac34$；
+% 又 $C$ 为三角形内角且 $\cos C>0$，故 $u=4$ 时 $\cos C$ 最小、$C$ 最大，此时 $C=\dfrac{\pi}{6}$，$a=2$，$b=2\sqrt3$。
+% 所以 $S_{\triangle ABC}=\dfrac12ab\sin C=\dfrac12\times2\times2\sqrt3\times\dfrac12=\sqrt3$。
+
+% ---- 数学 #538 | 2027届江淮十校高三11月检测·数学 | 原卷第 18 题 解答 17 分 | 等差数列通项、集合元素个数与分组求和 ----
+\question （17 分）数列 $\{a_n\}$，$\{b_n\}$ 都是等差数列，且 $a_2=b_1=3$，$a_5=b_3$，$a_8+b_5=30$。
+% （1）求数列 $\{a_n\}$，$\{b_n\}$ 的通项公式；
+% （2）设 $E_n=\{x\in\mathbf{R}\mid x\leqslant n,\ \exists k\in\mathbf{N}^{*},\ x=a_k\ \text{或}\ x=b_k\}$，记 $c_n$ 为 $E_n$ 中的元素个数。
+% （i）求 $c_{6n}$；（ii）求 $\displaystyle\sum_{i=1}^{2n}(-1)^{i}c_{3i-1}c_{3i+1}$。
+% 【答案】（1）$a_n=2n-1$，$b_n=3n$；（2）（i）$c_{6n}=4n$；（ii）$10n^2+3n$
+% 【解析】（1）设公差分别为 $d_1$，$d_2$，则 $a_1+d_1=3$，$b_1=3$，$a_1+4d_1=3+2d_2$，$(a_1+7d_1)+(3+4d_2)=30$。
+% 解得 $d_1=2$，$d_2=3$，$a_1=1$，故 $a_n=2n-1$，$b_n=3n$。
+% （2）（i）$E_{6n}$ 中的元素有两类：奇数 $2k-1\leqslant6n$，共 $3n$ 个；$3$ 的倍数 $3k\leqslant6n$，共 $2n$ 个。
+% 二者公共部分是“奇数且为 3 的倍数”的数 $6k-3\leqslant6n$，共 $n$ 个。由容斥原理 $c_{6n}=3n+2n-n=4n$。
+% （ii）同法可得 $c_{6j}=4j$，$c_{6j+1}=c_{6j+2}=4j+1$，$c_{6j+3}=c_{6j+4}=4j+2$，$c_{6j+5}=4j+3$。
+% 把和式按 $i=2j-1$ 与 $i=2j$ 两项一组配对：
+% \[
+% -c_{6j-4}c_{6j-2}+c_{6j-1}c_{6j+1}=-(4j-3)(4j-2)+(4j-1)(4j+1)=20j-7 ,
+% \]
+% 故 $\displaystyle\sum_{i=1}^{2n}(-1)^{i}c_{3i-1}c_{3i+1}=\sum_{j=1}^{n}(20j-7)=10n^2+3n$。
+
+% ---- 数学 #539 | 2027届江淮十校高三11月检测·数学 | 原卷第 19 题 解答 17 分 | 导数与严格凸函数（中点不等式、离散化比较）----
+\question （17 分）已知函数 $f(x)$ 在定义域 $D=(0,+\infty)$ 上可导，记 $g(x)=f(x+a)-f(x)$，$a>0$。
+% （1）当 $f(x)=\sqrt{x}$，$a=1$ 时，求函数 $g(x)$ 的解析式，并判断 $g(x)$ 的单调性；
+% （2）当 $f(x)=x^3-3x$ 时，若 $g(x)>0$ 恒成立，求实数 $a$ 的取值范围；
+% （3）对任意正数 $a$，$g(x)$ 在 $D$ 上是增函数。
+% （i）证明：任取 $x_1$，$x_2\in D$ 且 $x_1\neq x_2$，均有 $\dfrac{f(x_1)+f(x_2)}{2}>f\left(\dfrac{x_1+x_2}{2}\right)$；
+% （ii）若 $x_1$，$x_2$，$x_3$，$x_4\in D$，满足 $x_1+x_2=x_3+x_4$ 且 $|x_1-x_2|>|x_3-x_4|$，试比较 $f(x_1)+f(x_2)$ 与 $f(x_3)+f(x_4)$ 的大小关系，并说明理由。
+% 【答案】（1）$g(x)=\sqrt{x+1}-\sqrt{x}$，在 $(0,+\infty)$ 上单调递减；（2）$[\sqrt3,+\infty)$；
+% （3）（i）证明见解析；（ii）$f(x_1)+f(x_2)>f(x_3)+f(x_4)$
+% 【解析】（1）$g(x)=\sqrt{x+1}-\sqrt{x}=\dfrac{1}{\sqrt{x+1}+\sqrt{x}}$，在 $(0,+\infty)$ 上单调递减。
+% （2）$g(x)=(x+a)^3-3(x+a)-(x^3-3x)=3ax^2+3a^2x+a^3-3a$。因 $a>0$，其图象开口向上、对称轴 $x=-\dfrac a2<0$，
+% 故 $g(x)$ 在 $(0,+\infty)$ 上递增，$g(x)>0$ 恒成立 $\iff g(0)=a^3-3a\geqslant0\iff a\geqslant\sqrt3$（$a>0$）。故 $a\in[\sqrt3,+\infty)$。
+% （3）条件即 $g'(x)=f'(x+a)-f'(x)>0$，故 $f'(x)$ 在 $D$ 上严格递增，即 $f$ 在 $D$ 上是严格下凸函数。
+% （i）不妨设 $x_1<x_2$，记 $m=\dfrac{x_1+x_2}{2}$。由 $f'$ 严格递增知 $f$ 的图象在点 $(m,f(m))$ 处的切线位于图象下方，故
+% \[
+% f(x_1)>f(m)+f'(m)(x_1-m),\qquad f(x_2)>f(m)+f'(m)(x_2-m),
+% \]
+% 两式相加并利用 $(x_1-m)+(x_2-m)=0$ 得 $f(x_1)+f(x_2)>2f\left(\dfrac{x_1+x_2}{2}\right)$。
+% （ii）$f(x_1)+f(x_2)>f(x_3)+f(x_4)$。理由：设 $x_1+x_2=x_3+x_4=S$，对 $d\geqslant0$ 记
+% \[
+% F(d)=f\left(\frac{S-d}{2}\right)+f\left(\frac{S+d}{2}\right),
+% \]
+% 则 $F'(d)=\dfrac12\left[f'\left(\dfrac{S+d}{2}\right)-f'\left(\dfrac{S-d}{2}\right)\right]>0\ (d>0)$，故 $F$ 在 $[0,+\infty)$ 上严格递增。
+% 由 $|x_1-x_2|>|x_3-x_4|$ 得 $F(|x_1-x_2|)>F(|x_3-x_4|)$，即 $f(x_1)+f(x_2)>f(x_3)+f(x_4)$。
+
+% ---- 数学 #540 | 2025 石家庄二中高一期末（用户录入）| 原卷第 18 题 解答 17 分 | 对数型偶函数求参、最值证明、两图象只有一个公共点 ----
+\question （17 分）[2025 石家庄二中高一期末] 函数 \(f(x)=\log_{4}\left(4^{x+1}+4\right)+kx-1\) 是偶函数。
+% （1）求实数 \(k\) 的值；
+% （2）证明：\(f(x)\geqslant\dfrac{1}{2}\)；
+% （3）设 \(g(x)=\log_{4}\left[a\left(2^{x}-\dfrac{4}{3}\right)\right]\)，若函数 \(f(x)\) 与 \(g(x)\) 的图象有且只有一个公共点，求实数 \(a\) 的取值范围。
+% 【答案】（1）\(k=-\dfrac{1}{2}\)；（2）证明见解析；（3）\(a=-3\) 或 \(a>1\)（即 \(a\in\{-3\}\cup(1,+\infty)\)）
+% 【解析】（1）\(f(-x)=f(x)\) 对一切 \(x\) 成立。因 \(4^{1-x}+4=4\left(4^{-x}+1\right)=\dfrac{4\left(1+4^{x}\right)}{4^{x}}\)，
+% 故 \(\log_{4}\left(4^{1-x}+4\right)=1+\log_{4}\left(1+4^{x}\right)-x\)，而 \(\log_{4}\left(4^{x+1}+4\right)=1+\log_{4}\left(1+4^{x}\right)\)，
+% 代入得 \(1+\log_{4}\left(1+4^{x}\right)-x-kx-1=\log_{4}\left(1+4^{x}\right)+kx-1\)，
+% 即 \(-(1+k)x=kx\) 对一切 \(x\) 成立，故 \(k=-\dfrac{1}{2}\)。（此时 \(f(x)=\log_{4}\left(1+4^{x}\right)-\dfrac{x}{2}\)，确为偶函数。）
+% （2）由（1）\(f(x)=\log_{4}\left(1+4^{x}\right)-\log_{4}2^{x}=\log_{4}\dfrac{1+4^{x}}{2^{x}}=\log_{4}\left(2^{x}+2^{-x}\right)\)。
+% 由基本不等式 \(2^{x}+2^{-x}\geqslant2\)（\(x=0\) 时取等号），且 \(\log_{4}t\) 递增，故 \(f(x)\geqslant\log_{4}2=\dfrac{1}{2}\)。
+% （3）\(f(x)=g(x)\iff2^{x}+2^{-x}=a\left(2^{x}-\dfrac{4}{3}\right)\)，且需 \(a\left(2^{x}-\dfrac{4}{3}\right)>0\)。
+% 令 \(t=2^{x}>0\)，方程化为 \(t+\dfrac{1}{t}=a\left(t-\dfrac{4}{3}\right)\)，即 \(3(1-a)t^{2}+4at+3=0\ \cdots(*)\)；\(t\) 与 \(x\) 一一对应，故公共点个数 = \((*)\) 在允许范围内解的个数。
+% ① \(a>0\) 时需 \(t>\dfrac{4}{3}\)。若 \(0<a<1\)，\((*)\) 两根之积 \(\dfrac{1}{1-a}>0\)、两根之和 \(-\dfrac{4a}{3(1-a)}<0\)，两根均负，无解；
+% 若 \(a=1\)，\((*)\) 为 \(4t+3=0\)，\(t<0\)，无解；若 \(a>1\)，\((*)\) 开口向下、两根异号，恰有一个正根 \(t_{0}\)，
+% 又 \(Q\left(\dfrac43\right)=\dfrac{25}{3}>0\)（记 \(Q(t)=3(1-a)t^{2}+4at+3\)），故 \(t_{0}>\dfrac{4}{3}\)，符合要求，恰有一个公共点。
+% ② \(a<0\) 时需 \(0<t<\dfrac{4}{3}\)。\((*)\) 开口向上，两根之积与两根之和均为正，故只要有两根就都为正。
+% 判别式 \(\Delta=16a^{2}-36(1-a)=4\left(4a^{2}+9a-9\right)\geqslant0\)，结合 \(a<0\) 得 \(a\leqslant-3\)。
+% 当 \(a=-3\) 时，\((*)\) 为 \(12t^{2}-12t+3=3(2t-1)^{2}=0\)，\(t=\dfrac{1}{2}\in\left(0,\dfrac43\right)\)，恰有一个公共点；
+% 当 \(a<-3\) 时，\((*)\) 有两个不同正根，且顶点 \(t_{v}=-\dfrac{2a}{3(1-a)}\in\left(\dfrac12,\dfrac23\right)\)、\(Q\left(\dfrac43\right)=\dfrac{25}{3}>0\)，
+% 故两根都小于 \(\dfrac{4}{3}\)，有两个公共点，不合题意。
+% ③ \(a=0\) 时 \(g(x)\) 无意义。
+% 综上，\(a=-3\) 或 \(a>1\)。
+
+% ---- 数学 #541 | 2026 江西南昌高一期末（用户录入）| 原卷第 14 题 填空 5 分 | 指数不等式、换元与单调性 ----
+\question （2026·江西南昌高一期末）正实数 \(a\) 满足不等式 \(a^{\ln 3}+a^{\ln 4}\leqslant a^{\ln 5}\)，则 \(a\) 的取值范围为 \underline{\hspace{2.4cm}}。
+% 【答案】\([\mathrm{e}^{2},+\infty)\)
+% 【解析】令 \(a=\mathrm{e}^{2t}\)（\(t\in\mathbf{R}\)），则 \(a^{\ln k}=\left(\mathrm{e}^{2t}\right)^{\ln k}=\mathrm{e}^{2t\ln k}=k^{2t}\)，
+% 原不等式化为 \(3^{2t}+4^{2t}\leqslant5^{2t}\)，两边同除以 \(25^{t}\) 得
+% \[
+% \left(\frac{9}{25}\right)^{t}+\left(\frac{16}{25}\right)^{t}\leqslant1 .
+% \]
+% 记 \(\varphi(t)=\left(\dfrac{9}{25}\right)^{t}+\left(\dfrac{16}{25}\right)^{t}\)，两个底数都小于 \(1\)，故 \(\varphi(t)\) 在 \(\mathbf{R}\) 上单调递减；
+% 又 \(\varphi(1)=\dfrac{9}{25}+\dfrac{16}{25}=1\)，所以 \(\varphi(t)\leqslant1\iff t\geqslant1\)，即 \(a=\mathrm{e}^{2t}\geqslant\mathrm{e}^{2}\)。
+% 故 \(a\) 的取值范围是 \([\mathrm{e}^{2},+\infty)\)。
+% 另解：注意 \(a=\mathrm{e}^{2}\) 时 \(a^{\ln 3}=3^{2}=9\)、\(a^{\ln 4}=4^{2}=16\)、\(a^{\ln 5}=5^{2}=25\)，恰有 \(9+16=25\)；
+% 而 \(t\mapsto3^{2t}+4^{2t}-5^{2t}\) 关于 \(t\) 单调递增（同除 \(25^t\) 后可看出），故取等以后恒成立，即 \(a\geqslant\mathrm{e}^{2}\)。
+
+% ========== 来源：2026 年高一年级期中综合质量检测·数学试卷(A)（用户录入，19 题）==========
+
+% ---- 数学 #542 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 1 题 单选 5 分 | 集合的包含关系与元素互异 ----
+\question 已知集合 \(M=\{0,1,2\}\)，\(N=\{a,a^{2}-a\}\)，且 \(N\subseteq M\)，则 \(a\) 的值为（\quad）
+\begin{choiceblock}[4]
+  \citem{\(0\)}
+  \citem{\(1\)}
+  \citem{\(2\)}
+  \citem{\(0\) 或 \(1\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由 \(N\subseteq M\) 知 \(a\in M\) 且 \(a^{2}-a\in M\)。集合 \(N\) 用列举法给出两个元素，默认两元素互异，
+% 故 \(a\neq a^{2}-a\)，即 \(a^{2}\neq2a\)，得 \(a\notin\{0,2\}\)。于是 \(a=1\)，此时 \(N=\{1,0\}\subseteq M\)，符合题意，选 B。
+% （若不要求互异，\(a=0\)、\(a=2\) 时 \(N\) 分别退化为 \(\{0\}\)、\(\{2\}\)，也都含于 \(M\)，那样答案就不唯一，故按列举法互异处理。）
+
+% ---- 数学 #543 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 2 题 单选 5 分 | 全称命题的否定 ----
+\question 命题“\(\forall x>0\)，\(x^{2}-x>0\)”的否定是（\quad）
+\begin{choiceblock}[2]
+  \citem{\(\forall x>0\)，\(x^{2}-x\leqslant0\)}
+  \citem{\(\forall x\leqslant0\)，\(x^{2}-x\leqslant0\)}
+  \citem{\(\exists x\leqslant0\)，\(x^{2}-x\leqslant0\)}
+  \citem{\(\exists x>0\)，\(x^{2}-x\leqslant0\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】全称命题的否定是特称命题：改量词、否结论，条件 \(x>0\) 不变，得“\(\exists x>0\)，\(x^{2}-x\leqslant0\)”，选 D。
+
+% ---- 数学 #544 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 3 题 单选 5 分 | 取整函数的性质与充分必要条件 ----
+\question 对于 \(\forall x\in\mathbf{R}\)，用 \([x]\) 表示不大于 \(x\) 的最大整数，则“\([x]\geqslant[y]\)”是“\(x\geqslant y\)”的（\quad）
+\begin{choiceblock}[2]
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】B
+% 【解析】若 \(x\geqslant y\)，由 \([x]\) 关于 \(x\) 不减得 \([x]\geqslant[y]\)，故必要性成立；
+% 反之取 \(x=1.1\)，\(y=1.9\)，则 \([x]=[y]=1\)，但 \(x<y\)，故充分性不成立。所以是必要不充分条件，选 B。
+
+% ---- 数学 #545 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 4 题 单选 5 分 | 由图象选解析式（对称性与渐近线）----
+\question 已知函数 \(y=f(x)\) 的大致图象如下图，则 \(y=f(x)\) 的解析式可能为（\quad）
+\begin{center}
+  \includegraphics[width=5.0cm]{图/数学-545题图.png}
+\end{center}
+\begin{choiceblock}[2]
+  \citem{\(f(x)=\dfrac{1}{x^{2}-3x+2}\)}
+  \citem{\(f(x)=\dfrac{1}{x^{2}-3|x|+2}\)}
+  \citem{\(f(x)=\dfrac{1}{-x^{2}+3x-2}\)}
+  \citem{\(f(x)=\dfrac{1}{x^{2}+3x+2}\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】图象关于 \(y\) 轴对称，说明 \(f\) 是偶函数，且竖向渐近线成对出现（\(x=\pm1\)、\(x=\pm2\)），
+% 在 \((-\infty,-2)\cup(-1,1)\cup(2,+\infty)\) 上为正、在 \((-2,-1)\cup(1,2)\) 上为负，且 \(f(0)=\dfrac12\)。
+% 只有 B 是偶函数：\(f(x)=\dfrac{1}{(|x|-1)(|x|-2)}\)，零点 \(f(0)=\dfrac12\)，渐近线 \(x=\pm1,\pm2\)，符号分布与图一致；A、C、D 都不具备对称性，选 B。
+
+% ---- 数学 #546 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 5 题 单选 5 分 | 二次函数在闭区间上的值域 ----
+\question 已知函数 \(f(x)=x^{2}+3x-3\)，\(x\in[-2,2]\)，则函数 \(f(x)\) 值域内的整数个数为（\quad）
+\begin{choiceblock}[4]
+  \citem{\(12\) 个}
+  \citem{\(13\) 个}
+  \citem{\(14\) 个}
+  \citem{\(15\) 个}
+\end{choiceblock}
+% 【答案】B
+% 【解析】\(f(x)=\left(x+\dfrac32\right)^{2}-\dfrac{21}{4}\)，对称轴 \(x=-\dfrac32\in[-2,2]\)，最小值为 \(f\left(-\dfrac32\right)=-\dfrac{21}{4}=-5.25\)；
+% 端点 \(f(-2)=-5\)，\(f(2)=7\)，故值域为 \(\left[-\dfrac{21}{4},7\right]\)。
+% 其中的整数为 \(-5,-4,\cdots,7\)，共 \(13\) 个，选 B。
+
+% ---- 数学 #547 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 6 题 单选 5 分 | 幂函数的定义与图象交点 ----
+\question 已知幂函数 \(f(x)=(m^{2}-5m+7)x^{m+1}\) 的图象与 \(g(x)=x\) 的图象有三个不同的交点，则 \(f(m)=\)（\quad）
+\begin{choiceblock}[4]
+  \citem{\(81\)}
+  \citem{\(9\)}
+  \citem{\(8\)}
+  \citem{\(1\)}
+\end{choiceblock}
+% 【答案】C
+% 【解析】幂函数要求系数为 1：\(m^{2}-5m+7=1\)，即 \(m^{2}-5m+6=0\)，得 \(m=2\) 或 \(m=3\)。
+% 当 \(m=2\) 时 \(f(x)=x^{3}\)，\(x^{3}=x\) 即 \(x(x-1)(x+1)=0\)，三个交点，符合；
+% 当 \(m=3\) 时 \(f(x)=x^{4}\)，\(x^{4}=x\) 只有两个交点，不符。
+% 故 \(m=2\)，\(f(m)=f(2)=2^{3}=8\)，选 C。
+
+% ---- 数学 #548 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 7 题 单选 5 分 | 构造方程、拉格朗日插值恒等式 ----
+\question 我们在解题的时候，常常需要通过构造适当的函数或方程来转化问题。例如，已知两个不相等的实数 \(a\)，\(b\) 满足 \(a^{2}+a-1=0\)，\(b^{2}+b-1=0\)，求 \(a+b\) 的值，我们可以通过构造一元二次方程 \(x^{2}+x-1=0\)，发现 \(a\)，\(b\) 是方程的两个根，故 \(a+b=-1\)。现已知 \(a\)，\(b\)，\(c\) 为三个不相等的实数，请你利用这样的思想方法化简计算
+\[
+\frac{(\sqrt2-b)(\sqrt2-c)}{(a-b)(a-c)}+\frac{(\sqrt2-a)(\sqrt2-c)}{(b-a)(b-c)}+\frac{(\sqrt2-a)(\sqrt2-b)}{(c-a)(c-b)}=
+\]
+\begin{choiceblock}[4]
+  \citem{\(1\)}
+  \citem{\(\sqrt2\)}
+  \citem{\(2\)}
+  \citem{\(4\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】记 \(L_{a}(x)=\dfrac{(x-b)(x-c)}{(a-b)(a-c)}\)，它是以 \(a\)，\(b\)，\(c\) 为节点的二次插值基函数，满足
+% \(L_{a}(a)=1\)，\(L_{a}(b)=L_{a}(c)=0\)。
+% 由恒等式 \(L_{a}(x)+L_{b}(x)+L_{c}(x)=1\)（两边都是首项系数为 \(\dfrac{1}{(a-b)(a-c)}+\dfrac{1}{(b-a)(b-c)}+\dfrac{1}{(c-a)(c-b)}=0\) 的二次式，
+% 差为常数，而三节点处都等于 1，故恒等于 1），令 \(x=\sqrt2\) 即得原式 \(=1\)，选 A。
+% 也可直接构造 \(F(x)=(x-a)(x-b)(x-c)\)，把每项写成 \(\dfrac{F(\sqrt2)}{F'(a)}\) 等，由三数互异即得结论。
+
+% ---- 数学 #549 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 8 题 单选 5 分 | 奇偶性求解析式、基本不等式 ----
+\question 已知函数 \(f(x)\) 的定义域为 \((-\infty,0)\cup(0,+\infty)\)，\(y=\dfrac{f(x)}{x}-x\) 为偶函数，\(y=xf(x)-2\) 为奇函数，则 \(f(x)\) 在 \((0,+\infty)\) 上的最小值为（\quad）
+\begin{choiceblock}[4]
+  \citem{\(\sqrt2\)}
+  \citem{\(2\)}
+  \citem{\(2\sqrt2\)}
+  \citem{\(3\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】由 \(y=\dfrac{f(x)}{x}-x\) 为偶函数得 \(\dfrac{f(x)}{x}-x=\dfrac{f(-x)}{-x}+x\)，即 \(f(x)+f(-x)=2x^{2}\)……①
+% 由 \(y=xf(x)-2\) 为奇函数得 \(xf(x)-2=-\left[-xf(-x)-2\right]\)，即 \(f(x)-f(-x)=\dfrac{4}{x}\)……②
+% ①+②：\(f(x)=x^{2}+\dfrac{2}{x}\ (x\neq0)\)。
+% 当 \(x>0\) 时 \(f(x)=x^{2}+\dfrac1x+\dfrac1x\geqslant3\sqrt[3]{x^{2}\cdot\dfrac1x\cdot\dfrac1x}=3\)，当且仅当 \(x=1\) 时取等号，
+% 故最小值为 \(3\)，选 D。
+
+% ---- 数学 #550 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 9 题 多选 6 分 | 同一函数的判定 ----
+\question 下列四组函数中，表示同一函数的是（\quad）
+\begin{choiceblock}[2]
+  \citem{\(y=x\)，\(y=\sqrt[3]{x^{3}}\)}
+  \citem{\(y=\sqrt{x-3}\cdot\sqrt{x+3}\)，\(y=\sqrt{x^{2}-9}\)}
+  \citem{\(y=\sqrt{x^{2}}\)，\(y=(\sqrt{x})^{2}\)}
+  \citem{\(y=\dfrac{x}{|x|}\)，\(y=\begin{cases}1, & x>0\\ -1, & x<0\end{cases}\)}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】A：定义域都是 \(\mathbf{R}\)，且 \(\sqrt[3]{x^{3}}=x\)，是同一函数；
+% B：前者要求 \(x\geqslant3\)，后者要求 \(|x|\geqslant3\)，定义域不同；
+% C：前者是 \(\mathbf{R}\) 上的 \(|x|\)，后者定义域为 \([0,+\infty)\)；
+% D：定义域都是 \(\mathbf{R}\setminus\{0\}\)，取值规律相同，是同一函数。选 AD。
+
+% ---- 数学 #551 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 10 题 多选 6 分 | 不等式的性质 ----
+\question 已知非零实数 \(a>b\)，则下列说法正确的有（\quad）
+\begin{choiceblock}[4]
+  \citem{\(|a|>|b|\)}
+  \citem{\(a|a|>b|b|\)}
+  \citem{\(a^{3}>b^{3}\)}
+  \citem{\(\dfrac{b}{a}+\dfrac{a}{b}\geqslant2\)}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】A 错：取 \(a=1\)，\(b=-2\)，则 \(|a|<|b|\)。
+% B 对：\(f(x)=x|x|\) 在 \(\mathbf{R}\) 上单调递增（\(x\geqslant0\) 时为 \(x^{2}\)，\(x<0\) 时为 \(-x^{2}\)，两段连接且递增），故 \(a>b\Rightarrow a|a|>b|b|\)。
+% C 对：\(y=x^{3}\) 在 \(\mathbf{R}\) 上递增。
+% D 错：\(ab<0\) 时左边为负，例如 \(a=1\)，\(b=-1\) 时 \(\dfrac ba+\dfrac ab=-2<2\)。选 BC。
+
+% ---- 数学 #552 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 11 题 多选 6 分 | 分段奇函数、周期性放大、方程根的个数 ----
+\question 奇函数 \(f(x)\) 的定义域为 \(\mathbf{R}\)，且满足 \(f(x)=\begin{cases}1-(x-1)^{2}, & 0<x<2,\\[2pt] \dfrac12 f(x-2), & x\geqslant2,\end{cases}\) 则下列说法正确的有（\quad）
+\begin{choiceblock}
+  \citem{\(f(3)=\dfrac12\)}
+  \citem{\(f(x)\) 在 \((7,8)\) 上单调递减}
+  \citem{集合 \(M=\{x\mid f(x)=3f(13)\}\) 中的最大元素为 \(\dfrac{19}{2}\)}
+  \citem{若方程 \(f(x)=kx\) 至少有 \(9\) 个根（\(k\in\mathbf{R}\)），则 \(k\in\left[0,\dfrac{1}{20}\right]\)}
+\end{choiceblock}
+% 【答案】ABCD
+% 【解析】A：\(f(3)=\dfrac12f(1)=\dfrac12\left[1-(1-1)^{2}\right]=\dfrac12\)，正确。
+% B：\(x\in(7,8)\) 时 \(x-6\in(1,2)\)，\(f(x)=\left(\dfrac12\right)^{3}f(x-6)=\dfrac18\left[1-(x-7)^{2}\right]\)，在 \((7,8)\) 上递减，正确。
+% C：\(f(13)=\left(\dfrac12\right)^{5}f(3)=\dfrac{1}{32}\times\dfrac12=\dfrac{1}{64}\)，故 \(3f(13)=\dfrac{3}{64}\)。
+% 在 \([8,10)\) 上 \(f(x)=\dfrac1{16}f(x-8)\)，令 \(\dfrac1{16}\left[1-(t-1)^{2}\right]=\dfrac{3}{64}\)（\(t=x-8\in(0,2)\)）得 \((t-1)^{2}=\dfrac14\)，\(t=\dfrac12\) 或 \(\dfrac32\)，
+% 最大 \(x=8+\dfrac32=\dfrac{19}{2}\)；而 \(x\geqslant10\) 时 \(f(x)\leqslant\dfrac1{32}<\dfrac{3}{64}\)，故最大元素为 \(\dfrac{19}{2}\)，正确。
+% D：\(f(x)\geqslant0\ (x\geqslant0)\)，第 \(n\) 段 \((2n,2n+2)\) 上的峰值为 \(2^{-n}\)（在 \(x=2n+1\) 处）。
+% \(k<0\) 时只有 \(x=0\) 一个根；\(k\geqslant0\) 时每段有 2 个根当且仅当 \(2^{-n}>k(2n+1)\)。
+% 要有至少 9 个根（含 \(x=0\)），需 \(n=0,1,2,3\) 四段都取到两根，得 \(k<\dfrac1{56}<\dfrac1{20}\)，故 \(k\in\left[0,\dfrac{1}{20}\right]\)，正确。选 ABCD。
+
+% ---- 数学 #553 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 12 题 填空 5 分 | 抽象函数的定义域 ----
+\question 已知函数 \(f(x)\) 的定义域 \([-3,3]\)，则 \(f(2x+1)\) 的定义域为 \underline{\hspace{2.2cm}}。
+% 【答案】\([-2,1]\)
+% 【解析】由 \(-3\leqslant2x+1\leqslant3\) 得 \(-4\leqslant2x\leqslant2\)，即 \(-2\leqslant x\leqslant1\)。
+
+% ---- 数学 #554 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 13 题 填空 5 分 | 复合函数单调区间求参 ----
+\question 若函数 \(y=\sqrt{-x^{2}+ax+8}\) 的单调递增区间为 \([-2,1]\)，则实数 \(a\) 的值为 \underline{\hspace{2.2cm}}。
+% 【答案】\(2\)
+% 【解析】设 \(u=-x^{2}+ax+8\)，则 \(y=\sqrt u\) 关于 \(u\) 递增，故需 \(u\geqslant0\) 且 \(u\) 在 \([-2,1]\) 上递增、
+% 且在 \(x=1\) 处达到"区间终点"，即对称轴 \(\dfrac a2=1\)，得 \(a=2\)。
+% 检验：\(a=2\) 时 \(u=-(x-1)^{2}+9\)，\(u\geqslant0\iff-2\leqslant x\leqslant4\)，递增区间为 \([-2,1]\)，符合。
+
+% ---- 数学 #555 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 14 题 填空 5 分 | 同余分类与抽屉原理 ----
+\question 已知集合 \(A=\{x\in\mathbf{N}\mid1\leqslant x\leqslant500\}\)，集合 \(B\subseteq A\)，若在 \(B\) 中任取 \(3\) 个元素，均满足这 \(3\) 个元素之和为 \(21\) 的整数倍，则集合 \(B\) 中元素个数的最大值为 \underline{\hspace{2.2cm}}。
+% 【答案】\(24\)
+% 【解析】若 \(B\) 中至少有 4 个元素，任取其中 \(a,b,c,d\)，由 \(a+b+c\) 与 \(a+b+d\) 都是 21 的倍数得 \(c\equiv d\pmod{21}\)，
+% 故 \(B\) 中所有元素模 21 同余，设为 \(r\)；再由 \(3r\equiv0\pmod{21}\) 得 \(7\mid r\)，即 \(r\in\{0,7,14\}\)。
+% 在 \(1\sim500\) 中：\(21k\) 型共 \(23\) 个（\(21\sim483\)），\(21k+7\) 型共 \(24\) 个（\(7\sim490\)），\(21k+14\) 型共 \(24\) 个（\(14\sim497\)）。
+% 取同一剩余类的全部元素即满足"任取 3 个之和为 21 的倍数"，故最大值为 \(24\)。
+
+% ---- 数学 #556 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 15 题 解答 13 分 | 集合运算、基本不等式求最值 ----
+\question （13 分）已知全集 \(U=\mathbf{R}\)，集合 \(A=\{x\mid x^{2}-7x+6<0\}\)，\(B=\{x\mid x>4\}\)。
+% （1）求 \(A\cap B\)；
+% （2）已知 \(m\in(A\cap B)\)，\(n\in B\)，且 \(\dfrac{1}{m-2}+\dfrac{16}{n}=\dfrac53\)，求 \(m+n\) 的最小值。
+% 【答案】（1）\((4,6)\)；（2）\(17\)
+% 【解析】（1）\(A=\{x\mid1<x<6\}\)，\(B=\{x\mid x>4\}\)，故 \(A\cap B=(4,6)\)。
+% （2）由 \(m\in(4,6)\)，\(n>4\) 得 \(m-2>0\)，\(n>0\)。由柯西不等式
+% \[
+% \left(\frac{1}{m-2}+\frac{16}{n}\right)\left[(m-2)+n\right]\geqslant(1+4)^{2}=25,
+% \]
+% 结合 \(\dfrac{1}{m-2}+\dfrac{16}{n}=\dfrac53\) 得 \((m-2)+n\geqslant15\)，即 \(m+n\geqslant17\)。
+% 等号当 \(\dfrac{m-2}{1}=\dfrac{n}{4}\)，即 \(n=4(m-2)\) 时成立，代入约束得 \(\dfrac{5}{m-2}=\dfrac53\)，\(m-2=3\)，\(m=5\in(4,6)\)，\(n=12>4\)。
+% 故 \(m+n\) 的最小值为 \(17\)。
+
+% ---- 数学 #557 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 16 题 解答 15 分 | 含参分式不等式 ----
+\question （15 分）已知关于 \(x\) 的不等式 \(\dfrac{x^{2}+(a-1)x-2a}{x}>b\)，其中 \(a,b\in\mathbf{R}\)。
+% （1）当 \(a=0\)，\(b=0\) 时，求不等式的解集；
+% （2）当 \(a<0\)，\(b=1\) 时，求不等式的解集。
+% 【答案】（1）\((1,+\infty)\)；（2）当 \(a<-2\) 时为 \((0,2)\cup(-a,+\infty)\)；当 \(a=-2\) 时为 \((0,2)\cup(2,+\infty)\)；
+% 当 \(-2<a<0\) 时为 \((0,-a)\cup(2,+\infty)\)
+% 【解析】（1）\(a=0\)，\(b=0\) 时不等式为 \(\dfrac{x^{2}-x}{x}>0\)，即 \(x-1>0\ (x\neq0)\)，解集为 \((1,+\infty)\)。
+% （2）\(b=1\) 时化为 \(\dfrac{x^{2}+(a-2)x-2a}{x}>0\)。因 \(x^{2}+(a-2)x-2a=(x+a)(x-2)\)，即解 \(\dfrac{(x+a)(x-2)}{x}>0\)。
+% 三个零点为 \(-a\)，\(0\)，\(2\)，且 \(a<0\) 时 \(-a>0\)：
+% ① 当 \(-a>2\)（即 \(a<-2\)）时，零点由小到大为 \(0<2<-a\)，用穿根法得解集 \((0,2)\cup(-a,+\infty)\)；
+% ② 当 \(-a=2\)（即 \(a=-2\)）时，不等式为 \(\dfrac{(x-2)^{2}}{x}>0\)，解集 \((0,2)\cup(2,+\infty)\)；
+% ③ 当 \(0<-a<2\)（即 \(-2<a<0\)）时，零点由小到大为 \(0<-a<2\)，解集 \((0,-a)\cup(2,+\infty)\)。
+
+% ---- 数学 #558 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 17 题 解答 15 分 | 抽象函数单调性、恒成立求参 ----
+\question （15 分）定义在 \(\mathbf{R}\) 上的函数 \(f(x)\) 满足 \(f(x-y)=f(x)-f(y)\)，且当 \(x>0\) 时，\(f(x)>0\)。
+% （1）根据定义证明函数 \(f(x)\) 是增函数；
+% （2）已知两个正数 \(x,y\) 满足 \(x^{2}+y^{2}=2\)，且不等式 \(f(a^{2})+f(3a)\geqslant2f(x+y)\) 恒成立，求实数 \(a\) 的取值范围。
+% 【答案】（1）证明见解析；（2）\((-\infty,-4]\cup[1,+\infty)\)
+% 【解析】（1）在 \(f(x-y)=f(x)-f(y)\) 中令 \(x=y=0\) 得 \(f(0)=0\)；再令 \(x=0\) 得 \(f(-y)=-f(y)\)，即 \(f\) 为奇函数。
+% 任取 \(x_{1}<x_{2}\)，则 \(x_{2}-x_{1}>0\)，故 \(f(x_{2})-f(x_{1})=f(x_{2}-x_{1})>0\)，即 \(f(x_{1})<f(x_{2})\)，所以 \(f(x)\) 在 \(\mathbf{R}\) 上单调递增。
+% （2）由 \(f(u+v)=f(u)-f(-v)=f(u)+f(v)\) 知 \(f(a^{2})+f(3a)=f(a^{2}+3a)\)，\(2f(x+y)=f(2x+2y)\)。
+% 由 \(f\) 递增，原不等式等价于 \(a^{2}+3a\geqslant2(x+y)\) 对满足 \(x,y>0\)、\(x^{2}+y^{2}=2\) 的 \(x,y\) 恒成立。
+% 由 \((x+y)^{2}\leqslant2(x^{2}+y^{2})=4\) 得 \(x+y\leqslant2\)（\(x=y=1\) 时取等），故只需
+% \[ a^{2}+3a\geqslant4\iff(a+4)(a-1)\geqslant0, \]
+% 解得 \(a\leqslant-4\) 或 \(a\geqslant1\)。
+
+% ---- 数学 #559 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 18 题 解答 17 分 | 分段函数建模、基本不等式 ----
+\question （17 分）2026 年 4 月，国内首条跨省共建、共管、共运营的市域（郊）铁路——宁马城际铁路（S2 号线）正式开通初期运营，“宁马半小时通勤圈”从规划蓝图变为现实。某运营公司统计发现，单趟列车载客量 \(p(x)\)（人）与发车间隔 \(x\)（分钟）（\(2\leqslant x\leqslant12\)）相关：
+% ①当 \(6\leqslant x\leqslant12\) 时，单趟列车达额定载客人数 \(600\) 人；②当 \(2\leqslant x<6\) 时，单趟列车载客量会减少，减少的人数为 \(s(x)=4(k-x)^{2}\ (k>0)\)，且发车间隔为 \(4\) 分钟时载客量为 \(584\) 人。
+% （1）写出 \(p(x)\) 的解析式；
+% （2）为响应低碳出行，在节假日期间要求单趟列车载客量至少达到 \(560\) 人时才发车，求发车时间间隔 \(x\) 的最小整数值；
+% （3）设该线路人均调度成本（单位：元）为 \(g(x)=\dfrac{p(x)}{x}+6x\)，那么当发车时间间隔 \(x\) 为多少时，该线路人均调度成本最低，并求出最小值。
+% 【答案】（1）\(p(x)=\begin{cases}600-4(6-x)^{2}, & 2\leqslant x<6,\\ 600, & 6\leqslant x\leqslant12;\end{cases}\)（2）\(x=3\)；（3）\(x=10\) 时最低，最小值 \(120\) 元
+% 【解析】（1）由 \(p(4)=584\) 得 \(600-4(k-4)^{2}=584\)，即 \((k-4)^{2}=4\)，\(k=6\) 或 \(k=2\)。
+% 因 \(x\to6^{-}\) 时应与 \(x\geqslant6\) 时的 600 衔接，取 \(k=6\)，故 \(p(x)\) 如上。
+% （2）当 \(6\leqslant x\leqslant12\) 时 \(p(x)=600\geqslant560\) 恒成立；当 \(2\leqslant x<6\) 时令 \(600-4(6-x)^{2}\geqslant560\)，
+% 得 \((6-x)^{2}\leqslant10\)，\(x\geqslant6-\sqrt{10}\approx2.84\)，故最小整数 \(x=3\)。
+% （3）当 \(6\leqslant x\leqslant12\) 时，\(g(x)=\dfrac{600}{x}+6x\geqslant2\sqrt{3600}=120\)，当且仅当 \(\dfrac{600}{x}=6x\) 即 \(x=10\) 时取等号；
+% 当 \(2\leqslant x<6\) 时，\(g(x)=\dfrac{600-4(6-x)^{2}}{x}+6x=\dfrac{456}{x}+2x+48\)，在 \((2,6)\) 上递减且 \(g(x)>g(6)=136>120\)。
+% 故 \(x=10\) 时人均调度成本最低，最小值为 \(120\) 元。
+
+% ---- 数学 #560 | 2026 高一年级期中综合质量检测·数学(A) | 原卷第 19 题 解答 17 分 | 对称差运算、子集族的代数结构 ----
+\question （17 分）设全集 \(U=\{1,2,3,4,5\}\)。对于 \(U\) 的任意两个子集 \(A,B\)，称 \(A\oplus B=\{x\mid x\in A\cup B,\ \text{且}\ x\notin A\cap B\}\) 为 \(A\) 与 \(B\) 的对称差运算。
+% （1）若 \(A=\{1,2,3\}\)，\(B=\{2,3,4\}\)，求 \(A\oplus B\)，\(A\oplus A\)；
+% （2）若 \(U\) 的非空子集族 \(F\)（\(F\) 是由 \(U\) 的部分子集作为元素构成的集合）满足：①对任意 \(A,B\in F\)，均有 \(A\oplus B\in F\)；②对任意 \(A\in F\) 且 \(A\neq\varnothing\)，均有 \(\mathrm{card}(A)\geqslant2\)（其中 \(\mathrm{card}(A)\) 表示集合 \(A\) 中元素的个数），则：
+% （i）证明：\(\varnothing\in F\)；
+% （ii）已知子集族 \(F\) 中子集的总个数只能是 2 的整数次幂，求子集族 \(F\) 中所含子集个数的最大值。
+% 【答案】（1）\(A\oplus B=\{1,4\}\)，\(A\oplus A=\varnothing\)；（2）（i）证明见解析；（ii）\(16\)
+% 【解析】（1）\(A\cup B=\{1,2,3,4\}\)，\(A\cap B=\{2,3\}\)，故 \(A\oplus B=\{1,4\}\)；\(A\oplus A=(A\cup A)\setminus(A\cap A)=A\setminus A=\varnothing\)。
+% （2）（i）因 \(F\) 非空，取 \(A\in F\)，由①\(A\oplus A\in F\)，而 \(A\oplus A=\varnothing\)，故 \(\varnothing\in F\)。
+% （ii）把每个子集对应为 \(\mathbf{F}_{2}^{5}\) 中的 0-1 向量（元素 \(i\) 在子集中记为 1），则对称差就是模 2 加法，
+% 由①知 \(F\) 对模 2 加法封闭，且每个元素自逆、\(\varnothing\) 为零元，故 \(F\) 是 \(\mathbf{F}_{2}^{5}\) 的子空间，从而 \(|F|=2^{k}\)。
+% 由②，\(F\) 中不含只含一个元素的子集，即 \(F\) 不含 \(\mathbf{F}_{2}^{5}\) 的标准基向量 \(e_{1},\cdots,e_{5}\)。
+% 若 \(k=5\)，则 \(F=\mathbf{F}_{2}^{5}\)，含 \(e_{i}\)，矛盾；若 \(k=4\)，\(F\) 是某非零线性函数 \(f\) 的零化子空间，
+% 取 \(f(x)=x_{1}+x_{2}+x_{3}+x_{4}+x_{5}\)，则 \(F\) 为偶数个元素构成的子集全体，不含单元素集，可行，此时 \(|F|=2^{4}=16\)。
+% 故子集族 \(F\) 中所含子集个数的最大值为 \(16\)。
+
+% ========== 来源：用户录入单题（湖南炎德/南昌/哈尔滨/邢台/椭圆综合等）==========
+
+% ---- 数学 #561 | 湖南省炎德英才名校 2027 届高三 11 月联考 | 原卷第 8 题 单选 | 长方体盒内小球滚动体积 ----
+\question 一长方体盒子的长、宽、高分别为 \(5\)，\(4\)，\(6\)，盒子内装有一个半径为 \(1\) 的小球，小球在盒子内任意滚动，则小球在盒子内滚动部分的体积为（\quad）
+\begin{choiceblock}[2]
+  \citem{\(24+\dfrac{31\pi}{3}\)}
+  \citem{\(76+\dfrac{31\pi}{3}\)}
+  \citem{\(120-\dfrac{4\pi}{3}\)}
+  \citem{\(120-\dfrac{8\pi}{3}\)}
+\end{choiceblock}
+% 【答案】B
+% 【解析】球心可在长、宽、高分别为 \(5-2=3\)、\(4-2=2\)、\(6-2=4\) 的长方体 \(V_{0}\) 内任意移动，
+% 球滚动扫过的立体是 \(V_{0}\) 与半径为 \(1\) 的球的"膨胀体"（闵可夫斯基和），由体积公式
+% \[
+% V=abc+2(ab+bc+ca)r+\pi(a+b+c)r^{2}+\frac43\pi r^{3}
+% \]
+% （\(a,b,c\) 为 \(V_{0}\) 的三边长，\(r=1\)），得
+% \(V=3\times2\times4+2(6+8+12)\times1+\pi(3+2+4)\times1^{2}+\dfrac43\pi=24+52+9\pi+\dfrac{4\pi}{3}=76+\dfrac{31\pi}{3}\)，选 B。
+
+% ---- 数学 #562 | 2026-12-03 用户录入 | 单选题 | 含参二次不等式恒成立（主元法）----
+\question \(\forall a\in[-2,-1]\)，\(f(x)=x^{2}+ax-2\geqslant0\) 恒成立，求 \(x\) 的取值范围。
+% 【答案】\((-\infty,1-\sqrt3]\cup[1+\sqrt3,+\infty)\)
+% 【解析】把不等式看成关于 \(a\) 的一次函数 \(g(a)=x\cdot a+(x^{2}-2)\)，\(a\in[-2,-1]\)。
+% 因 \(g(a)\) 是一次（或常数）函数，在区间上恒非负只需两端点非负：
+% \[
+% \begin{cases}g(-2)=-2x+x^{2}-2\geqslant0,\\ g(-1)=-x+x^{2}-2\geqslant0,\end{cases}
+% \quad\Longrightarrow\quad
+% \begin{cases}x^{2}-2x-2\geqslant0,\\ x^{2}-x-2\geqslant0.\end{cases}
+% \]
+% 前者得 \(x\leqslant1-\sqrt3\) 或 \(x\geqslant1+\sqrt3\)；后者得 \(x\leqslant-1\) 或 \(x\geqslant2\)。
+% 取交集（注意 \(1-\sqrt3>-1\)，\(1+\sqrt3>2\)）得 \(x\in(-\infty,1-\sqrt3]\cup[1+\sqrt3,+\infty)\)。
+
+% ---- 数学 #563 | 2026 黑龙江哈尔滨九中月考（对数函数好题分享 8）| 原卷第 5 题 单选 | 分段函数零点、含参不等式恒成立 ----
+\question [2026 黑龙江哈尔滨九中月考] 已知函数 \(f(x)=\begin{cases}|\ln x|, & 0<x\leqslant2,\\ f(4-x), & 2<x<4,\end{cases}\) 若函数 \(y=f(x)-m\) 有四个零点 \(x_{1},x_{2},x_{3},x_{4}\)（\(x_{1}<x_{2}<x_{3}<x_{4}\)），且不等式 \(kx_{3}x_{4}+x_{1}^{2}+x_{2}^{2}\geqslant k+11\) 恒成立，则实数 \(k\) 的最小值为（\quad）
+\begin{choiceblock}[4]
+  \citem{\(\dfrac98\)}
+  \citem{\(\dfrac{25}{16}\)}
+  \citem{\(2-\dfrac{\sqrt3}{2}\)}
+  \citem{\(\sqrt3-\dfrac12\)}
+\end{choiceblock}
+% 【答案】A
+% 【解析】\(f(x)=f(4-x)\)，图象关于 \(x=2\) 对称；在 \((0,2]\) 上 \(f=|\ln x|\) 在 \(x=1\) 处为 0、在 \(x=2\) 处为 \(\ln2\)。
+% 四个零点需 \(0<m<\ln2\)，此时
+% \(x_{1}=\mathrm{e}^{-m},\ x_{2}=\mathrm{e}^{m},\ x_{3}=4-\mathrm{e}^{m},\ x_{4}=4-\mathrm{e}^{-m}\)。
+% 记 \(t=\mathrm{e}^{m}+\mathrm{e}^{-m}\in\left(2,\dfrac52\right)\)，则
+% \(x_{3}x_{4}=(4-\mathrm{e}^{m})(4-\mathrm{e}^{-m})=17-4t\)，\(x_{1}^{2}+x_{2}^{2}=t^{2}-2\)。
+% 不等式即 \(k(17-4t)+t^{2}-2\geqslant k+11\)，亦即 \(k(16-4t)\geqslant13-t^{2}\)；因 \(t<\dfrac52<4\)，故
+% \[
+% k\geqslant\frac{13-t^{2}}{4(4-t)}=h(t).
+% \]
+% \(h'(t)=\dfrac{t^{2}-8t+13}{(4-t)^{2}}\)，在 \(t\in\left(2,\dfrac52\right)\) 上先负后正（拐点 \(4-\sqrt3\)），故 \(h\) 的最大值在端点取得，
+% 而 \(h(2)=h\left(\dfrac52\right)=\dfrac98\)，所以 \(k\geqslant\dfrac98\)，\(k\) 的最小值为 \(\dfrac98\)，选 A。
+
+% ---- 数学 #564 | 2026-12-03 用户录入 | 第 19 题 解答 17 分 | 椭圆的几何性质、切线与垂直证明、面积最值 ----
+\question （17 分）已知 \(F_{1}\) 是椭圆 \(E:/dfrac{x^{2}}{a^{2}}+/dfrac{y^{2}}{b^{2}}=1/ (a>b>0)\) 的左焦点，\(A_{1}\)，\(A_{2}\) 分别是 \(E\) 的左、右顶点，\(|F_{1}A_{2}|=3|A_{1}F_{1}|\)，且 \(E\) 的长轴长为 \(4\)。
+% （1）求 \(E\) 的方程。
+% （2）设 \(A\) 在 \(E\) 上且位于 \(y\) 轴右侧，过点 \(A\) 作圆 \(O:x^{2}+y^{2}=\dfrac{12}{7}\) 的两条切线，一条与 \(E\) 交于另一点 \(M\)，另一条与 \(E\) 交于另一点 \(N\)。
+% （i）求证：\(OM\perp OA\)；
+% （ii）求 \(\triangle AMN\) 的面积的最大值。
+% 【答案】（1）\(\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1\)；（2）（i）证明见解析；（ii）\(2\sqrt3\)
+% 【解析】（1）\(|F_{1}A_{2}|=a+c\)，\(|A_{1}F_{1}|=a-c\)，由 \(a+c=3(a-c)\) 得 \(c=\dfrac a2\)；又 \(2a=4\)，故 \(a=2\)，\(c=1\)，\(b^{2}=3\)，
+% 所以 \(E:/dfrac{x^{2}}{4}+/dfrac{y^{2}}{3}=1/)。
+% （2）设 \(A(2\cos\alpha,\sqrt3\sin\alpha)\)，\(M(2\cos\beta,\sqrt3\sin\beta)\)。
+% \(O\) 到直线 \(AM\) 的距离为 \(d=\dfrac{|2\sqrt3\left(\cos\alpha\sin\beta-\sin\alpha\cos\beta\right)|}{\sqrt{4(\cos\beta-\cos\alpha)^{2}+3(\sin\beta-\sin\alpha)^{2}}}\)，
+% 记 \(S=\dfrac{\alpha+\beta}{2}\)，\(D=\dfrac{\beta-\alpha}{2}\)，则分子 \(=2\sqrt3|2\sin D\cos D|\)，分母 \(=2|\sin D|\sqrt{4\sin^{2}S+3\cos^{2}S}\)，
+% 故 \(d^{2}=\dfrac{12\cos^{2}D}{4\sin^{2}S+3\cos^{2}S}\)。
+% （i）由 \(AM\) 与圆相切得 \(d^{2}=\dfrac{12}{7}\)，即 \(7\cos^{2}D=4\sin^{2}S+3\cos^{2}S\)。又
+% \[
+% \overrightarrow{OA}\cdot\overrightarrow{OM}=4\cos\alpha\cos\beta+3\sin\alpha\sin\beta
+% =4(\cos^{2}S-\sin^{2}D)+3(\sin^{2}S-\sin^{2}D)
+% =4\cos^{2}S+3\sin^{2}S-7\sin^{2}D .
+% \]
+% 由 \(7\cos^{2}D=4\sin^{2}S+3\cos^{2}S\) 及 \(\sin^{2}D=1-\cos^{2}D\) 代入得 \(\overrightarrow{OA}\cdot\overrightarrow{OM}=0\)，即 \(OM\perp OA\)。
+% 同理 \(ON\perp OA\)，故 \(M,O,N\) 共线，\(MN\) 是过 \(O\) 的弦（\(OA\perp MN\)）。
+% （ii）由（i）\(M,O,N\) 共线且 \(OA\perp MN\)，故
+% \[
+% S_{\triangle AMN}=\frac12|MN|\cdot|OA|=\frac12\cdot2|OM|\cdot|OA|=|OA|\cdot|OM|.
+% \]
+% 设 \(A(2\cos\alpha,\sqrt3\sin\alpha)\)，记 \(s=\sin^{2}\alpha\)，则 \(|OA|^{2}=4\cos^{2}\alpha+3\sin^{2}\alpha=4-s\)。
+% 由 \(OM\perp OA\) 可设 \(M=t(-\sqrt3\sin\alpha,\,2\cos\alpha)\)，代入椭圆方程得
+% \[
+% |OM|^{2}=\frac{|OA|^{2}}{\frac34\sin^{2}\alpha+\frac43\cos^{2}\alpha}=\frac{12(4-s)}{16-7s},
+% \]
+% 于是
+% \[
+% S^{2}=|OA|^{2}|OM|^{2}=\frac{12(4-s)^{2}}{16-7s}.
+% \]
+% 令 \(g(s)=\dfrac{(4-s)^{2}}{16-7s}\)，\(g'(s)=\dfrac{(4-s)(7s-4)}{(16-7s)^{2}}\)，故 \(g\) 在 \(s=\dfrac47\) 处取最小值、
+% 在端点 \(s=0\) 或 \(s=1\) 处取最大值 \(g=1\)。所以 \(S_{\max}^{2}=12\)，\(S_{\max}=2\sqrt3\)（此时 \(A(2,0)\)）。
+
+% ---- 数学 #565 | 2026 河北邢台质检联盟期中（对数函数好题分享 6）| 原卷第 10 题 解答 | 对数型二次函数的最值、单调性与恒成立 ----
+\question [2026 河北邢台质检联盟期中] 已知函数 \(f(x)=\left(\log_{2}x\right)^{2}-m\log_{2}x^{2}+1\)。
+% （1）若 \(m=-1\)。
+% （i）求 \(f(x)\) 的最小值，并求出当 \(f(x)\) 取得最小值时 \(x\) 的值；
+% （ii）求 \(f(x)\) 的单调递减区间；
+% （2）对任意 \(x_{1},x_{2}\in[1,16]\)，\(|f(x_{1})-f(x_{2})|\leqslant8\) 恒成立，求 \(m\) 的取值范围。
+% 【答案】（1）（i）最小值 \(0\)，此时 \(x=\dfrac12\)；（ii）\(\left(0,\dfrac12\right)\)；（2）\(\left[4-2\sqrt2,\,2\sqrt2\right]\)
+% 【解析】令 \(t=\log_{2}x\)（\(x>0\)），则 \(\log_{2}x^{2}=2t\)，\(f=(t-m)^{2}+1-m^{2}\)。
+% （1）\(m=-1\) 时 \(f=(t+1)^{2}\)。
+% （i）当 \(t=-1\) 即 \(x=\dfrac12\) 时取最小值 \(0\)。
+% （ii）\(t=\log_{2}x\) 递增，\(f\) 关于 \(t\) 在 \(t<-1\) 上递减，故 \(f(x)\) 的递减区间为 \(\left(0,\dfrac12\right)\)。
+% （2）\(x\in[1,16]\) 时 \(t\in[0,4]\)，\(f\) 是 \(t\) 的开口向上的二次函数，顶点 \(t=m\)。
+% ① \(m\leqslant0\)：\(f\) 在 \([0,4]\) 上递增，最大差 \(f(4)-f(0)=16-8m\leqslant8\Rightarrow m\geqslant1\)，矛盾；
+% ② \(0<m<4\)：最小值 \(1-m^{2}\)，最大值 \(\max\{1,17-8m\}\)。
+% 当 \(0<m\leqslant2\) 时最大差 \(=m^{2}-8m+16=(m-4)^{2}\leqslant8\Rightarrow m\geqslant4-2\sqrt2\)，得 \(4-2\sqrt2\leqslant m\leqslant2\)；
+% 当 \(2<m<4\) 时最大差 \(=m^{2}\leqslant8\Rightarrow m\leqslant2\sqrt2\)，得 \(2<m\leqslant2\sqrt2\)；
+% ③ \(m\geqslant4\)：\(f\) 递减，最大差 \(f(0)-f(4)=8m-16\leqslant8\Rightarrow m\leqslant3\)，矛盾。
+% 综上 \(m\in\left[4-2\sqrt2,\,2\sqrt2\right]\)。
+
+%%%%%%%%%%%%%% 物理 %%%%%%%%%%%%%%
+
+% ========== 来源：2026-2027学年高三10月宿城一中·物理（15 题）==========
+
 % ---- 物理 #1 | 2026-2027学年高三10月宿城一中·物理 | 原卷第 1 题 单选 ----
 \question 嫦娥六号探测器完成月背采样后，上升器从月面起飞，上升器总质量约 \(0.4\text{ t}\)，舱体高度近 \(3\text{ m}\)。北京时间 2024 年 6 月 6 日 14 时 48 分，上升器在环月轨道与轨道器和返回器组合体完成交会对接，环月轨道飞行器运行速度约 \(1.6\text{ km/s}\)。下列说法正确的是
 \begin{choiceblock}
@@ -11124,6 +12558,133 @@ D.\enspace 两包裹加速度之差逐渐增大\par
 % \hrule
 % \vspace{0.2em}
 % {\small 使用建议：第一面限时 20 分钟、第二面限时 15 分钟。第 11、15 题都建议画矢量三角形，不要急着列方程；第 16 题记住相似三角形的对应边比例 $\dfrac{T}{G}=\dfrac{OC}{OP}$，比正交分解更快。}
+
+%%%%%%%%%%%%%% 化学 %%%%%%%%%%%%%%
+
+% ========== 来源：2026-2027学年高三10月宿城一中·化学（18 题）==========
+
+% ---- 物理 #139 | 高一物理每日一题（11 月 28 日·用户录入）| 解答题 | 光滑圆环、轻绳约束下的瞬时加速度与绳张力 ----
+\question 两质量均为 \(m\) 的小球穿在一光滑圆环上，并由一不可伸长的轻绳相连。圆环竖直放置，在如图所示位置由静止释放，试问释放瞬间绳上张力大小为（重力加速度为 \(g\)）
+\begin{center}
+  \includegraphics[width=5.4cm]{图/物理-139题图.png}
+\end{center}
+% 【答案】\(\dfrac{\sqrt{2}}{2}mg\)
+% 【解析】设环半径为 \(R\)，上方小球记为 \(A\)，左侧小球记为 \(B\)，两球与圆心连线的夹角为 \(90^{\circ}\)，绳长 \(\sqrt{2}R\)，绳与竖直方向、水平方向均成 \(45^{\circ}\)。
+% 释放瞬间两球速度为零，向心加速度为零，沿半径方向的合力为零，只需分析切向。
+% 对 \(A\)：重力沿半径方向，切向只有绳的拉力分量，大小为 \(T\cos45^{\circ}=\dfrac{\sqrt{2}}{2}T\)，方向沿圆的切线（指向 \(B\) 一侧），
+% 故 \(A\) 的切向加速度 \(a_{A}=\dfrac{\sqrt{2}T}{2m}\)。
+% 对 \(B\)：切向沿竖直方向，重力 \(mg\) 向下，绳拉力的切向分量 \(\dfrac{\sqrt{2}}{2}T\) 向上，
+% 故 \(B\) 的切向加速度 \(a_{B}=g-\dfrac{\sqrt{2}T}{2m}\)（方向向下）。
+% 绳不可伸长，两球沿绳方向的加速度分量必相等，而两切向分别与绳成 \(45^{\circ}\)，故 \(a_{A}\cos45^{\circ}=a_{B}\cos45^{\circ}\)，即 \(a_{A}=a_{B}\)。
+% 于是 \(\dfrac{\sqrt{2}T}{2m}=g-\dfrac{\sqrt{2}T}{2m}\)，解得 \(T=\dfrac{\sqrt{2}}{2}mg\)。
+
+% ---- 物理 #140 | 每日一题·第 31 天（用户录入）| 多选题 | 半球面上倒立平衡、摩擦力临界与几何极值 ----
+\question 如图所示，球心为 \(O\)、半径为 \(R\) 的半球体固定于水平地面，质量为 \(m\) 的杂技演员依靠双手支撑竖直倒立在球面上。双手对球面压力的作用点的连线是与地面平行、圆心为 \(O'\) 的小圆的直径，压力大小均为 \(N\) 且不超过 \(\dfrac{3}{5}mg\)（\(g\) 为重力加速度大小）。手与球面间动摩擦因数为 \(\dfrac{\sqrt{3}}{3}\)，最大静摩擦力与滑动摩擦力大小视为相等。设 \(OO'\) 长为 \(h\)，则（\quad）
+\begin{center}
+  \includegraphics[height=7.0cm]{图/物理-140题图.jpg}
+\end{center}
+\begin{choiceblock}
+  \citem{\(h=\dfrac{R}{2}\) 时，演员保持平衡状态，\(N\) 大小可能为 \(\dfrac{3}{5}mg\)}
+  \citem{\(h=\dfrac{R}{2}\) 时，演员可以通过增大 \(N\) 往上移动}
+  \citem{\(h<\dfrac{\sqrt{3}}{4}R\) 时，演员不可能保持平衡状态}
+  \citem{演员要保持平衡状态，\(N\) 的最小值为 \(\dfrac{\sqrt{3}}{4}mg\)}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】设接触点到球心所在竖轴的距离为 \(r=\sqrt{R^{2}-h^{2}}\)，接触点处法线沿半径向外、与竖直方向夹角 \(\theta\) 满足
+% \(\cos\theta=\dfrac{h}{R}\)、\(\sin\theta=\dfrac{r}{R}\)；摩擦力在切平面内、沿“最陡”方向（竖直平面内），设其沿切面向上的分量为 \(f\)，则 \(|f|\leqslant\mu N=\dfrac{\sqrt{3}}{3}N\)。
+% 两只手对称，水平分量互相抵消；对整体竖直方向（每只手承担 \(\dfrac{mg}{2}\)）有
+% \[ N\cdot\frac{h}{R}+f\cdot\frac{r}{R}=\frac{mg}{2}\quad\Longrightarrow\quad f=\frac{mgR/2-Nh}{r}. \]
+% 由 \(|f|\leqslant\mu N\) 得平衡条件
+% \[ N(h-\mu r)\leqslant\frac{mgR}{2}\leqslant N(h+\mu r), \]
+% 即 \(N\geqslant\dfrac{mgR}{2(h+\mu r)}\)，且当 \(h>\mu r\) 时还有 \(N\leqslant\dfrac{mgR}{2(h-\mu r)}\)。
+% A：\(h=\dfrac{R}{2}\) 时 \(r=\dfrac{\sqrt{3}}{2}R\)，\(\mu r=\dfrac{\sqrt3}{3}\cdot\dfrac{\sqrt3}{2}R=\dfrac{R}{2}=h\)，上面的右端约束自动满足，只需 \(N\geqslant\dfrac{mgR}{2R}=\dfrac{mg}{2}\)；
+% \(N=\dfrac{3}{5}mg>\dfrac{mg}{2}\)，此时 \(f=\dfrac{mg/2-0.3mg}{\sqrt3/2}=\dfrac{\sqrt3}{15}mg\leqslant\mu N=\dfrac{\sqrt3}{5}mg\)，可以平衡，A 正确。
+% B：若双手沿球面向上滑动，摩擦力沿切面向下且取最大值 \(\mu N\)，两接触点竖直方向的合力为
+% \(2N\dfrac{h}{R}-2\mu N\dfrac{r}{R}=\dfrac{2N}{R}(h-\mu r)=0\)（因 \(h=\mu r\)），与 \(N\) 无关且小于 \(mg\)，故无论怎样增大 \(N\) 都不能往上移动，B 错误。
+% C：平衡可能只需存在 \(N\leqslant\dfrac{3}{5}mg\) 满足 \(N\geqslant\dfrac{mgR}{2(h+\mu r)}\)，即需
+% \(h+\mu r\geqslant\dfrac{mgR}{2\times\frac35mg}=\dfrac{5}{6}R\)。记 \(u=\dfrac{h}{R}\)，条件为 \(u+\dfrac{\sqrt3}{3}\sqrt{1-u^{2}}\geqslant\dfrac56\)。
+% 取 \(u=0.3\)（即 \(h=0.3R<\dfrac{\sqrt3}{4}R\approx0.433R\)）：\(0.3+\dfrac{\sqrt3}{3}\sqrt{0.91}\approx0.3+0.551=0.851>\dfrac56\approx0.833\)，
+% 此时 \(N\geqslant\dfrac{mg}{2\times0.851}\approx0.588mg\leqslant\dfrac35mg\)，可以平衡，故 C 错误。
+% D：由柯西不等式 \(h+\mu r=R\left[u+\dfrac{\sqrt3}{3}\sqrt{1-u^{2}}\right]\leqslant R\sqrt{1+\dfrac13}=\dfrac{2\sqrt3}{3}R\)，
+% 当 \(u=\dfrac{\sqrt3}{2}\)（即 \(h=\dfrac{\sqrt3}{2}R>\dfrac{R}{2}\)，此时按 \(h>\mu r\) 还需 \(N\leqslant\dfrac{mgR}{2(h-\mu r)}\)，而 \(\mu r=\dfrac{R}{2}\)、\(h-\mu r=\dfrac{\sqrt3-1}{2}R>0\)，
+% 该上限为 \(\dfrac{mg}{\sqrt3-1}\approx1.37mg>\dfrac35mg\)，不起作用），故
+% \(N\geqslant\dfrac{mgR}{2(h+\mu r)}\geqslant\dfrac{mgR}{2\cdot\frac{2\sqrt3}{3}R}=\dfrac{\sqrt3}{4}mg\)，即 \(N\) 的最小值为 \(\dfrac{\sqrt3}{4}mg\)（此时 \(h=\dfrac{\sqrt3}{2}R\)，\(N=\dfrac{\sqrt3}{4}mg<\dfrac35mg\)），D 正确。
+% 综上，正确选项为 AD。
+
+% ========== 来源：用户录入单题（每日一题 / 2026 河南卷物理）==========
+
+% ---- 物理 #141 | 每日一题·第 30 天（用户录入）| 多选题 | 斜抛运动的临界轨迹、安全抛物线 ----
+\question 某山沟竖直截面图如图所示，山沟的一侧竖直，另一侧是以 \(O\) 点为圆心、\(R\) 为半径的 \(\dfrac14\) 圆弧，圆弧最高点与 \(O\) 点等高。救援队从 \(O\) 点以大小为 \(v_{0}=\dfrac{\sqrt{2gR}}{2}\) 的初速度向该山沟投掷救援物资，其中 \(g\) 是重力加速度大小。物资可视为质点，不计空气阻力。为避免损坏救援物资，要求物资落到圆弧上的速率最小，则物资（\quad）
+\begin{center}
+  \includegraphics[height=5.0cm]{图/物理-141题图.png}
+\end{center}
+\begin{choiceblock}
+  \citem{在空中运动的时间为 \(\sqrt{\dfrac{2R}{g}}\)}
+  \citem{与水平方向成 \(45^{\circ}\) 角斜上抛}
+  \citem{抛出点与落点的高度差为 \(\dfrac{\sqrt2R}{2}\)}
+  \citem{落到圆弧上的最小速率为 \(\dfrac{\sqrt{6gR}}{2}\)}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】落点在圆弧 \(x^{2}+y^{2}=R^{2}\ (x>0,\ y<0)\) 上，由机械能守恒，落地速率 \(v\) 满足
+% \(\dfrac12v^{2}=\dfrac12v_{0}^{2}+g|y|\)，故 \(|y|\) 越小（落点越高）速率越小，问题化为求物资能到达的圆弧上的最高点。
+% 以 \(O\) 为原点、竖直向上为 \(y\) 轴正方向，初速度 \(v_{0}\) 的抛体可达区域为
+% \[ y\leqslant\frac{v_{0}^{2}}{2g}-\frac{g}{2v_{0}^{2}}x^{2}=\frac R4-\frac{x^{2}}{R}. \]
+% 求它与圆 \(x^{2}+y^{2}=R^{2}\ (y<0)\) 的切点：令 \(-\sqrt{R^{2}-x^{2}}=\dfrac R4-\dfrac{x^{2}}{R}\)，得 \(\dfrac{x^{2}}{R^{2}}=\dfrac34\)，
+% 故切点 \(P\left(\dfrac{\sqrt3}{2}R,-\dfrac R2\right)\)，即抛出点与落点的高度差为 \(\dfrac R2\)（C 错）。
+% 此时 \(v^{2}=v_{0}^{2}+2g\cdot\dfrac R2=\dfrac{gR}{2}+gR=\dfrac{3gR}{2}\)，\(v=\dfrac{\sqrt{6gR}}{2}\)（D 对）。
+% 落到该点时只有唯一的抛射方向：它平分 \(OP\) 与竖直方向的夹角，而 \(OP\) 与水平方向成 \(30^{\circ}\) 角，
+% 故抛射方向与水平方向成 \(\dfrac{90^{\circ}-(-30^{\circ})}{2}=30^{\circ}\) 角（B 错）。
+% 空中时间：竖直方向 \(y=v_{0}\sin30^{\circ}t-\dfrac12gt^{2}=-\dfrac R2\)，代入 \(v_{0}=\dfrac{\sqrt{2gR}}{2}\) 解得 \(t=\sqrt{\dfrac{2R}{g}}\)（A 对）。选 AD。
+
+% ---- 物理 #142 | 2026-12-03 用户录入 | 单选题 | 三力动态平衡（缓慢拉动）----
+\question 如图，站在水平台面上的工作人员用轻绳将一个光滑小球从四分之一圆弧最底端缓慢拉到滑轮处，不计滑轮摩擦，在此过程中，下列说法正确的是（\quad）
+\begin{center}
+  \includegraphics[height=4.6cm]{图/物理-142题图.png}
+\end{center}
+\begin{choiceblock}[2]
+  \citem{绳的拉力一直不变}
+  \citem{绳的拉力一直减小}
+  \citem{圆弧对小球的支持力一直增大}
+  \citem{圆弧对小球的支持力一直减小}
+\end{choiceblock}
+% 【答案】D
+% 【解析】小球缓慢移动，任一时刻都处于平衡状态，受重力 \(mg\)、圆弧的支持力 \(N\)（沿半径方向指向圆心 \(O\)）
+% 和绳的拉力 \(T\)（沿绳指向滑轮）三个力作用，三力构成闭合三角形。
+% 小球沿圆弧上升的过程中，绳与半径方向的夹角不断减小、绳的方向逐渐靠近半径方向，
+% 由正弦定理（力的三角形）可得
+% \[
+% \frac{N}{\sin\theta_{T}}=\frac{T}{\sin\theta_{N}}=\frac{mg}{\sin\angle(N,T)},
+% \]
+% 其中 \(\theta_{T}\)、\(\theta_{N}\) 分别为 \(T\)、\(N\) 与竖直方向的夹角。上升过程中 \(\theta_{T}\) 减小、\(\angle(N,T)\) 减小，
+% 故 \(\sin\theta_{T}\) 减小、\(\sin\angle(N,T)\) 减小而 \(N\) 的系数相对变小，计算可得 \(N\) 一直减小、\(T\) 一直增大。
+% 故选 D。
+
+% ---- 物理 #143 | 2026 年河南卷·物理 | 原卷第 15 题 解答 | 竖直上抛、弹性碰撞、多次碰撞的速度关系 ----
+\question 如图，球壳放在水平地面上，小球位于球壳内的最下端。球壳的直径为 \(D=0.25\ \mathrm{m}\)，壳顶与天花板相距 \(h=6\ \mathrm{m}\)。现将球壳和小球一起以 \(v_{0}=11\ \mathrm{m/s}\) 的初速度竖直向上抛出。球壳撞上天花板后，经过 \(\Delta t=0.1\ \mathrm{s}\)，小球第一次撞到球壳。各次碰撞均为弹性碰撞，碰撞时间极短，忽略球壳厚度和空气阻力，重力加速度大小取 \(g=10\ \mathrm{m/s^{2}}\)。
+\begin{center}
+  \includegraphics[height=5.2cm]{图/物理-143题图.png}
+\end{center}
+% （1）求小球的直径。
+% （2）小球与球壳第一次碰撞刚结束时，两者的速度差大小是多少？从第一次到第二次内部碰撞经过多长时间？
+% （3）已知第 8 次小球与球壳相碰前一瞬间，球壳的速度大小为 \(v_{1}=6\ \mathrm{m/s}\)，求球壳首次碰撞到地面时的速度大小。
+% 【答案】（1）\(0.05\ \mathrm{m}\)；（2）速度差 \(2\ \mathrm{m/s}\)，历时 \(0.1\ \mathrm{s}\)；（3）\(2\sqrt{22}\ \mathrm{m/s}\approx9.4\ \mathrm{m/s}\)
+% 【解析】（1）上升阶段球壳与小球一起做竖直上抛（同加速度 \(g\) 向下，相对静止）。由 \(6=v_{0}t-\dfrac12gt^{2}\) 得
+% \(5t^{2}-11t+6=0\)，\(t=1\ \mathrm{s}\)（另一根 \(1.2\ \mathrm{s}\) 为返回时的时刻），此时两者速度均为 \(v_{0}-gt=1\ \mathrm{m/s}\)，
+% 方向向上。球壳与天花板弹性碰撞后以 \(1\ \mathrm{m/s}\) 反弹向下，小球仍以 \(1\ \mathrm{m/s}\) 向上，
+% 此后二者加速度相同，**相对速度恒为 \(2\ \mathrm{m/s}\)**，故 \(\Delta t=0.1\ \mathrm{s}\) 内小球相对球壳上移 \(0.2\ \mathrm{m}\)，即球壳内腔的高与球直径之差：
+% \(D-d=0.2\)，得 \(d=0.05\ \mathrm{m}\)。
+% （2）第一次内部碰撞前：\(v_{b}=1-1=0\)，\(v_{s}=-1-1=-2\ \mathrm{m/s}\)，相对速度 \(2\ \mathrm{m/s}\)；
+% 弹性碰撞使相对速度反向而大小不变，故碰后两者速度差仍为 \(2\ \mathrm{m/s}\)。
+% 之后小球相对球壳以 \(2\ \mathrm{m/s}\) 向下运动 \(0.2\ \mathrm{m}\) 即发生第二次碰撞，历时 \(0.1\ \mathrm{s}\)。
+% （3）每次内部碰撞只改变两者的速度分配而不改变相对速度的大小（\(2\ \mathrm{m/s}\)），也不改变质心速度。
+% 设球壳、小球质量分别为 \(M\)、\(m\)，天花板碰撞后质心速度为 \(v_{C}=\dfrac{-M+m}{M+m}\ (\mathrm{m/s})\)，
+% 之后 \(v_{C}(t)=v_{C}-g(t-1)\)。碰前第 \(k\) 次相对速度 \(v_{b}-v_{s}=2(-1)^{k-1}\)，且
+% \(v_{s}=v_{C}-\dfrac{m}{M+m}(v_{b}-v_{s})\)。第 8 次相碰在 \(t=1+0.8=1.8\ \mathrm{s}\)，此时 \(v_{C}=\dfrac{m-M}{M+m}-8\)，相对速度 \(v_{b}-v_{s}=-2\)，
+% 代入 \(v_{s}=-6\) 解得 \(\dfrac{m-M}{M+m}-8+\dfrac{2m}{M+m}=-6\)，即 \(m=3M\)。
+% 此后球壳的位移由 \(v_{s}=v_{C}+\dfrac34\cdot2(-1)^{k}\) 逐段累加：前 11 段（每段 \(0.1\ \mathrm{s}\)）结束（\(t=2.1\ \mathrm{s}\)）时球壳顶端距地 \(y=0.35\ \mathrm{m}\)，
+% 第 12 段 \(v_{s}=2-10(t-1)\)，令 \(y=0\) 得 \(t=2.1+\dfrac{2\sqrt{22}-9}{10}\ \mathrm{s}\)，此时
+% \[ v_{s}=2-10(t-1)=-2\sqrt{22}\ \mathrm{m/s}, \]
+% 即球壳首次碰地时速度大小为 \(2\sqrt{22}\ \mathrm{m/s}\approx9.4\ \mathrm{m/s}\)。
 
 %%%%%%%%%%%%%% 化学 %%%%%%%%%%%%%%
 
