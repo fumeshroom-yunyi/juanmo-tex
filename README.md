@@ -6,7 +6,7 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
-[![Version](https://img.shields.io/badge/version-v1.0003-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0004-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
@@ -20,7 +20,7 @@
 
 `卷墨` 是一个面向**高中教师**的 LaTeX 技能包：你跟它说"照这张照片复刻一份"或"按这个范围出一套数学卷"，它在你的工作文件夹里建 `.tex`、画题图、编译、自查，最后交一份可以直接印刷的 PDF，并把这套卷子归档进题库。
 
-它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：1,100 行的 SKILL.md 写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
+它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：1,150 行的 SKILL.md 写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
 
 ## 三条硬规矩，决定它能不能用
 
@@ -56,14 +56,14 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `data/试卷.tex` | 760 KB 题块库，一题一块；块首注释头写明「科目 #序号 \| 来源卷 \| 原卷第几题 题型 分值」 |
-| `data/图/` | 151 张题图，`<科目>-<序号>题图.<ext>`，与题块序号对应 |
+| `data/试卷.tex` | 1.16 MB 题块库，一题一块；块首注释头写明「科目 #序号 \| 来源卷 \| 原卷第几题 题型 分值」 |
+| `data/图/` | 158 张题图，`<科目>-<序号>题图.<ext>`，与题块序号对应 |
 
 | 科目 | 题块数 | 科目 | 题块数 |
 | --- | --- | --- | --- |
-| 数学 | 468 | 英语 | 24（语篇块） |
-| 物理 | 138 | 生物 | 55 |
-| 化学 | 107 | **合计** | **792** |
+| 数学 | 565 | 英语 | 24（语篇块） |
+| 物理 | 143 | 生物 | 55 |
+| 化学 | 107 | **合计** | **894** |
 
 **用法**：把 `data/` 整个拿走，自己建一个 `main.tex`（`\documentclass{exam}` + `\input{data/试卷.tex}` 不行——它只存题块），从里面复制题块到自己的卷子里即可。题图的相对路径是 `图/…`，所以在 `data/` 目录里编译才能直接引用。
 
@@ -93,7 +93,7 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 ```
 skills/tex/
-├── SKILL.md              工作手册（1,100+ 行，含 17 条硬规则）
+├── SKILL.md              工作手册（1,150 行，含 18 条硬规则）
 ├── references/           cjk / exam / graphics / packages / recipes / troubleshooting
 ├── scripts/              texbuild.py（编译）· logscan.py（读日志）· pdfpreview.py（转预览图）
 └── templates/            exam-zh · exam-en · article-zh · beamer-zh · standalone-tikz · plot-figure
