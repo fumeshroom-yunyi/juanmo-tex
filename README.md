@@ -6,7 +6,7 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 数学题图自绘 · 答案解析 · 一键归档
 
-[![Version](https://img.shields.io/badge/version-v1.0004-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0005-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
@@ -20,7 +20,7 @@
 
 `卷墨` 是一个面向**高中教师**的 LaTeX 技能包：你跟它说"照这张照片复刻一份"或"按这个范围出一套数学卷"，它在你的工作文件夹里建 `.tex`、画题图、编译、自查，最后交一份可以直接印刷的 PDF，并把这套卷子归档进题库。
 
-它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：1,150 行的 SKILL.md 写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
+它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：约 390 行的 SKILL.md（外挂 9 份专题参考）写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
 
 ## 三条硬规矩，决定它能不能用
 
@@ -36,7 +36,7 @@
 - **按考点命题**：8 件事问清（学科/范围/满分时长/题型/难度锚点/图/答题卡/卷型）→ 蓝图 → 命题规划表（每题带难度系数与构造手法）→ 写题。
 - **数学卷自绘题图**：函数图象、圆锥曲线、立体几何用 matplotlib + numpy 出 400 dpi 白底 PNG，图宽按最终印刷宽度给，字号锁定五号。**不交"待画图参数单"**，也不许用占位框顶替。
 - **答案与解析**：答案另起一页；选择题写"为什么选、其余错在哪"，填空写关键推导，解答写完整过程。复刻卷按原卷评分标准抄全。
-- **排版细节**：分值只标到题型层；题图不标图号（同题多图用 (1)(2) 小序号）；化学方程式按有无有机物分流（`→` / `=` / `⇌`）；中文路径下绕开 latexmk 直接用 xelatex 跑两遍。
+- **排版细节**：分值只标到题型层；题图不标图号（同题多图用 (1)(2) 小序号）；化学方程式按有无有机物分流（`→` / `=` / `⇌`）；答题卡用一张合并表作答（单选多选题号连排）；中文路径下绕开 latexmk 直接用 xelatex 跑两遍。
 - **交付即归档**：每道题的代码按科目写进题库 `.tex`，题图按 `数学-1题图.png` 全库累加编号上传。
 
 ## 样张
@@ -93,8 +93,8 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 ```
 skills/tex/
-├── SKILL.md              工作手册（1,150 行，含 18 条硬规则）
-├── references/           cjk / exam / graphics / packages / recipes / troubleshooting
+├── SKILL.md              工作手册（约 390 行，含 15 条硬规则）
+├── references/           9 份专题：exam / new-exam / plot-figure / archive / cjk / graphics / packages / recipes / troubleshooting
 ├── scripts/              texbuild.py（编译）· logscan.py（读日志）· pdfpreview.py（转预览图）
 └── templates/            exam-zh · exam-en · article-zh · beamer-zh · standalone-tikz · plot-figure
 ```
