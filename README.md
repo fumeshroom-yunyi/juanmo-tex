@@ -93,7 +93,7 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 ```
 skills/tex/
-├── SKILL.md              工作手册（约 390 行，含 15 条硬规则）
+├── SKILL.md              工作手册（约 390 行，含 16 条硬规则）
 ├── references/           9 份专题：exam / new-exam / plot-figure / archive / cjk / graphics / packages / recipes / troubleshooting
 ├── scripts/              texbuild.py（编译）· logscan.py（读日志）· pdfpreview.py（转预览图）
 └── templates/            exam-zh · exam-en · article-zh · beamer-zh · standalone-tikz · plot-figure
