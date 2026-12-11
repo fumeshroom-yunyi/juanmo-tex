@@ -9436,41 +9436,67 @@ x^2+2x, & 0<x\leq 4,\\[2mm]
 % 而 \(h(2)=h\left(\dfrac52\right)=\dfrac98\)，所以 \(k\geqslant\dfrac98\)，\(k\) 的最小值为 \(\dfrac98\)，选 A。
 
 % ---- 数学 #564 | 2026-12-03 用户录入 | 第 19 题 解答 17 分 | 椭圆的几何性质、切线与垂直证明、面积最值 ----
-\question （17 分）已知 \(F_{1}\) 是椭圆 \(E:/dfrac{x^{2}}{a^{2}}+/dfrac{y^{2}}{b^{2}}=1/ (a>b>0)\) 的左焦点，\(A_{1}\)，\(A_{2}\) 分别是 \(E\) 的左、右顶点，\(|F_{1}A_{2}|=3|A_{1}F_{1}|\)，且 \(E\) 的长轴长为 \(4\)。
-% （1）求 \(E\) 的方程。
-% （2）设 \(A\) 在 \(E\) 上且位于 \(y\) 轴右侧，过点 \(A\) 作圆 \(O:x^{2}+y^{2}=\dfrac{12}{7}\) 的两条切线，一条与 \(E\) 交于另一点 \(M\)，另一条与 \(E\) 交于另一点 \(N\)。
-% （i）求证：\(OM\perp OA\)；
-% （ii）求 \(\triangle AMN\) 的面积的最大值。
-% 【答案】（1）\(\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1\)；（2）（i）证明见解析；（ii）\(2\sqrt3\)
-% 【解析】（1）\(|F_{1}A_{2}|=a+c\)，\(|A_{1}F_{1}|=a-c\)，由 \(a+c=3(a-c)\) 得 \(c=\dfrac a2\)；又 \(2a=4\)，故 \(a=2\)，\(c=1\)，\(b^{2}=3\)，
-% 所以 \(E:/dfrac{x^{2}}{4}+/dfrac{y^{2}}{3}=1/)。
-% （2）设 \(A(2\cos\alpha,\sqrt3\sin\alpha)\)，\(M(2\cos\beta,\sqrt3\sin\beta)\)。
-% \(O\) 到直线 \(AM\) 的距离为 \(d=\dfrac{|2\sqrt3\left(\cos\alpha\sin\beta-\sin\alpha\cos\beta\right)|}{\sqrt{4(\cos\beta-\cos\alpha)^{2}+3(\sin\beta-\sin\alpha)^{2}}}\)，
-% 记 \(S=\dfrac{\alpha+\beta}{2}\)，\(D=\dfrac{\beta-\alpha}{2}\)，则分子 \(=2\sqrt3|2\sin D\cos D|\)，分母 \(=2|\sin D|\sqrt{4\sin^{2}S+3\cos^{2}S}\)，
-% 故 \(d^{2}=\dfrac{12\cos^{2}D}{4\sin^{2}S+3\cos^{2}S}\)。
-% （i）由 \(AM\) 与圆相切得 \(d^{2}=\dfrac{12}{7}\)，即 \(7\cos^{2}D=4\sin^{2}S+3\cos^{2}S\)。又
+% 说明：2026-12-10 修正：原存档中 $\dfrac$ 被录成 $/dfrac$，且解析排版错乱，此处按原题重排。
+\question （17 分）已知 $F_{1}$ 是椭圆 $E:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 的左焦点，$A_{1}$，$A_{2}$ 分别是 $E$ 的左、右顶点，$|F_{1}A_{2}|=3|A_{1}F_{1}|$，且 $E$ 的长轴长为 $4$。
+\begin{parts}
+  \part 求 $E$ 的方程；
+  \part 设 $A$ 在 $E$ 上且位于 $y$ 轴右侧，过点 $A$ 作圆 $O:x^{2}+y^{2}=\dfrac{12}{7}$ 的两条切线，一条与 $E$ 交于另一点 $M$，另一条与 $E$ 交于另一点 $N$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 求证：$OM\perp OA$；
+    \item 求 $\triangle AMN$ 面积的最大值。
+  \end{enumerate}
+\end{parts}
+
+% 【答案】（1）$\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$；（2）（i）证明见解析；（ii）$2\sqrt3$。
+%
+% 【解析】（1）$|F_{1}A_{2}|=a+c$，$|A_{1}F_{1}|=a-c$，由 $a+c=3(a-c)$ 得 $c=\dfrac a2$；又 $2a=4$，
+% 故 $a=2$，$c=1$，$b^{2}=3$，故 $E:\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$。
+%
+% （2）\textbf{参数方程}：设 $A(2\cos\alpha,\sqrt3\sin\alpha)$（$\cos\alpha>0$），
+% $M(2\cos\beta,\sqrt3\sin\beta)$。直线 $AM$ 的方程中，$x_{1}y_{2}-x_{2}y_{1}=2\sqrt3\sin(\beta-\alpha)$，
 % \[
-% \overrightarrow{OA}\cdot\overrightarrow{OM}=4\cos\alpha\cos\beta+3\sin\alpha\sin\beta
-% =4(\cos^{2}S-\sin^{2}D)+3(\sin^{2}S-\sin^{2}D)
-% =4\cos^{2}S+3\sin^{2}S-7\sin^{2}D .
+% 4(\cos\beta-\cos\alpha)^{2}+3(\sin\beta-\sin\alpha)^{2}=4\sin^{2}D\left(4\sin^{2}S+3\cos^{2}S\right),
 % \]
-% 由 \(7\cos^{2}D=4\sin^{2}S+3\cos^{2}S\) 及 \(\sin^{2}D=1-\cos^{2}D\) 代入得 \(\overrightarrow{OA}\cdot\overrightarrow{OM}=0\)，即 \(OM\perp OA\)。
-% 同理 \(ON\perp OA\)，故 \(M,O,N\) 共线，\(MN\) 是过 \(O\) 的弦（\(OA\perp MN\)）。
-% （ii）由（i）\(M,O,N\) 共线且 \(OA\perp MN\)，故
+% 其中 $S=\dfrac{\alpha+\beta}{2}$，$D=\dfrac{\beta-\alpha}{2}$。故 $O$ 到直线 $AM$ 的距离
+% \[
+% d^{2}=\frac{\left[2\sqrt3\sin(\beta-\alpha)\right]^{2}}{4\sin^{2}D\left(4\sin^{2}S+3\cos^{2}S\right)}
+% =\frac{12\cos^{2}D}{4\sin^{2}S+3\cos^{2}S}.
+% \]
+%
+% （i）$AM$ 与圆 $O$ 相切 $\iff d^{2}=\dfrac{12}{7}$，即 $7\cos^{2}D=4\sin^{2}S+3\cos^{2}S$。又
+% \[
+% \begin{aligned}
+% \overrightarrow{OA}\cdot\overrightarrow{OM}
+% &=4\cos\alpha\cos\beta+3\sin\alpha\sin\beta\\
+% &=4(\cos^{2}S-\sin^{2}D)+3(\sin^{2}S-\sin^{2}D)\\
+% &=4\cos^{2}S+3\sin^{2}S-7\sin^{2}D.
+% \end{aligned}
+% \]
+% 由 $7\sin^{2}D=7-7\cos^{2}D=7-4\sin^{2}S-3\cos^{2}S$ 代入得
+% $\overrightarrow{OA}\cdot\overrightarrow{OM}=7\cos^{2}S+7\sin^{2}S-7=0$，即 $OM\perp OA$。
+% 同理 $ON\perp OA$，故 $M$，$O$，$N$ 三点共线，且 $OA\perp MN$。
+%
+% （ii）由（i）知 $MN$ 过 $O$ 且 $OA\perp MN$，故
 % \[
 % S_{\triangle AMN}=\frac12|MN|\cdot|OA|=\frac12\cdot2|OM|\cdot|OA|=|OA|\cdot|OM|.
 % \]
-% 设 \(A(2\cos\alpha,\sqrt3\sin\alpha)\)，记 \(s=\sin^{2}\alpha\)，则 \(|OA|^{2}=4\cos^{2}\alpha+3\sin^{2}\alpha=4-s\)。
-% 由 \(OM\perp OA\) 可设 \(M=t(-\sqrt3\sin\alpha,\,2\cos\alpha)\)，代入椭圆方程得
+% 记 $s=\sin^{2}\alpha\in[0,1]$，则 $|OA|^{2}=4\cos^{2}\alpha+3\sin^{2}\alpha=4-s$。由 $OM\perp OA$ 可设
+% $M=\lambda(-\sqrt3\sin\alpha,2\cos\alpha)$，代入椭圆方程得
 % \[
-% |OM|^{2}=\frac{|OA|^{2}}{\frac34\sin^{2}\alpha+\frac43\cos^{2}\alpha}=\frac{12(4-s)}{16-7s},
+% \lambda^{2}\left(\frac34\sin^{2}\alpha+\frac43\cos^{2}\alpha\right)=1
+% \Longrightarrow|OM|^{2}=\lambda^{2}(3\sin^{2}\alpha+4\cos^{2}\alpha)=\frac{12(4-s)}{16-7s},
 % \]
 % 于是
 % \[
 % S^{2}=|OA|^{2}|OM|^{2}=\frac{12(4-s)^{2}}{16-7s}.
 % \]
-% 令 \(g(s)=\dfrac{(4-s)^{2}}{16-7s}\)，\(g'(s)=\dfrac{(4-s)(7s-4)}{(16-7s)^{2}}\)，故 \(g\) 在 \(s=\dfrac47\) 处取最小值、
-% 在端点 \(s=0\) 或 \(s=1\) 处取最大值 \(g=1\)。所以 \(S_{\max}^{2}=12\)，\(S_{\max}=2\sqrt3\)（此时 \(A(2,0)\)）。
+% 不借助导数，直接比较 $g(s)=\dfrac{(4-s)^{2}}{16-7s}$ 与 $1$：
+% \[
+% g(s)-1=\frac{(4-s)^{2}-(16-7s)}{16-7s}=\frac{s^{2}-s}{16-7s}=\frac{s(s-1)}{16-7s}\leqslant0,
+% \]
+% 因为 $s\in[0,1]$ 且 $16-7s>0$。故 $S^{2}\leqslant12$，$S\leqslant2\sqrt3$，等号在 $s=0$ 或 $s=1$ 时成立。因 $A$ 在 $y$ 轴右侧
+% （$\cos\alpha>0$），$s=1$ 不可能，故只能取 $s=0$，即 $A(2,0)$，此时 $M$、$N$ 关于 $x$ 轴对称。
+% 所以 $\triangle AMN$ 面积的最大值为 $2\sqrt3$。
 
 % ---- 数学 #565 | 2026 河北邢台质检联盟期中（对数函数好题分享 6）| 原卷第 10 题 解答 | 对数型二次函数的最值、单调性与恒成立 ----
 \question [2026 河北邢台质检联盟期中] 已知函数 \(f(x)=\left(\log_{2}x\right)^{2}-m\log_{2}x^{2}+1\)。
@@ -13293,6 +13319,1943 @@ $f(x)$ & $-0.87$ & $-0.26$ & $h$ & $-0.05$ & $0.02$ & $0.33$ \\
 % 此时 $\cos C=\dfrac{6}{2\cdot2\sqrt3}=\dfrac{\sqrt3}{2}$，$C=30^\circ$，$b=2\sqrt3$，
 % $S=\dfrac12ab\sin C=\dfrac12\cdot2\cdot2\sqrt3\cdot\dfrac12=\sqrt3$。
 
+% ---- 数学 #859 | 2026-12-10 高二解析几何大题专项（新出卷·改编）| 原卷第 1 题 解答 17 分 | 椭圆离心率、焦点弦三角形面积最值、对称点连线过定点 ----
+% 说明：据库内 #462 修正：原题未排除 $l\perp x$ 轴（此时 $A'$ 与 $B$ 重合，第三问失效），此处补上“不与 $x$ 轴垂直”的条件。
+\question （17 分）已知椭圆 $C:\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$ 的右焦点为 $F$，过 $F$ 的直线 $l$ 与 $C$ 交于 $A$，$B$ 两点，点 $A$ 在 $x$ 轴上方。
+\begin{parts}
+  \part 求椭圆 $C$ 的离心率；
+  \part 求 $\triangle OAB$ 面积的最大值；
+  \part 当 $l$ 不与 $x$ 轴垂直时，设点 $A$ 关于 $x$ 轴的对称点为 $A'$，证明：直线 $A'B$ 过定点，并求出该定点的坐标。
+\end{parts}
+
+% 【答案】（1）$\dfrac12$；（2）$\dfrac32$；（3）定点 $(4,0)$。
+%
+% 【解析】（1）$a^{2}=4$，$b^{2}=3$，$c=\sqrt{4-3}=1$，故 $e=\dfrac{c}{a}=\dfrac12$。
+%
+% （2）由 $F(1,0)$ 可设 $l:x=my+1$，代入 $3x^{2}+4y^{2}=12$ 得
+% \[
+% (3m^{2}+4)y^{2}+6my-9=0,
+% \]
+% 故 $y_{1}+y_{2}=-\dfrac{6m}{3m^{2}+4}$，$y_{1}y_{2}=-\dfrac{9}{3m^{2}+4}$，
+% $|y_{1}-y_{2}|=\dfrac{12\sqrt{m^{2}+1}}{3m^{2}+4}$。又 $|OF|=1$，于是
+% \[
+% S_{\triangle OAB}=\frac12|OF|\cdot|y_{1}-y_{2}|=\frac{6\sqrt{m^{2}+1}}{3m^{2}+4}
+% =\frac{6}{3u+\dfrac1u}\quad (u=\sqrt{m^{2}+1}\geqslant 1).
+% \]
+% 设 $1\leqslant u_{1}<u_{2}$，则
+% \[
+% \left(3u_{2}+\frac{1}{u_{2}}\right)-\left(3u_{1}+\frac{1}{u_{1}}\right)=(u_{2}-u_{1})\left(3-\frac{1}{u_{1}u_{2}}\right)>0,
+% \]
+% 故 $3u+\dfrac1u$ 在 $[1,+\infty)$ 上单调递增，最小值为 $4$，从而 $S\leqslant\dfrac32$，当且仅当
+% $u=1$ 即 $m=0$、$l:x=1$ 时取等号。所以面积的最大值为 $\dfrac32$。
+%
+% （3）当 $l$ 不与 $x$ 轴垂直时 $m\neq0$。设 $A'B$ 与 $x$ 轴交于 $(t,0)$。由 $A'(x_{1},-y_{1})$，$B(x_{2},y_{2})$，
+% $(t,0)$ 三点共线得
+% \[
+% t=\frac{x_{1}y_{2}+x_{2}y_{1}}{y_{1}+y_{2}}
+% =\frac{2my_{1}y_{2}+(y_{1}+y_{2})}{y_{1}+y_{2}}
+% =1+\frac{2my_{1}y_{2}}{y_{1}+y_{2}}.
+% \]
+% 代入韦达定理，$\dfrac{2my_{1}y_{2}}{y_{1}+y_{2}}=\dfrac{2m\cdot\left(-\frac{9}{3m^{2}+4}\right)}{-\frac{6m}{3m^{2}+4}}=3$，
+% 故 $t=4$，即直线 $A'B$ 恒过定点 $(4,0)$。（当 $l\perp x$ 轴时 $A'$ 与 $B$ 重合，此为极限位置。）
+%
+% \vspace{0.3em}
+
+% ---- 数学 #860 | 2026-12-10 高二解析几何大题专项（新出卷·改写）| 原卷第 7 题 解答 17 分 | 双曲线右准线与过准线上一点的切线、切线斜率成等差数列 ----
+% 说明：据库内 #620 改写：删去原题中 \(P,Q,M,N\) 四个冗余点与“\(S,F,T\) 共线”这一自动成立的提示，设问不变。
+\question （17 分）已知双曲线 $C:\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1\ (a>0,b>0)$ 的右焦点为 $F(3,0)$，右顶点为 $A$，直线 $l:x=1$ 与 $x$ 轴交于点 $E$，$E$ 在 $A$ 的左侧，且 $\dfrac{|AF|}{|AE|}=a$。
+\begin{parts}
+  \part 求双曲线 $C$ 的方程；
+  \part 设 $G$ 为 $l$ 上异于点 $E$ 的动点，过 $G$ 作双曲线 $C$ 的两条切线，切点分别为 $P$，$Q$，直线 $GF$ 交 $y$ 轴于点 $H$。记直线 $GP$，$GH$，$GQ$ 的斜率分别为 $k_{1}$，$k$，$k_{2}$，证明：$k_{1}$，$k$，$k_{2}$ 成等差数列。
+\end{parts}
+
+% 【答案】（1）$\dfrac{x^{2}}{3}-\dfrac{y^{2}}{6}=1$；（2）证明见解析。
+%
+% 【解析】（1）由 $F(3,0)$ 得 $c=3$。$A(a,0)$，$E(1,0)$ 且 $E$ 在 $A$ 左侧，故 $a>1$，
+% $|AF|=3-a$，$|AE|=a-1$。由 $\dfrac{3-a}{a-1}=a$ 得 $3-a=a^{2}-a$，即 $a^{2}=3$，$a=\sqrt3$，
+% $b^{2}=9-3=6$，故 $C:\dfrac{x^{2}}{3}-\dfrac{y^{2}}{6}=1$（此时 $\dfrac{a^{2}}{c}=1$，$l:x=1$ 恰为右准线）。
+%
+% （2）设 $G(1,m)$，$m\neq0$。因 $H$ 是直线 $GF$ 与 $y$ 轴的交点，故
+% $k=k_{GH}=\dfrac{0-m}{3-1}=-\dfrac m2$。设过 $G$ 的切线为 $y=m+k_{1}(x-1)$，即 $y=k_{1}x+(m-k_{1})$，
+% 代入 $2x^{2}-y^{2}=6$ 得
+% \[
+% (2-k_{1}^{2})x^{2}-2k_{1}(m-k_{1})x-(m-k_{1})^{2}-6=0.
+% \]
+% 相切 $\iff\Delta=0$，即
+% \[
+% 4k_{1}^{2}(m-k_{1})^{2}+4(2-k_{1}^{2})\left[(m-k_{1})^{2}+6\right]=0
+% \iff2k_{1}^{2}+2mk_{1}-(m^{2}+6)=0,
+% \]
+% （其中用到 $\left[k_{1}^{2}+(2-k_{1}^{2})\right](m-k_{1})^{2}=2(m-k_{1})^{2}$）。两条切线的斜率 $k_{1}$，$k_{2}$
+% 是该方程的两根，由韦达定理
+% \[
+% k_{1}+k_{2}=-\frac{2m}{2}=-m=2\cdot\left(-\frac m2\right)=2k,
+% \]
+% 即 $k_{1}$，$k$，$k_{2}$ 成等差数列。（判别式 $4m^{2}+8(m^{2}+6)=12m^{2}+48>0$ 恒成立，切线总存在。）
+%
+% \vspace{0.3em}
+
+% ---- 数学 #861 | 2026-12-10 高二解析几何大题专项（新出卷·增问）| 原卷第 11 题 解答 17 分 | 双曲线离心率与渐近线、斜率之积定值求定点（平移齐次化） ----
+% 说明：据库内 #744 增第 (1) 问（离心率、渐近线），第 (2) 问不变。
+\question （17 分）已知双曲线 $C:\dfrac{x^{2}}{2}-y^{2}=1$，点 $A(2,1)$ 在 $C$ 上。
+\begin{parts}
+  \part 求 $C$ 的离心率与渐近线方程；
+  \part 直线 $l$ 与 $C$ 交于 $P$，$Q$ 两点（$l$ 不过点 $A$），且 $k_{AP}\cdot k_{AQ}=-1$。证明：直线 $l$ 过定点，并求出该定点的坐标。
+\end{parts}
+
+% 【答案】（1）$e=\dfrac{\sqrt6}{2}$，渐近线 $y=\pm\dfrac{\sqrt2}{2}x$；（2）直线 $l$ 过定点 $(6,-3)$。
+%
+% 【解析】（1）$a^{2}=2$，$b^{2}=1$，$c^{2}=3$，故 $e=\dfrac ca=\dfrac{\sqrt3}{\sqrt2}=\dfrac{\sqrt6}{2}$，
+% 渐近线为 $y=\pm\dfrac{b}{a}x=\pm\dfrac{\sqrt2}{2}x$。
+%
+% （2）\textbf{平移齐次化}：把 $A$ 平移到原点，令 $u=x-2$，$v=y-1$。代入 $\dfrac{x^{2}}{2}-y^{2}=1$ 得
+% \[
+% \frac{(u+2)^{2}}{2}-(v+1)^{2}=1\iff u^{2}-2v^{2}+4u-4v=0.
+% \]
+% 设 $l:v=ku+n$（$n\neq0$，因 $l$ 不过 $A$），把 $\dfrac{v-ku}{n}=1$ 乘到一次项上，得齐次方程
+% \[
+% u^{2}-2v^{2}+(4u-4v)\cdot\frac{v-ku}{n}=0
+% \iff(n-4k)u^{2}+(4+4k)uv-(2n+4)v^{2}=0.
+% \]
+% 两边除以 $u^{2}$，令 $t=\dfrac vu$（即 $AP$，$AQ$ 的斜率），得
+% \[
+% -(2n+4)t^{2}+(4+4k)t+(n-4k)=0,\qquad
+% k_{AP}k_{AQ}=\frac{n-4k}{-(2n+4)}=-1,
+% \]
+% 故 $n-4k=2n+4$，即 $n=-4k-4$。于是
+% \[
+% l:\ v=ku-4k-4=k(u-4)-4,
+% \]
+% 即 $l$ 恒过 $(u,v)=(4,-4)$，换算回原坐标得定点 $(6,-3)$。
+%
+% \vspace{0.3em}
+
+% ---- 数学 #862 | 2026-12-10 高二解析几何大题专项（新出卷·改数据）| 原卷第 13 题 解答 17 分 | 中点轨迹、斜率和为定值求定点、弦长定值求直线 ----
+% 说明：据库内 #728 改编：条件 $k_1+k_2=1$ 改为 $k_1+k_2=2$，定点随之变为 $(-1,0)$；第 (3) 问改为由 $|BD|=4\sqrt3$ 反求直线方程。
+\question （17 分）已知动点 $P$ 在曲线 $y^{2}=8x$ 上运动（$P$ 不与原点 $O$ 重合），$Q$ 为线段 $OP$ 的中点，记 $Q$ 的轨迹为曲线 $C$。
+\begin{parts}
+  \part 求曲线 $C$ 的方程；
+  \part 已知 $A(1,2)$ 及曲线 $C$ 上异于 $A$ 的两点 $B$，$D$，直线 $AB$ 与 $AD$ 的斜率分别为 $k_{1}$，$k_{2}$，且 $k_{1}+k_{2}=2$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 证明：直线 $BD$ 过定点，并求出该定点的坐标；
+    \item 若 $|BD|=4\sqrt{3}$，求直线 $BD$ 的方程。
+  \end{enumerate}
+\end{parts}
+
+% 【答案】（1）$y^{2}=4x\ (x\neq0)$；（2）（i）定点 $(-1,0)$；（ii）$x-\sqrt2y+1=0$ 或 $x+\sqrt2y+1=0$。
+%
+% 【解析】（1）设 $Q(x,y)$，则 $P(2x,2y)$，代入 $y^{2}=8x$ 得 $4y^{2}=16x$，即 $y^{2}=4x$；
+% 因 $P\neq O$，故 $x\neq0$。
+%
+% （2）（i）$A(1,2)$ 满足 $2^{2}=4\times1$，故 $A$ 在 $C$ 上。设 $B\left(\dfrac{y_{1}^{2}}{4},y_{1}\right)$，
+% $D\left(\dfrac{y_{2}^{2}}{4},y_{2}\right)$，$y_{1}\neq y_{2}$ 且均不为 $2$。
+% \[
+% k_{1}=\frac{y_{1}-2}{\dfrac{y_{1}^{2}}{4}-1}=\frac{4(y_{1}-2)}{y_{1}^{2}-4}=\frac{4}{y_{1}+2},\qquad
+% k_{2}=\frac{4}{y_{2}+2}.
+% \]
+% 由 $k_{1}+k_{2}=2$ 得 $\dfrac{4}{y_{1}+2}+\dfrac{4}{y_{2}+2}=2$，即
+% $4(y_{1}+y_{2}+4)=2\left[y_{1}y_{2}+2(y_{1}+y_{2})+4\right]$，化简得 $y_{1}y_{2}=4$。
+% 抛物线 $y^{2}=4x$ 的弦 $BD$ 的方程为 $(y_{1}+y_{2})y=4x+y_{1}y_{2}$，代入 $y_{1}y_{2}=4$ 得
+% \[
+% (y_{1}+y_{2})y=4x+4,
+% \]
+% 它对任意 $y_{1}+y_{2}$ 成立需 $y=0$ 且 $x=-1$，故 $BD$ 恒过定点 $(-1,0)$。
+%
+% （ii）由（i）设 $BD:x=my-1$（$m=\dfrac{y_{1}+y_{2}}{4}$）。代入 $y^{2}=4x$ 得 $y^{2}-4my+4=0$，
+% 需 $16m^{2}-16>0$，即 $|m|>1$。此时 $|y_{1}-y_{2}|=\sqrt{16m^{2}-16}=4\sqrt{m^{2}-1}$，故
+% \[
+% |BD|=\sqrt{1+m^{2}}\cdot|y_{1}-y_{2}|=4\sqrt{(1+m^{2})(m^{2}-1)}=4\sqrt{m^{4}-1}.
+% \]
+% 由 $4\sqrt{m^{4}-1}=4\sqrt3$ 得 $m^{4}=4$，$m=\pm\sqrt2$，故直线 $BD$ 的方程为
+% $x=\sqrt2y-1$ 或 $x=-\sqrt2y-1$，即 $x-\sqrt2y+1=0$ 或 $x+\sqrt2y+1=0$。
+%
+% \vspace{0.3em}
+
+% ---- 数学 #863 | 2026-12-10 高二解析几何大题专项（新出卷·自编）| 原卷第 14 题 解答 17 分 | 抛物线切线与切点弦、准线上一点的两切线、面积最小值 ----
+% 说明：自编。用切点参数 $v$（切线 $vy=x+v^{2}$）统一处理，三问共用一套记号。
+\question （17 分）已知抛物线 $\Gamma:y^{2}=4x$ 的焦点为 $F$，准线为 $l$，$P$ 为 $l$ 上一点，过 $P$ 作 $\Gamma$ 的两条切线，切点分别为 $A$，$B$。
+\begin{parts}
+  \part 求直线 $PA$，$PB$ 的斜率之积；
+  \part 证明：直线 $AB$ 过焦点 $F$；
+  \part 求 $\triangle PAB$ 面积的最小值，并指出此时点 $P$ 的坐标。
+\end{parts}
+
+% 【答案】（1）$-1$；（2）证明见解析；（3）最小值为 $4$，此时 $P(-1,0)$。
+%
+% 【解析】设切点 $A(v_{1}^{2},2v_{1})$，$B(v_{2}^{2},2v_{2})$。抛物线 $y^{2}=4x$ 在点 $(v^{2},2v)$ 处的切线为
+% $vy=x+v^{2}$，即 $y=\dfrac1vx+v$。
+%
+% （1）$P(-1,t)$ 在这两条切线上，故 $v_{1}t=-1+v_{1}^{2}$，$v_{2}t=-1+v_{2}^{2}$，即 $v_{1}$，$v_{2}$ 是方程
+% $v^{2}-tv-1=0$ 的两根，$v_{1}+v_{2}=t$，$v_{1}v_{2}=-1$。两条切线的斜率分别为 $\dfrac{1}{v_{1}}$，$\dfrac{1}{v_{2}}$，故
+% \[
+% k_{PA}\cdot k_{PB}=\frac{1}{v_{1}v_{2}}=-1.
+% \]
+%
+% （2）弦 $AB$ 的方程为 $(v_{1}+v_{2})y=2x+2v_{1}v_{2}$，即 $ty=2x-2$，它对任意 $t$ 都过点 $(1,0)$，
+% 而 $(1,0)$ 正是 $\Gamma$ 的焦点 $F$，故直线 $AB$ 过焦点 $F$。
+%
+% （3）由（1）知 $PA\perp PB$，故 $S_{\triangle PAB}=\dfrac12|PA|\cdot|PB|$。由 $A(v_{1}^{2},2v_{1})$，$P(-1,t)$，
+% $t=v_{1}+v_{2}$ 得
+% \[
+% |PA|^{2}=(v_{1}^{2}+1)^{2}+(2v_{1}-t)^{2}=(v_{1}^{2}+1)^{2}+(v_{1}-v_{2})^{2}.
+% \]
+% 又 $v_{1}^{2}+1=v_{1}^{2}-v_{1}v_{2}=v_{1}(v_{1}-v_{2})$，故 $|PA|^{2}=(v_{1}-v_{2})^{2}(v_{1}^{2}+1)$，
+% 同理 $|PB|^{2}=(v_{1}-v_{2})^{2}(v_{2}^{2}+1)$。而
+% \[
+% (v_{1}-v_{2})^{2}=(v_{1}+v_{2})^{2}-4v_{1}v_{2}=t^{2}+4,\qquad
+% (v_{1}^{2}+1)(v_{2}^{2}+1)=t^{2}+4,
+% \]
+% 故 $|PA||PB|=(t^{2}+4)^{\frac32}$，
+% \[
+% S_{\triangle PAB}=\frac12(t^{2}+4)^{\frac32}\geqslant\frac12\cdot4^{\frac32}=4,
+% \]
+% 当且仅当 $t=0$，即 $P(-1,0)$ 时取等号，故 $\triangle PAB$ 面积的最小值为 $4$。
+%
+% \vspace{0.3em}
+
+
+% ========== 来源：2026-12-09/12-11 截图录入 · 数学（来源未标，单题 3 道）==========
+
+% ---- 数学 #864 | 2026-12-11 录入 · 截图（解三角形专题，来源未标）| 单题 解答 | 余弦定理条件化为 tanB·tanC=3、tanA 的最小值与解三角形（两解）----
+\question 在锐角三角形 $ABC$ 中，内角 $A$、$B$、$C$ 的对边分别为 $a$、$b$、$c$，已知 $\cos C\cdot\sin(A-B)=\cos B\cdot\sin(C-A)$。
+\begin{parts}
+  \part 求 $\tan A$ 的最小值；
+  \part 若 $\tan A=2$，$a=4\sqrt5$，求 $c$。
+\end{parts}
+
+% 【答案】（1）$\sqrt3$；（2）$c=3\sqrt{10}$ 或 $c=5\sqrt2$。
+%
+% 【解析】用和差角公式展开条件：
+% $\cos C\sin A\cos B-\cos C\cos A\sin B=\cos B\sin C\cos A-\cos B\cos C\sin A$，
+% 移项合并得 $2\sin A\cos B\cos C=\cos A(\sin B\cos C+\cos B\sin C)=\cos A\sin(B+C)=\cos A\sin A$。
+% 因 $\sin A>0$，约去 $\sin A$ 得 $2\cos B\cos C=\cos A$；又 $\cos A=-\cos(B+C)=\sin B\sin C-\cos B\cos C$，
+% 代入得 $3\cos B\cos C=\sin B\sin C$，即 $\tan B\tan C=3$。
+%
+% （1）$\tan A=-\tan(B+C)=-\dfrac{\tan B+\tan C}{1-\tan B\tan C}=\dfrac{\tan B+\tan C}{2}$。
+% $B$、$C$ 为锐角，$\tan B>0$，$\tan C>0$，由 $\tan B\tan C=3$ 得 $\tan B+\tan C\geqslant2\sqrt3$，
+% 故 $\tan A\geqslant\sqrt3$，当且仅当 $\tan B=\tan C=\sqrt3$（即 $B=C=60^{\circ}$、$A=60^{\circ}$，三角形确为锐角三角形）时取等号。
+% 所以 $\tan A$ 的最小值为 $\sqrt3$。
+%
+% （2）$\tan A=2$ 且 $A$ 为锐角，故 $\sin A=\dfrac{2}{\sqrt5}$，$\cos A=\dfrac{1}{\sqrt5}$；
+% 由 $\tan A=\dfrac{\tan B+\tan C}{2}$ 得 $\tan B+\tan C=4$，结合 $\tan B\tan C=3$ 知 $\{\tan B,\tan C\}=\{1,3\}$，
+% 即一角为 $45^{\circ}$、另一角约为 $71.57^{\circ}$，均为锐角，符合题设。
+% 若 $B=45^{\circ}$，则 $\sin C=\sin(A+B)=\sin A\cos B+\cos A\sin B=\dfrac{2}{\sqrt5}\cdot\dfrac{\sqrt2}{2}+\dfrac{1}{\sqrt5}\cdot\dfrac{\sqrt2}{2}=\dfrac{3\sqrt2}{2\sqrt5}$，
+% 由正弦定理 $c=a\cdot\dfrac{\sin C}{\sin A}=4\sqrt5\cdot\dfrac{3\sqrt2}{2\sqrt5}\cdot\dfrac{\sqrt5}{2}=3\sqrt{10}$；
+% 若 $C=45^{\circ}$，则 $\sin C=\dfrac{\sqrt2}{2}$，$c=4\sqrt5\cdot\dfrac{\sqrt2}{2}\cdot\dfrac{\sqrt5}{2}=5\sqrt2$。
+% 条件关于 $B$、$C$ 对称，两种情形都满足题设，故 $c=3\sqrt{10}$ 或 $c=5\sqrt2$。
+
+% ---- 数学 #865 | 2026-12-11 录入 · 截图（来源未标）| 单题 填空 | 复合函数方程根个数与一元二次方程根的分布 ----
+\question 已知函数 $f(x)=\begin{cases}2x+4, & x\leqslant0,\\[2pt]|\lg x|, & x>0,\end{cases}$ 若关于 $x$ 的方程 $f(x)^{2}+bf(x)+1=0$ 有 $6$ 个不相等的实根，求实数 $b$ 的取值范围。
+% 【答案】$\left[-\dfrac{17}{4},-2\right)$
+% 【解析】令 $t=f(x)$，方程化为 $t^{2}+bt+1=0$，其两根满足 $t_1t_2=1>0$、$t_1+t_2=-b$，故两根同号。
+% 先数 $f(x)=t$ 的实根个数：$x\leqslant0$ 时 $f(x)=2x+4$ 单调递增、值域为 $(-\infty,4]$，故 $t\leqslant4$ 时这一支恰有 $1$ 个根；
+% $x>0$ 时 $f(x)=|\lg x|$，$t>0$ 时有 $x=10^{t}$ 与 $x=10^{-t}$ 两个根，$t=0$ 时只有 $x=1$，$t<0$ 时无根。
+% 若两根同为正且都不超过 $4$，每根各给出 $1+2=3$ 个根，共 $6$ 个，符合要求；
+% 若某根 $t>4$，该根只能由 $x>0$ 一支给出 $2$ 个根，总数只能是 $5$ 个或更少；
+% 若两根同为负，各只有 $1$ 个根，至多 $2$ 个。故必须有 $0<t_1<t_2\leqslant4$。
+% 即方程 $t+\dfrac1t=-b$ 在 $(0,4]$ 上有两个不等实根。$t+\dfrac1t$ 在 $(0,1]$ 上递减、在 $[1,4]$ 上递增，
+% $t=1$ 时取最小值 $2$，$t=4$ 时取 $\dfrac{17}{4}$，故 $-b\in\left[2,\dfrac{17}{4}\right]$；
+% 但 $-b=2$ 时 $t=1$ 为二重根，方程 $f(x)=1$ 只有 $3$ 个根，不合题意，须 $-b\neq2$。
+% 所以 $b\in\left[-\dfrac{17}{4},-2\right)$。（$b=-\dfrac{17}{4}$ 时 $t=4$ 与 $t=\dfrac14$，各给 $3$ 个根共 $6$ 个，端点可取。）
+
+% ---- 数学 #866 | 2026-12-11 录入 · 截图（来源未标）| 单题 填空 | 等比数列两区间之差集恒为闭区间 ----
+\question 等比数列 $\{a_n\}$ 的首项 $a_1>0$，公比 $q>1$，记 $I_n=\{x-y\mid x,y\in[a_1,a_2]\cup[a_n,a_{n+1}]\}$，若对任意的正整数 $n$，$I_n$ 是闭区间，则 $q$ 的取值范围是\underline{\hspace{2.6cm}}。
+% 【答案】$[2,+\infty)$
+% 【解析】记 $A=[a_1,a_2]$，$B=[a_n,a_{n+1}]$。$n=1$ 时 $I_1=[a_1-a_2,a_2-a_1]$ 本身就是闭区间，不产生限制；
+% 下设 $n\geqslant2$，此时 $a_n\geqslant a_2$，$B$ 在 $A$ 的右侧。
+% $I_n=(A-A)\cup(A-B)\cup(B-A)\cup(B-B)$。其中 $A-A=[a_1-a_2,a_2-a_1]$ 与 $B-B=[a_n-a_{n+1},a_{n+1}-a_n]$
+% 都关于原点对称，且 $a_{n+1}-a_n\geqslant a_2-a_1$，故 $B-B\supseteq A-A$，二者的并为 $[a_n-a_{n+1},a_{n+1}-a_n]$；
+% $A-B$ 位于最左侧，$B-A=[a_n-a_2,a_{n+1}-a_1]$ 位于最右侧（$a_n-a_2\geqslant0$）。
+% 于是 $I_n$ 是闭区间当且仅当 $A-B$ 与 $B-B$ 相接、$B-A$ 与 $B-B$ 相接，两式都化为
+% $a_2-a_n\geqslant a_n-a_{n+1}$，即 $a_{n+1}+a_2\geqslant2a_n$。
+% 代入 $a_k=a_1q^{k-1}$ 得 $q^{n}+q\geqslant2q^{n-1}$，即 $q^{n-1}(q-2)+q\geqslant0$ 对一切 $n\geqslant2$ 成立。
+% 若 $1<q<2$，则 $q-2<0$，$n$ 充分大时左端为负，矛盾；$q=2$ 时左端恒为 $2>0$；$q>2$ 时 $q-2>0$，左端恒正。
+% 故 $q\geqslant2$，即 $q\in[2,+\infty)$。
+
+% ========== 来源：安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学（19 题）==========
+
+% ---- 数学 #867 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 1 题 单选 | 全称量词命题的否定 ----
+\question 设命题 $p$：$\forall x>0$，$\mathrm{e}^{x}>x$，则 $p$ 的否定为（\quad）
+\begin{choiceblock}
+  \citem{$\forall x\leqslant0$，$\mathrm{e}^{x}\leqslant x$}
+  \citem{$\forall x>0$，$\mathrm{e}^{x}\leqslant x$}
+  \citem{$\exists x\leqslant0$，$\mathrm{e}^{x}\leqslant x$}
+  \citem{$\exists x>0$，$\mathrm{e}^{x}\leqslant x$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】全称量词命题的否定是存在量词命题，且只否定结论、不改条件的范围，故为“$\exists x>0$，$\mathrm{e}^{x}\leqslant x$”。
+% A 把范围 $x>0$ 也改了；B 只改了结论没改量词；C 改了范围且没改量词，三者都不对。
+
+% ---- 数学 #868 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 2 题 单选 | 指数不等式解集与集合交集 ----
+\question 已知集合 $A=\{x\mid2^{x}<9\}$，$B=\mathbf{N}$，则 $A\cap B=$（\quad）
+\begin{choiceblock}[2]
+  \citem{$[0,3]$}
+  \citem{$\{1,2,3\}$}
+  \citem{$\{0,1,2,3\}$}
+  \citem{$\{0,1,2,3,4\}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$2^{x}<9$ 且 $2^{3}=8<9<16=2^{4}$，故 $A=(-\infty,\log_{2}9)$，其中 $3<\log_{2}9<4$。
+% $B=\mathbf{N}$ 含 $0$，故 $A\cap B=\{0,1,2,3\}$。A 是区间写法、还含非自然数；B 漏掉 $0$；D 多出 $4$（$2^{4}=16>9$）。
+
+% ---- 数学 #869 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 3 题 单选 | 菱形对角线相等与正方形的充要关系 ----
+\question 已知命题 $p$：菱形的两条对角线相等，命题 $q$：菱形是正方形，则 $p$ 是 $q$ 的（\quad）
+\begin{choiceblock}[2]
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$q\Rightarrow p$：正方形的两条对角线相等；
+% $p\Rightarrow q$：菱形对角线互相垂直平分，若再相等，则以两条对角线为坐标轴时四个顶点为 $(a,0)$、$(-a,0)$、$(0,a)$、$(0,-a)$（半对角线长都是 $a$），四边相等且邻边垂直，是正方形。
+% 故 $p\Leftrightarrow q$，$p$ 是 $q$ 的充要条件。
+
+% ---- 数学 #870 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 4 题 单选 | 对数式求值、指数运算 ----
+\question 已知 $x\log_{2}3=1$，则 $9^{x}+9^{-x}$ 的值为（\quad）
+\begin{choiceblock}[2]
+  \citem{$4$}
+  \citem{$\dfrac{17}{4}$}
+  \citem{$3$}
+  \citem{$\dfrac{10}{3}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由 $x\log_{2}3=1$ 得 $x=\dfrac{1}{\log_{2}3}=\log_{3}2$，
+% 于是 $9^{x}=\left(3^{2}\right)^{\log_{3}2}=\left(3^{\log_{3}2}\right)^{2}=2^{2}=4$，$9^{-x}=\dfrac14$，
+% 故 $9^{x}+9^{-x}=4+\dfrac14=\dfrac{17}{4}$。
+
+% ---- 数学 #871 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 5 题 单选 | 指数型函数过定点 ----
+\question 函数 $f(x)=a^{x+2}-1\ (a>0,\ a\neq1)$ 的图象恒过一个定点，则这个定点坐标是（\quad）
+\begin{choiceblock}[2]
+  \citem{$(-2,0)$}
+  \citem{$(-2,1)$}
+  \citem{$(-1,0)$}
+  \citem{$(-1,1)$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】令 $x+2=0$ 即 $x=-2$，此时 $a^{0}=1$ 与 $a$ 无关，$f(-2)=1-1=0$，故定点为 $(-2,0)$。
+
+% ---- 数学 #872 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 6 题 单选 | 对数型复合函数的单调区间 ----
+\question 函数 $f(x)=\log_{2}\left(x^{2}-2x\right)$ 的单调递增区间为（\quad）
+\begin{choiceblock}[2]
+  \citem{$(1,+\infty)$}
+  \citem{$(2,+\infty)$}
+  \citem{$(-\infty,0)$}
+  \citem{$(-\infty,-1)$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】先求定义域：$x^{2}-2x>0$，即 $x<0$ 或 $x>2$。
+% 内层 $u=x^{2}-2x$ 在 $(2,+\infty)$ 上递增，外层 $\log_{2}u$ 递增，故增区间为 $(2,+\infty)$。
+% A 未考虑定义域（$(1,2]$ 上无定义）；C 上 $u$ 递减、函数递减；D 是 $(-\infty,0)$ 的一部分，同样递减。
+
+% ---- 数学 #873 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 7 题 单选 | 绝对值抛物线与水平线的四个交点等距 ----
+\question 已知函数 $f(x)=x^{2}-x$，函数 $y=f(|x|)$ 的图象与直线 $y=m$ 有四个不同的交点，从左到右依次为 $A$、$B$、$C$、$D$，且 $|AB|=|BC|=|CD|$，则实数 $m$ 的值为（\quad）
+\begin{choiceblock}
+  \citem{$-\dfrac{3}{16}$}
+  \citem{$-\dfrac38$}
+  \citem{$-\dfrac34$}
+  \citem{$-\dfrac52$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$y=f(|x|)=|x|^{2}-|x|=x^{2}-|x|$ 为偶函数，配方得 $x^{2}-|x|=\left(|x|-\dfrac12\right)^{2}-\dfrac14$，
+% 最小值 $-\dfrac14$，故有四个交点需 $-\dfrac14<m<0$。
+% 令 $|x|=t>0$，则 $t^{2}-t-m=0$，两根 $t_1<t_2$ 满足 $t_1+t_2=1$、$t_1t_2=-m>0$，两根均为正，
+% 四个交点的横坐标为 $-t_2<-t_1<t_1<t_2$。
+% 由 $|AB|=t_2-t_1$、$|BC|=2t_1$、$|CD|=t_2-t_1$ 得 $t_2-t_1=2t_1$，即 $t_2=3t_1$，
+% 结合 $t_1+t_2=1$ 得 $t_1=\dfrac14$、$t_2=\dfrac34$，故 $-m=t_1t_2=\dfrac{3}{16}$，$m=-\dfrac{3}{16}$。
+
+% ---- 数学 #874 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 8 题 单选 | 由四个函数值反推多项式的值 ----
+\question 已知 $f(x)=x^{5}+a_{4}x^{4}+a_{3}x^{3}+a_{2}x^{2}+a_{1}x+a_{0}$，且当 $m=1,2,3,4$ 时，$f(m)=2026m$，则 $f(6)-f(-1)=$（\quad）
+\begin{choiceblock}[2]
+  \citem{$2146\times5$}
+  \citem{$2194\times5$}
+  \citem{$2146\times7$}
+  \citem{$2194\times7$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】令 $g(x)=f(x)-2026x$，则 $g(x)$ 是首项系数为 $1$ 的五次多项式，且 $g(1)=g(2)=g(3)=g(4)=0$，
+% 故 $g(x)=(x-1)(x-2)(x-3)(x-4)(x+c)$（$c$ 为某常数）。
+% $g(6)=5\cdot4\cdot3\cdot2\cdot(6+c)=120(6+c)$，$g(-1)=(-2)(-3)(-4)(-5)(c-1)=120(c-1)$，
+% 故 $g(6)-g(-1)=120(6+c)-120(c-1)=840$。
+% 又 $f(6)-f(-1)=g(6)+2026\times6-\left[g(-1)-2026\right]=840+2026\times7=15022=2146\times7$。
+
+% ---- 数学 #875 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 9 题 多选 | 不等式的性质与绝对值函数的单调性 ----
+\question 已知非零实数 $a$、$b$，则下列说法正确的是（\quad）
+\begin{choiceblock}[2]
+  \citem{若 $a<b<0$，则 $a^{2}>b^{2}$}
+  \citem{若 $a>b$，则 $\dfrac1a<\dfrac1b$}
+  \citem{若 $a<b<0$，则 $ab<b^{2}$}
+  \citem{若 $a>b$，则 $a|a|>b|b|$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】A 对：$a<b<0\Rightarrow|a|>|b|>0\Rightarrow a^{2}>b^{2}$。
+% B 错：取 $a=1$、$b=-1$，则 $a>b$ 但 $\dfrac1a=1>-\dfrac1b$，即 $\dfrac1a>\dfrac1b$。
+% C 错：$ab-b^{2}=b(a-b)$，其中 $b<0$、$a-b<0$，乘积为正，故 $ab>b^{2}$。
+% D 对：$h(x)=x|x|=\begin{cases}x^{2}, & x\geqslant0,\\-x^{2}, & x<0,\end{cases}$ 在 $\mathbf R$ 上单调递增（两段都增且 $h(0)=0$ 处衔接），
+% 故 $a>b\Rightarrow h(a)>h(b)$，即 $a|a|>b|b|$。
+
+% ---- 数学 #876 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 10 题 多选 | 含参一元二次方程根的分布 ----
+\question 已知方程 $x^{2}+mx+1=0\ (m\in\mathbf R)$，则下列说法正确的是（\quad）
+\begin{choiceblock}
+  \citem{若 $m>0$，则该方程一定有两个不同的负根}
+  \citem{若该方程有两个不同的正根，则 $m<-2$}
+  \citem{若该方程有一个根大于 $1$，一个根小于 $1$，则 $m<-2$}
+  \citem{若该方程在 $\left(-2,-\dfrac12\right)$ 内有两个不同的根，则 $2<m<\dfrac52$}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】记 $f(x)=x^{2}+mx+1$，$\Delta=m^{2}-4$，$x_1+x_2=-m$，$x_1x_2=1$。
+% A 错：$m>0$ 只能保证“若有实根则两根均为负”（和负、积正），但 $0<m<2$ 时 $\Delta<0$，方程没有实根。
+% B 对：两个不同正根需 $\Delta>0$ 且 $x_1+x_2=-m>0$，即 $m<0$ 且 $|m|>2$，故 $m<-2$。
+% C 对：一根大于 $1$、一根小于 $1$ 等价于 $(x_1-1)(x_2-1)<0$，即 $x_1x_2-(x_1+x_2)+1<0$，
+% 也就是 $1+m+1<0$，$m<-2$（此时 $\Delta>0$ 自动成立）。
+% D 对：需 $\Delta>0$、$-2<-\dfrac m2<-\dfrac12$、$f(-2)>0$、$f\left(-\dfrac12\right)>0$，即
+% $|m|>2$、$1<m<4$、$5-2m>0$、$\dfrac54-\dfrac m2>0$，取交集得 $2<m<\dfrac52$。
+
+% ---- 数学 #877 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 11 题 多选 | 抽象函数赋值、周期性与求和 ----
+\question 函数 $f(x)$ 对于任意的 $x$、$y\in\mathbf R$，满足 $f(x+y)+f(x-y)=f(x)f\left(y-\dfrac13\right)$，且 $f(0)=1$，则下列说法正确的是（\quad）
+\begin{choiceblock}[2]
+  \citem{$f\left(-\dfrac13\right)=2$}
+  \citem{$f\left(\dfrac13+x\right)=f\left(-\dfrac13-x\right)$}
+  \citem{$f(x+2)=f(x)$}
+  \citem{$\displaystyle\sum_{k=0}^{6}f\left(\dfrac k3\right)=1$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】令 $x=0$ 得 $f(y)+f(-y)=f(0)f\left(y-\dfrac13\right)=f\left(y-\dfrac13\right)$（*）；
+% 令 $y=0$ 得 $2f(x)=f(x)f\left(-\dfrac13\right)$，由 $f(0)=1\neq0$ 知 $f$ 不恒为零，故 $f\left(-\dfrac13\right)=2$，A 对。
+% 在（*）中取 $y=\dfrac13$：$f\left(\dfrac13\right)+f\left(-\dfrac13\right)=f(0)=1$，得 $f\left(\dfrac13\right)=-1$。
+% 在原式中取 $y=\dfrac13$：$f\left(x+\dfrac13\right)+f\left(x-\dfrac13\right)=f(x)f(0)=f(x)$（**）。
+% 把（**）中的 $x$ 换成 $x+\dfrac13$ 得 $f\left(x+\dfrac23\right)+f(x)=f\left(x+\dfrac13\right)$，代入（**）得
+% $f(x)=f\left(x+\dfrac23\right)+f(x)+f\left(x-\dfrac13\right)$，即 $f\left(x+\dfrac23\right)=-f\left(x-\dfrac13\right)$。
+% 令 $u=x-\dfrac13$ 得 $f(u+1)=-f(u)$，故 $f(u+2)=f(u)$，C 对。
+% 于是 $f\left(\dfrac23\right)=-f\left(-\dfrac13\right)=-2$，$f(1)=-f(0)=-1$，$f\left(\dfrac43\right)=-f\left(\dfrac13\right)=1$，
+% $f\left(\dfrac53\right)=-f\left(\dfrac23\right)=2$，$f(2)=-f(1)=1$，
+% 所以 $\displaystyle\sum_{k=0}^{6}f\left(\dfrac k3\right)=1+(-1)+(-2)+(-1)+1+2+1=1$，D 对。
+% B 错：取 $x=0$ 即要求 $f\left(\dfrac13\right)=f\left(-\dfrac13\right)$，而 $-1\neq2$，故不成立。
+
+% ---- 数学 #878 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 12 题 填空 | 含根式与分式的函数定义域 ----
+\question 函数 $f(x)=\sqrt{2-x}+\dfrac{1}{x+1}$ 的定义域是\underline{\hspace{2.6cm}}。
+% 【答案】$(-\infty,-1)\cup(-1,2]$
+% 【解析】需 $2-x\geqslant0$ 且 $x+1\neq0$，即 $x\leqslant2$ 且 $x\neq-1$，故定义域为 $(-\infty,-1)\cup(-1,2]$。
+
+% ---- 数学 #879 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 13 题 填空 | 满足函数方程的对数型减函数 ----
+\question 已知定义在 $(0,+\infty)$ 上的减函数 $f(x)$ 满足 $f\left(x^{2}\right)=2f(x)$，写出满足条件的一个函数\underline{\hspace{2.6cm}}。
+% 【答案】$f(x)=\log_{\frac12}x$（即 $f(x)=-\log_{2}x$，答案不唯一）
+% 【解析】取 $f(x)=\log_{\frac12}x$：$f\left(x^{2}\right)=\log_{\frac12}x^{2}=2\log_{\frac12}x=2f(x)$，
+% 且底数 $0<\dfrac12<1$，函数在 $(0,+\infty)$ 上单调递减，符合条件。
+% （一般地 $f(x)=-k\log_{2}x\ (k>0)$ 都满足，取 $k=1$ 即得上式。）
+
+% ---- 数学 #880 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 14 题 填空 | 二元二次条件下的取值范围（基本不等式）----
+\question 实数 $x$、$y$ 满足 $2x^{2}+2y^{2}-3xy=3$，则 $x^{2}+y^{2}$ 的取值范围是\underline{\hspace{2.6cm}}。
+% 【答案】$\left[\dfrac67,6\right]$
+% 【解析】令 $s=x^{2}+y^{2}$，$p=xy$，条件即 $2s-3p=3$，$p=\dfrac{2s-3}{3}$。
+% 由 $(x\pm y)^{2}\geqslant0$ 得 $-\dfrac s2\leqslant p\leqslant\dfrac s2$。
+% 由 $p\leqslant\dfrac s2$ 得 $\dfrac{2s-3}{3}\leqslant\dfrac s2$，即 $4s-6\leqslant3s$，$s\leqslant6$；
+% 由 $p\geqslant-\dfrac s2$ 得 $\dfrac{2s-3}{3}\geqslant-\dfrac s2$，即 $4s-6\geqslant-3s$，$s\geqslant\dfrac67$。
+% 两端点都可取到：$s=6$ 时 $p=3=\dfrac s2$，即 $x=y=\pm\sqrt3$；$s=\dfrac67$ 时 $p=-\dfrac37=-\dfrac s2$，即 $x=-y=\pm\sqrt{\dfrac37}$。
+% 所以 $x^{2}+y^{2}\in\left[\dfrac67,6\right]$。
+
+% ---- 数学 #881 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 15 题 解答 13 分 | 指数幂与对数式的化简求值 ----
+\question （13 分）计算下列各式的值。
+\begin{parts}
+  \part $\left(6\dfrac14\right)^{-\frac12}+(0.008)^{\frac13}-\sqrt{(2-\mathrm{e})^{2}}$；
+  \part $\lg^{2}5+\lg2\cdot\lg50$。
+\end{parts}
+% 【答案】（1）$\dfrac{13}{5}-\mathrm{e}$；（2）$1$
+% 【解析】（1）$6\dfrac14=\dfrac{25}{4}=\left(\dfrac52\right)^{2}$，故 $\left(6\dfrac14\right)^{-\frac12}=\dfrac{2}{5}$；
+% $0.008=0.2^{3}$，故 $(0.008)^{\frac13}=0.2=\dfrac15$；
+% $\sqrt{(2-\mathrm{e})^{2}}=\left|2-\mathrm{e}\right|=\mathrm{e}-2$（因 $\mathrm{e}\approx2.718>2$）。
+% 原式 $=\dfrac25+\dfrac15-\mathrm{e}+2=\dfrac{13}{5}-\mathrm{e}$。
+% （2）$\lg50=\lg5+\lg10=\lg5+1$，故
+% $\lg^{2}5+\lg2\cdot\lg50=\lg^{2}5+\lg2\lg5+\lg2=\lg5\left(\lg5+\lg2\right)+\lg2=\lg5+\lg2=1$。
+
+% ---- 数学 #882 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 16 题 解答 15 分 | 分式不等式与含参一元二次不等式 ----
+\question （15 分）解不等式：
+\begin{parts}
+  \part $\dfrac{x+1}{x-1}<2$；
+  \part $ax^{2}+(a-1)x-1>0\ (a\in\mathbf R)$。
+\end{parts}
+% 【答案】（1）$(-\infty,1)\cup(3,+\infty)$；（2）见解析（按 $a>0$、$a=0$、$-1<a<0$、$a=-1$、$a<-1$ 分类）
+% 【解析】（1）移项通分：$\dfrac{x+1}{x-1}-2=\dfrac{x+1-2x+2}{x-1}=\dfrac{3-x}{x-1}<0$，
+% 即 $(x-3)(x-1)>0$，解得 $x<1$ 或 $x>3$，解集 $(-\infty,1)\cup(3,+\infty)$。
+% （2）因式分解：$ax^{2}+(a-1)x-1=(ax-1)(x+1)>0$。
+% ① $a=0$：$-(x+1)>0$，解集 $(-\infty,-1)$；
+% ② $a>0$：两根为 $\dfrac1a$ 与 $-1$，且 $\dfrac1a>-1$，开口向上，解集 $(-\infty,-1)\cup\left(\dfrac1a,+\infty\right)$；
+% ③ $a<0$：开口向下，两根为 $\dfrac1a<0$ 与 $-1$，解集为两根之间，需比较 $\dfrac1a$ 与 $-1$：
+%   若 $-1<a<0$，则 $\dfrac1a<-1$，解集 $\left(\dfrac1a,-1\right)$；
+%   若 $a=-1$，不等式为 $-(x+1)^{2}>0$，无解；
+%   若 $a<-1$，则 $\dfrac1a>-1$，解集 $\left(-1,\dfrac1a\right)$。
+
+% ---- 数学 #883 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 17 题 解答 15 分 | 指数增长模型（兔子繁殖）：增长率与对数估算 ----
+\question （15 分）
+1859 年，有人从欧洲带进澳大利亚几只兔子。由于澳洲有茂盛的牧草，且没有兔子的天敌，兔子数量不断增加，不到 100 年就占领了整个澳大利亚，数量达到 75 亿只，这些兔子相当于吃掉了羊所吃的牧草，极大地破坏了草原生态。直到 20 世纪 50 年代，科学家采用黏液瘤病毒才杀死 90\% 的野兔，缓解了危机。从数学上看，在理想条件（食物充足、空间充裕、气候适宜、没有敌害）下，种群在一定时期内的增长大致符合“J”型曲线，可用指数函数描述其前期增长情况。
+设 1859 年带入澳大利亚的兔子初始数量为 $N$ 只，此后每年兔子数量按固定的增长率增长，第 $x$ 年末的兔子数量为 $y$ 只。
+\begin{parts}
+  \part 已知经过 6 年（即第 6 年末）的繁殖，兔子数量增长为初始数量的 2 倍。求出兔子的年增长率 $r$，并写出 $y$ 关于 $x$ 的函数解析式；
+  \part 历史上，从 1 万只野兔增长到 1 亿只野兔，按上述增长率大约需要多少年？（结果精确到整数年）（参考数据：$\lg2\approx0.3010$）
+\end{parts}
+% 【答案】（1）$r=2^{\frac16}-1\approx0.1225$（约 $12.2\%$），$y=N\cdot2^{\frac x6}\ (x\in\mathbf N^{*})$；（2）约 80 年
+% 【解析】（1）按固定增长率增长，第 $x$ 年末数量为 $y=N(1+r)^{x}$。
+% 由 $x=6$ 时 $y=2N$ 得 $(1+r)^{6}=2$，$1+r=2^{\frac16}$，故 $r=2^{\frac16}-1\approx1.1225-1=0.1225$，即年增长率约 $12.2\%$；
+% 此时 $y=N(1+r)^{x}=N\cdot2^{\frac x6}\ (x\in\mathbf N^{*})$。
+% （2）令 $y=10^{4}N$，得 $2^{\frac x6}=10^{4}$，两边取常用对数：$\dfrac x6\lg2=4$，
+% 故 $x=\dfrac{24}{\lg2}=\dfrac{24}{0.3010}\approx79.7$，即大约需要 80 年。
+
+% ---- 数学 #884 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 18 题 解答 17 分 | 幂函数解析式与单调性、绝对值函数恒成立、分段方程四根与根距条件 ----
+\question （17 分）已知幂函数 $f(x)$ 的图象经过点 $\left(2,\sqrt2\right)$，函数 $g(x)=|x-m|+\dfrac9x\ (m>0)$。
+\begin{parts}
+  \part 求 $f(x)$ 的解析式并证明其在 $(0,1)$ 上单调递增；
+  \part 若 $g(x)\geqslant f(16)$ 在 $x\in[1,9]$ 上恒成立，求正数 $m$ 的取值范围；
+  \part 定义在 $\mathbf R$ 上的函数 $h(x)=\begin{cases}g(x), & x>m,\\[2pt]f(x), & 0\leqslant x\leqslant m,\\[2pt]g(x), & x<0,\end{cases}$ 已知方程 $h(x)=x$ 有 $4$ 个不同的根，从小到大依次为 $x_1$、$x_2$、$x_3$、$x_4$，且 $x_4-x_1=\dfrac{12}{m}$，求正数 $m$ 的值。
+\end{parts}
+% 【答案】（1）$f(x)=\sqrt x$；（2）$m\in(0,2]\cup[12,+\infty)$；（3）$m=\sqrt3$
+% 【解析】（1）设 $f(x)=x^{\alpha}$，则 $2^{\alpha}=\sqrt2=2^{\frac12}$，故 $\alpha=\dfrac12$，$f(x)=\sqrt x\ (x\geqslant0)$。
+% 设 $0<x_1<x_2<1$，则 $\sqrt{x_2}-\sqrt{x_1}=\dfrac{x_2-x_1}{\sqrt{x_2}+\sqrt{x_1}}>0$，故 $f(x)$ 在 $(0,1)$ 上单调递增。
+% （2）$f(16)=\sqrt{16}=4$，即要求 $g(x)\geqslant4$ 在 $[1,9]$ 上恒成立，只需 $g$ 在 $[1,9]$ 上的最小值 $\geqslant4$。
+% ① 当 $0<m\leqslant3$ 时，$[1,9]$ 上 $x\geqslant m$，$g(x)=x-m+\dfrac9x$，由 $x+\dfrac9x\geqslant6$（$x=3$ 取等）得 $g(3)=6-m$ 为最小值，
+% 需 $6-m\geqslant4$，即 $0<m\leqslant2$；
+% ② 当 $3<m<9$ 时，$g$ 在 $[1,m]$ 上递减、在 $[m,9]$ 上递增，最小值 $g(m)=\dfrac9m<3<4$，不成立；
+% ③ 当 $m\geqslant9$ 时，$[1,9]$ 上 $x\leqslant m$，$g(x)=m-x+\dfrac9x$ 单调递减，最小值 $g(9)=m-8$，
+% 需 $m-8\geqslant4$，即 $m\geqslant12$。
+% 综上 $m\in(0,2]\cup[12,+\infty)$。
+% （3）分段解 $h(x)=x$：
+% ① $x<0$ 时 $h(x)=m-x+\dfrac9x$（因 $x<0<m$），方程化为 $2x^{2}-mx-9=0$，
+% 判别式 $m^{2}+72>0$、两根之积 $-\dfrac92<0$，恰有一个负根 $x_1=\dfrac{m-\sqrt{m^{2}+72}}{4}$；
+% ② $0\leqslant x\leqslant m$ 时 $h(x)=\sqrt x$，$\sqrt x=x$ 得 $x=0$ 或 $x=1$（$x=1$ 需 $m\geqslant1$）；
+% ③ $x>m$ 时 $h(x)=x-m+\dfrac9x$，方程化为 $x=\dfrac9m$，需 $\dfrac9m>m$，即 $0<m<3$。
+% 要有 $4$ 个不同实根，必须同时有 $0$、$1$ 与 $\dfrac9m$ 三个非负根且互不相同，故 $1\leqslant m<3$，
+% 四个根依次为 $x_1<0$、$x_2=0$、$x_3=1$、$x_4=\dfrac9m$（$\dfrac9m>1$ 由 $m<9$ 保证）。
+% 由 $x_4-x_1=\dfrac{12}{m}$ 得 $\dfrac9m-\dfrac{m-\sqrt{m^{2}+72}}{4}=\dfrac{12}{m}$，即
+% $\dfrac{\sqrt{m^{2}+72}-m}{4}=\dfrac3m$，$\sqrt{m^{2}+72}=m+\dfrac{12}{m}$，
+% 两边平方：$m^{2}+72=m^{2}+24+\dfrac{144}{m^{2}}$，故 $m^{2}=3$，$m=\sqrt3\in[1,3)$。
+% 检验：$m=\sqrt3$ 时 $x_1=-\sqrt3$、$x_4=3\sqrt3$，$x_4-x_1=4\sqrt3=\dfrac{12}{\sqrt3}$，符合。
+% （$0<m<1$ 时只有 $3$ 个根；$m\geqslant3$ 时也只有 $3$ 个根，故 $m=\sqrt3$ 唯一。）
+
+% ---- 数学 #885 | 安徽省示范高中培优联盟 2026 年冬季联赛（高一）·数学 | 原卷第 19 题 解答 17 分 | 对数平均不等式：数值比较、极值点偏移与对数裂项求和 ----
+\question （17 分）我们已经知道两个正数 $a$、$b$ 的算术平均数（Arithmetic Mean）为 $\dfrac{a+b}{2}$，它们的几何平均数（Geometric Mean）为 $\sqrt{ab}$，现在介绍它们的对数平均数（Logarithmic Mean）为 $\dfrac{a-b}{\ln a-\ln b}\ (a\neq b)$，这三个平均数之间的大小关系为 $\sqrt{ab}<\dfrac{a-b}{\ln a-\ln b}<\dfrac{a+b}{2}\ (a>0,\ b>0,\ a\neq b)$，请利用以上不等式解决下面的问题。
+\begin{parts}
+  \part 比较 $\mathrm{e}^{2}-\sqrt{\mathrm{e}}$ 与 $\dfrac32\mathrm{e}^{\frac54}$ 的大小关系，并说明理由；
+  \part 已知函数 $f(x)=\mathrm{e}^{x}-ax\ (a>0)$ 的定义域为 $(0,+\infty)$，且函数 $f(x)$ 有两个不同的零点 $x_1$、$x_2$，求证：$x_1+x_2<2\ln a$；
+  \part 求证：$\ln(n+1)>\dfrac23+\dfrac25+\dfrac27+\cdots+\dfrac{2}{2n-1}+\dfrac{2}{2n+1}\ (n\in\mathbf N^{*})$。
+\end{parts}
+% 【答案】（1）$\mathrm{e}^{2}-\sqrt{\mathrm{e}}>\dfrac32\mathrm{e}^{\frac54}$；（2）（3）见解析
+% 【解析】（1）取 $a=\mathrm{e}^{2}$，$b=\sqrt{\mathrm{e}}=\mathrm{e}^{\frac12}$，则 $\sqrt{ab}=\mathrm{e}^{\frac54}$，
+% 对数平均数 $\dfrac{a-b}{\ln a-\ln b}=\dfrac{\mathrm{e}^{2}-\mathrm{e}^{\frac12}}{2-\frac12}=\dfrac23\left(\mathrm{e}^{2}-\sqrt{\mathrm{e}}\right)$。
+% 由 $\sqrt{ab}<\dfrac{a-b}{\ln a-\ln b}$ 得 $\mathrm{e}^{\frac54}<\dfrac23\left(\mathrm{e}^{2}-\sqrt{\mathrm{e}}\right)$，
+% 即 $\mathrm{e}^{2}-\sqrt{\mathrm{e}}>\dfrac32\mathrm{e}^{\frac54}$。
+% （2）由 $f(x_1)=f(x_2)=0$ 得 $\mathrm{e}^{x_1}=ax_1$、$\mathrm{e}^{x_2}=ax_2$，两边取对数：
+% $x_1-\ln x_1=\ln a=x_2-\ln x_2$，故 $\ln x_2-\ln x_1=x_2-x_1$，
+% 即 $x_1$、$x_2$ 的对数平均数 $\dfrac{x_2-x_1}{\ln x_2-\ln x_1}=1$。
+% 由 $\sqrt{x_1x_2}<\dfrac{x_2-x_1}{\ln x_2-\ln x_1}=1$ 得 $x_1x_2<1$，即 $\ln x_1+\ln x_2<0$。
+% 又 $2\ln a=2\left(x_1-\ln x_1\right)$，于是
+% $2\ln a-(x_1+x_2)=(x_1-x_2)-2\ln x_1=-\left(\ln x_2-\ln x_1\right)-2\ln x_1=-\left(\ln x_1+\ln x_2\right)>0$，
+% 故 $x_1+x_2<2\ln a$。
+% （3）对 $k=1,2,\cdots,n$，取 $a=k+1$，$b=k$，则 $\ln a-\ln b=\ln\dfrac{k+1}{k}>0$，由 $\dfrac{a-b}{\ln a-\ln b}<\dfrac{a+b}{2}$ 得
+% $\dfrac{1}{\ln\frac{k+1}{k}}<\dfrac{2k+1}{2}$，即 $\ln\left(1+\dfrac1k\right)=\ln\dfrac{k+1}{k}>\dfrac{2}{2k+1}$。
+% 对 $k=1,2,\cdots,n$ 累加：$\displaystyle\sum_{k=1}^{n}\ln\dfrac{k+1}{k}>\sum_{k=1}^{n}\dfrac{2}{2k+1}$，
+% 左边 $=\ln(n+1)$，右边 $=\dfrac23+\dfrac25+\cdots+\dfrac{2}{2n+1}$，故原不等式成立。
+
+% ========== 来源：2026-12-11 截图录入 · 数学（来源未标，单题 5 道）==========
+
+% ---- 数学 #886 | 2026-12-11 录入 · 截图（例题，来源未标）| 单题 填空 | 二元二次条件下的最小值（换元后用基本不等式）----
+\question 已知 $x^{2}+xy-2y^{2}=1$，则 $x^{2}+2y^{2}$ 的最小值为\underline{\hspace{2.6cm}}。
+% 【答案】$\dfrac{2\sqrt2}{3}$
+% 【解析】条件可分解为 $(x+2y)(x-y)=1$。令 $u=x+2y$，$v=x-y$，则 $uv=1$，且
+% $x=\dfrac{u+2v}{3}$，$y=\dfrac{u-v}{3}$。
+% 于是 $x^{2}+2y^{2}=\dfrac{(u+2v)^{2}+2(u-v)^{2}}{9}=\dfrac{3u^{2}+6v^{2}}{9}=\dfrac{u^{2}+2v^{2}}{3}\geqslant\dfrac{2\sqrt{2u^{2}v^{2}}}{3}=\dfrac{2\sqrt2}{3}$，
+% 当且仅当 $u^{2}=2v^{2}$ 且 $uv=1$，即 $u=\pm2^{\frac14}$、$v=\pm2^{-\frac14}$（同号）时取等号。
+% 所以最小值为 $\dfrac{2\sqrt2}{3}$。
+
+% ---- 数学 #887 | 2026-12-11 录入 · 截图（基本不等式专题，来源未标）| 单题 解答 | 二元条件下的最小值（两次基本不等式）----
+\question 若 $x>0$，$y>0$，求 $\dfrac1x+\dfrac{x}{y^{2}}+y$ 的最小值。
+% 【答案】$2\sqrt2$
+% 【解析】先对前两项用基本不等式（$x$、$y$ 同为正数）：
+% $\dfrac1x+\dfrac{x}{y^{2}}\geqslant2\sqrt{\dfrac1x\cdot\dfrac{x}{y^{2}}}=\dfrac2y$，当且仅当 $\dfrac1x=\dfrac{x}{y^{2}}$，即 $x=y$ 时取等号。
+% 于是原式 $\geqslant\dfrac2y+y\geqslant2\sqrt{\dfrac2y\cdot y}=2\sqrt2$，当且仅当 $\dfrac2y=y$，即 $y=\sqrt2$ 时取等号。
+% 两次取等条件可同时满足：$x=y=\sqrt2$。此时原式 $=\dfrac{1}{\sqrt2}+\dfrac{\sqrt2}{2}+\sqrt2=2\sqrt2$。
+% 所以最小值为 $2\sqrt2$。
+
+% ---- 数学 #888 | 2026-12-11 录入 · 截图（来源未标）| 单题 解答 | “k 阶对称函数”：由对称性定参、换元求值域、含参方程根的个数讨论 ----
+\question 若函数 $f(x)$ 满足：$f(x)=f\left(\dfrac kx\right)$，则称函数 $f(x)$ 为 $k$ 阶对称函数。已知
+\[
+f(x)=\frac{x^{4}-2ax^{3}+(2a+5)x^{2}-4ax+4}{x^{3}-ax^{2}+2x+(a-2)}\quad(a\in\mathbf R)
+\]
+是 $2$ 阶对称函数。
+\begin{parts}
+  \part 求实数 $a$ 的值；
+  \part 求函数 $f(x)$ 的值域；
+  \part 若 $0<m\leqslant2$，讨论关于 $x$ 的方程 $f^{2}(x)-mf(x)-2m^{2}=0$ 的解的个数。
+\end{parts}
+% 【答案】（1）$a=2$；（2）$\left(-\infty,-\dfrac{3+5\sqrt2}{2}\right]\cup[2,+\infty)$；
+% （3）$0<m<1$ 时 $0$ 个解；$m=1$ 时 $2$ 个解；$1<m<\dfrac{5\sqrt2-3}{4}$ 时 $4$ 个解；
+% $m=\dfrac{5\sqrt2-3}{4}$ 时 $3$ 个解；$\dfrac{5\sqrt2-3}{4}<m\leqslant2$ 时 $2$ 个解。
+%
+% 【解析】（1）由 $f(1)=f(2)$：$f(1)=\dfrac{1-2a+2a+5-4a+4}{1-a+2+a-2}=10-4a$，
+% $f(2)=\dfrac{16-16a+8a+20-8a+4}{8-4a+4+a-2}=\dfrac{40-16a}{10-3a}$，得 $(10-4a)(10-3a)=40-16a$，
+% 即 $12a^{2}-54a+60=0$，$2a^{2}-9a+10=0$，$a=2$ 或 $a=\dfrac52$。
+% 若 $a=\dfrac52$，则 $f(3)=\dfrac{10}{11}$，而 $f\left(\dfrac23\right)=\dfrac{16}{33}$，二者不等，不满足 2 阶对称，舍去。
+% 当 $a=2$ 时，分子 $=x^{2}\left[x^{2}+\dfrac{4}{x^{2}}-2\left(x+\dfrac2x\right)+9\right]=x^{2}\left(u^{2}-4u+5\right)$，
+% 分母 $=x\left(x^{2}-2x+2\right)=x^{2}\left(x+\dfrac2x-2\right)=x^{2}(u-2)$，其中 $u=x+\dfrac2x$，
+% 故 $f(x)=\dfrac{u^{2}-4u+5}{u-2}$ 只与 $u$ 有关，而 $x\mapsto\dfrac2x$ 不改变 $u$，所以 $f(x)=f\left(\dfrac2x\right)$ 恒成立。故 $a=2$。
+%
+% （2）由（1）$f(x)=\dfrac{u^{2}-4u+5}{u-2}$。令 $w=u-2=x+\dfrac2x-2$，
+% 则 $f=\dfrac{(w+2)^{2}-4(w+2)+5}{w}=\dfrac{w^{2}+1}{w}=w+\dfrac1w$。
+% 由 $x>0$ 时 $x+\dfrac2x\geqslant2\sqrt2$、$x<0$ 时 $x+\dfrac2x\leqslant-2\sqrt2$ 得
+% $w\in\left(-\infty,-2-2\sqrt2\right]\cup\left[2\sqrt2-2,+\infty\right)$。
+% 当 $w\geqslant2\sqrt2-2>0$ 时，$w+\dfrac1w\geqslant2$（$w=1$ 在区间内可取到），且 $w\to+\infty$ 时趋于 $+\infty$，
+% 这一段值域为 $[2,+\infty)$；
+% 当 $w\leqslant-2-2\sqrt2$ 时，$w+\dfrac1w\leqslant-(2+2\sqrt2)-\dfrac{1}{2+2\sqrt2}=-\dfrac{3+5\sqrt2}{2}$（$w=-2-2\sqrt2$ 处取到），
+% 且 $w\to-\infty$ 时趋于 $-\infty$，这一段值域为 $\left(-\infty,-\dfrac{3+5\sqrt2}{2}\right]$。
+% 所以值域为 $\left(-\infty,-\dfrac{3+5\sqrt2}{2}\right]\cup[2,+\infty)$。
+%
+% （3）方程即 $(f-2m)(f+m)=0$，故 $f(x)=2m$ 或 $f(x)=-m$。
+% 因 $0<m\leqslant2$，$-m\in[-2,0)$，而值域中负的部分不超过 $-\dfrac{3+5\sqrt2}{2}<-2$，故 $f(x)=-m$ 无解：
+% 只需数 $f(x)=2m$ 的解的个数。由（2），$f$ 取正值需 $w>0$，此时 $f=w+\dfrac1w\geqslant2$，故需 $2m\geqslant2$，即 $m\geqslant1$。
+% ① 若 $m<1$，$2m<2$，方程无解，原方程 $0$ 个解；
+% ② 若 $m=1$，$2m=2$，$w+\dfrac1w=2$ 得 $w=1$，即 $x+\dfrac2x=3$，$x=1$ 或 $x=2$，原方程 $2$ 个解；
+% ③ 若 $1<m<\dfrac{5\sqrt2-3}{4}$，则 $2<2m<\dfrac{5\sqrt2-3}{2}=\left(2\sqrt2-2\right)+\dfrac{1}{2\sqrt2-2}$，
+% 方程 $w+\dfrac1w=2m$ 有两解 $w_1>1>w_2>2\sqrt2-2$，对应 $u_1=w_1+2>3$、$u_2=w_2+2\in\left(2\sqrt2,3\right)$，
+% 每个 $u\in\left(2\sqrt2,+\infty\right)$ 都给出两个正根 $x$，共 $4$ 个解；
+% ④ 若 $m=\dfrac{5\sqrt2-3}{4}$，则 $w_2=2\sqrt2-2$，对应 $u_2=2\sqrt2$，此时 $x+\dfrac2x=2\sqrt2$ 只有一解 $x=\sqrt2$，
+% 另一个 $w_1$ 给两个根，共 $3$ 个解；
+% ⑤ 若 $\dfrac{5\sqrt2-3}{4}<m\leqslant2$，只有 $w_1$ 落在允许范围，给 $2$ 个解，原方程 $2$ 个解。
+
+% ---- 数学 #889 | 2026-12-11 录入 · 截图（导数专题，来源未标）| 原卷第 19 题 解答 17 分 | “自导函数”“共轭互导函数”的判定与证明 ----
+\question （$\star$，17 分）函数的导函数有很多有趣的性质，例如：函数 $y=c$（实数 $c$ 为常数）的导函数为 $y=0$；反之，若函数 $y=\varphi(x)$ 的导函数为 $\varphi'(x)=0$，则 $\varphi(x)=c$（实数 $c$ 为常数）。已知函数 $y=f(x)$ 与 $y=g(x)$ 的定义域都是 $\mathbf R$，导函数分别为 $y=f'(x)$ 和 $y=g'(x)$。若 $f'(x)=f(x)$，则称 $y=f(x)$ 是“自导函数”；若 $f'(x)=g(x)$ 且 $g'(x)=-f(x)$，则称 $y=f(x)$ 与 $y=g(x)$ 是“共轭互导函数”。
+\begin{parts}
+  \part 请判断函数 $y=\mathrm{e}^{ax+b}\ (a,b\in\mathbf R,\ a\neq0)$ 是否是“自导函数”，并说明理由；
+  \part 若函数 $y=f(x)$ 是“自导函数”，且满足 $f(0)=1$，求证：$f(x)f(-x)=1$；
+  \part 若函数 $y=f(x)$ 与 $y=g(x)$ 是“共轭互导函数”，满足 $f(0)=0$，$g(0)=1$，
+  求证：（i）$f^{2}(x)+g^{2}(x)=1$；（ii）$f(x)=\sin x$ 且 $g(x)=\cos x$。
+\end{parts}
+% 【答案】（1）仅当 $a=1$ 时是；（2）（3）见解析
+% 【解析】（1）$y'=a\mathrm{e}^{ax+b}=ay$。由 $y'=y$ 得 $ay=y$，即 $(a-1)y=0$ 对一切 $x$ 成立，
+% 因 $y=\mathrm{e}^{ax+b}>0$，故 $a=1$。所以 $a=1$ 时是“自导函数”，$a\neq1$（题设 $a\neq0$）时不是。
+% （2）令 $F(x)=f(x)\mathrm{e}^{-x}$，则 $F'(x)=f'(x)\mathrm{e}^{-x}-f(x)\mathrm{e}^{-x}=\left(f'(x)-f(x)\right)\mathrm{e}^{-x}=0$，
+% 故 $F(x)$ 为常数，$F(x)=F(0)=f(0)=1$，即 $f(x)=\mathrm{e}^{x}$。
+% 于是 $f(x)f(-x)=\mathrm{e}^{x}\cdot\mathrm{e}^{-x}=1$。
+% （3）（i）由 $f'=g$、$g'=-f$ 得
+% $\left[f^{2}(x)+g^{2}(x)\right]'=2f(x)f'(x)+2g(x)g'(x)=2f(x)g(x)-2g(x)f(x)=0$，
+% 故 $f^{2}(x)+g^{2}(x)$ 恒为常数，取 $x=0$ 得 $f^{2}(0)+g^{2}(0)=0+1=1$，即 $f^{2}+g^{2}=1$。
+% （ii）令 $h(x)=f(x)-\sin x$，$k(x)=g(x)-\cos x$，则
+% $h'=f'-\cos x=g-\cos x=k$，$k'=g'+\sin x=-f+\sin x=-h$。
+% 于是 $\left(h^{2}+k^{2}\right)'=2hh'+2kk'=2hk-2kh=0$，故 $h^{2}+k^{2}$ 为常数，
+% 取 $x=0$：$h(0)=f(0)-\sin0=0$，$k(0)=g(0)-\cos0=0$，故 $h^{2}+k^{2}\equiv0$，
+% 只能 $h=k=0$，即 $f(x)=\sin x$，$g(x)=\cos x$。
+
+% ---- 数学 #890 | 2026-12-11 录入 · 手写截图（来源未标）| 单题 解答 | 用组合恒等式推导 $1^{2}+2^{2}+\cdots+n^{2}$ 的求和公式 ----
+\question 已知数列 $\{a_n\}$ 的通项 $a_n=n^{2}$，求其前 $n$ 项和 $S_n$。
+% 【答案】$S_n=\dfrac{n(n+1)(2n+1)}{6}$
+% 【解析】用组合恒等式 $C_{n}^{m}=C_{n-1}^{m}+C_{n-1}^{m-1}$（即 $C_{n}^{2}=C_{n-1}^{2}+C_{n-1}^{1}$），
+% 把 $a_n$ 拆成“组合数”之和：$a_n=n^{2}=n(n-1)+n=2C_{n}^{2}+n$（约定 $C_1^2=0$，故 $n=1$ 时也成立）。
+% 于是 $S_n=2\displaystyle\sum_{k=1}^{n}C_{k}^{2}+\sum_{k=1}^{n}k$。
+% 由 $C_{k}^{2}=C_{k+1}^{3}-C_{k}^{3}$ 累加得 $\displaystyle\sum_{k=1}^{n}C_{k}^{2}=C_{n+1}^{3}-C_{1}^{3}=C_{n+1}^{3}=\dfrac{(n+1)n(n-1)}{6}$，
+% 又 $\displaystyle\sum_{k=1}^{n}k=\dfrac{n(n+1)}{2}$，故
+% $S_n=2\cdot\dfrac{(n+1)n(n-1)}{6}+\dfrac{n(n+1)}{2}=\dfrac{n(n+1)}{6}\left[2(n-1)+3\right]=\dfrac{n(n+1)(2n+1)}{6}$。
+% 检验：$n=1$ 时 $1=1$；$n=2$ 时 $1+4=5=\dfrac{2\cdot3\cdot5}{6}$，均符合。
+
+
+% ========== 来源：2026-12-09/12-11 截图录入 · 数学（单题 9 道）==========
+
+% ---- 数学 #891 | 2026-12-11 截图录入（来源未标，试卷第 4 页 19 题）| 原卷第 19 题 解答 | 集合 G_N 上的“奇偶数列”计数与递推、不等式放缩 ----
+% 说明：原图为某高三卷最后一题（“数学试题 4 页 共 4 页”），卷名未拍到。
+\question 设 $N\in\mathbf{N}^{*}$，集合 $G_N=\{1,2,3,\cdots,N\}$ 由不超过 $N$ 的所有正整数组成。如果一个数列 $\{a_n\}$ 满足下列三个性质，我们就称 $\{a_n\}$ 为集合 $G_N$ 的一个“奇偶数列”：
+① $\{a_n\}$ 的每一项都是集合 $G_N$ 中的一个元素；
+② 数列 $\{a_n\}$ 的奇数项都是奇数，偶数项都是偶数；
+③ 若数列的项数 $n\geqslant2$，要求数列 $\{a_n\}$ 是一个递增数列，即对任意 $i\in\mathbf{N}^{*}$，$1\leqslant i\leqslant n-1$，有 $a_i<a_{i+1}$；例如，当 $N=3$ 时，$G_3$ 的所有奇偶数列有四个：$\{1\}$，$\{3\}$，$\{1,2\}$，$\{1,2,3\}$。
+\begin{parts}
+  \part 当 $N=5$ 时，写出 $G_5$ 的所有奇偶数列。
+  \part 对任意正整数 $n$，设 $e_n$ 为 $G_n$ 的奇偶数列的个数。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 求证：对任意 $n\in\mathbf{N}^{*}$，$n\geqslant3$，有 $e_n=e_{n-1}+e_{n-2}+1$；
+    \item 对于数列 $\{e_n\}$，求证：$\dfrac{e_1+1}{e_2+1}+\left(\dfrac{e_2+1}{e_3+1}\right)^{2}+\cdots+\left(\dfrac{e_{n-1}+1}{e_n+1}\right)^{n-1}<2$。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）共 $12$ 个：$\{1\}$，$\{3\}$，$\{5\}$，$\{1,2\}$，$\{1,4\}$，$\{3,4\}$，$\{1,2,3\}$，$\{1,2,5\}$，$\{1,4,5\}$，$\{3,4,5\}$，$\{1,2,3,4\}$，$\{1,2,3,4,5\}$；（2）见解析。
+%
+% 【解析】（1）按项数分类枚举：1 项 $\{1\},\{3\},\{5\}$；2 项（奇、偶）$\{1,2\},\{1,4\},\{3,4\}$；
+% 3 项（奇、偶、奇）$\{1,2,3\},\{1,2,5\},\{1,4,5\},\{3,4,5\}$；4 项 $\{1,2,3,4\}$；5 项 $\{1,2,3,4,5\}$，共 $3+3+4+1+1=12$ 个。
+%
+% （2）（i）记 $A_n$ 为 $G_n$ 的全部奇偶数列（空列 $\varnothing$ 也计入，$|\varnothing|=0$；$\varnothing$ 的项数为 $0$）。
+% 对 $T\in A_n$，设其项数为 $k$、末项为 $a_k$，由②③知 $a_k\equiv k\pmod 2$。
+% 先证引理：设 $Q_m=\{U\in A_m\cup\{\varnothing\}: |U|\equiv m\pmod2\}$，则 $|Q_m|=|Q_{m-1}|+|Q_{m-2}|$（$m\geqslant3$），且 $|Q_1|=1$、$|Q_2|=2$。
+% 按 $U$ 的末项是否为 $m$ 分类：末项为 $m$ 时，删去 $m$ 得 $|U|-1\equiv m-1$ 的 $A_{m-1}$ 中数列（或 $\varnothing$），恰 $|Q_{m-1}|$ 个；
+% 末项不是 $m$ 时，由 $a_k\equiv|U|\equiv m$ 且 $a_k\neq m$ 得 $a_k\leqslant m-2$，故 $U\in A_{m-2}\cup\{\varnothing\}$ 且 $|U|\equiv m-2$，恰 $|Q_{m-2}|$ 个。
+% 直接验证 $|Q_1|=|\{1\}|=1$，$|Q_2|=|\{\varnothing,\{1,2\}\}|=2$，故 $|Q_m|$ 是斐波那契数列：$|Q_m|=F_{m+2}$，其中 $F_1=F_2=1$。
+% 再按“$n$ 是否出现在 $T$ 中”对 $A_n$ 分类：$n\notin T$ 时 $T\in A_{n-1}$，共 $e_{n-1}$ 个；$n\in T$ 时 $n$ 必为末项，
+% 删去 $n$ 得 $A_{n-1}\cup\{\varnothing\}$ 中项数 $\equiv n-1$ 的数列，共 $|Q_{n-1}|=F_{n+1}$ 个。故 $e_n=e_{n-1}+F_{n+1}$。
+% 于是 $e_n=e_{n-1}+F_{n+1}$，$e_{n-1}=e_{n-2}+F_n$，两式相减方向的直接代入给出
+% $e_n-e_{n-1}=F_{n+1}$、$e_{n-1}-e_{n-2}=F_n$，相加得 $e_n-e_{n-2}=F_{n+2}$；
+% 而由归纳 $e_m=F_{m+3}-1$（$e_1=1=F_4-1$，$e_2=2=F_5-1$，若 $e_{m-1}=F_{m+2}-1$ 则 $e_m=e_{m-1}+F_{m+1}=F_{m+2}+F_{m+1}-1=F_{m+3}-1$），
+% 故 $e_n=e_{n-1}+e_{n-2}+1$ 等价于 $F_{n+3}-1=(F_{n+2}-1)+(F_{n+1}-1)+1$，即 $F_{n+3}=F_{n+2}+F_{n+1}$，成立。
+%
+% （ii）由（i）$e_n+1=F_{n+3}$，记 $f_k=e_k+1=F_{k+3}$，则待证式左端为
+% $\displaystyle\sum_{k=2}^{n}\left(\frac{f_{k-1}}{f_k}\right)^{k-1}$。因 $f_k=f_{k-1}+f_{k-2}$，且 $f_{k-2}\geqslant f_{k-1}/2$ 等价于 $2f_{k-2}\geqslant f_{k-1}=f_{k-2}+f_{k-3}$，即 $f_{k-2}\geqslant f_{k-3}$（成立），
+% 故 $\dfrac{f_{k-1}}{f_k}=\dfrac{f_{k-1}}{f_{k-1}+f_{k-2}}\leqslant\dfrac23$（$k\geqslant3$；$k=2$ 时 $\dfrac35\leqslant\dfrac23$ 也成立）。
+% 于是 $\left(\dfrac{f_{k-1}}{f_k}\right)^{k-1}\leqslant\left(\dfrac23\right)^{k-1}$，从而
+% \[
+% \sum_{k=2}^{n}\left(\frac{f_{k-1}}{f_k}\right)^{k-1}\leqslant\sum_{k=2}^{n}\left(\frac23\right)^{k-1}
+% =\frac{\frac23\left[1-\left(\frac23\right)^{n-1}\right]}{\frac13}=2\left[1-\left(\frac23\right)^{n-1}\right]<2. \qquad\blacksquare
+% \]
+
+% ---- 数学 #892 | 2026-12-11 截图录入 · 2020 北京高考（“非对称韦达”专题）| 原卷第 20 题 解答 | 椭圆过定点求方程、三点共线下的长度比 ----
+\question 已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 过点 $A(-2,-1)$，且 $a=2b$。
+\begin{parts}
+  \part 求椭圆 $C$ 的方程；
+  \part 过点 $B(-4,0)$ 的直线 $l$ 交椭圆 $C$ 于点 $M$、$N$，直线 $MA$、$NA$ 分别交直线 $x=-4$ 于点 $P$、$Q$。求 $\dfrac{|PB|}{|BQ|}$ 的值。
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{8}+\dfrac{y^{2}}{2}=1$；（2）$1$。
+% 【解析】（1）$a=2b$ 且 $\dfrac{4}{a^{2}}+\dfrac{1}{b^{2}}=1$，即 $\dfrac{1}{b^{2}}+\dfrac{1}{b^{2}}=1$，得 $b^{2}=2$，$a^{2}=8$，故 $C:\dfrac{x^{2}}{8}+\dfrac{y^{2}}{2}=1$。
+% （2）设 $l:y=k(x+4)$，代入 $x^{2}+4y^{2}=8$ 得 $(1+4k^{2})x^{2}+32k^{2}x+64k^{2}-8=0$，
+% 设 $M(x_{1},y_{1})$，$N(x_{2},y_{2})$，则 $x_{1}+x_{2}=-\dfrac{32k^{2}}{1+4k^{2}}$，$x_{1}x_{2}=\dfrac{64k^{2}-8}{1+4k^{2}}$。
+% 直线 $MA$ 过 $M(x_{1},y_{1})$、$A(-2,-1)$，在 $x=-4$ 处
+% \[
+% y_{P}=-1+\frac{(-4+2)(y_{1}+1)}{x_{1}+2}=-1-\frac{2\left(y_{1}+1\right)}{x_{1}+2},
+% \]
+% 同法 $y_{Q}=-1-\dfrac{2\left(y_{2}+1\right)}{x_{2}+2}$。因 $B(-4,0)$，$|PB|=|y_{P}|$，$|BQ|=|y_{Q}|$，故只需证 $y_{P}+y_{Q}=0$，即证
+% \[
+% \left(y_{1}+1\right)\left(x_{2}+2\right)+\left(y_{2}+1\right)\left(x_{1}+2\right)+\left(x_{1}+2\right)\left(x_{2}+2\right)=0. \tag{$*$}
+% \]
+% 代入 $y_{i}=k(x_{i}+4)$，$(*)$ 左端 $=k\left[2x_{1}x_{2}+6\left(x_{1}+x_{2}\right)+16\right]+\left[x_{1}x_{2}+3\left(x_{1}+x_{2}\right)+8\right]$。
+% 由韦达定理直接算得
+% \[
+% 2x_{1}x_{2}+6\left(x_{1}+x_{2}\right)+16=\frac{2\left(64k^{2}-8\right)-192k^{2}+16\left(1+4k^{2}\right)}{1+4k^{2}}=0,
+% \]
+% \[
+% x_{1}x_{2}+3\left(x_{1}+x_{2}\right)+8=\frac{\left(64k^{2}-8\right)-96k^{2}+8\left(1+4k^{2}\right)}{1+4k^{2}}=0,
+% \]
+% 故 $(*)$ 成立，$y_{P}=-y_{Q}$，即 $B$ 是 $PQ$ 的中点，$\dfrac{|PB|}{|BQ|}=1$。
+% （当 $l\perp x$ 轴时 $M$、$N$ 横坐标都是 $-4$，与 $B$ 重合，不合题意，故 $l$ 的斜率存在且 $k\neq0$。）
+
+% ---- 数学 #893 | 2026-12-11 截图录入 · 2023 新高考 II 卷（“非对称韦达”专题）| 原卷第 21 题 解答 | 双曲线方程、直线与左支两交点的定点问题 ----
+\question 已知双曲线 $C$ 的中心为坐标原点，左焦点为 $(-2\sqrt5,0)$，离心率为 $\sqrt5$。
+\begin{parts}
+  \part 求 $C$ 的方程；
+  \part 记 $C$ 的左、右顶点分别为 $A_{1}$、$A_{2}$，过点 $(-4,0)$ 的直线与 $C$ 的左支交于 $M$、$N$ 两点，$M$ 在第二象限，直线 $MA_{1}$ 与 $NA_{2}$ 交于 $P$，证明 $P$ 在定直线上。
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{4}-\dfrac{y^{2}}{16}=1$；（2）$P$ 在定直线 $x=-1$ 上。
+% 【解析】（1）$c=2\sqrt5$，$e=\dfrac ca=\sqrt5$，得 $a=2$，$b^{2}=c^{2}-a^{2}=20-4=16$，故 $C:\dfrac{x^{2}}{4}-\dfrac{y^{2}}{16}=1$。
+% （2）$A_{1}(-2,0)$，$A_{2}(2,0)$。设过 $(-4,0)$ 的直线 $x=my-4$，代入 $4x^{2}-y^{2}=16$ 得
+% $\left(4m^{2}-1\right)y^{2}-32my+48=0$，$M(x_{1},y_{1})$、$N(x_{2},y_{2})$，则
+% $y_{1}+y_{2}=\dfrac{32m}{4m^{2}-1}$，$y_{1}y_{2}=\dfrac{48}{4m^{2}-1}$。
+% 直线 $MA_{1}:y=\dfrac{y_{1}}{x_{1}+2}(x+2)$，$NA_{2}:y=\dfrac{y_{2}}{x_{2}-2}(x-2)$。令两式相等，得交点横坐标
+% \[
+% x_{P}=-2\cdot\frac{y_{1}\left(x_{2}-2\right)+y_{2}\left(x_{1}+2\right)}{y_{1}\left(x_{2}-2\right)-y_{2}\left(x_{1}+2\right)}.
+% \]
+% 由 $x_{i}=my_{i}-4$ 得
+% $y_{1}x_{2}+y_{2}x_{1}=2my_{1}y_{2}-4\left(y_{1}+y_{2}\right)$，$y_{1}x_{2}-y_{2}x_{1}=4\left(y_{2}-y_{1}\right)$，于是
+% \[
+% y_{1}\left(x_{2}-2\right)+y_{2}\left(x_{1}+2\right)=2my_{1}y_{2}-4\left(y_{1}+y_{2}\right)+2\left(y_{2}-y_{1}\right),
+% \]
+% \[
+% y_{1}\left(x_{2}-2\right)-y_{2}\left(x_{1}+2\right)=4\left(y_{2}-y_{1}\right)-2\left(y_{1}+y_{2}\right).
+% \]
+% 要证 $x_{P}=-1$，只需分子等于分母的一半，即
+% $2my_{1}y_{2}-6\left(y_{1}+y_{2}\right)=0$；代入韦达定理：$2m\cdot\dfrac{48}{4m^{2}-1}=6\cdot\dfrac{32m}{4m^{2}-1}$ 恒成立。
+% 故 $x_{P}=-1$，即 $P$ 恒在定直线 $x=-1$ 上。
+
+% ---- 数学 #894 | 2026-12-11 截图录入 · 2020 新课标 I 卷（“非对称韦达”专题）| 原卷第 20 题 解答 | 椭圆中向量数量积定值、动点连线过定点 ----
+\question 已知 $A$、$B$ 分别为椭圆 $E:\dfrac{x^{2}}{a^{2}}+y^{2}=1\ (a>1)$ 的左、右顶点，$G$ 为 $E$ 的上顶点，$\overrightarrow{AG}\cdot\overrightarrow{GB}=8$。$P$ 为直线 $x=6$ 上的动点，$PA$ 与 $E$ 的另一交点为 $C$，$PB$ 与 $E$ 的另一交点为 $D$。
+\begin{parts}
+  \part 求 $E$ 的方程；
+  \part 证明：直线 $CD$ 过定点。
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{9}+y^{2}=1$；（2）直线 $CD$ 恒过定点 $\left(\dfrac32,0\right)$。
+% 【解析】（1）$A(-a,0)$，$B(a,0)$，$G(0,1)$，$\overrightarrow{AG}=(a,1)$，$\overrightarrow{GB}=(a,-1)$，故 $\overrightarrow{AG}\cdot\overrightarrow{GB}=a^{2}-1=8$，
+% 得 $a^{2}=9$，$E:\dfrac{x^{2}}{9}+y^{2}=1$。
+% （2）设 $P(6,t)$（$t\neq0$），$A(-3,0)$、$B(3,0)$。直线 $PA:y=\dfrac{t}{9}(x+3)$，代入 $x^{2}+9y^{2}=9$ 得
+% $(t^{2}+9)x^{2}+6t^{2}x+9t^{2}-81=0$，由 $x_{A}\cdot x_{C}=\dfrac{9t^{2}-81}{t^{2}+9}=-3x_{C}$ 得 $x_{C}=\dfrac{27-3t^{2}}{t^{2}+9}$，
+% $y_{C}=\dfrac{6t}{t^{2}+9}$；同理直线 $PB:y=\dfrac{t}{3}(x-3)$ 与椭圆联立得 $x_{D}=\dfrac{3t^{2}-27}{t^{2}+1}$，$y_{D}=\dfrac{-2t}{t^{2}+1}$。
+% 设 $CD$ 与 $x$ 轴交于 $(m,0)$，由 $C$、$D$、$(m,0)$ 共线得
+% \[
+% m=\frac{x_{C}y_{D}-x_{D}y_{C}}{y_{D}-y_{C}}
+% =\frac{\frac{27-3t^{2}}{t^{2}+9}\cdot\frac{-2t}{t^{2}+1}-\frac{3t^{2}-27}{t^{2}+1}\cdot\frac{6t}{t^{2}+9}}{\frac{-2t}{t^{2}+1}-\frac{6t}{t^{2}+9}}=\frac32,
+% \]
+% 与 $t$ 无关，故直线 $CD$ 恒过定点 $\left(\dfrac32,0\right)$。
+
+% ---- 数学 #895 | 2026-12-11 截图录入 · 2026 云南期中（“非对称韦达”专题）| 原卷第 21 题 解答 | 椭圆方程、斜率比为定值的定点与面积最值 ----
+\question 已知椭圆 $E:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 的离心率为 $\dfrac{\sqrt2}{2}$，且椭圆 $E$ 经过点 $\left(\dfrac{\sqrt6}{2},\dfrac12\right)$，过左焦点 $F$ 且与 $x$ 轴不重合的直线 $l$ 交 $E$ 于 $A$、$B$ 两点。
+\begin{parts}
+  \part 求椭圆 $E$ 的标准方程；
+  \part 若在 $x$ 轴上存在异于 $F$ 的定点 $Q$，使得直线 $QA$ 与直线 $QB$ 的斜率比值为定值，
+  \begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 求定点 $Q$ 的坐标；
+    \item 求 $\triangle ABQ$ 面积的最大值。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{2}+y^{2}=1$；（2）① $Q(-2,0)$（此时 $\dfrac{k_{QA}}{k_{QB}}=-1$ 为定值）；② $\dfrac{\sqrt2}{2}$。
+% 【解析】（1）$e^{2}=\dfrac{a^{2}-b^{2}}{a^{2}}=\dfrac12$，故 $a^{2}=2b^{2}$；又 $\dfrac{3/2}{a^{2}}+\dfrac{1/4}{b^{2}}=1$，代入得 $\dfrac{3}{4b^{2}}+\dfrac{1}{4b^{2}}=1$，
+% $b^{2}=1$，$a^{2}=2$，$E:\dfrac{x^{2}}{2}+y^{2}=1$，左焦点 $F(-1,0)$。
+% （2）① 设 $Q(x_{0},0)$，$l:x=my-1$，代入 $x^{2}+2y^{2}=2$ 得 $(m^{2}+2)y^{2}-2my-1=0$，
+% $y_{1}+y_{2}=\dfrac{2m}{m^{2}+2}$，$y_{1}y_{2}=-\dfrac{1}{m^{2}+2}$，且 $x_{i}=my_{i}-1$。
+% 记 $s=1+x_{0}$，则
+% \[
+% \frac{k_{QA}}{k_{QB}}=\frac{y_{1}\left(my_{2}-s\right)}{y_{2}\left(my_{1}-s\right)}
+% =\frac{my_{1}y_{2}-sy_{1}}{my_{1}y_{2}-sy_{2}}
+% =\frac{-\dfrac{m}{m^{2}+2}-sy_{1}}{-\dfrac{m}{m^{2}+2}-sy_{2}}.
+% \]
+% 由 $(m^{2}+2)\left(y_{1}+y_{2}\right)=2m$ 得 $-\dfrac{m}{m^{2}+2}=-\dfrac{y_{1}+y_{2}}{2}$，代入并约去公因子，比值化为
+% \[
+% \lambda=\frac{\left(\frac12+s\right)y_{1}+\frac12y_{2}}{\left(\frac12+s\right)y_{2}+\frac12y_{1}}.
+% \]
+% 该式对任意 $y_{1}\neq y_{2}$（满足 $y_{1}+y_{2}$、$y_{1}y_{2}$ 的取值）恒为常数，只能是
+% $\left(\dfrac12+s,\dfrac12\right)$ 与 $\left(\dfrac12,\dfrac12+s\right)$ 成比例，即 $\left(\dfrac12+s\right)^{2}=\dfrac14$，
+% 故 $s=0$（即 $x_{0}=-1$，$Q$ 与 $F$ 重合，舍去）或 $s=-1$（即 $x_{0}=-2$）。此时 $\lambda=-1$。
+% 所以 $Q(-2,0)$，且 $\dfrac{k_{QA}}{k_{QB}}=-1$ 恒为定值。
+% ② $S_{\triangle ABQ}=\dfrac12|AB|\cdot d(Q,l)$，其中 $|AB|=\sqrt{1+m^{2}}\,|y_{1}-y_{2}|$，
+% $|y_{1}-y_{2}|=\dfrac{2\sqrt{2}\sqrt{m^{2}+1}}{m^{2}+2}$，$d=\dfrac{|1|}{\sqrt{1+m^{2}}}$，故
+% \[
+% S=\frac12\cdot\frac{2\sqrt2\left(m^{2}+1\right)}{m^{2}+2}\cdot\frac{1}{\sqrt{1+m^{2}}}
+% =\frac{\sqrt2\sqrt{m^{2}+1}}{m^{2}+2}.
+% \]
+% 令 $u=\sqrt{m^{2}+1}\geqslant1$，则 $S=\dfrac{\sqrt2 u}{u^{2}+1}$，而 $u+\dfrac1u$ 在 $[1,+\infty)$ 上递增，故 $S$ 在 $u\geqslant1$ 上递减，
+% 当 $u=1$（即 $m=0$，$l:x=-1$）时取最大值 $\dfrac{\sqrt2}{2}$。
+
+% ---- 数学 #896 | 2026-12-11 截图录入 · 2021 菏泽二模（“非对称韦达”专题）| 原卷第 21 题 解答 | 椭圆焦点弦与准线的垂足连线交点、面积最值 ----
+\question 已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 上的点到焦点的最大距离为 $3$，最小距离为 $1$。
+\begin{parts}
+  \part 求椭圆 $C$ 的方程；
+  \part 过椭圆 $C$ 右焦点 $F_{2}$ 作直线 $l$ 与椭圆交于 $A$、$B$ 两点（$A$、$B$ 不为长轴顶点），过点 $A$、$B$ 分别作直线 $x=4$ 的垂线，垂足依次为 $E$、$F$，且直线 $AF$、$BE$ 相交于点 $G$。
+  \begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 证明：$G$ 为定点；
+    \item 求 $\triangle ABG$ 面积的最大值。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$；（2）① 定点 $G\left(\dfrac52,0\right)$；② $\dfrac94$。
+% 【解析】（1）$a+c=3$，$a-c=1$，得 $a=2$、$c=1$、$b^{2}=3$，故 $C:\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$，$F_{2}(1,0)$，右准线 $x=\dfrac{a^{2}}{c}=4$。
+% （2）① 设 $l:x=my+1$，代入 $3x^{2}+4y^{2}=12$ 得 $(3m^{2}+4)y^{2}+6my-9=0$，$y_{1}+y_{2}=-\dfrac{6m}{3m^{2}+4}$，$y_{1}y_{2}=-\dfrac{9}{3m^{2}+4}$。
+% 则 $E(4,y_{1})$、$F(4,y_{2})$。直线 $AF$ 与 $x$ 轴的交点横坐标
+% \[
+% x_{a}=\frac{4y_{1}-x_{1}y_{2}}{y_{1}-y_{2}},
+% \]
+% 直线 $BE$ 与 $x$ 轴的交点横坐标 $x_{b}=\dfrac{4y_{2}-x_{2}y_{1}}{y_{2}-y_{1}}$。由 $x_{i}=my_{i}+1$ 得
+% $x_{1}y_{2}+x_{2}y_{1}=2my_{1}y_{2}+\left(y_{1}+y_{2}\right)$，而韦达定理给出
+% $3\left(y_{1}+y_{2}\right)=3\cdot\dfrac{-6m}{3m^{2}+4}=\dfrac{-18m}{3m^{2}+4}=2m\cdot\dfrac{-9}{3m^{2}+4}=2my_{1}y_{2}$，
+% 故 $4\left(y_{1}+y_{2}\right)=x_{1}y_{2}+x_{2}y_{1}$，即 $4y_{1}-x_{1}y_{2}=4y_{2}-x_{2}y_{1}$，从而 $x_{a}=x_{b}$，
+% 即两条直线 $AF$、$BE$ 与 $x$ 轴交于同一点，$G$ 在 $x$ 轴上。
+% 再由 $my_{1}y_{2}=\dfrac32\left(y_{1}+y_{2}\right)$ 得
+% \[
+% x_{G}=\frac{4y_{1}-x_{1}y_{2}}{y_{1}-y_{2}}=\frac{4y_{1}-my_{1}y_{2}-y_{2}}{y_{1}-y_{2}}
+% =\frac{4y_{1}-\frac32\left(y_{1}+y_{2}\right)-y_{2}}{y_{1}-y_{2}}=\frac52,
+% \]
+% 与 $m$ 无关，故 $G$ 恒为定点 $\left(\dfrac52,0\right)$。
+% ② 由 $G\left(\dfrac52,0\right)$ 得
+% \[
+% S_{\triangle ABG}=\frac12|AB|\cdot d(G,l),\quad d(G,l)=\frac{\left|\frac52-1\right|}{\sqrt{1+m^{2}}}=\frac{3}{2\sqrt{1+m^{2}}},\quad |AB|=\sqrt{1+m^{2}}\left|y_{1}-y_{2}\right|,
+% \]
+% 故
+% \[
+% S=\frac34\left|y_{1}-y_{2}\right|=\frac34\cdot\frac{12\sqrt{m^{2}+1}}{3m^{2}+4}
+% =\frac{9\sqrt{m^{2}+1}}{3m^{2}+4}=\frac{9u}{3u^{2}+1}\quad\left(u=\sqrt{m^{2}+1}\geqslant1\right).
+% \]
+% $u\geqslant\dfrac{1}{\sqrt3}$ 时 $\dfrac{9u}{3u^{2}+1}$ 递减，故当 $u=1$（$m=0$，$l:x=1$）时取最大值 $\dfrac94$。
+
+% ---- 数学 #897 | 2026-12-11 截图录入 · 2014 福建模拟（“非对称韦达”专题）| 原卷第 20 题 解答 | 椭圆中向量相等求直线、斜率之比定值反求斜率 ----
+\question 椭圆 $x^{2}+\dfrac{y^{2}}{4}=1$ 短轴的左、右两个端点分别为 $A$、$B$，直线 $l:y=kx+1$ 与 $x$ 轴、$y$ 轴分别交于两点 $E$、$F$，交椭圆于两点 $C$、$D$。
+\begin{parts}
+  \part 若 $\overrightarrow{CE}=\overrightarrow{FD}$，求直线 $l$ 的方程；
+  \part 设直线 $AD$、$CB$ 的斜率分别为 $k_{1}$、$k_{2}$，若 $k_{1}:k_{2}=2:1$，求 $k$ 的值。
+\end{parts}
+% 【答案】（1）$y=2x+1$ 或 $y=-2x+1$；（2）$k=3$。
+% 【解析】$A(-1,0)$，$B(1,0)$，$E\left(-\dfrac1k,0\right)$，$F(0,1)$。
+% 由 $4x^{2}+y^{2}=4$ 与 $y=kx+1$ 联立得 $(4+k^{2})x^{2}+2kx-3=0$，设 $C(x_{1},y_{1})$、$D(x_{2},y_{2})$，则
+% $x_{1}+x_{2}=-\dfrac{2k}{4+k^{2}}$，$x_{1}x_{2}=-\dfrac{3}{4+k^{2}}$，$y_{1}+y_{2}=k(x_{1}+x_{2})+2$。
+% （1）$\overrightarrow{CE}=\overrightarrow{FD}$ 即 $E-C=D-F$，也就是 $C+D=E+F$，故
+% $x_{1}+x_{2}=-\dfrac1k$，$y_{1}+y_{2}=1$。由 $x_{1}+x_{2}=-\dfrac{2k}{4+k^{2}}=-\dfrac1k$ 得 $2k^{2}=4+k^{2}$，$k^{2}=4$，$k=\pm2$；
+% 此时 $y_{1}+y_{2}=k\left(-\dfrac1k\right)+2=1$ 恰成立。故 $l:y=2x+1$ 或 $y=-2x+1$。
+% （2）$k_{1}=k_{AD}=\dfrac{y_{2}}{x_{2}+1}$，$k_{2}=k_{CB}=\dfrac{y_{1}}{x_{1}-1}$，由 $k_{1}=2k_{2}$ 得
+% \[
+% \frac{kx_{2}+1}{x_{2}+1}=2\cdot\frac{kx_{1}+1}{x_{1}-1}
+% \]
+% 去分母整理：$(k-2)x_{1}x_{2}+(2k+1)x_{1}-(k+2)x_{2}-3=0$，代入韦达定理（$x_{1}+x_{2}$、$x_{1}x_{2}$）并化简，
+% 得 $k^{2}-9=0$，即 $k=\pm3$；结合原图 $D$ 在右上、$C$ 在左下，取 $k=3$（$k=-3$ 对应 $C$、$D$ 位置互换）。
+% 检验 $k=3$：$13x^{2}+6x-3=0$，$x_{C}=-0.764$、$x_{D}=0.302$，$k_{AD}=\dfrac{1.906}{1.302}=1.464$，$k_{CB}=\dfrac{-1.29}{-1.764}=0.731$，恰为 $2:1$。
+
+% ---- 数学 #898 | 2026-12-11 截图录入 · 2026 新高考 I 卷（“非对称韦达”专题·比值型）| 原卷第 21 题 解答 | 椭圆方程、面积比求直线、角的正切最值 ----
+\question 已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 的左焦点为 $F(-1,0)$，离心率为 $\dfrac12$。
+\begin{parts}
+  \part 求 $C$ 的方程；
+  \part 设 $O$ 为坐标原点，过 $F$ 且斜率大于 $0$ 的动直线 $l$ 与 $C$ 交于 $P$、$Q$ 两点，其中 $Q$ 在第三象限，直线 $PO$ 与 $C$ 的另一个交点为 $R$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 若 $\triangle PQR$ 的面积是 $\triangle PFO$ 的面积的 $3$ 倍，求 $l$ 的方程；
+    \item 求 $\tan\angle PQR$ 的最小值。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$；（2）（i）$y=\dfrac{\sqrt5}{2}(x+1)$；（ii）$4\sqrt3$。
+% 【解析】（1）$c=1$，$e=\dfrac ca=\dfrac12$，故 $a=2$，$b^{2}=3$，$C:\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$。
+% （2）设 $l:x=my-1\ (m>0)$，代入 $3x^{2}+4y^{2}=12$ 得 $(3m^{2}+4)y^{2}-6my-9=0$，
+% $y_{P}+y_{Q}=\dfrac{6m}{3m^{2}+4}$，$y_{P}y_{Q}=-\dfrac{9}{3m^{2}+4}$，且 $y_{Q}<0<y_{P}$；由对称性 $R=-P$。
+% （i）$S_{\triangle PFO}=\dfrac12|OF|\cdot y_{P}=\dfrac{y_{P}}{2}$；
+% $S_{\triangle PQR}=\dfrac12\left|(x_{Q}-x_{P})(y_{R}-y_{P})-(y_{Q}-y_{P})(x_{R}-x_{P})\right|$，代入 $R=-P$ 化简得 $S_{\triangle PQR}=\dfrac{y_{P}-y_{Q}}{2}$。
+% 由 $\dfrac{y_{P}-y_{Q}}{y_{P}}=3$ 得 $y_{Q}=-2y_{P}$，结合 $y_{P}+y_{Q}=\dfrac{6m}{3m^{2}+4}$、$y_{P}y_{Q}=-\dfrac{9}{3m^{2}+4}$ 得
+% $36m^{2}=9\left(3m^{2}+4\right)/2$，即 $45m^{2}=36$，$m=\dfrac{2}{\sqrt5}$，故 $l:y=\dfrac{\sqrt5}{2}(x+1)$。
+% （ii）记 $u=m$。由 $\overrightarrow{QP}=P-Q$、$\overrightarrow{QR}=-P-Q$ 得
+% \[
+% \tan\angle PQR=\frac{\left|\overrightarrow{QP}\times\overrightarrow{QR}\right|}{\overrightarrow{QP}\cdot\overrightarrow{QR}}
+% =\frac{2\left(y_{P}-y_{Q}\right)}{\left|\left|Q\right|^{2}-\left|P\right|^{2}\right|}
+% =\frac{2}{\left|\left(m^{2}+1\right)\left(y_{P}+y_{Q}\right)-2m\right|}=\frac{3m^{2}+4}{m},
+% \]
+% 即 $\tan\angle PQR=3m+\dfrac4m\geqslant2\sqrt{12}=4\sqrt3$，当且仅当 $3m=\dfrac4m$，即 $m=\dfrac{2}{\sqrt3}$（$l:y=\dfrac{\sqrt3}{2}(x+1)$）时取等号，
+% 故最小值为 $4\sqrt3$。
+
+% ---- 数学 #899 | 2026-12-11 截图录入 · 2022 福州质检（“非对称韦达”专题·系数不等型）| 原卷第 21 题 解答 | 双曲线中垂直弦、线段被平分与长度比定值 ----
+\question 平面直角坐标系 $xOy$ 中，双曲线 $C:\dfrac{x^{2}}{3}-\dfrac{y^{2}}{6}=1$ 的右焦点为 $F$，$T$ 为直线 $l:x=1$ 上一点，过 $F$ 作 $TF$ 的垂线分别交 $C$ 的左、右支于 $P$、$Q$ 两点，交 $l$ 于点 $A$。
+\begin{parts}
+  \part 证明：直线 $OT$ 平分线段 $PQ$；
+  \part 若 $|PA|=3|QF|$，求 $|TF|^{2}$ 的值。
+\end{parts}
+% 【答案】（1）见解析；（2）$12+3\sqrt7$。
+% 【解析】$c^{2}=3+6=9$，$F(3,0)$。设 $T(1,t)$，则 $\overrightarrow{TF}=(2,-t)$，过 $F$ 且垂直于 $TF$ 的直线可取方向 $(t,2)$，
+% 故其方程为 $\begin{cases}x=3+ts,\\ y=2s,\end{cases}$ 代入 $2x^{2}-y^{2}=6$ 得 $(t^{2}-2)s^{2}+6ts+6=0$。
+% 设 $P$、$Q$ 对应参数 $s_{1}$、$s_{2}$，则 $s_{1}+s_{2}=-\dfrac{6t}{t^{2}-2}$，$s_{1}s_{2}=\dfrac{6}{t^{2}-2}$；$A$ 对应 $x=1$，即 $s_{A}=-\dfrac2t$。
+% （1）$PQ$ 中点 $M$ 的坐标
+% \[
+% x_{M}=3+\frac{t\left(s_{1}+s_{2}\right)}{2}=3-\frac{3t^{2}}{t^{2}-2}=\frac{-6}{t^{2}-2},\qquad
+% y_{M}=s_{1}+s_{2}=\frac{-6t}{t^{2}-2},
+% \]
+% 故 $M=\dfrac{-6}{t^{2}-2}(1,t)$，与 $\overrightarrow{OT}=(1,t)$ 共线，即 $O$、$T$、$M$ 共线，直线 $OT$ 平分线段 $PQ$。
+% （2）$|PA|=\left|s_{1}-s_{A}\right|\sqrt{t^{2}+4}$，$|QF|=|s_{2}|\sqrt{t^{2}+4}$（$F$ 对应 $s=0$），故条件等价于
+% $\left|s_{1}+\dfrac2t\right|=3|s_{2}|$。由方程结构知 $s_{1}<s_{2}<0$，可化为 $s_{1}+\dfrac2t=3s_{2}$，
+% 于是 $4s_{2}=s_{1}+s_{2}+\dfrac2t=-\dfrac{6t}{t^{2}-2}+\dfrac2t$，$s_{1}=\dfrac{3\left(s_{1}+s_{2}\right)-\frac2t}{4}$，
+% 由 $s_{1}s_{2}=\dfrac{6}{t^{2}-2}$ 得（记 $u=t^{2}$）$u^{2}-16u+1=0$，故 $u=8+3\sqrt7$（$u>2$），
+% 所以 $|TF|^{2}=4+t^{2}=12+3\sqrt7$。
+
+% ========== 来源：2026~2027 学年第一学期 12 月调研考试 · 高三数学（19 题）==========
+
+% ---- 数学 #900 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 1 题 单选 5 分 | 集合的交与补 ----
+\question 已知全集 $U=\{-1,0,1,2,3\}$，集合 $A=\{0,1,2,3\}$，集合 $B=\{-1,0,1\}$，则 $\complement_{U}(A\cap B)=$
+\begin{choiceblock}
+  \citem{$\{-1\}$}
+  \citem{$\{0,1\}$}
+  \citem{$\{-1,2,3\}$}
+  \citem{$\{-1,0,1,3\}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$A\cap B=\{0,1\}$，故 $\complement_{U}(A\cap B)=\{-1,2,3\}$。
+
+% ---- 数学 #901 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 2 题 单选 5 分 | 向量垂直与夹角 ----
+\question 若 $|\vec a|=1$，$|\vec b|=2$，$\vec c=\vec a-\vec b$，且 $\vec c\perp\vec a$，则向量 $\vec a$，$\vec b$ 的夹角为
+\begin{choiceblock}[2]
+  \citem{$30^{\circ}$}
+  \citem{$60^{\circ}$}
+  \citem{$120^{\circ}$}
+  \citem{$150^{\circ}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$\vec c\perp\vec a\Rightarrow\vec a\cdot(\vec a-\vec b)=0\Rightarrow|\vec a|^{2}=\vec a\cdot\vec b=1$，
+% 故 $\cos\langle\vec a,\vec b\rangle=\dfrac{1}{1\times2}=\dfrac12$，夹角为 $60^{\circ}$。
+
+% ---- 数学 #902 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 3 题 单选 5 分 | 二项展开式指定项系数 ----
+\question $\left(2x-\dfrac1x\right)^{5}$ 的展开式中 $x^{3}$ 的系数为
+\begin{choiceblock}[2]
+  \citem{$-80$}
+  \citem{$-40$}
+  \citem{$40$}
+  \citem{$80$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】通项 $T_{k+1}=C_{5}^{k}(2x)^{5-k}\left(-\dfrac1x\right)^{k}=C_{5}^{k}2^{5-k}(-1)^{k}x^{5-2k}$，
+% 令 $5-2k=3$ 得 $k=1$，系数为 $C_{5}^{1}\cdot2^{4}\cdot(-1)=-80$。
+
+% ---- 数学 #903 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 4 题 单选 5 分 | 等比数列项的关系 ----
+\question 已知等比数列 $\{a_{n}\}$ 满足 $a_{1}=-1$，$a_{3}\cdot a_{5}=4\left(a_{4}-1\right)$，则 $a_{7}$ 的值为
+\begin{choiceblock}[2]
+  \citem{$-2$}
+  \citem{$-4$}
+  \citem{$-\dfrac92$}
+  \citem{$-6$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$a_{3}a_{5}=a_{4}^{2}$，故 $a_{4}^{2}-4a_{4}+4=0$，$a_{4}=2$；又 $a_{4}=a_{1}q^{3}=-q^{3}=2$，得 $q^{3}=-2$，
+% $a_{7}=a_{1}q^{6}=-(-2)^{2}=-4$。
+
+% ---- 数学 #904 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 5 题 单选 5 分 | 辅助角公式与二倍角 ----
+\question 若 $\cos\alpha-\sqrt3\sin\alpha=\dfrac23$，则 $\cos\left(\dfrac{2\pi}{3}+2\alpha\right)$ 的值为
+\begin{choiceblock}[2]
+  \citem{$-\dfrac79$}
+  \citem{$-\dfrac{\sqrt{13}}{3}$}
+  \citem{$\dfrac13$}
+  \citem{$\dfrac79$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$\cos\alpha-\sqrt3\sin\alpha=2\cos\left(\alpha+\dfrac\pi3\right)=\dfrac23$，故 $\cos\left(\alpha+\dfrac\pi3\right)=\dfrac13$。
+% $\cos\left(\dfrac{2\pi}{3}+2\alpha\right)=2\cos^{2}\left(\alpha+\dfrac\pi3\right)-1=\dfrac29-1=-\dfrac79$。
+
+% ---- 数学 #905 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 6 题 单选 5 分 | 条件概率 ----
+\question 甲、乙两名游客来到南京旅游，准备分别从中山陵、明孝陵、总统府、夫子庙、鸡鸣寺这 $5$ 个景点中随机选一个游览。记事件 $A$：“甲和乙至少有一人选夫子庙”，事件 $B$：“甲和乙选择的景点不同”，则 $P(B\mid A)=$
+\begin{choiceblock}[2]
+  \citem{$\dfrac49$}
+  \citem{$\dfrac35$}
+  \citem{$\dfrac89$}
+  \citem{$\dfrac79$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$P(A)=1-\left(\dfrac45\right)^{2}=\dfrac{9}{25}$；
+% $P(AB)=P(B)-P\left(\bar A\cap B\right)=\left(1-\dfrac15\right)-\dfrac45\cdot\dfrac35=\dfrac45-\dfrac{12}{25}=\dfrac{8}{25}$，
+% 故 $P(B\mid A)=\dfrac{P(AB)}{P(A)}=\dfrac{\frac{8}{25}}{\frac{9}{25}}=\dfrac89$。
+
+% ---- 数学 #906 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 7 题 单选 5 分 | 过圆外一点的互相垂直切线（蒙日圆）----
+\question 若直线 $l:4x-3y-m=0$ 上存在点 $P$，使过点 $P$ 作圆 $C:(x-1)^{2}+y^{2}=8$ 的两条切线可以相互垂直，则实数 $m$ 的取值范围为
+\begin{choiceblock}[2]
+  \citem{$[-6,9]$}
+  \citem{$[1,9]$}
+  \citem{$[-6,14]$}
+  \citem{$[-16,24]$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】设圆心 $C(1,0)$、半径 $r=2\sqrt2$。过 $P$ 的两条切线互相垂直时，四边形（两切线、两半径）为正方形，
+% 故 $|PC|=\sqrt2\,r=4$，即点 $P$ 的轨迹是圆 $(x-1)^{2}+y^{2}=16$。
+% 直线 $l$ 与该圆有公共点 $\iff\dfrac{|4\times1-0-m|}{5}\leqslant4\iff|4-m|\leqslant20\iff-16\leqslant m\leqslant24$。
+
+% ---- 数学 #907 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 8 题 单选 5 分 | 由导函数识别原函数的对称性与单调性解抽象不等式 ----
+\question 已知函数 $f(x)$ 及其导函数 $f'(x)=g(x)$ 的定义域均为 $\mathbf R$，若 $g(x)=\mathrm{e}^{x-1}-\mathrm{e}^{1-x}$，则不等式 $f(x+1)>f(2x-1)$ 的解集为
+\begin{choiceblock}[2]
+  \citem{$\left(-\infty,\dfrac23\right)\cup(2,+\infty)$}
+  \citem{$\left(\dfrac23,2\right)$}
+  \citem{$\left(-\infty,-\dfrac23\right)\cup(2,+\infty)$}
+  \citem{$\left(-\dfrac23,2\right)$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$g(x)=\mathrm{e}^{x-1}-\mathrm{e}^{1-x}$ 为奇函数（关于 $(1,0)$ 中心对称的变形），且 $x>1$ 时 $g(x)>0$。
+% $f(x)=\mathrm{e}^{x-1}+\mathrm{e}^{1-x}+k$，图象关于直线 $x=1$ 对称，在 $(1,+\infty)$ 上递增，
+% 故 $f(x+1)>f(2x-1)\iff|(x+1)-1|>|(2x-1)-1|\iff x^{2}>(2x-2)^{2}$
+% $\iff3x^{2}-8x+4<0\iff(3x-2)(x-2)<0\iff\dfrac23<x<2$。
+
+% ---- 数学 #908 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 9 题 多选 6 分 | 复数方程与共轭复数 ----
+\question 设复数 $z$ 满足 $z^{2}-2z+4=0$，则下列选项正确的有
+\begin{choiceblock}[2]
+  \citem{$|z|=2$}
+  \citem{$z^{3}=8$}
+  \citem{$z+\bar z=2$}
+  \citem{$z\cdot\bar z=4$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】$z=\dfrac{2\pm\sqrt{4-16}}{2}=1\pm\sqrt3\mathrm{i}$，$|z|=2$，A 对；$z=2\left(\cos\dfrac\pi3\pm\mathrm{i}\sin\dfrac\pi3\right)$，
+% $z^{3}=8\left(\cos\pi\pm\mathrm{i}\sin\pi\right)=-8$，B 错；$z+\bar z=2$，C 对；$z\bar z=|z|^{2}=4$，D 对。
+
+% ---- 数学 #909 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 10 题 多选 6 分 | 正方体中的线面垂直、线面角与二面角 ----
+% 说明：原卷 D 选项处有水印，按可辨识内容录入 "$A_1P=\frac{\sqrt{21}}{3}$、轨迹长度 $\frac{\sqrt3\pi}{3}$"，二者互相吻合。
+\question 在棱长为 $1$ 的正方体 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 中，下列选项正确的有
+\begin{choiceblock}
+  \citem{$BD_{1}\perp$ 平面 $AB_{1}C$}
+  \citem{直线 $BC$ 与平面 $AB_{1}C$ 所成角的正弦值为 $\dfrac{\sqrt3}{3}$}
+  \citem{二面角 $D_{1}-AC-B_{1}$ 的大小为 $\dfrac{\pi}{3}$}
+  \citem{点 $P$ 在平面 $BCC_{1}B_{1}$（含边界）上运动，且 $A_{1}P=\dfrac{\sqrt{21}}{3}$，则点 $P$ 的轨迹长度为 $\dfrac{\sqrt3\pi}{3}$}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】以 $A$ 为原点，$AB$、$AD$、$AA_{1}$ 为 $x$、$y$、$z$ 轴，则 $A(0,0,0)$，$B(1,0,0)$，$C(1,1,0)$，$D_{1}(0,1,1)$，$B_{1}(1,0,1)$。
+% A：$\overrightarrow{BD_{1}}=(-1,1,1)$，$\overrightarrow{AB_{1}}=(1,0,1)$，$\overrightarrow{AC}=(1,1,0)$，
+% $\overrightarrow{BD_{1}}\cdot\overrightarrow{AB_{1}}=0$，$\overrightarrow{BD_{1}}\cdot\overrightarrow{AC}=0$，故 $BD_{1}\perp$ 平面 $AB_{1}C$，A 对。
+% B：平面 $AB_{1}C$ 的法向量 $\vec n=\overrightarrow{BD_{1}}=(-1,1,1)$，$\overrightarrow{BC}=(0,1,0)$，
+% $\sin\theta=\dfrac{\left|\vec n\cdot\overrightarrow{BC}\right|}{|\vec n|\left|\overrightarrow{BC}\right|}=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$，B 对。
+% C：平面 $ACD_{1}$ 的法向量 $\vec m=(1,-1,1)$，$\cos\langle\vec n,\vec m\rangle=\dfrac{-1-1+1}{3}=-\dfrac13$，
+% 二面角为 $\arccos\dfrac13\approx70.5^{\circ}\neq\dfrac{\pi}{3}$，C 错。
+% D：平面 $BCC_{1}B_{1}$ 为 $x=1$，$A_{1}(0,0,1)$，设 $P(1,y,z)$，则 $A_{1}P^{2}=1+y^{2}+(z-1)^{2}=\dfrac73$，
+% 即 $y^{2}+(z-1)^{2}=\dfrac43$：以 $B_{1}(1,0,1)$ 为圆心、$\dfrac{2}{\sqrt3}$ 为半径的圆在正方形内的部分为四分之一圆弧，
+% 长 $\dfrac12\pi\cdot\dfrac{2}{\sqrt3}=\dfrac{\sqrt3\pi}{3}$，D 对。
+
+% ---- 数学 #910 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 11 题 多选 6 分 | 分段递推数列的通项、差分与前 $n$ 项和 ----
+\question 已知数列 $\{a_{n}\}$ 满足 $a_{1}=0$，$a_{n+1}=\begin{cases}a_{n}+n+1, & n\text{ 为奇数},\\[2pt]a_{n}+n, & n\text{ 为偶数},\end{cases}$ 则下列选项正确的有
+\begin{choiceblock}[2]
+  \citem{$a_{5}=12$}
+  \citem{$a_{2n}=2n$}
+  \citem{$a_{2n+1}-a_{2n-1}=4n$}
+  \citem{$\displaystyle\sum_{k=1}^{80}(-1)^{k-1}a_{k}=-1640$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】逐项算：$a_{2}=2$，$a_{3}=4$，$a_{4}=8$，$a_{5}=12$，A 对；$a_{4}=8\neq4$，B 错。
+% 由 $a_{2n+1}=a_{2n}+2n=a_{2n-1}+(2n-1)+1+2n=a_{2n-1}+4n$ 得 C 对。
+% 又 $a_{2k}=a_{2k-1}+2k$，故 $(-1)^{k-1}a_{k}$ 的相邻两项之和为 $a_{2k-1}-a_{2k}=-2k$，
+% 前 $80$ 项和为 $\displaystyle\sum_{k=1}^{40}(-2k)=-2\cdot\frac{40\times41}{2}=-1640$，D 对。
+
+% ---- 数学 #911 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 12 题 填空 5 分 | 过曲线上一点的切线 ----
+\question 直线 $y=2x+b$ 是曲线 $y=\ln x$ 的一条切线，则实数 $b=$ \underline{\hspace{2.6cm}}。
+% 【答案】$-1-\ln2$
+% 【解析】设切点 $(x_{0},\ln x_{0})$，则 $\dfrac{1}{x_{0}}=2$，$x_{0}=\dfrac12$，切点为 $\left(\dfrac12,-\ln2\right)$，
+% 代入 $y=2x+b$ 得 $-\ln2=1+b$，$b=-1-\ln2$。
+
+% ---- 数学 #912 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 13 题 填空 5 分 | 由奇偶性与单调性确定三角函数的初相与频率 ----
+\question 已知函数 $f(x)=2\sin(\omega x+\varphi)\left(\omega>0,0<\varphi<\pi\right)$ 是偶函数，且在区间 $\left(0,\dfrac\pi3\right)$ 上单调递减，$f\left(\dfrac\pi4\right)=1$，则 $\omega=$ \underline{\hspace{2.6cm}}。
+% 【答案】$\dfrac43$
+% 【解析】偶函数且 $0<\varphi<\pi$，故 $\varphi=\dfrac\pi2$，$f(x)=2\cos\omega x$。
+% 在 $\left(0,\dfrac\pi3\right)$ 上递减需 $\omega\cdot\dfrac\pi3\leqslant\pi$，即 $\omega\leqslant3$。
+% 由 $2\cos\dfrac{\omega\pi}{4}=1$ 得 $\dfrac{\omega\pi}{4}=\pm\dfrac\pi3+2k\pi$，即 $\omega=\dfrac43+8k$ 或 $\omega=-\dfrac43+8k$（$k\in\mathbf Z$）。
+% 因 $0<\omega\leqslant3$，只能 $\omega=\dfrac43$（此时 $\omega x\in\left(0,\dfrac{4\pi}{9}\right)\subset(0,\pi)$，$f$ 在 $\left(0,\dfrac\pi3\right)$ 上确为减函数）。
+% 而 $\omega=\dfrac{20}{3}>3$ 时 $f$ 在 $\left(0,\dfrac\pi3\right)$ 上已不是单调递减，舍去。故 $\omega=\dfrac43$。
+
+% ---- 数学 #913 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 14 题 填空 5 分 | 正四面体棱中点间距离的分布与期望 ----
+\question 棱长为 $1$ 的正四面体 $ABCD$ 的 $6$ 条棱各取中点，共 $6$ 个点。从中随机取 $2$ 个点，记随机变量 $X$ 为两点间距离，则 $E(X)=$ \underline{\hspace{2.6cm}}。
+% 【答案】$\dfrac{4+\sqrt2}{10}$
+% 【解析】$6$ 个中点两两配对共 $C_{6}^{2}=15$ 对。同一顶点的两条棱的中点有 $4\times C_{3}^{2}=12$ 对，
+% 其距离为对应棱长的一半，即 $\dfrac12$；其余 $3$ 对是一对对棱的中点，距离为正四面体对棱中点距离 $\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}$。
+% 故 $E(X)=\dfrac{1}{15}\left(12\times\dfrac12+3\times\dfrac{\sqrt2}{2}\right)=\dfrac{6+\frac{3\sqrt2}{2}}{15}=\dfrac{4+\sqrt2}{10}$。
+
+
+% ---- 数学 #914 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 15 题 解答 13 分 | 三点定圆、直线截圆的弦长与三角形面积 ----
+\question （13 分）已知平面直角坐标系中四点：$O(0,0)$，$A(1,\sqrt3)$，$B(1,-\sqrt3)$，$C(0,4)$。
+\begin{parts}
+  \part 求 $\triangle AOB$ 外接圆 $Q$ 的方程；
+  \part 过点 $C$ 且倾斜角为 $\dfrac{3\pi}{4}$ 的直线与圆 $Q$ 交于 $E$、$F$ 两点，求 $\triangle EOF$ 的面积。
+\end{parts}
+% 【答案】（1）$(x-2)^{2}+y^{2}=4$；（2）$4$。
+% 【解析】（1）设圆 $Q:x^{2}+y^{2}+Dx+Ey+F=0$，过 $O$ 得 $F=0$；过 $A$、$B$ 得
+% $4+D+\sqrt3E=0$ 与 $4+D-\sqrt3E=0$，两式相减得 $E=0$，回代得 $D=-4$。
+% 故 $Q:x^{2}+y^{2}-4x=0$，即 $(x-2)^{2}+y^{2}=4$，圆心 $(2,0)$，半径 $2$。
+% （2）直线方程 $y=-x+4$，即 $x+y-4=0$。圆心到直线的距离 $d=\dfrac{|2-4|}{\sqrt2}=\sqrt2$，
+% 弦长 $|EF|=2\sqrt{4-2}=2\sqrt2$；原点 $O$ 到直线的距离为 $\dfrac{4}{\sqrt2}=2\sqrt2$，
+% 故 $S_{\triangle EOF}=\dfrac12|EF|\cdot2\sqrt2=\dfrac12\cdot2\sqrt2\cdot2\sqrt2=4$。
+
+% ---- 数学 #915 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 16 题 解答 15 分 | 三角恒等变换求角、中线长的计算 ----
+\question （15 分）在 $\triangle ABC$ 中，已知 $\cos A=\dfrac35$，$\sin(A-B)=\dfrac{\sqrt2}{10}$。
+\begin{parts}
+  \part 求 $\cos B$；
+  \part 若 $D$ 为边 $BC$ 的中点，且 $\triangle ABC$ 的面积为 $14$，求 $AD$ 的长。
+\end{parts}
+% 【答案】（1）$\dfrac{\sqrt2}{2}$（即 $B=\dfrac\pi4$）；（2）$\sqrt{29}$。
+% 【解析】（1）由 $\cos A=\dfrac35$ 且 $A\in(0,\pi)$ 得 $\sin A=\dfrac45$；因 $\sin(A-B)>0$ 且 $A<\dfrac\pi2$，故 $A-B\in\left(0,\dfrac\pi2\right)$，
+% $\cos(A-B)=\sqrt{1-\dfrac{2}{100}}=\dfrac{7\sqrt2}{10}$。于是
+% \[
+% \cos B=\cos\left[A-(A-B)\right]=\cos A\cos(A-B)+\sin A\sin(A-B)
+% =\frac35\cdot\frac{7\sqrt2}{10}+\frac45\cdot\frac{\sqrt2}{10}=\frac{25\sqrt2}{50}=\frac{\sqrt2}{2},
+% \]
+% 又 $B\in(0,\pi)$，故 $B=\dfrac\pi4$，$\sin B=\dfrac{\sqrt2}{2}$，$C=\dfrac{3\pi}{4}-A$。
+% （2）由正弦定理 $a:b:c=\sin A:\sin B:\sin C$，其中
+% $\sin C=\sin\left(A+B\right)=\sin A\cos B+\cos A\sin B=\dfrac45\cdot\dfrac{\sqrt2}{2}+\dfrac35\cdot\dfrac{\sqrt2}{2}=\dfrac{7\sqrt2}{10}$，
+% 故 $a:b:c=\dfrac45:\dfrac{\sqrt2}{2}:\dfrac{7\sqrt2}{10}=4\sqrt2:5:7$。设 $a=4\sqrt2t$，$b=5t$，$c=7t$，
+% 由 $S=\dfrac12bc\sin A=14$ 得 $\dfrac12\cdot5t\cdot7t\cdot\dfrac45=14$，$t=1$，即 $a=4\sqrt2$，$b=5$，$c=7$。
+% 由中线长公式（$D$ 为 $BC$ 中点）：
+% \[
+% AD^{2}=\frac{2b^{2}+2c^{2}-a^{2}}{4}=\frac{2\times25+2\times49-32}{4}=29,
+% \]
+% 故 $AD=\sqrt{29}$。
+
+% ---- 数学 #916 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 17 题 解答 15 分 | 连胜即止的比赛：分布列与截尾期望 ----
+\question （15 分）甲、乙两选手进行象棋比赛，没有和局，每局甲胜概率为 $\dfrac12$，比赛进行到有 $1$ 人连胜两局时结束。记 $X$ 为比赛的局数，$P(X=n)\ (n\in\mathbf{N}^{*},\ n\geqslant2)$ 表示比赛进行 $n$ 局结束的概率。
+\begin{parts}
+  \part 求 $P(X=3)$ 及 $P(X=4)$；
+  \part 两人约定，至多比赛 $10$ 场，若第 $10$ 场还未分出胜负，也结束比赛，求 $E(X)$。
+\end{parts}
+% 【答案】（1）$P(X=3)=\dfrac14$，$P(X=4)=\dfrac18$；（2）$E(X)=\dfrac{767}{256}$。
+% 【解析】（1）$X=3$ 时前两局必一胜一负、第 $3$ 局与第 $2$ 局同一人胜：共 $2$ 种，概率 $2\times\left(\dfrac12\right)^{3}=\dfrac14$。
+% $X=4$ 时前 $3$ 局两胜者交替（否则前 $2$ 局或第 $2,3$ 局已连胜），如甲、乙、甲、甲：共 $2$ 种，$2\times\left(\dfrac12\right)^{4}=\dfrac18$。
+% （2）$n=2,3,\cdots,9$ 时，前 $n-1$ 局两胜者必须交替，第 $n$ 局与第 $n-1$ 局同人，共 $2$ 种，故 $P(X=n)=2\left(\dfrac12\right)^{n}=\left(\dfrac12\right)^{n-1}$；
+% 第 $10$ 场结束（含前 $9$ 局未分胜负）的概率为 $P(X=10)=2\left(\dfrac12\right)^{9}=\dfrac1{256}$。
+% 于是
+% \[
+% E(X)=\sum_{n=2}^{9}n\left(\frac12\right)^{n-1}+10\cdot\frac{1}{256}
+% =\frac{757}{256}+\frac{10}{256}=\frac{767}{256}.
+% \]
+% （其中 $\displaystyle\sum_{n=2}^{9}n\left(\frac12\right)^{n-1}=\frac{757}{256}$ 可由错位相减法求得。）
+
+% ---- 数学 #917 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 18 题 解答 17 分 | 正四棱柱中四点共面、点面距与线面角 ----
+\question （17 分）如图，在正四棱柱 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 中，$AB=2$，$AA_{1}=4$。点 $A_{2}$、$B_{2}$、$C_{2}$、$D_{2}$ 分别在棱 $AA_{1}$、$BB_{1}$、$CC_{1}$、$DD_{1}$ 上，$AA_{2}=1$，$BB_{2}=DD_{2}=2$，$CC_{2}=3$。
+\begin{center}
+  \includegraphics[width=5.6cm]{图/数学-917题图.png}
+\end{center}
+\begin{parts}
+  \part 证明：四点 $A_{2}$、$B_{2}$、$C_{2}$、$D_{2}$ 共面；
+  \part 若点 $P$ 在棱 $BB_{1}$ 上且 $B_{1}P=1$，$E$ 是 $CD$ 的中点。
+  \begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 求点 $P$ 到平面 $A_{2}B_{2}C_{2}D_{2}$ 的距离；
+    \item 连接 $EP$ 交平面 $A_{2}B_{2}C_{2}D_{2}$ 于点 $G$，求直线 $B_{1}G$ 与平面 $A_{2}B_{2}C_{2}D_{2}$ 所成角的正弦值。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）见解析；（2）① $\dfrac{\sqrt6}{3}$；② $\dfrac{2\sqrt{14}}{9}$。
+% 【解析】以 $A$ 为原点，$AB$、$AD$、$AA_{1}$ 为 $x$、$y$、$z$ 轴建立空间直角坐标系，则
+% $A(0,0,0)$，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，
+% $A_{2}(0,0,1)$，$B_{2}(2,0,2)$，$C_{2}(2,2,3)$，$D_{2}(0,2,2)$。
+% （1）$\overrightarrow{A_{2}B_{2}}=(2,0,1)$，$\overrightarrow{D_{2}C_{2}}=(2,0,1)$，二者相等，
+% 故 $A_{2}B_{2}\parallel D_{2}C_{2}$ 且相等，四边形 $A_{2}B_{2}C_{2}D_{2}$ 为平行四边形，四点共面。
+% （2）平面 $A_{2}B_{2}C_{2}D_{2}$ 的法向量：$\overrightarrow{A_{2}B_{2}}=(2,0,1)$，$\overrightarrow{A_{2}D_{2}}=(0,2,1)$，叉积得 $\vec n=(1,1,-2)$，
+% 平面方程为 $x+y-2z+2=0$（过 $A_{2}(0,0,1)$，可验 $B_{2}$、$C_{2}$、$D_{2}$ 均满足）。
+% ① $B_{1}(2,0,4)$，$B_{1}P=1$ 且 $P$ 在棱 $BB_{1}$ 上，故 $P(2,0,3)$，
+% $d=\dfrac{|2+0-6+2|}{\sqrt{1+1+4}}=\dfrac{2}{\sqrt6}=\dfrac{\sqrt6}{3}$。
+% ② $E$ 为 $CD$ 中点，$E(1,2,0)$。线段 $EP$ 上点 $Q=(1,2,0)+t(1,-2,3)$，代入平面方程：
+% $(1+t)+(2-2t)-2(3t)+2=5-7t=0$，$t=\dfrac57$，故 $G\left(\dfrac{12}{7},\dfrac47,\dfrac{15}{7}\right)$。
+% $\overrightarrow{B_{1}G}=\left(-\dfrac27,\dfrac47,-\dfrac{13}{7}\right)$，$\left|\overrightarrow{B_{1}G}\right|=\dfrac{\sqrt{4+16+169}}{7}=\dfrac{3\sqrt{21}}{7}$，
+% \[
+% \sin\theta=\frac{\left|\overrightarrow{B_{1}G}\cdot\vec n\right|}{\left|\overrightarrow{B_{1}G}\right|\left|\vec n\right|}
+% =\frac{\left|\frac{-2+4+26}{7}\right|}{\frac{3\sqrt{21}}{7}\cdot\sqrt6}=\frac{28}{3\sqrt{126}}=\frac{2\sqrt{14}}{9}.
+% \]
+
+% ---- 数学 #918 | 2026-12-11 截图录入 · 2026-2027学年第一学期 12 月调研考试（高三）| 原卷第 19 题 解答 17 分 | “平衡区间”的判定与含参恒成立 ----
+\question （17 分）若存在实数 $m<n$，使得 $F(x)$ 在 $[m,n]$ 上先增后减（或先减后增），且 $F(m)=F(n)$，则称 $[m,n]$ 为 $F(x)$ 的“平衡区间”。
+已知函数 $f(x)=\mathrm{e}^{x}\sin x$\quad$\left(f'(x)=\mathrm{e}^{x}\left(\sin x+\cos x\right)=\sqrt2\,\mathrm{e}^{x}\sin\left(x+\dfrac\pi4\right)\right)$。
+\begin{parts}
+  \part 判断 $f(x)$ 在 $[0,\pi]$ 上是否存在平衡区间，并说明理由；
+  \part 设 $h(x)=\mathrm{e}^{x}\sin x-kx$，$k\in\mathbf R$。
+  \begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 若 $h(x)$ 在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上不存在平衡区间，求 $k$ 的取值范围；
+    \item 若 $[m,n]$ 是 $h(x)$ 在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上的平衡区间，且 $\mathrm{e}^{m}\sin m+\mathrm{e}^{n}\sin n>k(m+n)+c$ 恒成立，求实数 $c$ 的最大值。
+  \end{enumerate}
+\end{parts}
+% 【答案】（1）存在，$[0,\pi]$ 就是；（2）① $k\leqslant-\mathrm{e}^{\frac{3\pi}{2}}$ 或 $k\geqslant-\mathrm{e}^{\pi}$；② $2\pi\mathrm{e}^{\pi}$。
+% 【解析】（1）$x\in[0,\pi]$ 时 $\sin\left(x+\dfrac\pi4\right)$ 在 $\left[0,\dfrac{3\pi}{4}\right)$ 上为正、在 $\left(\dfrac{3\pi}{4},\pi\right]$ 上为负，
+% 故 $f$ 在 $\left[0,\dfrac{3\pi}{4}\right]$ 上递增、在 $\left[\dfrac{3\pi}{4},\pi\right]$ 上递减；又 $f(0)=\mathrm{e}^{0}\sin0=0$，$f(\pi)=\mathrm{e}^{\pi}\sin\pi=0$，
+% 即 $f(0)=f(\pi)$。故 $[0,\pi]$ 是 $f(x)$ 的平衡区间，存在。
+% （2）记 $\varphi(x)=\mathrm{e}^{x}\left(\sin x+\cos x\right)$，则 $h'(x)=\varphi(x)-k$，$\varphi'(x)=2\mathrm{e}^{x}\cos x$。
+% 在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上 $\cos x<0$，$\varphi$ 单调递减，值域为 $\left[-\mathrm{e}^{\frac{3\pi}{2}},-\mathrm{e}^{\pi}\right]$。
+% 于是 $h'$ 在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上单调递减。
+% ① $h$ 不单调 $\iff h'(\pi)>0>h'\left(\dfrac{3\pi}{2}\right)\iff-\mathrm{e}^{\pi}-k>0>-\mathrm{e}^{\frac{3\pi}{2}}-k\iff-\mathrm{e}^{\frac{3\pi}{2}}<k<-\mathrm{e}^{\pi}$。
+% 而 $h$ 存在平衡区间 $\iff h$ 在区间上不单调（在内部极值点两侧取等值点即可），
+% 故不存在平衡区间 $\iff k\leqslant-\mathrm{e}^{\frac{3\pi}{2}}$ 或 $k\geqslant-\mathrm{e}^{\pi}$。
+% ② 由 $h(m)=h(n)$ 得 $\mathrm{e}^{m}\sin m+\mathrm{e}^{n}\sin n=k(m+n)+2h(m)$，待证式等价于 $c<2h(m)$ 恒成立。
+% 由（2）①，平衡区间存在时 $-\mathrm{e}^{\frac{3\pi}{2}}<k<-\mathrm{e}^{\pi}$，$h$ 在 $\left[\pi,x_{0}\right]$ 上递增（$x_{0}$ 为 $h$ 的极大值点），
+% 故 $h(m)\geqslant h(\pi)=-k\pi$，从而 $c\leqslant-2k\pi$。又 $k<-\mathrm{e}^{\pi}$，故 $-2k\pi>2\pi\mathrm{e}^{\pi}$ 恒成立，
+% 所以 $c$ 的最大值为 $2\pi\mathrm{e}^{\pi}$。
+
+% ========== 来源：湖南长沙市雅礼中学 2026—2027 学年高三上学期 10 月阶段检测 · 数学（27H，19 题）==========
+% 说明：同一份卷另有 6 页排版（题号 27H，用户另存为“高三数学二”），内容与本题完全相同，只录一次。
+
+% ---- 数学 #919 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 1 题 单选 5 分 | 全称量词命题的否定 ----
+\question 已知命题 $p:\forall x\in\mathbf{Z}$，$x^{2}\in\mathbf{N}$，则命题 $p$ 的否定为
+\begin{choiceblock}
+  \citem{$\exists x\in\mathbf{Z}$，$x^{2}\notin\mathbf{N}$}
+  \citem{$\forall x\in\mathbf{Z}$，$x^{2}\notin\mathbf{N}$}
+  \citem{$\forall x\notin\mathbf{Z}$，$x^{2}\in\mathbf{N}$}
+  \citem{$\exists x\notin\mathbf{Z}$，$x^{2}\notin\mathbf{N}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】全称量词命题的否定是存在量词命题，只否定结论、不改范围，故为“$\exists x\in\mathbf{Z}$，$x^{2}\notin\mathbf{N}$”。
+
+% ---- 数学 #920 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 2 题 单选 5 分 | 百分位数 ----
+\question 样本数据 $12$，$15$，$16$，$17$，$18$，$20$，$22$，$23$ 的 $75\%$ 分位数为
+\begin{choiceblock}[2]
+  \citem{$19$}
+  \citem{$20$}
+  \citem{$21$}
+  \citem{$22$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】共 $8$ 个数，$8\times0.75=6$ 为整数，故 $75\%$ 分位数为第 $6$ 个与第 $7$ 个数据的平均数，即 $\dfrac12(20+22)=21$。
+
+% ---- 数学 #921 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 3 题 单选 5 分 | 复数的除法与几何意义 ----
+\question 复数 $z=\dfrac{\left|1-\sqrt3\mathrm{i}\right|}{1+\mathrm{i}}$ 在复平面内对应的点位于
+\begin{choiceblock}[2]
+  \citem{第一象限}
+  \citem{第二象限}
+  \citem{第三象限}
+  \citem{第四象限}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$\left|1-\sqrt3\mathrm{i}\right|=2$，$z=\dfrac{2}{1+\mathrm{i}}=\dfrac{2(1-\mathrm{i})}{2}=1-\mathrm{i}$，对应点 $(1,-1)$ 在第四象限。
+
+% ---- 数学 #922 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 4 题 单选 5 分 | 空间线面位置关系的判断 ----
+\question 已知直线 $l$，$m$，$n$ 与平面 $\alpha$，$\beta$，则下列命题正确的是
+\begin{choiceblock}[2]
+  \citem{若 $\alpha\parallel\beta$，$l\subset\alpha$，$n\subset\beta$，则 $l\parallel n$}
+  \citem{若 $\alpha\perp\beta$，$l\subset\alpha$，则 $l\perp\beta$}
+  \citem{若 $l\perp n$，$m\perp n$，则 $l\parallel m$}
+  \citem{若 $l\perp\alpha$，$l\parallel\beta$，则 $\alpha\perp\beta$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】A 中 $l$ 与 $n$ 可能异面；B 中 $l$ 与 $\beta$ 可能平行、相交或含于 $\beta$；C 中 $l$ 与 $m$ 可能相交、异面；
+% D 中 $l\parallel\beta$ 时过 $l$ 的平面与 $\beta$ 的交线 $l'\parallel l$，而 $l\perp\alpha$ 得 $l'\perp\alpha$，$l'\subset\beta$，故 $\alpha\perp\beta$。
+
+% ---- 数学 #923 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 5 题 单选 5 分 | 抛物线焦半径与等差数列 ----
+\question 已知 $F$ 是抛物线 $C:x^{2}=4y$ 的焦点，$P$，$Q$，$R$ 三点在抛物线 $C$ 上，若 $|FP|$，$|FQ|$，$|FR|$ 成等差数列，则 $P$，$Q$，$R$ 三点
+\begin{choiceblock}[2]
+  \citem{横坐标成等差数列}
+  \citem{横坐标成等比数列}
+  \citem{纵坐标成等差数列}
+  \citem{纵坐标成等比数列}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$x^{2}=4y$ 的焦点 $F(0,1)$，准线 $y=-1$，由定义 $|FP|=y_{P}+1$，同理 $|FQ|=y_{Q}+1$、$|FR|=y_{R}+1$。
+% $|FP|,|FQ|,|FR|$ 成等差 $\iff y_{P},y_{Q},y_{R}$ 成等差，故选 C。
+
+% ---- 数学 #924 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 6 题 单选 5 分 | 换底公式与基本不等式 ----
+\question 设 $a>0$ 且 $a\neq1$，$b>0$ 且 $b\neq1$，若 $\dfrac{1}{\log_{a}3}+\dfrac{1}{\log_{b}3}=1$，则 $a+9b$ 的最小值是
+\begin{choiceblock}[2]
+  \citem{$3$}
+  \citem{$6\sqrt3$}
+  \citem{$9$}
+  \citem{$18$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$\dfrac{1}{\log_{a}3}=\log_{3}a$，故条件即 $\log_{3}a+\log_{3}b=\log_{3}(ab)=1$，$ab=3$。
+% 于是 $a+9b\geqslant2\sqrt{9ab}=6\sqrt3$，当且仅当 $a=9b=3\sqrt3$ 时取等号。
+
+% ---- 数学 #925 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 7 题 单选 5 分 | 覆盖计数：集合对 $(A,B)$ 满足 $A\cup B=U$ ----
+\question 集合 $U=\{x\in\mathbf{N}^{*}\mid x\leqslant2026\}$，集合 $A\subseteq U$，$B\subseteq U$，则满足 $A\cup B=U$ 的集合对 $(A,B)$ 有
+\begin{choiceblock}[2]
+  \citem{$2^{2025}$ 个}
+  \citem{$2026^{2}$ 个}
+  \citem{$2^{2026}$ 个}
+  \citem{$3^{2026}$ 个}
+\end{choiceblock}
+% 【答案】D
+% 【解析】对 $U$ 中每个元素，只需决定它归 $A$（不归 $B$）、归 $B$（不归 $A$）、或同时归 $A$、$B$，共 $3$ 种。
+% $2026$ 个元素独立选择，故 $A\cup B=U$ 的集合对有 $3^{2026}$ 个。
+
+% ---- 数学 #926 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 8 题 单选 5 分 | 正态分布概率函数图象的对称性 ----
+\question 已知连续型随机变量 $\xi$ 服从正态分布 $N\left(\dfrac12,\dfrac14\right)$，记函数 $f(x)=P(\xi\leqslant x)$，则 $f(x)$ 的图象
+\begin{choiceblock}[2]
+  \citem{关于直线 $x=\dfrac12$ 对称}
+  \citem{关于直线 $x=\dfrac14$ 对称}
+  \citem{关于点 $\left(\dfrac12,\dfrac12\right)$ 成中心对称}
+  \citem{关于点 $\left(\dfrac14,\dfrac14\right)$ 成中心对称}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$\mu=\dfrac12$，$\sigma=\dfrac12$，密度曲线关于 $x=\dfrac12$ 对称，故 $f(x)=P(\xi\leqslant x)$ 满足
+% $f(x)+f(1-x)=P(\xi\leqslant x)+P(\xi\leqslant1-x)=P(\xi\leqslant x)+P(\xi\geqslant x)=1$，
+% 即 $f$ 的图象关于点 $\left(\dfrac12,\dfrac12\right)$ 中心对称；$f$ 单调递增，不关于直线 $x=\dfrac12$ 对称。
+
+% ---- 数学 #927 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 9 题 多选 6 分 | 互斥、对立、独立事件的辨析 ----
+\question 下列说法错误的是
+\begin{choiceblock}
+  \citem{若 $A$，$B$ 为两个事件，则“$A$ 与 $B$ 互斥”是“$A$ 与 $B$ 相互对立”的充分不必要条件}
+  \citem{若 $A$，$B$ 为两个事件，且 $A$ 与 $B$ 互斥，则 $P(A+B)=P(A)+P(B)$}
+  \citem{若 $P(A)>0$，$P(B)>0$，则事件 $A$，$B$ 相互独立与事件 $A$，$B$ 互斥可以同时成立}
+  \citem{若事件 $A$，$B$ 满足 $P(A)+P(B)=1$，则 $A$ 与 $B$ 相互对立}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A 错：对立 $\Rightarrow$ 互斥，反之不成立，应为必要不充分条件。
+% B 对：互斥时 $P(A+B)=P(A)+P(B)$ 成立。
+% C 错：独立时 $P(AB)=P(A)P(B)>0$，互斥时 $P(AB)=0$，不能同时成立。
+% D 错：从 $1,2,3,4$ 中随机取一个，$A$=“数字不大于 $2$”、$B$=“数字为奇数”，$P(A)=P(B)=\dfrac12$，但 $A\cap B=\{1\}\neq\varnothing$，不对立。
+
+% ---- 数学 #928 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 10 题 多选 6 分 | 等比数列前 $n$ 项积与单调性 ----
+\question 已知等比数列 $\{a_{n}\}$ 的各项均为正数，公比为 $q$，记数列 $\{a_{n}\}$ 的前 $n$ 项积为 $T_{n}$，且 $T_{19}>1$，$T_{20}<1$，则下列说法正确的是
+\begin{choiceblock}[2]
+  \citem{$q>1$}
+  \citem{$a_{9}>1$}
+  \citem{当 $n=10$ 时，$T_{n}$ 取最大值}
+  \citem{$a_{10}+a_{11}-1>a_{10}a_{11}$}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】$T_{19}=a_{10}^{19}>1$ 得 $a_{10}>1$；$T_{20}=(a_{10}a_{11})^{10}<1$ 得 $a_{10}a_{11}<1$，故 $a_{11}<1$，
+% 从而 $q=\dfrac{a_{11}}{a_{10}}<1$，A 错；$a_{9}=\dfrac{a_{10}}{q}>a_{10}>1$，B 对。
+% 因 $q<1$ 且 $a_{n}>0$，当 $n\leqslant10$ 时 $a_{n}\geqslant a_{10}>1$，当 $n\geqslant11$ 时 $a_{n}\leqslant a_{11}<1$，
+% 故 $T_{n}$ 在 $n\leqslant10$ 时递增、$n\geqslant10$ 时递减，$n=10$ 时取最大值，C 对。
+% $a_{10}+a_{11}-1-a_{10}a_{11}=(a_{10}-1)(1-a_{11})>0$，D 对。
+
+% ---- 数学 #929 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 11 题 多选 6 分 | 三次函数三个零点的韦达定理与成等差、成等比 ----
+\question 若函数 $f(x)=x^{3}-3x^{2}+ax+b$ 有三个不同的零点 $x_{1}$，$x_{2}$，$x_{3}$，则下列说法正确的是
+\begin{choiceblock}[2]
+  \citem{$a>3$}
+  \citem{$\dfrac{1}{f'(x_{1})}+\dfrac{1}{f'(x_{2})}+\dfrac{1}{f'(x_{3})}=0$}
+  \citem{若 $x_{1}$，$x_{2}$，$x_{3}$ 成等差数列，则 $a+b=2$}
+  \citem{若 $x_{1}$，$x_{2}$，$x_{3}$ 成等比数列，则 $a^{3}=27b$}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】$f'(x)=3x^{2}-6x+a$，三个零点要求 $f$ 有两个极值点且异号，$f'$ 有两个不等零点，$\Delta=36-12a>0$，$a<3$，A 错。
+% 由 $f(x)=(x-x_{1})(x-x_{2})(x-x_{3})$ 得 $f'(x_{1})=(x_{1}-x_{2})(x_{1}-x_{3})$ 等，故
+% \[
+% \sum\frac{1}{f'(x_{i})}=\frac{(x_{2}-x_{3})+(x_{3}-x_{1})+(x_{1}-x_{2})}{(x_{1}-x_{2})(x_{2}-x_{3})(x_{3}-x_{1})}=0,
+% \]
+% B 对。三根之和 $x_{1}+x_{2}+x_{3}=3$，两两积之和 $=a$，三根之积 $=-b$。
+% 若成等差，$x_{2}=1$，且 $a=x_{1}x_{2}+x_{2}x_{3}+x_{1}x_{3}=x_{2}(x_{1}+x_{3})+x_{1}x_{3}=2+x_{1}x_{3}$，$b=-x_{1}x_{2}x_{3}=-x_{1}x_{3}$，
+% 故 $a+b=2$，C 对。若成等比，$x_{2}^{2}=x_{1}x_{3}$，$-b=x_{2}^{3}$，$a=x_{2}(x_{1}+x_{3})+x_{2}^{2}=3x_{2}$，故 $a^{3}=27x_{2}^{3}=-27b$，D 错。
+
+% ---- 数学 #930 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 12 题 填空 5 分 | 直线的法向量 ----
+\question 若 $\vec n=(1,2)$ 是直线 $l:ax+y-1=0$ 的一个法向量，则实数 $a$ 的值为\underline{\hspace{2.6cm}}。
+% 【答案】$\dfrac12$
+% 【解析】直线的法向量为 $(a,1)$，与 $(1,2)$ 共线，故 $2a=1$，$a=\dfrac12$。
+
+% ---- 数学 #931 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 13 题 填空 5 分 | 等边三角形顶点轨迹与向量最值 ----
+\question 在平面直角坐标系 $xOy$ 中，$\left|\overrightarrow{OA}\right|=\left|\overrightarrow{OB}\right|=\left|\overrightarrow{AB}\right|=\sqrt3$。设 $C(1,2)$，则 $\left|2\overrightarrow{CA}+\overrightarrow{AB}\right|$ 的最小值为\underline{\hspace{2.6cm}}。
+% 【答案】$2\sqrt5-3$
+% 【解析】$\triangle OAB$ 为边长 $\sqrt3$ 的正三角形。设 $AB$ 中点为 $D$，则 $|OD|=\dfrac{\sqrt3}{2}\cdot\sqrt3=\dfrac32$，
+% 且 $2\overrightarrow{CA}+\overrightarrow{AB}=2\overrightarrow{CA}+\left(\overrightarrow{CB}-\overrightarrow{CA}\right)=\overrightarrow{CA}+\overrightarrow{CB}=2\overrightarrow{CD}$。
+% $D$ 的轨迹是以 $O$ 为圆心、$\dfrac32$ 为半径的圆，$|OC|=\sqrt5$，故 $|CD|\geqslant\sqrt5-\dfrac32$，
+% 所求最小值为 $2\sqrt5-3$。
+
+% ---- 数学 #932 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 14 题 填空 5 分 | 指数方程与三次式取值范围 ----
+\question 已知实数 $a$，$b$ 满足 $3^{a}+5^{b}=9^{a}+25^{b}$，则 $27^{a}+125^{b}$ 的取值范围为\underline{\hspace{2.6cm}}。
+% 【答案】$(1,2]$
+% 【解析】令 $x=3^{a}>0$，$y=5^{b}>0$，条件即 $x+y=x^{2}+y^{2}$。设 $t=x+y$，则 $xy=\dfrac{t^{2}-t}{2}$，
+% 由 $xy>0$ 得 $t>1$；由 $x^{2}+y^{2}\geqslant\dfrac{(x+y)^{2}}{2}$ 得 $t\leqslant2$，故 $t\in(1,2]$。
+% 又 $27^{a}+125^{b}=x^{3}+y^{3}=t^{3}-3xyt=t^{3}-\dfrac{3t(t^{2}-t)}{2}=\dfrac{t^{2}(3-t)}{2}$，
+% 该式在 $(1,2]$ 上递增，$t\to1^{+}$ 时趋于 $1$，$t=2$ 时为 $2$，故取值范围为 $(1,2]$。
+
+
+% ---- 数学 #933 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 15 题 解答 13 分 | 向量数量积化三角函数、值域与三角形面积范围 ----
+\question （13 分）已知向量 $\vec a=(1,\sqrt3)$，$\vec b=(\sin2x,\cos2x)$，函数 $f(x)=\vec a\cdot\vec b+1$。
+\begin{parts}
+  \part 若 $x\in\left[0,\dfrac\pi2\right]$，求函数 $f(x)$ 的值域；
+  \part 在锐角 $\triangle ABC$ 中，内角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$，$f(B)=2$，$b=2$，求 $\triangle ABC$ 的面积的取值范围。
+\end{parts}
+% 【答案】（1）$[1-\sqrt3,3]$；（2）$(2,\sqrt2+1]$。
+% 【解析】（1）$f(x)=\sin2x+\sqrt3\cos2x+1=2\sin\left(2x+\dfrac\pi3\right)+1$。
+% $x\in\left[0,\dfrac\pi2\right]$ 时 $2x+\dfrac\pi3\in\left[\dfrac\pi3,\dfrac{4\pi}{3}\right]$，$\sin\in\left[-\dfrac{\sqrt3}{2},1\right]$，
+% 故 $f(x)\in\left[1-\sqrt3,3\right]$。
+% （2）$f(B)=2$ 得 $\sin\left(2B+\dfrac\pi3\right)=\dfrac12$，又 $2B+\dfrac\pi3\in\left(\dfrac\pi3,\dfrac{7\pi}{3}\right)$ 且 $B$ 为锐角，
+% 故 $2B+\dfrac\pi3=\dfrac{5\pi}{6}$，$B=\dfrac\pi4$。由正弦定理 $\dfrac{b}{\sin B}=2\sqrt2$，得 $a=2\sqrt2\sin A$，$c=2\sqrt2\sin C$，
+% \[
+% S=\frac12ac\sin B=2\sqrt2\sin A\sin C,\qquad C=\frac{3\pi}{4}-A,\ A\in\left(\frac\pi4,\frac\pi2\right).
+% \]
+% $\sin A\sin C=\dfrac12\left[\cos\left(2A-\dfrac{3\pi}{4}\right)+\dfrac{\sqrt2}{2}\right]$，而 $2A-\dfrac{3\pi}{4}\in\left(-\dfrac\pi4,\dfrac\pi4\right)$，
+% $\cos\left(2A-\dfrac{3\pi}{4}\right)\in\left(\dfrac{\sqrt2}{2},1\right]$，故 $S\in(2,\sqrt2+1]$。
+
+% ---- 数学 #934 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 16 题 解答 15 分 | 椭圆定义的周长、焦点弦下两斜率之比为定值 ----
+\question （15 分）已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 的离心率为 $\dfrac12$，左、右顶点分别为 $A$，$B$，左、右焦点分别为 $F_{1}$，$F_{2}$。过右焦点 $F_{2}$ 的直线 $l$ 交椭圆于点 $M$，$N$，且 $\triangle F_{1}MN$ 的周长为 $16$。
+\begin{parts}
+  \part 求椭圆 $C$ 的标准方程；
+  \part 记直线 $AM$，$BN$ 的斜率分别为 $k_{1}$，$k_{2}$，证明：$\dfrac{k_{1}}{k_{2}}$ 为定值。
+\end{parts}
+% 【答案】（1）$\dfrac{x^{2}}{16}+\dfrac{y^{2}}{12}=1$；（2）定值 $\dfrac13$。
+% 【解析】（1）$\triangle F_{1}MN$ 的周长 $=|MF_{1}|+|MF_{2}|+|NF_{1}|+|NF_{2}|=4a=16$，故 $a=4$；
+% 又 $e=\dfrac ca=\dfrac12$，$c=2$，$b^{2}=16-4=12$，$C:\dfrac{x^{2}}{16}+\dfrac{y^{2}}{12}=1$，$F_{2}(2,0)$，$A(-4,0)$，$B(4,0)$。
+% （2）设 $l:x=my+2$（$l$ 不与 $x$ 轴重合），代入 $3x^{2}+4y^{2}=48$ 得
+% $\left(3m^{2}+4\right)y^{2}+12my-36=0$，$y_{1}+y_{2}=-\dfrac{12m}{3m^{2}+4}$，$y_{1}y_{2}=-\dfrac{36}{3m^{2}+4}$。
+% \[
+% \frac{k_{1}}{k_{2}}=\frac{\frac{y_{1}}{x_{1}+4}}{\frac{y_{2}}{x_{2}-4}}=\frac{y_{1}\left(my_{2}-2\right)}{y_{2}\left(my_{1}+6\right)}
+% =\frac{my_{1}y_{2}-2y_{1}}{my_{1}y_{2}+6y_{2}}.
+% \]
+% 由 $y_{1}+y_{2}=-\dfrac{12m}{3m^{2}+4}$ 得 $m=\dfrac{3m^{2}+4}{-12}\left(y_{1}+y_{2}\right)$，从而
+% $my_{1}y_{2}=m\cdot y_{1}y_{2}$ 与 $-36m$ 的关系给出
+% \[
+% my_{1}y_{2}=-\frac{36m}{3m^{2}+4}=3\left(y_{1}+y_{2}\right),
+% \]
+% 代入得 $k_{1}/k_{2}$ 的分子 $=3\left(y_{1}+y_{2}\right)-2y_{1}=y_{1}+3y_{2}$，分母 $=3\left(y_{1}+y_{2}\right)+6y_{2}=3\left(y_{1}+3y_{2}\right)$，
+% 故 $\dfrac{k_{1}}{k_{2}}=\dfrac13$ 为定值。
+
+% ---- 数学 #935 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 17 题 解答 15 分 | 圆锥中平行关系的证明与三个角的三角恒等关系 ----
+\question （15 分）如图，$AB$ 是圆 $O$ 的直径，点 $C$ 是圆 $O$ 上异于点 $A$，$B$ 的点，直线 $PC\perp$ 平面 $ABC$，点 $E$，$F$ 分别是 $PA$，$PC$ 的中点。记平面 $BEF$ 与平面 $ABC$ 的交线为 $l$。
+\begin{center}
+  \includegraphics[width=5.8cm]{图/数学-935题图.png}
+\end{center}
+\begin{parts}
+  \part 证明：$l\parallel$ 平面 $PAC$；
+  \part 设直线 $l$ 与圆 $O$ 的另一个交点为 $D$，且点 $Q$ 满足 $\overrightarrow{DQ}=\dfrac12\overrightarrow{CP}$，记直线 $PQ$ 与平面 $ABC$ 所成的角、异面直线 $PQ$ 与 $EF$ 所成的角、平面 $BEF$ 与平面 $ABC$ 的夹角分别为 $\theta$，$\alpha$，$\beta$。证明：$\sin\theta=\sin\alpha\sin\beta$。
+\end{parts}
+% 【答案】见解析
+% 【解析】（1）在 $\triangle PAC$ 中，$E$、$F$ 分别是 $PA$、$PC$ 的中点，故 $EF\parallel AC$。
+% 又 $EF\subset$ 平面 $BEF$，$AC\not\subset$ 平面 $BEF$，故 $AC\parallel$ 平面 $BEF$；
+% 而 $AC\subset$ 平面 $ABC$，平面 $BEF\cap$ 平面 $ABC=l$，故 $l\parallel AC$。
+% 又 $AC\subset$ 平面 $PAC$，$l\not\subset$ 平面 $PAC$，所以 $l\parallel$ 平面 $PAC$。
+% （2）$AB$ 为直径，故 $AC\perp BC$；由（1）$l\parallel AC$，$l$ 与圆的另一交点为 $D$，故 $BD\parallel AC$，从而 $BD\perp BC$。
+% $PC\perp$ 平面 $ABC$，$BC$、$BD\subset$ 平面 $ABC$，故 $PC\perp BC$，$PC\perp BD$；
+% 又 $PC\cap BC=C$，$PC$、$BC\subset$ 平面 $PBC$，故 $BD\perp$ 平面 $PBC$，而 $BF\subset$ 平面 $PBC$，故 $BD\perp BF$。
+% 因平面 $BEF\cap$ 平面 $ABC=BD$，故 $\angle CBF$ 为二面角 $B-EF-C$ 的平面角（即平面 $BEF$ 与平面 $ABC$ 的夹角），
+% 在 $\mathrm{Rt}\triangle BCF$ 中 $\sin\beta=\dfrac{CF}{BF}$。
+% 连接 $DF$：由 $\overrightarrow{DQ}=\dfrac12\overrightarrow{CP}$ 且 $\overrightarrow{FP}=\dfrac12\overrightarrow{CP}$ 得 $\overrightarrow{DQ}=\overrightarrow{FP}$，四边形 $QDFP$ 为平行四边形，
+% 故 $PQ\parallel DF$；又 $EF\parallel BD$，故 $\angle BDF$ 为异面直线 $PQ$ 与 $EF$ 所成的角，
+% 在 $\mathrm{Rt}\triangle BDF$（$BD\perp DF$，因 $DF\subset$ 平面 $PBC$）中 $\sin\alpha=\dfrac{BF}{DF}$。
+% 又 $PQ\parallel DF$，$PC\perp$ 平面 $ABC$ 得 $DF$ 在平面 $ABC$ 上的射影为 $CD$，
+% 故直线 $PQ$ 与平面 $ABC$ 所成的角等于 $\angle CDF$，$\sin\theta=\dfrac{CF}{DF}$。
+% 于是 $\sin\alpha\sin\beta=\dfrac{BF}{DF}\cdot\dfrac{CF}{BF}=\dfrac{CF}{DF}=\sin\theta$。
+
+
+% ---- 数学 #936 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 18 题 解答 17 分 | 含参对数型函数的极值点个数与“中点导数大于割线斜率” ----
+\question （17 分）已知函数 $f(x)=x\ln x-a\left(x^{2}-1\right)$，$a\in\mathbf R$。
+\begin{parts}
+  \part 当 $a=0$ 时，证明：$f(x)\geqslant x-1$；
+  \part 讨论 $f(x)$ 的极值点个数；
+  \part 若 $f(x)$ 有两个极值点 $x_{1}$，$x_{2}$（$x_{1}<x_{2}$），证明：$f'\left(\dfrac{x_{1}+x_{2}}{2}\right)>\dfrac{f(x_{2})-f(x_{1})}{x_{2}-x_{1}}$。
+\end{parts}
+% 【答案】（1）见解析；（2）当 $0<a<\dfrac12$ 时有 $2$ 个极值点，当 $a\leqslant0$ 或 $a\geqslant\dfrac12$ 时无极值点；（3）见解析。
+% 【解析】（1）$a=0$ 时 $f(x)=x\ln x$，令 $g(x)=x\ln x-x+1$（$x>0$），$g'(x)=\ln x$，
+% $g$ 在 $(0,1)$ 上递减、在 $(1,+\infty)$ 上递增，$g(x)\geqslant g(1)=0$，即 $f(x)\geqslant x-1$。
+% （2）$f'(x)=\ln x+1-2ax=x\left[\dfrac{\ln x+1}{x}-2a\right]$（$x>0$）。记 $h(x)=\dfrac{\ln x+1}{x}$，
+% $h'(x)=-\dfrac{\ln x}{x^{2}}$，$h$ 在 $(0,1)$ 上递增、在 $(1,+\infty)$ 上递减，$h(1)=1$，
+% 且 $x\to0^{+}$ 时 $h\to-\infty$，$x\to+\infty$ 时 $h\to0^{+}$。
+% 故 $f'(x)$ 的符号由 $h(x)-2a$ 决定：
+% 若 $a\leqslant0$，则 $h(x)>0\geqslant2a$，$f'>0$，$f$ 单调递增，无极值点；
+% 若 $a\geqslant\dfrac12$，则 $h(x)\leqslant1\leqslant2a$，$f'\leqslant0$（$a=\dfrac12$ 时仅 $x=1$ 处为 $0$），$f$ 单调递减，无极值点；
+% 若 $0<a<\dfrac12$，则 $h(x)=2a$ 有两解 $x_{1}<1<x_{2}$，$f'$ 在 $(0,x_{1})$ 上为负、$(x_{1},x_{2})$ 上为正、$(x_{2},+\infty)$ 上为负，
+% $f$ 在 $x_{1}$ 处取极小值、在 $x_{2}$ 处取极大值，有 $2$ 个极值点。
+% （3）由 $f'(x_{1})=f'(x_{2})=0$ 得 $\ln x_{1}+1=2ax_{1}$，$\ln x_{2}+1=2ax_{2}$，两式相减得
+% \[
+% 2a=\frac{\ln x_{2}-\ln x_{1}}{x_{2}-x_{1}}.
+% \]
+% 记 $m=\dfrac{x_{1}+x_{2}}{2}$，则
+% \[
+% f'(m)=\ln m+1-2am,\qquad
+% \frac{f(x_{2})-f(x_{1})}{x_{2}-x_{1}}=\frac{x_{2}\ln x_{2}-x_{1}\ln x_{1}}{x_{2}-x_{1}}-2am,
+% \]
+% 故待证不等式等价于 $\ln m+1>\dfrac{x_{2}\ln x_{2}-x_{1}\ln x_{1}}{x_{2}-x_{1}}$，即 $m\ln m$ 的中点导数大于该弦的斜率。
+% 令 $\varphi(x)=x\ln x$，$u=\dfrac{x_{2}-x_{1}}{2}>0$，$H(u)=\varphi(m+u)-\varphi(m-u)-2u\varphi'(m)$，则 $H(0)=0$，且
+% \[
+% H'(u)=\varphi'(m+u)+\varphi'(m-u)-2\varphi'(m)
+% =\int_{m}^{m+u}\varphi''(t)\,\mathrm{d}t-\int_{m-u}^{m}\varphi''(t)\,\mathrm{d}t<0
+% \]
+% （因 $\varphi''(t)=\dfrac1t$ 在 $(0,+\infty)$ 上递减）。故 $H(u)<0$，即 $\dfrac{\varphi(x_{2})-\varphi(x_{1})}{x_{2}-x_{1}}<\varphi'(m)$，
+% 从而原不等式成立。
+
+% ---- 数学 #937 | 2026-12-11 截图录入 · 长沙雅礼中学 2026—2027 高三上 10 月阶段检测 | 原卷第 19 题 解答 17 分 | “$k$ 阶跳跃等差数列”的通项、前 $n$ 项和与概率不等式 ----
+\question （17 分）若存在正整数 $k$，使得对任意正整数 $n$，都有 $a_{n+k+1}-a_{n}=d\ (d>0)$，则称数列 $\{a_{n}\}$ 为“$k$ 阶跳跃等差数列”。
+\begin{parts}
+  \part 已知数列 $\{a_{n}\}$ 为 $1$ 阶跳跃等差数列，且 $d=2$，$a_{1}=1$，$a_{2}=0$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=0.1em,topsep=0.15em]
+    \item 求 $a_{3}$，$a_{6}$；
+    \item 求 $\{a_{n}\}$ 的前 $n$ 项和 $S_{n}$。
+  \end{enumerate}
+  \part 已知 $\{a_{n}\}$ 为 $k$ 阶跳跃等差数列，且 $d=2^{k}$，$a_{1}=1$，$a_{2}=a_{3}=\cdots=a_{k+1}=0$，从 $\{a_{n}\}$ 的前 $4^{k}\ (k\geqslant2)$ 项中任选 $1$ 项，记该项大于 $2^{k+1}$ 的概率为 $p_{k}$，证明：$p_{2}+p_{3}+\cdots+p_{k}>k-\dfrac74$。
+\end{parts}
+% 【答案】（1）（i）$a_{3}=3$，$a_{6}=4$；（ii）$S_{n}=\begin{cases}\dfrac{n^{2}-n+2}{2}, & n\text{ 为奇数},\\[4pt]\dfrac{n^{2}-n}{2}, & n\text{ 为偶数};\end{cases}$（2）见解析。
+% 【解析】（1）（i）$a_{3}=a_{1}+2=3$，$a_{4}=a_{2}+2=2$，$a_{5}=a_{3}+2=5$，$a_{6}=a_{4}+2=4$。
+% （ii）奇数项 $a_{2k-1}=1+2(k-1)=2k-1$，偶数项 $a_{2k}=0+2(k-1)=2k-2$。
+% $S_{2m}=m^{2}+m(m-1)=2m^{2}-m$，故 $n=2m$ 时 $S_{n}=\dfrac{n^{2}-n}{2}$；
+% $S_{2m+1}=S_{2m}+a_{2m+1}=2m^{2}-m+(2m+1)=2m^{2}+m+1$，故 $n=2m+1$ 时 $S_{n}=\dfrac{n^{2}-n+2}{2}$。
+% （2）由 $a_{n+k+1}=a_{n}+2^{k}$ 知数列按“每 $k+1$ 项一层”递推：$a_{1}=1$，$a_{2}=\cdots=a_{k+1}=0$，
+% $a_{k+2}=1+2^{k}$，$a_{k+3}=\cdots=a_{2k+2}=2^{k}$，$a_{2k+3}=1+2^{k+1}$，$\cdots$。
+% 用归纳可得：前 $4^{k}$ 项中大于 $2^{k+1}$ 的项数为 $4^{k}-3k-2$（$k=2$ 时为 $8$ 项，如 $a_{7},a_{10},a_{11},\cdots$），
+% 故 $p_{k}=\dfrac{4^{k}-3k-2}{4^{k}}=1-\dfrac{3k+2}{4^{k}}$。
+% 于是
+% \[
+% \sum_{i=2}^{k}p_{i}=(k-1)-\sum_{i=2}^{k}\frac{3i+2}{4^{i}}.
+% \]
+% 而 $\displaystyle\sum_{i=2}^{k}\frac{3i+2}{4^{i}}<\sum_{i=2}^{+\infty}\frac{3i+2}{4^{i}}=\frac34$
+% （用错位相减：$\displaystyle\sum_{i=2}^{+\infty}\frac{i}{4^{i}}=\frac{4}{9}-\frac14=\frac{7}{36}$，$\displaystyle\sum_{i=2}^{+\infty}\frac{1}{4^{i}}=\frac16$，合计 $3\cdot\dfrac{7}{36}+\dfrac16=\dfrac34$），
+% 所以 $p_{2}+p_{3}+\cdots+p_{k}>(k-1)-\dfrac34=k-\dfrac74$。
+
+% ========== 来源：2026 级高一年级第 1 学期期中调研试题 · 数学（120 分；现有第 5、6、8 页）==========
+% 说明：用户提供的截图只有第 5 页（1—7 题）、第 6 页（8—14 题）、第 8 页（18、19 题），
+% 第 7 页（15—17 题）缺图，故本卷只归档 16 题（1—14、18、19）。
+
+% ---- 数学 #938 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 1 题 单选 5 分 | 集合的并集 ----
+\question 已知集合 $M=\{x\mid x^{2}-x-2=0\}$，$N=\{-1,0\}$，则 $M\cup N=$
+\begin{choiceblock}[2]
+  \citem{$\{-1\}$}
+  \citem{$\{-1,0,2\}$}
+  \citem{$\{0\}$}
+  \citem{$\varnothing$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$x^{2}-x-2=0$ 的解为 $2,-1$，故 $M=\{2,-1\}$，$M\cup N=\{-1,0,2\}$。
+
+% ---- 数学 #939 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 2 题 单选 5 分 | 分段函数求值 ----
+\question 已知函数 $f(x)=\begin{cases}x^{2}, & x<2,\\[2pt]x-5, & x\geqslant2,\end{cases}$ 则 $f(f(-2))=$
+\begin{choiceblock}[2]
+  \citem{$-1$}
+  \citem{$1$}
+  \citem{$2$}
+  \citem{$4$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$f(-2)=(-2)^{2}=4\geqslant2$，故 $f(f(-2))=f(4)=4-5=-1$。
+
+% ---- 数学 #940 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 3 题 单选 5 分 | 充分必要条件的判断 ----
+\question “$a>1$ 且 $b>2025$”是“$a+b>2026$”的
+\begin{choiceblock}[2]
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$a>1$ 且 $b>2025$ 时 $a+b>2026$ 成立；反之 $a=3000$、$b=-1$ 时 $a+b>2026$ 但 $b>2025$ 不成立，
+% 故为充分不必要条件。
+
+% ---- 数学 #941 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 4 题 单选 5 分 | 幂函数的解析式 ----
+\question 已知 $f(x)$ 是幂函数，且满足 $f(4)=8f(2)$，那么 $f(3)$ 的值是
+\begin{choiceblock}[2]
+  \citem{$\dfrac13$}
+  \citem{$\sqrt3$}
+  \citem{$9$}
+  \citem{$27$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】设 $f(x)=x^{\alpha}$，则 $4^{\alpha}=8\cdot2^{\alpha}$，即 $2^{2\alpha}=2^{3+\alpha}$，$2\alpha=3+\alpha$，$\alpha=3$，
+% 故 $f(3)=27$。
+
+% ---- 数学 #942 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 5 题 单选 5 分 | “拆项配凑”用基本不等式求最值 ----
+\question 已知 $x>-1$，则 $x+\dfrac{2}{x+1}$ 的最小值是
+\begin{choiceblock}[2]
+  \citem{$2\sqrt2$}
+  \citem{$2\sqrt2-1$}
+  \citem{$4$}
+  \citem{$3$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$x+\dfrac{2}{x+1}=(x+1)+\dfrac{2}{x+1}-1\geqslant2\sqrt2-1$，当且仅当 $x+1=\sqrt2$，即 $x=\sqrt2-1$ 时取等号。
+
+% ---- 数学 #943 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 6 题 单选 5 分 | 奇偶性与单调性的辨析 ----
+\question 下列函数中，既是奇函数，又在 $(0,+\infty)$ 上单调递减的是
+\begin{choiceblock}[2]
+  \citem{$f(x)=-\dfrac1x$}
+  \citem{$f(x)=x^{3}$}
+  \citem{$f(x)=-x^{3}$}
+  \citem{$f(x)=x^{-2}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$-\dfrac1x$ 与 $x^{3}$ 在 $(0,+\infty)$ 上递增；$x^{-2}$ 是偶函数；$-x^{3}$ 是奇函数且在 $(0,+\infty)$ 上递减。
+
+% ---- 数学 #944 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 7 题 单选 5 分 | 对数运算与指数式互化 ----
+\question 生物丰富度指数 $d=\dfrac{S-1}{\ln N}$ 是河流水质的一个评价指标，其中 $S$，$N$ 分别表示河流中的生物种类数与生物个体总数。生物丰富度指数 $d$ 越大，水质越好。如果某河流治理前后的生物种类数 $S$ 没有变化，生物个体总数由 $N_{1}$ 变为 $N_{2}$，生物丰富度指数由 $3$ 提高到 $4$，则
+\begin{choiceblock}[2]
+  \citem{$3N_{2}=4N_{1}$}
+  \citem{$4N_{2}=3N_{1}$}
+  \citem{$N_{2}^{3}=N_{1}^{4}$}
+  \citem{$N_{1}^{3}=N_{2}^{4}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$\dfrac{S-1}{\ln N_{1}}=3$，$\dfrac{S-1}{\ln N_{2}}=4$，两式相除得 $\dfrac{\ln N_{2}}{\ln N_{1}}=\dfrac34$，
+% 即 $4\ln N_{2}=3\ln N_{1}$，$N_{2}^{4}=N_{1}^{3}$。
+
+% ---- 数学 #945 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 8 题 单选 5 分 | 分式不等式解集恰含 3 个自然数 ----
+\question 已知集合 $A=\left\{x\in\mathbf{N}^{*}\mid\dfrac{m-1}{x-1}\geqslant1\right\}$ 中恰有 $3$ 个元素，则实数 $m$ 的取值范围是
+\begin{choiceblock}[2]
+  \citem{$3\leqslant m<4$}
+  \citem{$3<m\leqslant4$}
+  \citem{$4\leqslant m<5$}
+  \citem{$4<m\leqslant5$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$x=1$ 时不等式无意义；$x\geqslant2$ 时 $x-1>0$，不等式化为 $m-1\geqslant x-1$，即 $x\leqslant m$。
+% 故 $A=\{2,3,\cdots,\lfloor m\rfloor\}$，恰有 $3$ 个元素即 $\lfloor m\rfloor=4$，故 $4\leqslant m<5$。
+
+% ---- 数学 #946 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 9 题 多选 6 分 | 不等式性质与根式比较 ----
+\question 若实数 $a$，$b$，$c$ 满足 $ab\neq0$，则下列不等式一定成立的是
+\begin{choiceblock}[2]
+  \citem{若 $a>b$，则 $a-c>b-c$}
+  \citem{若 $a>b$，则 $ac^{2}>bc^{2}$}
+  \citem{若 $a>b$，则 $\dfrac1a<\dfrac1b$}
+  \citem{若 $\sqrt a>\sqrt b$，则 $a>b$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】A 对（同减一个数不等号方向不变）；B 错（$c=0$ 时两边相等）；C 错（$a=1,b=-1$ 反例）；
+% D 对（由 $\sqrt a,\sqrt b$ 有意义得 $a,b\geqslant0$，两边平方即可）。
+
+% ---- 数学 #947 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 10 题 多选 6 分 | 命题否定、奇偶性与函数值域 ----
+\question 下列命题是真命题的是
+\begin{choiceblock}
+  \citem{命题 $p:\forall x>0$，$x^{2}+x\geqslant0$ 的否定是：$\exists x\leqslant0$，使 $x^{2}+x<0$}
+  \citem{若 $f(x)$ 的定义域为 $\mathbf R$，且 $f(-1)=f(1)$，则 $f(x)$ 是偶函数}
+  \citem{若 $f(x)$ 的定义域为 $\mathbf R$，且 $f(1)>f(-1)$，则 $f(x)$ 一定不是减函数}
+  \citem{函数 $f(x)=\sqrt{2-x}+x$ 值域为 $\left(-\infty,\dfrac94\right]$}
+\end{choiceblock}
+% 【答案】CD
+% 【解析】A 错：否定应为“$\exists x>0$，$x^{2}+x<0$”，范围不能改。
+% B 错：偶函数要求对一切 $x$ 有 $f(-x)=f(x)$，仅一对点相等不够。
+% C 对：减函数应满足 $f(1)\leqslant f(-1)$，与 $f(1)>f(-1)$ 矛盾。
+% D 对：令 $t=\sqrt{2-x}\geqslant0$，则 $x=2-t^{2}$，$f=-(t-\frac12)^{2}+\dfrac94\leqslant\dfrac94$，且 $t\to+\infty$ 时 $f\to-\infty$，
+% 故值域为 $\left(-\infty,\dfrac94\right]$。
+
+% ---- 数学 #948 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 11 题 多选 6 分 | 含参二次方程韦达定理与基本不等式 ----
+\question 已知关于 $x$ 的方程 $x^{2}-(a+2b)x+ab=0$ 有两个不相等的实根 $x_{1}$，$x_{2}$，且正实数 $a$，$b$ 满足 $a(a-1)+2ab=0$，则
+\begin{choiceblock}[2]
+  \citem{$x_{1}x_{2}$ 的最大值为 $\dfrac18$}
+  \citem{$\dfrac{a+b}{x_{1}x_{2}}$ 的最小值为 $3+2\sqrt2$}
+  \citem{$x_{1}^{2}+x_{2}^{2}$ 的最小值为 $\dfrac34$}
+  \citem{$\sqrt{x_{1}}+\sqrt{x_{2}}$ 的最大值为 $1+\dfrac{\sqrt2}{2}$}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】由 $a(a-1)+2ab=0$ 且 $a>0$ 得 $a+2b=1$；又 $x_{1}+x_{2}=a+2b=1$，$x_{1}x_{2}=ab$，
+% 且 $\Delta=1-4ab>0$，即 $ab<\dfrac14$。
+% A：$ab\leqslant\dfrac{(a+2b)^{2}}{8}=\dfrac18$，当 $a=\dfrac12,b=\dfrac14$ 时取到，对。
+% B：$\dfrac{a+b}{ab}=\dfrac1b+\dfrac1a$，由 $\left(\dfrac1a+\dfrac1b\right)(a+2b)\geqslant(1+\sqrt2)^{2}=3+2\sqrt2$ 得最小值为 $3+2\sqrt2$，对。
+% C：$x_{1}^{2}+x_{2}^{2}=(x_{1}+x_{2})^{2}-2x_{1}x_{2}=1-2ab\geqslant1-\dfrac14=\dfrac34$，对。
+% D：$\left(\sqrt{x_{1}}+\sqrt{x_{2}}\right)^{2}=1+2\sqrt{ab}\leqslant1+\dfrac{1}{\sqrt2}$，故最大值应为 $\sqrt{1+\dfrac{\sqrt2}{2}}$，D 错。
+
+% ---- 数学 #949 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 12 题 填空 5 分 | 有限定义域上的值域 ----
+\question 若函数 $f(x)=x^{2}$ 的定义域为 $\{-2,-1,0,1,2\}$，则 $f(x)$ 的值域为\underline{\hspace{2.6cm}}。
+% 【答案】$\{0,1,4\}$
+% 【解析】逐一代入：$f(0)=0$，$f(\pm1)=1$，$f(\pm2)=4$，故值域为 $\{0,1,4\}$。
+
+% ---- 数学 #950 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 13 题 填空 5 分 | 换底公式的代数表示 ----
+\question 已知 $\lg2=a$，$\lg3=b$，则 $\log_{5}9=$\underline{\hspace{2.6cm}}。（用含 $a$，$b$ 的代数式表示）
+% 【答案】$\dfrac{2b}{1-a}$
+% 【解析】$\log_{5}9=\dfrac{\lg9}{\lg5}=\dfrac{2\lg3}{1-\lg2}=\dfrac{2b}{1-a}$。
+
+% ---- 数学 #951 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 14 题 填空 5 分 | 分段函数存在最小值求参 ----
+\question 已知 $f(x)=\begin{cases}\left|x-a\right|+1, & x>1,\\[2pt]a^{x}+a, & x\leqslant1,\end{cases}$（$a>0$，$a\neq1$），若 $f(x)$ 有最小值，则实数 $a$ 的取值范围是\underline{\hspace{2.6cm}}。
+% 【答案】$\left(0,\dfrac23\right]\cup(1,+\infty)$
+% 【解析】当 $0<a<1$ 时，$x\leqslant1$ 上 $a^{x}$ 递减，最小值 $f(1)=2a$；$x>1$ 时 $a<1$，$f(x)=x-a+1$ 递增，
+% 下确界为 $x\to1^{+}$ 时的 $2-a$（取不到）。要有最小值，需 $2a\leqslant2-a$，即 $a\leqslant\dfrac23$。
+% 当 $a>1$ 时，$x>1$ 上 $f(x)=|x-a|+1$ 在 $x=a$ 处取最小值 $1$；$x\leqslant1$ 上 $f(x)>a>1$，故最小值 $1$ 可取到，恒成立。
+% 综上 $a\in\left(0,\dfrac23\right]\cup(1,+\infty)$。
+
+% ---- 数学 #952 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 18 题 解答 17 分 | 含绝对值的指数型函数：解方程、存在性求参与奇偶性组合的最小值 ----
+\question （17 分）已知函数 $f(x)=4^{x}+a\left|2^{x}-1\right|$，$a\in\mathbf R$。
+\begin{parts}
+  \part 当 $a=-2$ 时，求方程 $f(x)=10$ 的解；
+  \part 若存在 $x\in[1,2]$，使得 $f(x)\leqslant1$，求实数 $a$ 的取值范围；
+  \part 若函数 $g(x)=f(x)+f(-x)$ 在 $\mathbf R$ 上的最小值为 $-3$，求实数 $a$ 的值。
+\end{parts}
+% 【答案】（1）$x=2$；（2）$a\leqslant-3$；（3）$a=-2\sqrt5$。
+% 【解析】（1）令 $t=2^{x}>0$。$t\geqslant1$ 时 $f=t^{2}-2(t-1)=10$，即 $t^{2}-2t-8=0$，$t=4$，$x=2$；
+% $0<t<1$ 时 $t^{2}-2(1-t)=10$，$t^{2}+2t-12=0$，$t=\sqrt{13}-1>1$，不合。故 $x=2$。
+% （2）$x\in[1,2]$ 时 $t=2^{x}\in[2,4]$，$f=t^{2}+a(t-1)\leqslant1$，即 $a\leqslant\dfrac{1-t^{2}}{t-1}=-(t+1)$。
+% 存在这样的 $x$ 等价于 $a\leqslant\max_{t\in[2,4]}\left[-(t+1)\right]=-3$，故 $a\leqslant-3$。
+% （3）$g(x)=t^{2}+\dfrac{1}{t^{2}}+a\left(|t-1|+\left|\dfrac1t-1\right|\right)=t^{2}+\dfrac{1}{t^{2}}+a\left|t-\dfrac1t\right|$
+% （因 $|1-t|/t$ 与 $|t-1|/t$，且 $|t-\frac1t|=\frac{|t^{2}-1|}{t}$）。令 $u=t-\dfrac1t\in\mathbf R$，则 $t^{2}+\dfrac{1}{t^{2}}=u^{2}+2$，
+% $g=u^{2}+a|u|+2$。若 $a\geqslant0$，最小值 $2\neq-3$；若 $a<0$，当 $|u|=-\dfrac a2$ 时取最小值 $2-\dfrac{a^{2}}{4}=-3$，
+% 得 $a^{2}=20$，$a=-2\sqrt5$（此时 $|u|=\sqrt5$ 可取到）。
+
+% ---- 数学 #953 | 2026-12-11 截图录入 · 2026 级高一第 1 学期期中调研 | 原卷第 19 题 解答 17 分 | 区间长度、不等式组解集长度与二次函数值域反求定义域长度 ----
+\question （17 分）定义区间 $(m,n)$、$[m,n]$、$(m,n]$、$[m,n)$ 的长度均为 $n-m$。
+\begin{parts}
+  \part 设不等式 $x^{2}-6x+8\leqslant0$ 的解集为区间 $A$，求 $A$ 的长度；
+  \part 若不等式组 $\begin{cases}1\leqslant2^{x-2}\leqslant64,\\[2pt]x^{2}+3tx-4\leqslant0\end{cases}$ 解集构成的各区间的长度和等于 $6$，求实数 $t$ 的取值范围；
+  \part 已知函数 $f(x)=ax^{2}+2x\ (a<0)$ 的定义域为区间 $[m,n]$，其中 $m,n\in\mathbf R$。若 $f(x)$ 的值域为 $[-4,4]$，求其定义域区间的长度的取值范围。
+\end{parts}
+% 【答案】（1）$2$；（2）$t\leqslant-\dfrac52$；（3）$(4,8\sqrt2]$。
+% 【解析】（1）$x^{2}-6x+8\leqslant0$ 的解集 $A=[2,4]$，长度为 $4-2=2$。
+% （2）$1\leqslant2^{x-2}\leqslant64$ 即 $0\leqslant x-2\leqslant6$，$x\in[2,8]$；$g(x)=x^{2}+3tx-4$ 开口向上且 $g(0)=-4<0$，
+% 故其解集为两根之间的区间 $[r_{1},r_{2}]$，$r_{1}<0<2$。解集为 $[2,8]\cap[r_{1},r_{2}]=[2,\min\{8,r_{2}\}]$，
+% 长度为 $\min\{8,r_{2}\}-2=6$，需 $r_{2}\geqslant8$，即 $g(8)=64+24t-4\leqslant0$，$t\leqslant-\dfrac52$。
+% （3）$f(x)=ax^{2}+2x$（$a<0$）的顶点横坐标 $x_{0}=-\dfrac1a>0$，最大值为 $f\left(-\dfrac1a\right)=-\dfrac1a$。
+% ① 若顶点在 $[m,n]$ 内：最大值 $-\dfrac1a=4$，$a=-\dfrac14$，$f(x)=-\dfrac{x^{2}}{4}+2x$。
+% 由 $f(x)=-4$ 得 $x=4\pm4\sqrt2$，由 $f(x)=4$ 得 $x=4$。值域为 $[-4,4]$ 要求一端点为 $4-4\sqrt2$ 或 $4+4\sqrt2$，
+% 另一端点在 $[4-4\sqrt2,4+4\sqrt2]$ 内，得 $n-m\in[4\sqrt2,8\sqrt2]$。
+% ② 若区间在顶点左侧（$f$ 递增）：$f(m)=-4$、$f(n)=4$，由 $an^{2}+2n=4$、$am^{2}+2m=-4$ 消去 $a$ 得
+% $2\left(m^{2}+n^{2}\right)+mn(n-m)=0$，记 $d=n-m$，可解得 $d\in(4,4\sqrt2)$（如 $a=-\dfrac14$ 时 $d=4\sqrt2$，$a\to0^{-}$ 时 $d\to4$）；
+% 区间在顶点右侧（$f$ 递减）同理得 $d\in(4,4\sqrt2)$。
+% 综上，定义域区间长度的取值范围为 $(4,8\sqrt2]$。
+
+% ========== 来源：重庆南开中学高 2029 级高一（上）数学周练 12.6（19 题）==========
+
+% ---- 数学 #954 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 1 题 单选 | 集合的并集与定义域 ----
+\question 已知集合 $A=\left\{x\mid x^{2}+x\leqslant2\right\}$，$B=\left\{y\mid y=\sqrt x\right\}$，则 $A\cup B=$（\quad）
+\begin{choiceblock}[2]
+  \citem{$[0,1]$}
+  \citem{$[-1,+\infty)$}
+  \citem{$[-2,+\infty)$}
+  \citem{$[0,2]$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$x^{2}+x-2\leqslant0$ 得 $A=[-2,1]$；$y=\sqrt x\geqslant0$ 得 $B=[0,+\infty)$，故 $A\cup B=[-2,+\infty)$。
+
+% ---- 数学 #955 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 2 题 单选 | 对数不等式与充分必要条件 ----
+\question 设 $a$，$b$ 是实数，则“$\lg a<\lg b$”是“$\dfrac{1}{\sqrt a}>\dfrac{1}{\sqrt b}$”的（\quad）
+\begin{choiceblock}[2]
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$\lg a<\lg b\iff0<a<b$，此时 $\sqrt a<\sqrt b$，故 $\dfrac{1}{\sqrt a}>\dfrac{1}{\sqrt b}$；
+% 反之由 $\dfrac{1}{\sqrt a}>\dfrac{1}{\sqrt b}>0$ 得 $\sqrt b>\sqrt a>0$，即 $b>a>0$，$\lg a<\lg b$。故为充要条件。
+
+% ---- 数学 #956 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 3 题 单选 | 由解析式识别函数图象 ----
+% 说明：原卷四个选项均为函数图象，此处按图象形态重绘（正确项为 B），如需严格复刻原图请以原卷为准。
+\question 函数 $f(x)=\left(x^{2}+x\right)\ln|x|$ 的图象大致是（\quad）
+\begin{center}
+  \includegraphics[width=12.4cm]{图/数学-956题图.png}
+\end{center}
+% 【答案】B
+% 【解析】$f(x)=x(x+1)\ln|x|$。$x\to0^{+}$ 时 $f\to0^{-}$（$x^{2}+x>0$、$\ln x<0$），故图象从原点右侧向下贴近原点；
+% $0<x<1$ 时 $f<0$，$x>1$ 时 $f>0$ 且递增。
+% $x\to0^{-}$ 时 $\ln|x|\to-\infty$、$x^{2}+x\to0^{-}$，故 $f\to+\infty$；$x<-1$ 时 $f>0$、$f(-1)=0$，
+% 即左侧图象在 $x=-1$ 处为 $0$、向左递增。综上只有 B 符合。
+
+% ---- 数学 #957 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 4 题 单选 | 对数型复合函数的单调区间 ----
+\question 函数 $f(x)=\log_{a}\left(-x^{2}+7x-10\right)$，其中 $0<a<1$，则 $f(x)$ 的单调递减区间为（\quad）
+\begin{choiceblock}[2]
+  \citem{$\left(2,\dfrac72\right)$}
+  \citem{$\left(-\infty,\dfrac72\right)$}
+  \citem{$\left(\dfrac72,5\right)$}
+  \citem{$\left(\dfrac72,+\infty\right)$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】定义域：$-x^{2}+7x-10>0$，即 $2<x<5$。内层 $u=-x^{2}+7x-10$ 在 $\left(2,\dfrac72\right)$ 上递增，
+% 而外层 $\log_{a}u$（$0<a<1$）递减，故 $f$ 在 $\left(2,\dfrac72\right)$ 上递减。
+
+% ---- 数学 #958 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 5 题 单选 | 由指数式判断四个结论 ----
+\question 已知 $10^{a}=2$，$10^{b}=5$，以下结论：①$a+b=1$；②$ab<\dfrac14$；③$a^{2}+b^{2}<\dfrac12$；④$\sqrt a+\sqrt b<\sqrt2$。其中判断正确的是（\quad）
+\begin{choiceblock}[2]
+  \citem{①②③}
+  \citem{①②④}
+  \citem{①③④}
+  \citem{②③④}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$a=\lg2$，$b=\lg5=1-\lg2$，故 $a+b=1$ ① 对；$ab=a(1-a)\leqslant\dfrac14$，又 $a\neq\dfrac12$（$10^{a}=2\neq\sqrt{10}$），
+% 故 $ab<\dfrac14$ ② 对；$a^{2}+b^{2}=1-2ab>1-\dfrac12=\dfrac12$，③ 错；
+% $\sqrt a+\sqrt b<\sqrt{2(a+b)}=\sqrt2$ ④ 对（算术—平方平均不等式，等号不能取）。
+
+% ---- 数学 #959 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 6 题 单选 | 奇函数与单调性解不等式 ----
+% 说明：原卷“若函数 h(x)=——”处印刷缺字，按题意（$f(x)\leqslant2x$ 的解集与 $f(3)=6$）补为 $h(x)=f(x)-2x$。
+\question 已知函数 $f(x)$ 是定义域为 $\mathbf R$ 的奇函数，且 $f(-3)=-6$。若函数 $h(x)=f(x)-2x$ 在 $(0,+\infty)$ 上单调递增，则不等式 $f(x)\leqslant2x$ 的解集为（\quad）
+\begin{choiceblock}[2]
+  \citem{$[-3,3]$}
+  \citem{$[-3,0]\cup[3,+\infty)$}
+  \citem{$(-\infty,-3]\cup[0,3]$}
+  \citem{$(-\infty,-3)\cup(0,3)$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$h(x)=f(x)-2x$ 为奇函数（奇函数减奇函数），$h(3)=f(3)-6=0$（因 $f(3)=-f(-3)=6$）。
+% $h$ 在 $(0,+\infty)$ 上递增，故 $0<x<3$ 时 $h<0$，$x>3$ 时 $h>0$；由奇函数对称性，$-3<x<0$ 时 $h>0$，$x<-3$ 时 $h<0$。
+% $f(x)\leqslant2x\iff h(x)\leqslant0\iff x\in(-\infty,-3]\cup[0,3]$。
+
+% ---- 数学 #960 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 7 题 单选 | 偶函数与周期函数的图象、函数零点个数 ----
+\question 已知 $f(x)$ 是定义在 $\mathbf R$ 上的偶函数，对任意的 $x\in\mathbf R$，都有 $f(x+4)=f(x)$，且当 $x\in[-2,0]$ 时，$f(x)=\left(\dfrac12\right)^{x}-1$。若在区间 $(-2,6]$ 内函数 $g(x)=f(x)-\log_{a}(x+2)\ (a>1)$ 有三个不同的零点，则实数 $a$ 的取值范围为（\quad）
+\begin{choiceblock}[2]
+  \citem{$(1,2]$}
+  \citem{$(1,\sqrt[3]{4})$}
+  \citem{$(\sqrt[3]{4},2)$}
+  \citem{$(1,2)$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$x\in[-2,0]$ 时 $f$ 从 $f(-2)=3$ 递减到 $f(0)=0$；由偶函数，$x\in[0,2]$ 时 $f$ 从 $0$ 增到 $3$；
+% 由周期 $4$ 得 $f$ 在 $(-2,6]$ 上呈三个“峰”（$x=-2,2,6$ 处取 $3$），谷点在 $x=0,4$（取 $0$）。
+% $y=\log_{a}(x+2)$ 递增，从 $-\infty$ 增至 $\log_{a}8$。逐段考察交点：
+% $(-2,0)$ 内 $f$ 从 $3$ 降到 $0$，与上升的对数曲线必有 $1$ 个交点；
+% $(0,2)$ 与 $(2,4)$ 内各有一个交点 $\iff f(2)=3>\log_{a}4\iff a^{3}>4\iff a>\sqrt[3]{4}$；
+% $(4,6]$ 内有交点 $\iff f(6)=3\geqslant\log_{a}8\iff a\geqslant2$。
+% 故交点为 $3$ 个 $\iff\sqrt[3]{4}<a<2$。
+
+% ---- 数学 #961 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 8 题 单选 | 对称性转化比较大小 ----
+\question 已知函数 $f(x)=\ln\left(\mathrm{e}^{2x}+\mathrm{e}^{2}\right)-x$，若 $f(x_{1})>f(x_{2})$，则（\quad）
+\begin{choiceblock}[2]
+  \citem{若 $x_{1}>x_{2}$，则 $x_{1}+x_{2}-2>0$}
+  \citem{若 $x_{1}>x_{2}$，则 $x_{1}+x_{2}-2<0$}
+  \citem{若 $x_{1}>x_{2}$，则 $x_{1}+x_{2}-4>0$}
+  \citem{若 $x_{1}>x_{2}$，则 $x_{1}+x_{2}-4<0$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$f(x)=\ln\dfrac{\mathrm{e}^{2x}+\mathrm{e}^{2}}{\mathrm{e}^{x}}=\ln\left(\mathrm{e}^{x}+\mathrm{e}^{2-x}\right)$，括号内关于 $x=1$ 对称，故 $f$ 的图象关于直线 $x=1$ 对称，
+% 且在 $(1,+\infty)$ 上递增。$f(x_{1})>f(x_{2})\iff|x_{1}-1|>|x_{2}-1|$，
+% 即 $(x_{1}-x_{2})(x_{1}+x_{2}-2)>0$；当 $x_{1}>x_{2}$ 时得 $x_{1}+x_{2}-2>0$，选 A。
+
+% ---- 数学 #962 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 9 题 多选 | 命题否定、集合包含、基本不等式与“1”的代换（选错项）----
+\question 下列说法不正确的是（\quad）
+\begin{choiceblock}
+  \citem{命题“$\forall x<1$，都有 $x^{2}<1$”的否定是“$\exists x\geqslant1$，使得 $x^{2}\geqslant1$”}
+  \citem{集合 $A=\{-2,1\}$，$B=\{x\mid ax=2\}$，若 $A\cap B=B$，则实数 $a$ 的取值集合为 $\{-1,2\}$}
+  \citem{$y=\ln x+\dfrac{1}{\ln x}$ 的最小值为 $2$}
+  \citem{若正数 $x$，$y$ 满足 $x+2y=3xy$，则 $2x+y$ 的最小值为 $3$}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】A 错：否定应为“$\exists x<1$，使得 $x^{2}\geqslant1$”，条件范围不能改。
+% B 错：$a=0$ 时 $B=\varnothing$ 也满足 $B\subseteq A$，故 $a$ 的取值集合应为 $\{-1,0,2\}$。
+% C 错：$x\in(0,1)$ 时 $\ln x<0$，$y<0$，无最小值（$x>1$ 时最小值为 $2$）。
+% D 对：$x+2y=3xy$ 两边除以 $xy$ 得 $\dfrac1y+\dfrac2x=3$，
+% $2x+y=\dfrac13(2x+y)\left(\dfrac1y+\dfrac2x\right)=\dfrac13\left(5+\dfrac{2x}{y}+\dfrac{2y}{x}\right)\geqslant\dfrac13(5+4)=3$，当 $x=y=1$ 时取等号。
+
+% ---- 数学 #963 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 10 题 多选 | 奇函数、对称轴与单调性的综合 ----
+\question 已知 $f(x)$ 是定义在 $\mathbf R$ 上的奇函数，图象关于 $x=1$ 对称，且当 $x\in[0,1]$ 时，$f(x)$ 单调递减，则下列说法正确的是（\quad）
+\begin{choiceblock}[2]
+  \citem{$f(2)=0$}
+  \citem{$f(x-2)=-f(x)$}
+  \citem{$f(x)$ 在区间 $[2,3]$ 上单调递减}
+  \citem{$f(3x-1)$ 为偶函数}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】A：$f(2)=f(0)=0$（对称轴 $x=1$ 且 $f$ 为奇函数，$f(0)=0$），对。
+% B：$f(2-x)=f(x)$ 且 $f(-x)=-f(x)$，故 $f(x+2)=f(-x)=-f(x)$，即 $f(x-2)=-f(x)$，对。
+% C：$x\in[2,3]$ 时 $x-2\in[0,1]$，$f(x)=-f(x-2)$，由 $f$ 在 $[0,1]$ 递减知 $f$ 在 $[2,3]$ 递增，错。
+% D：设 $\varphi(x)=f(3x-1)$，则 $\varphi(-x)=f(-3x-1)=-f(3x+1)=-(-f(3x-1))=f(3x-1)=\varphi(x)$，为偶函数，对。
+
+% ---- 数学 #964 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 11 题 多选 | 三个函数的零点与和、积关系 ----
+\question 已知函数 $f(x)=3^{x}+x-2$，$g(x)=\log_{3}x+x-2$，$h(x)=x^{3}+x+2$ 的零点分别为 $a$，$b$，$c$，则下列结论正确的有（\quad）
+\begin{choiceblock}[2]
+  \citem{$c>b>a$}
+  \citem{$b>c>a$}
+  \citem{$a+b+c=1$}
+  \citem{$3^{a}+\log_{3}b+c^{3}=1$}
+\end{choiceblock}
+% 【答案】CD
+% 【解析】$f$、$g$ 均递增，$a$ 满足 $3^{a}=2-a$，$b$ 满足 $\log_{3}b=2-b$；令 $u=2-a$，则 $3^{a}=2-a$ 与 $3^{2-b}=b$ 同构，
+% 故 $a+b=2$（$y=3^{x}$ 与 $y=2-x$ 的交点、$y=\log_{3}x$ 与 $y=2-x$ 的交点关于 $y=x$ 对称）。
+% $h(x)=x^{3}+x+2$ 递增且 $h(-1)=0$，故 $c=-1$。于是 $a+b+c=1$，C 对。
+% 又 $3^{a}=2-a$、$\log_{3}b=2-b$、$c^{3}=-c-2=1-2=-1$，故 $3^{a}+\log_{3}b+c^{3}=(2-a)+(2-b)-1=3-(a+b)=1$，D 对。
+% 而 $c=-1<a\approx0.44<b\approx1.58$，A、B 均错。
+
+
+% ---- 数学 #965 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 12 题 填空 | 对数型代数式恒有意义的条件 ----
+\question 若对于任意实数 $x$，代数式 $\dfrac{1}{\log_{2}\left(2ax^{2}-4x+a\right)}$ 均有意义，则实数 $a$ 的取值范围是\underline{\hspace{2.6cm}}。
+% 【答案】$(2,+\infty)$
+% 【解析】需 $2ax^{2}-4x+a>0$ 对一切 $x$ 成立：$a>0$ 且 $\Delta=16-8a^{2}<0$，得 $a>\sqrt2$；
+% 还需 $\log_{2}\left(2ax^{2}-4x+a\right)\neq0$，即 $2ax^{2}-4x+a-1=0$ 无实根：
+% $\Delta=16-8a(a-1)<0$，即 $a^{2}-a-2>0$，得 $a>2$（$a<-1$ 舍）。故 $a>2$。
+
+% ---- 数学 #966 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 13 题 填空 | 函数方程解出解析式后求最值 ----
+\question 已知函数 $f(x)$ 满足 $f(x)+3f\left(\dfrac1x\right)=4x+\dfrac1x$，则 $f(x)$ 在 $[2,+\infty)$ 上的最小值是\underline{\hspace{2.6cm}}。
+% 【答案】$\dfrac{7}{16}$
+% 【解析】令 $x\to\dfrac1x$ 得 $f\left(\dfrac1x\right)+3f(x)=\dfrac4x+x$。与已知式联立消去 $f\left(\dfrac1x\right)$：
+% $9f(x)-f(x)=3\left(\dfrac4x+x\right)-\left(4x+\dfrac1x\right)=\dfrac{11}{x}-x$，故 $f(x)=\dfrac{11}{8x}-\dfrac{x}{8}$。
+% 在 $[2,+\infty)$ 上 $-\dfrac{x}{8}$ 与 $\dfrac{11}{8x}$ 都递减，故 $f$ 递减，最小值 $f(2)=\dfrac{11}{16}-\dfrac14=\dfrac{7}{16}$。
+
+% ---- 数学 #967 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 14 题 填空 | 抽象函数化归为对数型函数解恒成立 ----
+\question 已知 $f(x)$ 的定义域 $D=(-\infty,0)\cup(0,+\infty)$，对任意的 $x_{1}$，$x_{2}\in D$，都有 $f\left(x_{1}x_{2}\right)=f\left(x_{1}\right)+f\left(x_{2}\right)+2$，若 $f(x)$ 在 $(0,+\infty)$ 上单调递减，且对任意 $t\in[4,+\infty)$，$f(m)<\sqrt{t-4}-\sqrt t$ 恒成立，则 $m$ 的取值范围是\underline{\hspace{2.6cm}}。
+% 【答案】$(-\infty,-1)\cup(1,+\infty)$
+% 【解析】令 $g(x)=f(x)+2$，则 $g(x_{1}x_{2})=g(x_{1})+g(x_{2})$；取 $x_{1}=x_{2}=1$ 得 $g(1)=0$，取 $x_{1}=x_{2}=-1$ 得 $g(-1)=0$，
+% 故 $g(-x)=g(x)$，$f(-x)=f(x)$，$f$ 为偶函数。
+% $\sqrt{t-4}-\sqrt t=-\dfrac{4}{\sqrt{t-4}+\sqrt t}$ 关于 $t$ 递增，在 $t=4$ 处取最小值 $-2$，故条件等价于 $f(m)<-2$，
+% 即 $g(m)<0=g(1)$。当 $m>0$ 时由 $g$ 递减得 $m>1$；当 $m<0$ 时由偶性得 $|m|>1$，即 $m<-1$。
+% 所以 $m\in(-\infty,-1)\cup(1,+\infty)$。
+
+% ---- 数学 #968 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 15 题 解答 | 指数幂与对数式的化简求值 ----
+\question （本题满分 12 分）计算下列各式的值：
+\begin{parts}
+  \part $8^{\frac23}-\left(\dfrac12\right)^{-2}+\left(\dfrac{16}{81}\right)^{-\frac34}-(-2021)^{0}+\sqrt{3-2\sqrt2}$；
+  \part $(\lg2)^{2}+\lg5(\lg2+1)+4\log_{4}\sqrt3\cdot\log_{3}2$。
+\end{parts}
+% 【答案】（1）$\dfrac{11}{8}+\sqrt2$；（2）$2$。
+% 【解析】（1）$8^{\frac23}=4$，$\left(\dfrac12\right)^{-2}=4$，$\left(\dfrac{16}{81}\right)^{-\frac34}=\left(\dfrac{81}{16}\right)^{\frac34}=\dfrac{27}{8}$，
+% $(-2021)^{0}=1$，$\sqrt{3-2\sqrt2}=\sqrt2-1$，故原式 $=4-4+\dfrac{27}{8}-1+\sqrt2-1=\dfrac{11}{8}+\sqrt2$。
+% （2）$4\log_{4}\sqrt3\cdot\log_{3}2=4\cdot\dfrac{\log_{3}\sqrt3}{\log_{3}4}\cdot\log_{3}2=4\cdot\dfrac{\frac12}{2\log_{3}2}\cdot\log_{3}2=1$，
+% $(\lg2)^{2}+\lg5\lg2+\lg5=\lg2(\lg2+\lg5)+\lg5=1$，故原式 $=2$。
+
+% ---- 数学 #969 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 16 题 解答 | 对数型奇函数求参与解对数不等式 ----
+\question （本题满分 12 分）已知函数 $f(x)=\log_{3}\dfrac{1+2x}{ax-1}$ 是奇函数。
+\begin{parts}
+  \part 求实数 $a$ 的值；
+  \part 解关于 $x$ 的不等式 $f(x)+\log_{3}x<\log_{3}(4x+2)$。
+\end{parts}
+% 【答案】（1）$a=2$；（2）$\left(\dfrac23,+\infty\right)$。
+% 【解析】（1）$f(-x)+f(x)=0$，即 $\dfrac{1-2x}{-ax-1}\cdot\dfrac{1+2x}{ax-1}=1$，展开 $(1-4x^{2})=(ax-1)(-ax-1)=1-a^{2}x^{2}$，
+% 得 $a^{2}=4$，$a=\pm2$；$a=-2$ 时 $\dfrac{1+2x}{-2x-1}=-1<0$，对数无意义，故 $a=2$。
+% （2）由 $f(x)$ 定义域得 $x<-\dfrac12$ 或 $x>\dfrac12$；结合 $\log_{3}x$ 有意义，需 $x>\dfrac12$。
+% 不等式即 $\log_{3}\dfrac{x(1+2x)}{2x-1}<\log_{3}(4x+2)$，即 $\dfrac{x(1+2x)}{2x-1}<4x+2$，
+% 由 $x>\dfrac12$ 得 $2x-1>0$，去分母：$2x^{2}+x<8x^{2}-2$，即 $6x^{2}-x-2>0$，$(3x-2)(2x+1)>0$，
+% 故 $x>\dfrac23$。解集为 $\left(\dfrac23,+\infty\right)$。
+
+% ---- 数学 #970 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 17 题 解答 | 分段函数拟合（二次＋对数）与最优化安排 ----
+\question （本题满分 14 分）某心理学研究小组在对学生上课注意力集中情况的调查研究中，发现其注意力指数 $p$ 与听课时间 $t$ 之间的关系满足如图所示的曲线。当 $t\in(0,14]$ 时，曲线是二次函数图象的一部分；当 $t\in[14,40]$ 时，曲线是函数 $y=\log_{a}(t-5)+83\ (a>0\text{ 且 }a\neq1)$ 图象的一部分。根据专家研究，当注意力指数 $p$ 大于等于 $80$ 时听课效果最佳。
+\begin{center}
+  \includegraphics[width=7.2cm]{图/数学-970题图.png}
+\end{center}
+\begin{parts}
+  \part 试求 $p=f(t)$ 的函数关系式；
+  \part 当一位学生在坚持听课 $32$ 分钟时，注意力指数 $p$ 大约为多少？
+  \part 一道数学难题，讲解需要 $20$ 分钟，问老师能否经过合理安排在学生听课效果最佳时讲完。请说明理由。
+\end{parts}
+% 【答案】（1）$p=\begin{cases}-\dfrac14(t-12)^{2}+82, & 0<t\leqslant14,\\[4pt]\log_{\frac13}(t-5)+83, & 14<t\leqslant40;\end{cases}$；（2）$80$；（3）能，因为 $p\geqslant80$ 的时段长 $20+2\sqrt2>20$ 分钟。
+% 【解析】（1）$t\in(0,14]$ 时设 $p=-\dfrac14(t-12)^{2}+82$（顶点 $(12,82)$，且 $f(14)=81$）；
+% 由 $t=14$ 时 $\log_{a}9+83=81$ 得 $\log_{a}9=-2$，$a^{2}=\dfrac19$，$a=\dfrac13$（$0<a<1$）。
+% 故 $f(t)=\begin{cases}-\dfrac14(t-12)^{2}+82, & 0<t\leqslant14,\\\log_{\frac13}(t-5)+83, & 14<t\leqslant40.\end{cases}$
+% （2）$f(32)=\log_{\frac13}27+83=-3+83=80$。
+% （3）$0<t\leqslant14$ 时 $p\geqslant80\iff(t-12)^{2}\leqslant8\iff12-2\sqrt2\leqslant t\leqslant14$；
+% $14<t\leqslant40$ 时 $p\geqslant80\iff\log_{\frac13}(t-5)\geqslant-3\iff t-5\leqslant27\iff t\leqslant32$。
+% 故 $p\geqslant80$ 的时段为 $[12-2\sqrt2,32]$，长度 $20+2\sqrt2>20$（分钟），
+% 只要把 $20$ 分钟的讲解安排在 $t\in[12-2\sqrt2,12+2\sqrt2]$ 内开始即可讲完，故能。
+
+% ---- 数学 #971 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 18 题 解答 | 指数型函数单调性、偶函数与恒成立 ----
+\question （本题满分 17 分）已知函数 $f(x)=\mathrm{e}^{x}+t\cdot\dfrac{1}{\mathrm{e}^{x}}$，$g(x)=\ln\left[(2-a)\mathrm{e}^{x}+1\right]-\ln2a-2x$。
+\begin{parts}
+  \part 当实数 $t<0$ 时，判断函数 $f(x)$ 的单调性；（不需要证明）
+  \part 若函数 $f(x)$ 在 $[0,+\infty)$ 为增函数，求实数 $t$ 的取值范围；
+  \part 若函数 $f(x)$ 为偶函数，且对于任意 $x_{1}\in[0,+\infty)$，$x_{2}\in\mathbf R$，都有 $g(x_{1})\leqslant f(x_{2})-2$ 成立，求实数 $a$ 的取值范围。
+\end{parts}
+% 【答案】（1）在 $\mathbf R$ 上单调递增；（2）$t\leqslant1$；（3）$[1,2)$。
+% 【解析】（1）$t<0$ 时 $f'(x)=\mathrm{e}^{x}-t\mathrm{e}^{-x}>0$ 恒成立，故 $f$ 在 $\mathbf R$ 上单调递增。
+% （2）$f'(x)=\mathrm{e}^{x}-t\mathrm{e}^{-x}\geqslant0$ 在 $[0,+\infty)$ 上恒成立 $\iff t\leqslant\mathrm{e}^{2x}$ 对 $x\geqslant0$ 恒成立，故 $t\leqslant1$。
+% （3）$f$ 为偶函数 $\iff f(-x)=f(x)\iff(1-t)\left(\mathrm{e}^{x}-\mathrm{e}^{-x}\right)=0$，故 $t=1$，$f(x)=\mathrm{e}^{x}+\mathrm{e}^{-x}\geqslant2$。
+% 条件等价于 $g(x)\leqslant0$ 在 $[0,+\infty)$ 上恒成立，即 $\dfrac{(2-a)\mathrm{e}^{x}+1}{2a}\leqslant\mathrm{e}^{2x}$ 对一切 $x\geqslant0$ 成立。
+% 先需定义域：$(2-a)\mathrm{e}^{x}+1>0$ 对 $x\geqslant0$ 恒成立，得 $a<2$（又 $a>0$）。
+% 令 $u=\mathrm{e}^{x}\geqslant1$，则需 $2au^{2}-(2-a)u-1\geqslant0$ 对 $u\geqslant1$ 恒成立。
+% 左端 $F(u)$ 在 $u\geqslant1$ 上递增（对称轴 $u=\dfrac{2-a}{4a}<\dfrac14<1$），故只需 $F(1)=3a-3\geqslant0$，即 $a\geqslant1$。
+% 综上 $a\in[1,2)$。
+
+% ---- 数学 #972 | 2026-12-11 截图录入 · 重庆南开中学高 2029 级高一（上）周练 12.6 | 原卷第 19 题 解答 | “友好函数”的判定、区间上界的估计与分式方程解的个数 ----
+\question （本题满分 17 分）对于在区间 $[m,n]$ 上有意义的函数 $f(x)$，若满足对任意的 $x_{1}$，$x_{2}\in[m,n]$，有 $\left|f(x_{1})-f(x_{2})\right|\leqslant1$ 恒成立，则称 $f(x)$ 在 $[m,n]$ 上是“友好”的，否则就称 $f(x)$ 在 $[m,n]$ 上是“不友好”的。现有函数 $f(x)=\log_{5}\dfrac{1+ax}{x}$。
+\begin{parts}
+  \part 当 $a=1$ 时，判断函数 $f(x)$ 在 $[1,2]$ 上是否“友好”；
+  \part 若函数 $f(x)$ 在区间 $[m,m+1]\ (1\leqslant m\leqslant2)$ 上是“友好”的，求实数 $a$ 的取值范围；
+  \part 若关于 $x$ 的方程 $\dfrac{f(x)}{\log_{5}\left[(a-3)x+2a-4\right]}=1$ 的解集中有且只有一个元素，求实数 $a$ 的取值范围。
+\end{parts}
+% 【答案】（1）是“友好”的；（2）$a>-\dfrac{7}{24}$；（3）$\left(1,\dfrac32\right]\cup\{3\}$。
+% 【解析】（1）$a=1$ 时 $f(x)=\log_{5}\left(1+\dfrac1x\right)$ 在 $[1,2]$ 上递减，
+% 值域为 $\left[\log_{5}\dfrac32,\log_{5}2\right]$，最大差 $\log_{5}\dfrac{4}{3}<1$，故是“友好”的。
+% （2）$f(x)=\log_{5}\left(a+\dfrac1x\right)$ 在正区间上递减，故条件等价于 $f(m)-f(m+1)<1$ 对一切 $m\in[1,2]$ 成立，
+% 即 $\dfrac{a+\frac1m}{a+\frac1{m+1}}<5$。记 $s=\dfrac1m\in\left[\dfrac12,1\right]$，则 $\dfrac1{m+1}=\dfrac{s}{1+s}$，上式化为
+% $4a>s-\dfrac{5s}{1+s}=\dfrac{s(s-4)}{1+s}$。右端在 $\left[\dfrac12,1\right]$ 上递减，最大值在 $s=\dfrac12$ 处为 $-\dfrac76$，
+% 故 $4a>-\dfrac76$，即 $a>-\dfrac{7}{24}$（此时 $a+\frac1x>0$ 也成立）。
+% （3）方程即 $\log_{5}\dfrac{1+ax}{x}=\log_{5}\left[(a-3)x+2a-4\right]$，等价于
+% \[
+% \frac{1+ax}{x}=(a-3)x+2a-4,\quad \frac{1+ax}{x}>0,\quad (a-3)x+2a-4>0,\quad (a-3)x+2a-4\neq1.
+% \]
+% 去分母整理得 $(a-3)x^{2}+(a-4)x-1=0$，注意 $x=-1$ 恒为其根，另一根 $x=\dfrac{1}{a-3}$。
+% 对 $x=-1$：$\dfrac{1-a}{-1}=a-1>0$ 且 $(a-3)(-1)+2a-4=a-1>0$，且 $a-1\neq1$，故 $x=-1$ 有效 $\iff a>1$ 且 $a\neq2$。
+% 对 $x=\dfrac{1}{a-3}$：$\dfrac{1+ax}{x}=2a-3>0$ 且 $(a-3)x+2a-4=2a-3>0$，$2a-3\neq1$，故有效 $\iff a>\dfrac32$ 且 $a\neq2$，且 $a\neq3$。
+% 于是：$1<a\leqslant\dfrac32$ 时仅 $x=-1$ 有效（$1$ 个解）；$a>\dfrac32$、$a\neq2$、$a\neq3$ 时两根都有效（$2$ 个解）；
+% $a=2$ 时 $x=-1$ 使分母为 $0$，且另一根为 $-1$，解集为空；$a=3$ 时方程退化为一次方程，只有 $x=-1$ 且有效（$1$ 个解）。
+% 故 $a\in\left(1,\dfrac32\right]\cup\{3\}$。
 %%%%%%%%%%%%%% 物理 %%%%%%%%%%%%%%
 
 % ========== 来源：2026-2027学年高三10月宿城一中·物理（15 题）==========
@@ -16891,6 +18854,38 @@ D.\enspace 两包裹加速度之差逐渐增大\par
 % 当 $2\theta-\alpha=90^\circ$，即 $\theta=45^\circ+\dfrac{\alpha}{2}$ 时 $\sin(2\theta-\alpha)=1$ 取最大（此时炮口比坡面高 $45^\circ-\frac{\alpha}{2}$，必然 $\theta>\alpha$）。
 % 最远距离 $s_{\max}=\dfrac{v_0^2\left(1-\sin\alpha\right)}{g\cos^2\alpha}=\dfrac{v_0^2\left(1-\sin\alpha\right)}{g\left(1-\sin^2\alpha\right)}=\dfrac{v_0^2}{g(1+\sin\alpha)}$。
 % 检验：$\alpha=0$ 时 $\theta=45^\circ$，$s_{\max}=\dfrac{v_0^2}{g}$，与平抛斜抛的最大射程一致；$\alpha\to90^\circ$ 时 $s_{\max}\to\dfrac{v_0^2}{2g}$，即近乎竖直上抛的最大高度，合理。
+
+
+% ========== 来源：2026-12-09 截图录入 · 物理（来源未标，单题）==========
+
+% ---- 物理 #165 | 2026-12-09 截图录入（来源未标）| 原卷第 8 题 单选 | 菱形平面内两正电荷与套在光滑斜杆上的带负电圆环：杆的弹力、电势能极小点、能量守恒与末动能 ----
+\question 如图，边长为 \(L\) 的菱形 \(ABCD\) 位于水平面内，\(\angle ABC=60^{\circ}\)，菱形中心 \(O\) 正上方有点 \(F\)，\(FA=L\)。在 \(A\)、\(C\) 两点分别固定电荷量为 \(+Q\)（\(Q>0\)）的点电荷，现将电荷量为 \(-q\)（\(q>0\)）、质量为 \(m\) 的带电圆环套在光滑绝缘细杆 \(FB\) 上，从 \(F\) 点由静止释放，一段时间后圆环到达 \(B\) 点。重力加速度为 \(g\)，静电力常量为 \(k\)。关于此过程，下列说法正确的是（\quad）
+\begin{center}
+  \includegraphics[width=6.6cm]{图/物理-165题图.png}
+\end{center}
+\begin{choiceblock}[2]
+  \citem{释放后瞬间，细杆对圆环的弹力大小为 \(\dfrac{\sqrt2}{2}mg+\dfrac{\sqrt3kQq}{2L^{2}}\)}
+  \citem{当圆环的电势能最小时，圆环沿杆下滑的距离为 \(\dfrac{\sqrt6}{3}L\)}
+  \citem{圆环的电势能和动能之和逐渐减小}
+  \citem{圆环到达 \(B\) 点时的动能为 \(\dfrac{\sqrt3}{2}mgL\)}
+\end{choiceblock}
+% 【答案】D
+% 【解析】几何量：菱形边长 \(L\)、\(\angle ABC=60^{\circ}\)，故 \(AC=L\)、\(BD=\sqrt3L\)，
+% \(OA=OC=\dfrac L2\)，\(OF=\sqrt{L^{2}-\left(\dfrac L2\right)^{2}}=\dfrac{\sqrt3}{2}L\)；\(OB=\dfrac{\sqrt3}{2}L\)，
+% 细杆 \(FB=\sqrt{OF^{2}+OB^{2}}=\dfrac{\sqrt6}{2}L\)，与水平面成 \(45^{\circ}\)；且 \(F\) 到 \(A\)、\(C\) 的距离都是 \(L\)（\(FA=FC=L\)）。
+% A 错：\(F\) 处两电荷对圆环的引力各为 \(\dfrac{kQq}{L^{2}}\)，方向分别沿 \(FA\)、\(FC\)，两者水平分量相消，
+% 竖直分量合为 \(2\cdot\dfrac{kQq}{L^{2}}\cdot\dfrac{\sqrt3}{2}=\dfrac{\sqrt3kQq}{L^{2}}\)，竖直向下，与重力同向，
+% 合力大小 \(mg+\dfrac{\sqrt3kQq}{L^{2}}\)。杆光滑，弹力垂直于杆，取其垂直杆方向的分量：
+% \(N=\left(mg+\dfrac{\sqrt3kQq}{L^{2}}\right)\cos45^{\circ}=\dfrac{\sqrt2}{2}mg+\dfrac{\sqrt6kQq}{2L^{2}}\)，
+% \(kQq\) 项的系数是 \(\dfrac{\sqrt6}{2}\) 而不是 \(\dfrac{\sqrt3}{2}\)。
+% B 错：圆环沿杆下移 \(t\) 时，到 \(A\)（或 \(C\)）的距离满足
+% \(r^{2}=\left(\dfrac L2\right)^{2}+\left(\dfrac{t}{\sqrt2}\right)^{2}+\left(\dfrac{\sqrt3L}{2}-\dfrac{t}{\sqrt2}\right)^{2}=L^{2}-\dfrac{\sqrt6L}{2}t+t^{2}\)，
+% 当 \(t=\dfrac{\sqrt6}{4}L\) 时 \(r\) 最小、电势能最小（等价于沿杆方向电场力为零），不是 \(\dfrac{\sqrt6}{3}L\)。
+% C 错：只有重力和静电力做功，二者都是保守力，故“动能＋电势能＝常量－\(mgh\)”。
+% 圆环从 \(F\) 下滑到 \(B\) 高度不断降低，\(mgh\) 减小，所以电势能与动能之和逐渐\emph{增大}，不是减小。
+% D 对：\(F\) 到 \(A\)、\(C\) 的距离均为 \(L\)，\(B\) 到 \(A\)、\(C\) 的距离均为边长 \(L\)（菱形的边），故
+% \(\varphi_{F}=\varphi_{B}=\dfrac{2kQ}{L}\)，全程静电力做功 \(W_{电}=-q\left(\varphi_{B}-\varphi_{F}\right)=0\)；
+% 由动能定理，\(E_{k}=W_{G}=mg\cdot OF=\dfrac{\sqrt3}{2}mgL\)。
 
 %%%%%%%%%%%%%% 化学 %%%%%%%%%%%%%%
 
