@@ -14,7 +14,7 @@
 
 
 
-[![Version](https://img.shields.io/badge/version-v1.0010-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0011-1A1815?style=flat-square)](CHANGELOG.md)
 
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 
@@ -42,7 +42,7 @@
 
 
 
-它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：约 445 行的 SKILL.md（外挂 9 份专题参考）写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
+它不是一套 LaTeX 模板，而是一份**工作手册 + 工具链**：约 437 行的 SKILL.md（外挂 9 份专题参考）写的是"遇到什么情况怎么做"（选项怎么排、图怎么画、答案怎么写、编译报错怎么修），`scripts/` 是编译与预览工具，`templates/` 是五种文档骨架。
 
 
 
@@ -188,7 +188,7 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 skills/juanmo-tex/
 
-├── SKILL.md              工作手册（约 445 行，含 20 条硬规则）
+├── SKILL.md              工作手册（约 437 行，含 18 条硬规则）
 
 ├── references/           9 份专题：exam / new-exam / plot-figure / archive / cjk / graphics / packages / recipes / troubleshooting
 

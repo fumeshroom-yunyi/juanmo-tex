@@ -1,6 +1,6 @@
 ---
 name: juanmo-tex
-version: "1.0.6"
+version: "1.0.7"
 display_name: 卷墨
 display_name_en: JUANMO
 description: |
@@ -179,13 +179,6 @@ ls -la "<工作文件夹>"
 工作文件夹里的 `.tex`/`.pdf`/题图照旧保留。英语按语篇计题、不收听力。归档失败必须明说卡在哪一步。
 → 六步流程、骨架、批量整理见 `references/archive.md`
 
-### R17 新出卷每页左上角放三陶 logo
-
-按考点命制的**新卷**，**每一页**左上角放「三陶教育」logo，走页眉，卷首标题仍居中；**复刻卷不加**，
-改卷、答题卡也不加。图取自资料库 `三陶logo` 文件夹的 `三陶教育.png`，存到工作文件夹、`.tex` 里
-写裸文件名，**必须裁白边**：`trim=99.3pt 204.8pt 67.7pt 196.3pt, clip, height=0.95cm`
-（不裁几乎看不见），并给 `\headheight=1.5cm`、`\headsep=0.5cm`。→ 完整代码见 `references/new-exam.md`
-
 ### R18 化学方程式的连接符号按有无有机物分流
 
 **有机物参与或生成**的反应一律用箭头 `\rightarrow`（可逆也用箭头）；**无机**不可逆用 `=`、
@@ -305,7 +298,7 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 ### B2 卷头与骨架
 
-先放 logo（R17，代码与裁白边参数见 `references/new-exam.md`），再落骨架、写卷名与题型标题。
+先落骨架、写卷名与题型标题。
 先出「题型—题数—分值—总分」合计与知识点分布，确认后再逐题写。
 
 ### B3 取题与命题规划
@@ -314,7 +307,7 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 | 题号 | 题型 | 分值 | 考点 | 难度系数 | 构造手法 | 预计得分率 | 图 | 答案要点 |
 
-要求与难度基准见 `references/new-exam.md` §3—§4（难度写数值不写“易/中/难”、构造手法用白名单名、
+要求与难度基准见 `references/new-exam.md` §2—§3（难度写数值不写“易/中/难”、构造手法用白名单名、
 图列只允许 `无`/`自绘：`/`自带：`/`题库图：`、每题标来源、先确认再写题）。
 
 ### B4 数学卷：自绘题图
@@ -333,11 +326,11 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 另起一页写 `\section*{参考答案}`，每题「答案 → 【解析】」两段（R2）；写完在标题上方加
 `【难度自评】` 三行（难题占比、构造手法数量、压轴末问得分率），不达标按 R13 回改。
-→ 排版细则见 `references/new-exam.md` §5
+→ 排版细则见 `references/new-exam.md` §4
 
 ### B7 收尾
 
-编译验证 → 清理 → 归档（§8）。新出卷还要报一句「每页页眉已放三陶 logo」。
+编译验证 → 清理 → 归档（§8）。
 
 ### B8 非试卷任务（通用 LaTeX）
 
@@ -397,7 +390,6 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
       原卷有图号的都标了同号；新出卷全文搜不到“图1/图2”（R6/R11）。
 - [ ] 标了 `自绘` 的题（新卷与复刻卷）都已在同级生成 PNG，图内字母与题干一致，无缺图/占位；
       新卷题干写“如图所示”，复刻卷照原卷写“如图1”（R7/R24）。
-- [ ] 新出卷每页左上角有 logo、没压正文；复刻卷没有 logo（R17）。
 - [ ] 化学方程式符号符合 R18；不等式的取等号验过（R23）。
 - [ ] 中文标题、正文、PDF 书签正常；没有遗留占位符（“论文标题”“作者姓名”）。
 - [ ] 工作文件夹里只剩 `.tex` + `.pdf` + 题图 PNG + 用户原素材，没有中间产物残留。
@@ -406,7 +398,7 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 ## 8 交付与归档
 
 **交付**：主 `.tex` 路径（多文件时说明主文件与 `\input` 关系）、PDF 路径与页数、改动摘要、
-编译结果（OK / 0 error / 剩余 Overfull 及原因）、归档结果、新出卷加 logo 一句。不贴源码（R12）。
+编译结果（OK / 0 error / 剩余 Overfull 及原因）、归档结果。不贴源码（R12）。
 
 **清理**：中间产物优先放 `build/`，就地生成的验证后删掉；用户原有的 `.tex`、图片、PDF 一律不动；
 自绘题图是代码依赖，**必须保留**。
@@ -421,7 +413,7 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 需要什么 | 去哪 |
 | --- | --- |
 | 试卷排版细则、最小骨架、卷型蓝图、页眉密封线、答案页、FAQ | `references/exam.md` |
-| 新出卷：logo 代码、8 问清单、规划表、难度白名单、答案页 | `references/new-exam.md` |
+| 新出卷：8 问清单、规划表、难度白名单、答案页 | `references/new-exam.md` |
 | 自绘题图（新卷与复刻卷通用）：参数单、三类画法、自查清单、常见坑 | `references/plot-figure.md` |
 | 资料库归档、`试卷.tex` 骨架、英语语篇、GitHub 同步 | `references/archive.md` |
 | 宏包选择、加载顺序与冲突 | `references/packages.md` |
