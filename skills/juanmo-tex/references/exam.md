@@ -1,6 +1,6 @@
 # 试卷排版与复刻参考
 
-主规则见 `SKILL.md` §3（铁律）与 §4—§6（工作流、题图）。本文件展开排版细节、最小骨架与 FAQ；与主文件冲突时以 `SKILL.md` 为准。新出卷的卷头 logo、命题规划、难度基准见 `new-exam.md`，自绘题图见 `plot-figure.md`，归档见 `archive.md`。
+主规则见 `SKILL.md` §3（铁律）与 §4—§6（工作流、题图）。本文件展开排版细节、最小骨架与 FAQ；与主文件冲突时以 `SKILL.md` 为准。新出卷的命题规划、难度基准见 `new-exam.md`，自绘题图见 `plot-figure.md`，归档见 `archive.md`。
 
 ## 默认口径
 
