@@ -1,3 +1,14 @@
+## v1.0009 — 2026-12-13
+### 技能内容同步：公开版 SKILL.md 1.0005 → 1.0006（对齐本地）
+- `skills/juanmo-tex/SKILL.md`：frontmatter 版本 1.0005 → **1.0006**，正文同步本地两处口径更新
+  - **R20/R21** 改为「**距上次推送累计**凑满 100 题」：计数看「资料库块数 − 仓库块数」，跨轮累加，任何一轮结束都不清零；勘误、补漏、改答案不单独推，跟下一批一起走；只有用户当次明说“现在就推”才跳门槛
+  - **§8 交付与归档** 同步该口径的表述
+- `references/archive.md`：同步本地 §6 与新增 **§6.0**
+  - 待同步数按「资料库块数 − 仓库 `data/试卷.tex` 块数」跨轮累加，一轮不满 100 不清零
+  - §6.0 **Git Data API 只取元数据计数**：文件树拿 blob sha、读 `CHANGELOG.md` 的「题块总数」，计数阶段不下载 1.5 MB 全文；附 Windows Git Bash 的 `--ssl-no-revoke` 坑、`~/.workbuddy/juanmo-sync` 空壳坑，与 2026-12-08 的实测数据
+- 其余 8 份 `references/`（exam / new-exam / plot-figure / cjk / graphics / packages / recipes / troubleshooting）与本地逐字节一致，本轮未改
+- 已知缺口（沿用上一版，本轮未修）：公开包不带 `references/santao.md` 与 `scripts/santao.py`，SKILL.md 里指向它们的两处指针在公开版是悬空的；这两份涉及题库账号，不随仓库发布
+
 ## v1.0008 — 2026-12-13
 ### 技能改名：`tex` → `juanmo-tex`
 - 目录 `skills/tex/` → **`skills/juanmo-tex/`**

@@ -36,8 +36,10 @@ python3 "<library>/space_api.py" space.workspace.list-nodes \
 5. **写回**：整份覆盖**同一节点**
    （`drive/upload_drive_file.py <本地副本> --node-id "<试卷.tex 的 id>" --file-name "试卷.tex"`），
    **不要**同名新上传——那会多出一个重复条目，旧链接仍指向旧内容；随后 `node-info` 确认 nodeId 没变、版本号前进。
-6. **算待同步数**：`资料库块数 − 仓库 data/试卷.tex 块数`，**不足 100 只写资料库**，交付时报
-   「当前待同步 N 题」；**满 100 才按 §6 同步**（用户当次明说“现在就同步”则直接走）。
+6. **算待同步数**：`资料库块数 − 仓库 data/试卷.tex 块数` = **距上次推送累计新增的题数**（跨轮累加，
+   不按本轮录了几题、也不因本轮不满 100 就清零）。**不足 100 只写资料库**，交付时报
+   「本次归档 N 题，距上次同步已累计 M 题，还差 100−M 题」；**满 100 才按 §6 同步**
+   （用户当次明说“现在就同步”则直接走）。
 
 ## 3 归档副本的三条硬性口径
 
@@ -113,18 +115,58 @@ python3 "<library>/space_api.py" space.workspace.list-nodes \
 
 ## 6 同步公开 GitHub（R20 / R21）
 
-**门槛（R21）**：待同步题数 = 题库里 `^% ---- <科目> #<序号>` 的行数差：
+**门槛（R21）**：**以上一次成功推送为起点累计**，不看单轮录了多少题。
+待同步题数 = 题库里 `^% ---- <科目> #<序号>` 的行数差：
 
 ```bash
+# 资料库当前块数
 grep -cE '^% ---- (数学|物理|化学|英语|生物) #[0-9]+' 试卷.tex
+# 仓库当前块数 = 上次同步到哪儿（本地有 clone 用本地，没有就直接数远端那份）
 grep -cE '^% ---- (数学|物理|化学|英语|生物) #[0-9]+' ~/.workbuddy/juanmo-sync/data/试卷.tex
+curl -sL "https://raw.githubusercontent.com/fumeshroom-yunyi/juanmo-tex/main/data/%E8%AF%95%E5%8D%B7.tex" \
+  | grep -cE '^% ---- (数学|物理|化学|英语|生物) #[0-9]+'
 ```
 
-待同步 **< 100** 只写资料库，交付时明说「本次归档 N 题，累计待同步 M 题，满 100 再同步」；
+两个数之差就是「距上次推送已累计新增题数」，**跨轮累加、任何一轮结束都不清零**：
+一轮 74 题不满 100 就先不推，下一轮再录 30 题、累计 104 题就推。
+待同步 **< 100** 只写资料库，交付时明说「本次归档 N 题，距上次同步已累计 M 题、还差 100−M 题」；
 **≥ 100** 才走下面的全流程。超过 200 题主动提醒用户该同步了。
+（“本轮/本次只录了几题”不是判断依据；只有用户当次明说“现在就同步”才跳过门槛。）
 
-**例外（不受 100 限制）**：用户当次明说“现在就同步 / 推到 GitHub”；或题库出现必须马上修的错误
-（答案写错、题块结构坏、编码乱码、图片与题号错位）。
+**例外（只有一条）**：用户当次明说“现在就同步 / 推到 GitHub”。
+
+**勘误类改动不单独推**——答案写错、题块结构坏、编码乱码、图片与题号错位，都只把资料库改对、
+在交付里点名改了哪几个块，**跟下一批累计满 100 时一起推**。理由：题目没新增，单推只涨版本号不涨题量，
+还会把 “100 题一批” 的批次节奏打散。除非用户当次明说现在推。
+
+### 6.0 取「上次推送的块数」：Git Data API，不下全文
+
+网络慢时拉 1.5 MB 的 `data/试卷.tex` 会超时（实测 raw 链接 60 s 只到 160 KB），**半截文件绝不能拿来计数**。
+计数阶段只取元数据和几 KB 的小文件（Git Data API，公有仓库可匿名读，60 次/小时）：
+
+```bash
+API=https://api.github.com/repos/fumeshroom-yunyi/juanmo-tex
+# ① 文件树（几 KB）：拿到 data/试卷.tex 的 blob sha 与字节数
+curl -sS --ssl-no-revoke -H "Accept: application/vnd.github+json" \
+  "$API/git/trees/main?recursive=1" \
+  | python -c "import sys,json;[print(t['path'],t['sha'],t.get('size')) for t in json.load(sys.stdin)['tree'] if t['path'] in ('data/试卷.tex','CHANGELOG.md','VERSION')]"
+# ② 取 CHANGELOG.md（6—8 KB）：最后一条「题块总数 X → Y」的 Y 就是上次推送的块数
+curl -sS --ssl-no-revoke "$API/git/blobs/<CHANGELOG.md 的 sha>" \
+  | python -c "import sys,json,base64;print(base64.b64decode(json.load(sys.stdin)['content']).decode())" \
+  | grep -nE "题块总数|## v"
+```
+
+待同步 = 资料库块数 − Y。`VERSION` 没变（如仍是 `1.0005`）说明上次推送后没再推过，`Y` 可直接用；
+`VERSION` 比 CHANGELOG 首条新、对不上时，才回到整份 blob 精确计数（`$API/git/blobs/<sha>` 取全文再 `grep -c`）。
+**只有真要推送时才下载全文**，计数阶段一律不下。
+
+两个环境坑：Windows Git Bash 的 curl 必须加 `--ssl-no-revoke`（否则报
+`CRYPT_E_NO_REVOCATION_CHECK`）；`~/.workbuddy/juanmo-sync` 目录可能只是个空壳，先 `ls data/` 确认，
+空壳就别当成本地基准。
+
+实测（2026-12-08）：文件树接口秒回；`CHANGELOG.md` 6.7 KB 一次取回；整份 blob 1.5 MB 走 api.github.com
+约 75 s（同一时刻 raw 链接 60 s 只到 160 KB，差一个量级）。按 CHANGELOG 读出的 1102 与实际 `grep -c` 数出的
+1102 完全一致，**这个方法可信，计数阶段不必下全文**。
 
 同步步骤：
 
@@ -161,5 +203,5 @@ grep -cE '^% ---- (数学|物理|化学|英语|生物) #[0-9]+' ~/.workbuddy/jua
 ## 7 收尾要报的事
 
 交付摘要里加一行：**本科目归档序号区间**（如“数学 #1—#20”）、**本次上传的图**、
-**待同步题数**、`试卷.tex` 的链接。归档失败（授权、网络、脚本报错）**不许静默跳过**，
+**距上次同步已累计 N 题（还差 100−N 题）**、`试卷.tex` 的链接。归档失败（授权、网络、脚本报错）**不许静默跳过**，
 明确说“卷子已交付，但资料库归档未完成 + 卡在哪一步”。只有用户当次明说“这次不用归档”才跳过。
