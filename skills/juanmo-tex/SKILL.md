@@ -1,5 +1,5 @@
 ---
-name: tex
+name: juanmo-tex
 version: "1.0005"
 description: >
   LaTeX 文档的写作、编译与排错技能，主攻中文高中试卷（数学/物理/化学/生物/英语）：
@@ -17,7 +17,7 @@ description: >
 面向高中数学、物理、化学、生物、英语教师。默认 A4、XeLaTeX、中文；默认只做一份「题目 + 答案」
 的 PDF，答案另起一页，不另出学生版。论文、报告、beamer 走 §5 B8 的通用路径，同样要编译验证。
 
-本文件所在目录记为 `<skill>`（如 `~/.workbuddy/skills/tex`）。细节都在 `references/`，
+本文件所在目录记为 `<skill>`（如 `~/.workbuddy/skills/juanmo-tex`）。细节都在 `references/`，
 按 §9 索引按需读，不要一次全读。
 
 ## 1 开工前先认清三件事
@@ -427,7 +427,7 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 模板 | `templates/`：`exam-zh.tex`（数学，含 `choiceblock`）、`exam-en.tex`（英语，含 `\clozerow`）、`article-zh.tex`、`beamer-zh.tex`、`standalone-tikz.tex`、`plot-figure.py`（出图骨架） |
 | 脚本 | `scripts/texbuild.py`（编译，`--engine/--outdir/--shell-escape/--clean/--json`）、`scripts/logscan.py`（读日志，`--context/--json`）、`scripts/pdfpreview.py`（转 PNG，`--pages/--dpi/--width`）、`scripts/santao.py`（题库） |
 
-脚本路径相对本文件目录，workspace 里可直接写 `~/.workbuddy/skills/tex/scripts/…`。
+脚本路径相对本文件目录，workspace 里可直接写 `~/.workbuddy/skills/juanmo-tex/scripts/…`。
 
 ## 10 边界
 

@@ -1,3 +1,12 @@
+## v1.0008 — 2026-12-13
+### 技能改名：`tex` → `juanmo-tex`
+- 目录 `skills/tex/` → **`skills/juanmo-tex/`**
+- `SKILL.md` frontmatter `name: tex` → `name: juanmo-tex`；正文两处自引用路径（`<skill>` 示例、`scripts/` 调用示例）同步更新
+- 内容未动：规则正文、`references/`、`scripts/`、`templates/` 原样保留；技能 frontmatter 版本仍为 1.0005，只有名字变了
+- README 同步：工作手册链接、目录树、安装命令；安装命令现为 `cp -r juanmo-tex/skills/juanmo-tex ~/.workbuddy/skills/juanmo-tex`
+- 已按旧名装过本技能（`~/.workbuddy/skills/tex`）的用户需要重装或手工改名，否则目录名与技能名不一致
+- 本文件 v1.0001—v1.0006 条目里的 `skills/tex/` 是当时的路径，现在对应 `skills/juanmo-tex/`
+
 ## v1.0007 — 2026-12-11
 ### 题库同步：新增 115 题，题块总数 1210 → 1325
 - 题块总数 1210 → **1325**（数学 890 / 物理 165 / 化学 109 / 英语 24 语篇块 / 生物 55）

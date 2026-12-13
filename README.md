@@ -14,7 +14,7 @@
 
 
 
-[![Version](https://img.shields.io/badge/version-v1.0005-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0008-1A1815?style=flat-square)](CHANGELOG.md)
 
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 
@@ -22,7 +22,7 @@
 
 
 
-[工作手册](skills/tex/SKILL.md) · [公开题库](data/) · [已知短板](#已知短板)
+[工作手册](skills/juanmo-tex/SKILL.md) · [公开题库](data/) · [已知短板](#已知短板)
 
 
 
@@ -158,7 +158,7 @@
 
 git clone https://github.com/fumeshroom-yunyi/juanmo-tex.git
 
-cp -r juanmo-tex/skills/tex ~/.workbuddy/skills/tex
+cp -r juanmo-tex/skills/juanmo-tex ~/.workbuddy/skills/juanmo-tex
 
 ```
 
@@ -186,7 +186,7 @@ WorkBuddy 会自动加载 `~/.workbuddy/skills/` 下的技能。之后说一句"
 
 ```
 
-skills/tex/
+skills/juanmo-tex/
 
 ├── SKILL.md              工作手册（约 440 行，含 20 条硬规则）
 
