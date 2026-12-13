@@ -1,15 +1,19 @@
 ---
 name: juanmo-tex
-version: "1.0006"
-description: >
+version: "1.0.6"
+display_name: 卷墨
+display_name_en: JUANMO
+description: |
   LaTeX 文档的写作、编译与排错技能，主攻中文高中试卷（数学/物理/化学/生物/英语）：
   复刻原卷（照片、扫描件、PDF 截图 → 可编译的 .tex，题图默认重绘）、按考查范围新出卷（含自绘函数图象/
   圆锥曲线/立体几何题图）、改题与版式调整、答案与解析、答题卡、编译报错排查；也覆盖论文、
   报告、beamer 等通用 LaTeX 任务。交付方式是直接写进用户工作文件夹里的 .tex 并编译验证，
   不在对话里贴源码。Trigger on: LaTeX, TeX, XeLaTeX, .tex, 试卷, 出卷, 复刻试卷, 答题卡,
   选择题, 选项排版, 完形填空, 七选五, 评分标准, 答案解析, 中文排版, 公式, 三线表, TikZ,
-  pgfplots, 参考文献, beamer, 题图, matplotlib, 圆锥曲线, 立体几何, 三陶题库, santao,
+  pgfplots, 参考文献, beamer, 题图, matplotlib, 圆锥曲线, 立体几何,
   资料库归档, 试卷.tex. Do not use for Typst (.typ).
+description_zh: "中文 LaTeX 出卷技能：复刻原卷、按考点出新卷、改题与版式调整、写答案与解析、做答题卡，题图自绘，编译验证后交付。"
+description_en: "LaTeX exam-paper skill for Chinese high schools: recreate a paper from photos or scans, compose a new paper from a syllabus scope, revise questions and layout, write answer keys and rubrics, build answer sheets, and draw figures. Every delivery is compiled and verified."
 ---
 
 # TeX / LaTeX 工作手册（高中试卷优先）
@@ -190,14 +194,6 @@ ls -la "<工作文件夹>"
 不要挤成下标。同一份卷子的题目页、答案页、解析写法必须一致。CO、CO₂、碳酸盐、碳单质按无机处理。
 复刻卷照原卷抄，只有原卷明显不规范时才改正并说明改了哪几处。
 
-### R19 新出卷先到三陶AI题库取题
-
-按考点/章节去 `scripts/santao.py` 捞真题（`check` / `books` / `chapters` / `list`），
-整卷至少七成来自题库，题库里确实没有合适的才自编。题库只有题干、选项、答案，**没有解析**，解析自己写；
-题干是菁优网 HTML，转成 LaTeX 前要自己换 `\frac`/`\sqrt`/`^{}`；带图的题先把图下载到工作文件夹按 R14 命名。
-**按范围卡，不按教材版本卡**——考点对得上就能用，出处是教科版还是人教A版不影响。取不到就明说再自编，
-不许编 id 冒充题库题。→ 命令、凭证、限制见 `references/santao.md`
-
 ### R20 / R21 题库同步：按「距上次推送累计」计，不按单轮计
 
 归档写回资料库成功后，**以上一次成功推送 GitHub 为起点、累计新增满 100 题**才推公开仓库
@@ -314,7 +310,7 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 ### B3 取题与命题规划
 
-先到题库捞候选（R19），再出规划表：
+先按考点取候选真题（优先真题，取不到再自编），再出规划表：
 
 | 题号 | 题型 | 分值 | 考点 | 难度系数 | 构造手法 | 预计得分率 | 图 | 答案要点 |
 
@@ -427,7 +423,6 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 试卷排版细则、最小骨架、卷型蓝图、页眉密封线、答案页、FAQ | `references/exam.md` |
 | 新出卷：logo 代码、8 问清单、规划表、难度白名单、答案页 | `references/new-exam.md` |
 | 自绘题图（新卷与复刻卷通用）：参数单、三类画法、自查清单、常见坑 | `references/plot-figure.md` |
-| 三陶AI题库取题：命令、凭证、HTML 转换、图落地 | `references/santao.md` |
 | 资料库归档、`试卷.tex` 骨架、英语语篇、GitHub 同步 | `references/archive.md` |
 | 宏包选择、加载顺序与冲突 | `references/packages.md` |
 | 编译报错、缺字、引用/文献问题 | `references/troubleshooting.md` |
@@ -435,14 +430,14 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 图表、公式、TikZ、pgfplots、代码块 | `references/graphics.md` |
 | 页眉页脚、目录、附录、拆分文档、修订 | `references/recipes.md` |
 | 模板 | `templates/`：`exam-zh.tex`（数学，含 `choiceblock`）、`exam-en.tex`（英语，含 `\clozerow`）、`article-zh.tex`、`beamer-zh.tex`、`standalone-tikz.tex`、`plot-figure.py`（出图骨架） |
-| 脚本 | `scripts/texbuild.py`（编译，`--engine/--outdir/--shell-escape/--clean/--json`）、`scripts/logscan.py`（读日志，`--context/--json`）、`scripts/pdfpreview.py`（转 PNG，`--pages/--dpi/--width`）、`scripts/santao.py`（题库） |
+| 脚本 | `scripts/texbuild.py`（编译，`--engine/--outdir/--shell-escape/--clean/--json`）、`scripts/logscan.py`（读日志，`--context/--json`）、`scripts/pdfpreview.py`（转 PNG，`--pages/--dpi/--width`） |
 
 脚本路径相对本文件目录，workspace 里可直接写 `~/.workbuddy/skills/juanmo-tex/scripts/…`。
 
 ## 10 边界
 
 - 不擅自安装 TeX 发行版或宏包；缺包时报告 `kpsewhich` 结果并给 `tlmgr install <pkg>`。
-- 不联网抓模板/文献，除非用户明确要求；例外：三陶AI题库取题（R19）是新出卷的固定动作。
+- 不联网抓模板/文献，除非用户明确要求。
 - 不修改系统字体或全局 TeX 配置。
 - 不把用户文档上传到外部服务；原图/扫描件本地处理，用外部 OCR/视觉服务前先征得同意。
   例外：R20 同步写的是用户自己的公开仓库。

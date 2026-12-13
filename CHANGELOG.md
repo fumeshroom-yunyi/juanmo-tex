@@ -1,3 +1,12 @@
+## v1.0010 — 2026-12-13
+### 技能 frontmatter 适配平台上传 + 公开版移除三陶题库
+- frontmatter 版本改用 **SemVer**：`1.0006` → **`1.0.6`**（平台要求 SemVer 2.0.0，「1.0006」被判非法）
+- 新增四个字段：`display_name: 卷墨`、`display_name_en: JUANMO`、`description_zh`、`description_en`
+- `description` 由 YAML 折叠块 `>` 改为字面块 `|`，正文不变；触发词去掉 `三陶题库`、`santao` 两个词
+- **移除三陶题库取题**：删 **R19** 整节、`references/santao.md` 索引行、`scripts/santao.py` 索引项、边界里的取题例外句；`references/new-exam.md` 与 §5 B3 的取题表述改成「按考点取候选真题，优先真题、取不到再自编」。**R19 编号留空**，本地版仍是该节
+- **R17「新出卷每页左上角放三陶 logo」保留**：属版式规则，不涉及题库账号
+- **版本双轨**：技能 frontmatter 走 SemVer（本版 1.0.6）；仓库 `VERSION`、本日志与题库批次仍用原 `1.000x` 口径，本版 **1.0010**
+
 ## v1.0009 — 2026-12-13
 ### 技能内容同步：公开版 SKILL.md 1.0005 → 1.0006（对齐本地）
 - `skills/juanmo-tex/SKILL.md`：frontmatter 版本 1.0005 → **1.0006**，正文同步本地两处口径更新
