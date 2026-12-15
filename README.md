@@ -14,7 +14,7 @@
 
 
 
-[![Version](https://img.shields.io/badge/version-v1.0011-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0014-1A1815?style=flat-square)](CHANGELOG.md)
 
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 
