@@ -6,7 +6,7 @@
 
 复刻原卷 · 按考点命题 · 选项自动排版 · 题图按来源分流 · 答案解析 · 一键归档
 
-[![Version](https://img.shields.io/badge/version-v1.0016-1A1815?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0017-1A1815?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-2C6656?style=flat-square)](LICENSE)
 [![LaTeX](https://img.shields.io/badge/XeLaTeX-TeX%20Live%202024%2B-1A1815?style=flat-square)](https://www.tug.org/texlive/)
 
@@ -75,20 +75,20 @@
 | 路径 | 内容 |
 | --- | --- |
 | `data/试卷.tex` | 2.18 MB 题块库，一题一块；块首注释头写明「科目 #序号 \| 来源卷 \| 原卷第几题 题型 分值」 |
-| `data/图/` | 233 张题图，`<科目>-<序号>题图.<ext>`，与题块序号对应 |
+| `data/图/` | 235 张题图，`<科目>-<序号>题图.<ext>`，与题块序号对应 |
 
 | 科目 | 题块数 | 科目 | 题块数 |
 | --- | --- | --- | --- |
-| 数学 | 1291 | 英语 | 33（语篇块） |
+| 数学 | 1310 | 英语 | 33（语篇块） |
 | 物理 | 183 | 生物 | 55 |
-| 化学 | 109 | **合计** | **1671** |
+| 化学 | 109 | **合计** | **1690** |
 
 **用法**：把 `data/` 整个拿走，自己建一个 `main.tex`（`\documentclass{exam}` + `\input{data/试卷.tex}` 不行——它只存题块），从里面复制题块到自己的卷子里即可。题图的相对路径是 `图/…`，所以在 `data/` 目录里编译才能直接引用。按技能 R24，从资料库/公开题库选到带图的题时，对应题图可直接沿用到新卷里。
 
 **说明**
 
 - 学生姓名已匿名化（`某同学`）；来源卷名保留，方便追溯出处
-- 题图统一压到长边 1600px（公开包内约 18.5 MB），print 尺寸下够用；需要原始分辨率请向作者索取
+- 题图统一压到长边 1600px（公开包内约 18.0 MB），print 尺寸下够用；需要原始分辨率请向作者索取
 - 这些卷子来自作者本人命制与复刻，**仅限教学使用**，请勿商用或二次售卖
 
 ## 装到本机
