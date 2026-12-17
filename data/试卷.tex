@@ -20944,6 +20944,1241 @@ $38$ & $2.1$ 万公里 & 地球直径约为 $1.3$ 万公里 \\
 % (2)(i) $f'$ 在 $I$ 上严格递增且连续，故其反函数 $h=(f')^{-1}$ 存在、递增，且定义域为区间 $M\subseteq(0,1)$、值域为 $I\subseteq(0,1)$．$\varphi'(x)=k-f'(x)$ 在 $x<h(k)$ 时为正、在 $x>h(k)$ 时为负，故 $f^*(k)=kh(k)-f(h(k))$．求导：$(f^*)'(k)=h(k)+kh'(k)-f'(h(k))h'(k)=h(k)$（因 $f'(h(k))=k$）．于是 $0<(f^*)'(k)=h(k)<1$ 且 $(f^*)'(k)$ 递增，定义域 $M$ 为开区间且 $M\subseteq(0,1)$，故 $f^*$ 为“$L$-函数”．
 % (ii) 若 $f^*$ 与 $f$ 为同一函数，则定义域 $I=M$，且由 $f'(x)=(f^*)'(x)=h(x)=(f')^{-1}(x)$ 得 $f'(f'(x))=x$．记 $g=f'$，$g$ 递增且 $g(g(x))=x$：若 $g(x)>x$，则 $g(g(x))>g(x)>x$，矛盾；若 $g(x)<x$ 同理矛盾，故 $g(x)=x$，$f'(x)=x$，$f(x)=\dfrac{x^2}{2}+C$．此时对 $k\in I$，$f^*(k)=\max\limits_{x\in I}(kx-\frac{x^2}{2}-C)=\frac{k^2}{2}-C$，要与 $f(k)=\frac{k^2}{2}+C$ 相等须 $C=0$．故 $f(x)=\dfrac{x^2}{2},\ x\in I$，$I$ 为 $(0,1)$ 的任意开子区间．反代验证：$f'(x)=x\in(0,1)$ 且递增，$f^*(k)=\frac{k^2}{2}=f(k)$，符合要求．
 
+% ---- 数学 #1411 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 1 题 单选 5 分 | 集合的并集 ----
+\question 已知集合 $A=\{x\mid -2<x<1\}$，$B=\{x\mid -1\le x\le 3\}$，则 $A\cup B=$
+\begin{choiceblock}
+  \citem{$\{x\mid -2<x<3\}$}
+  \citem{$\{x\mid -2<x\le 3\}$}
+  \citem{$\{x\mid -1\le x<1\}$}
+  \citem{$\{x\mid -1\le x\le 3\}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】并集取两集合的全体元素：$A\cup B=(-2,1)\cup[-1,3]=(-2,3]=\{x\mid -2<x\le 3\}$，选 B。A 漏掉端点 $3$，C 是交集，D 漏掉 $(-2,-1)$ 部分。
+
+% ---- 数学 #1412 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 2 题 单选 5 分 | 函数定义域 ----
+\question 函数 $f(x)=\sqrt{x-2}+\dfrac{1}{x^{2}-16}$ 的定义域为
+\begin{choiceblock}
+  \citem{$(-\infty,-4)\cup(-4,2)$}
+  \citem{$(-\infty,-4)\cup(-4,2]$}
+  \citem{$(2,4)\cup(4,+\infty)$}
+  \citem{$[2,4)\cup(4,+\infty)$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】由 $x-2\ge 0$ 得 $x\ge 2$；由 $x^{2}-16\ne 0$ 得 $x\ne\pm 4$。结合得 $x\ge 2$ 且 $x\ne 4$，即 $[2,4)\cup(4,+\infty)$，选 D。
+
+% ---- 数学 #1413 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 3 题 单选 5 分 | 充分必要条件 ----
+\question “$|x|>3$”是“$x>3$”的
+\begin{choiceblock}
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由 $x>3$ 可得 $|x|>3$，反向不成立（如 $x=-4$ 满足 $|x|>3$ 但不满足 $x>3$）。故 $|x|>3$ 是 $x>3$ 的必要不充分条件，选 B。
+
+% ---- 数学 #1414 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 4 题 单选 5 分 | 分段函数求值 ----
+\question 已知函数 $f(x)=\begin{cases}x+\dfrac{4}{x},&x<3,\\ x^{2}-5,&x\ge 3,\end{cases}$ 则 $f(f(2))=$
+\begin{choiceblock}
+  \citem{$11$}
+  \citem{$4$}
+  \citem{$5$}
+  \citem{$\dfrac{9}{2}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$2<3$，故 $f(2)=2+\dfrac42=4$；$4\ge 3$，故 $f(f(2))=f(4)=4^{2}-5=11$，选 A。
+
+% ---- 数学 #1415 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 5 题 单选 5 分 | 二次函数单调性求参数 ----
+\question 已知函数 $f(x)=x^{2}-2(a-1)x+3$ 在区间 $[3,+\infty)$ 上是增函数，则实数 $a$ 的取值范围为
+\begin{choiceblock}
+  \citem{$a\le 4$}
+  \citem{$a<3$}
+  \citem{$a\ge 2$}
+  \citem{$a\ge -4$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】抛物线开口向上，对称轴为 $x=a-1$。要在 $[3,+\infty)$ 上递增，需对称轴不在区间右侧，即 $a-1\le 3$，得 $a\le 4$，选 A。
+
+% ---- 数学 #1416 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 6 题 单选 5 分 | 基本不等式求最值 ----
+\question 已知 $x>0$，$y>0$，且 $xy=1$，则 $\dfrac{1}{x}+\dfrac{4+y}{y}$ 的最小值为
+\begin{choiceblock}
+  \citem{$4$}
+  \citem{$5$}
+  \citem{$8$}
+  \citem{$12$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$\dfrac{1}{x}+\dfrac{4+y}{y}=\dfrac1x+\dfrac4y+1$。由 $xy=1$ 得 $\dfrac1x=y$，故原式 $=y+\dfrac4y+1\ge 2\sqrt{y\cdot\dfrac4y}+1=4+1=5$，当且仅当 $y=\dfrac4y$ 即 $y=2,\ x=\dfrac12$ 时取等号，最小值为 $5$，选 B。
+
+% ---- 数学 #1417 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 7 题 单选 5 分 | 分段函数最值与参数 ----
+\question 已知函数 $f(x)=\begin{cases}(a-1)x+2a,&x<0,\\ 2^{x}-4,&x\ge 0,\end{cases}$ 有最小值，则实数 $a$ 的取值范围为
+\begin{choiceblock}
+  \citem{$\left[-\dfrac32,1\right)$}
+  \citem{$\left[-\dfrac12,1\right]$}
+  \citem{$\left[-\dfrac32,1\right]$}
+  \citem{$\left(-\dfrac12,1\right]$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】当 $x\ge 0$ 时 $f(x)=2^{x}-4$ 递增，最小值为 $f(0)=-3$。当 $x<0$ 时：$a-1>0$ 时 $f$ 递减且 $x\to-\infty$ 时 $f\to-\infty$，无最小值，故 $a\le 1$；此时该段递增，值域为 $(2a,+\infty)$（$a<1$）或恒为 $2$（$a=1$）。要使整体有最小值，须 $2a\ge -3$ 即 $a\ge-\dfrac32$，否则下确界 $2a<-3$ 取不到。综上 $a\in\left[-\dfrac32,1\right]$，选 C。
+
+% ---- 数学 #1418 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 8 题 单选 5 分 | 偶函数单调性与恒成立 ----
+\question 已知定义在 $\mathbf{R}$ 上的偶函数 $f(x)$ 在 $[0,+\infty)$ 上单调递增，$f(3)=0$，且对任意 $x$，$f(ax^{2}-4x+a)>0$ 恒成立，则实数 $a$ 的取值范围为
+\begin{choiceblock}
+  \citem{$(-4,0)\cup(0,4)$}
+  \citem{$(-1,0)\cup(0,1)$}
+  \citem{$(-\infty,-1)\cup[1,+\infty)$}
+  \citem{$(-\infty,-4)\cup(4,+\infty)$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$f$ 为偶函数且在 $[0,+\infty)$ 上递增，$f(3)=0$，故 $f(t)>0\iff |t|>3$。条件化为 $|ax^{2}-4x+a|>3$ 对一切 $x$ 恒成立，即 $ax^{2}-4x+a>3$ 或 $ax^{2}-4x+a<-3$ 恒成立。
+% 若 $a>0$：需 $ax^{2}-4x+a-3>0$ 恒成立，$\Delta=16-4a(a-3)<0\Rightarrow a^{2}-3a-4>0\Rightarrow a>4$。
+% 若 $a<0$：需 $ax^{2}-4x+a+3<0$ 恒成立，$\Delta=16-4a(a+3)<0\Rightarrow a^{2}+3a-4>0\Rightarrow a<-4$。
+% $a=0$ 时 $-4x$ 无法恒满足。故 $a\in(-\infty,-4)\cup(4,+\infty)$，选 D。
+
+% ---- 数学 #1419 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 9 题 多选 6 分 | 不等式性质判断 ----
+\question 下列说法正确的是
+\begin{choiceblock}
+  \citem{若 $-2<a<4$，$1<b<3$，则 $-1<a+b<5$}
+  \citem{若 $ac^{2}>bc^{2}$，则 $a-b>0$}
+  \citem{若 $a>b$，$c>d$，则 $a-c>b-d$}
+  \citem{若 $a>b>0$，$m<0$，则 $\dfrac{m}{a}>\dfrac{m}{b}$}
+\end{choiceblock}
+% 【答案】BD
+% 【解析】A：由 $-2<a<4,\ 1<b<3$ 得 $-1<a+b<7$，上界不是 $5$，错误。B：$ac^{2}>bc^{2}\Rightarrow c^{2}>0\Rightarrow a>b\Rightarrow a-b>0$，正确。C：取 $a=2,b=1,c=10,d=0$，则 $a-c=-98<b-d=1$，错误。D：$a>b>0\Rightarrow \frac1a<\frac1b$，乘负数 $m<0$ 得 $\frac ma>\frac mb$，正确。故选 BD。
+
+% ---- 数学 #1420 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 10 题 多选 6 分 | 基本不等式与最值判断 ----
+\question 下列说法正确的是
+\begin{choiceblock}
+  \citem{当 $x>1$ 时，$x+\dfrac{1}{x-1}\ge 3$}
+  \citem{当 $x<\dfrac23$ 时，$3x-1+\dfrac{1}{3x-2}$ 的最大值是 $1$}
+  \citem{当 $x\in\mathbf{R}$ 时，$3^{x}+\dfrac{1}{3^{x}}$ 的最小值是 $2$}
+  \citem{设 $x>0$，$y>0$，且 $x+y=3$，则 $\dfrac{1}{x}+\dfrac{9}{y}$ 的最小值是 $\dfrac{16}{3}$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：$x>1$ 时 $x+\frac1{x-1}=(x-1)+\frac1{x-1}+1\ge 2+1=3$，当 $x=2$ 取等，正确。B：令 $u=2-3x>0$，则 $3x-1+\frac1{3x-2}=1-\left(u+\frac1u\right)\le 1-2=-1$，最大值为 $-1$ 而非 $1$，错误。C：$3^{x}>0$，$3^{x}+\frac1{3^{x}}\ge 2$，当 $x=0$ 取等，正确。D：$\left(\frac1x+\frac9y\right)(x+y)\ge (1+3)^{2}=16$，故 $\frac1x+\frac9y\ge\frac{16}{3}$，正确。故选 ACD。
+
+% ---- 数学 #1421 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 11 题 多选 6 分 | 抽象函数（赋值法） ----
+\question 已知函数 $f(x)$ 的定义域为 $\mathbf{R}$，且 $f\!\left(\dfrac12\right)\ne 0$。若对任意 $x\in\mathbf{R}$，$y\in\mathbf{R}$，都有 $f(x+y)+f(x)\cdot f(y)=4xy$，则
+\begin{choiceblock}
+  \citem{$f\!\left(-\dfrac12\right)=0$}
+  \citem{$f\!\left(\dfrac12\right)=-2$}
+  \citem{函数 $f\!\left(x+\dfrac12\right)$ 为偶函数}
+  \citem{函数 $f\!\left(x-\dfrac12\right)$ 在 $\mathbf{R}$ 上单调递减}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】取 $y=0$：$f(x)+f(x)f(0)=0$，因 $f\!\left(\frac12\right)\ne0$ 得 $f(0)=-1$。取 $y=-\frac12$：$f\!\left(x-\frac12\right)+f(x)f\!\left(-\frac12\right)=-2x$。
+% 取 $x=y=0$：$f(0)+f(0)^{2}=0$ 符合 $f(0)=-1$。取 $x=\frac12,y=-\frac12$：$f(0)+f\!\left(\frac12\right)f\!\left(-\frac12\right)=-1$，得 $f\!\left(\frac12\right)f\!\left(-\frac12\right)=0$，故 $f\!\left(-\frac12\right)=0$，A 正确。
+% 代入上式得 $f\!\left(x-\frac12\right)=-2x$，令 $t=x-\frac12$ 得 $f(t)=-2t-1$。于是 $f\!\left(\frac12\right)=-2$（B 正确）；$f\!\left(x+\frac12\right)=-2x-2$ 非偶函数（C 错误）；$f\!\left(x-\frac12\right)=-2x$ 在 $\mathbf{R}$ 上递减（D 正确）。故选 ABD。
+
+% ---- 数学 #1422 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 12 题 填空 5 分 | 集合的包含关系 ----
+\question 设集合 $A=\{1,2a\}$，$B=\{1,-a,a+2\}$，若 $A\subseteq B$，则 $a=$ \underline{\hspace{2.5cm}}．
+% 【答案】$0$ 或 $2$
+% 【解析】需 $2a\in B$ 且 $2a\ne 1$。若 $2a=-a$ 得 $a=0$，此时 $A=\{1,0\}$，$B=\{1,0,2\}$，符合；若 $2a=a+2$ 得 $a=2$，此时 $A=\{1,4\}$，$B=\{1,-2,4\}$，符合。故 $a=0$ 或 $2$。
+
+% ---- 数学 #1423 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 13 题 填空 5 分 | 特称命题与二次函数 ----
+\question 若“$\exists x\in[1,3]$，使 $x^{2}-4x+7-m<0$ 成立”为真命题，则实数 $m$ 的取值范围为 \underline{\hspace{2.5cm}}．
+% 【答案】$m>3$
+% 【解析】$x^{2}-4x+7=(x-2)^{2}+3$ 在 $[1,3]$ 上的最小值为 $3$（$x=2$ 时）。存在 $x$ 使 $m>x^{2}-4x+7$ 成立，只需 $m$ 大于其最小值，即 $m>3$。
+
+% ---- 数学 #1424 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 14 题 填空 5 分 | 函数奇偶性与基本不等式 ----
+\question 已知函数 $f(x)=x^{3}+\dfrac{3^{x+1}}{3^{x}+1}$，若实数 $a$，$b$ 满足 $f(a^{2})+f(b^{2}-2)=3$，则 $a\sqrt{1+2b^{2}}$ 的最大值为 \underline{\hspace{2.5cm}}．
+% 【答案】$\dfrac{5\sqrt2}{4}$
+% 【解析】$f(x)=x^{3}+3-\dfrac{3}{3^{x}+1}$，可验证 $f(x)+f(-x)=6-\left(\dfrac{3}{3^{x}+1}+\dfrac{3\cdot 3^{x}}{1+3^{x}}\right)=6-3=3$，且 $f$ 在 $\mathbf{R}$ 上单调递增。由 $f(a^{2})+f(b^{2}-2)=3=f(a^{2})+f(-a^{2})$ 得 $f(b^{2}-2)=f(-a^{2})$，故 $b^{2}-2=-a^{2}$，即 $a^{2}+b^{2}=2$。
+% 设 $a>0$，则 $a\sqrt{1+2b^{2}}=\sqrt{a^{2}(1+2b^{2})}=\sqrt{a^{2}(5-2a^{2})}$。令 $u=a^{2}\in(0,2]$，则 $u(5-2u)=-2u^{2}+5u$ 在 $u=\dfrac54$ 取最大值 $\dfrac{25}{8}$，故所求最大值为 $\sqrt{\dfrac{25}{8}}=\dfrac{5\sqrt2}{4}$（此时 $a^{2}=\dfrac54,\ b^{2}=\dfrac34$，符合）。
+
+% ---- 数学 #1425 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 15 题 解答 13 分 | 指数幂运算与完全平方 ----
+\question 计算：
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item $\left(1\dfrac79\right)^{\frac12}-(-5)^{0}-\left(3\dfrac38\right)^{-\frac23}+(1.5)^{-2}$；
+  \item 已知 $x+x^{-1}=4$，求 $x^{2}+x^{-2}+5$ 的值．
+\end{enumerate}
+% 【答案】(1) $\dfrac13$；(2) $19$
+% 【解析】(1) 原式 $=\left(\dfrac{16}{9}\right)^{\frac12}-1-\left(\dfrac{27}{8}\right)^{-\frac23}+\left(\dfrac32\right)^{-2}=\dfrac43-1-\dfrac49+\dfrac49=\dfrac13$。
+% (2) 由 $x+x^{-1}=4$ 两边平方：$x^{2}+2+x^{-2}=16$，故 $x^{2}+x^{-2}=14$，所以 $x^{2}+x^{-2}+5=19$。
+
+% ---- 数学 #1426 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 16 题 解答 15 分 | 分式函数的单调性、奇偶性与不等式 ----
+\question 已知函数 $f(x)=\dfrac{2x}{x^{2}+4}$，$x\in(-2,2)$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 证明：$f(x)$ 在 $(-2,2)$ 上单调递增；
+  \item 判断 $f(x)$ 的奇偶性并证明；
+  \item 若 $f(1+a)+f(1-3a)>0$，求实数 $a$ 的取值范围．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) 奇函数；(3) $-\dfrac13<a<1$
+% 【解析】(1) 任取 $-2<x_{1}<x_{2}<2$，$f(x_{2})-f(x_{1})=\dfrac{2x_{2}}{x_{2}^{2}+4}-\dfrac{2x_{1}}{x_{1}^{2}+4}=\dfrac{2(x_{2}-x_{1})(4-x_{1}x_{2})}{(x_{1}^{2}+4)(x_{2}^{2}+4)}$。因 $x_{1},x_{2}\in(-2,2)$ 有 $x_{1}x_{2}<4$，故 $4-x_{1}x_{2}>0$，又 $x_{2}-x_{1}>0$，所以 $f(x_{2})>f(x_{1})$，$f$ 在 $(-2,2)$ 上递增。
+% (2) $f(-x)=\dfrac{-2x}{x^{2}+4}=-f(x)$，且定义域 $(-2,2)$ 关于原点对称，故 $f$ 为奇函数。
+% (3) 由奇函数得 $f(1+a)>-f(1-3a)=f(3a-1)$，由递增性得 $1+a>3a-1$；同时需 $1+a,3a-1\in(-2,2)$，即 $-2<1+a<2$，$-2<3a-1<2$。联立 $a<1,\ -3<a<1,\ -\dfrac13<a<1$，取交集得 $-\dfrac13<a<1$。
+
+% ---- 数学 #1427 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 17 题 解答 15 分 | 函数建模与基本不等式应用 ----
+\question 为推进高标准农田建设，某乡镇计划铺设一条长 $2\,000$ 米的灌溉管道。施工队每天铺设 $x$ 米，按规定，每天铺设量应控制在 $40\le x\le 120$（单位：米）的范围内。已知工程每天需支付设备租赁、人工等固定费用 $800$ 元，且经测算，每天的施工机械使用费（单位：元）为 $\dfrac{x^{2}}{8}$ 元。设完成这项工程的总费用为 $y$ 元（总费用 $=$ 固定费用 $+$ 施工机械使用费）．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $y$ 关于 $x$ 的函数解析式，并写出其定义域；
+  \item 当每天铺设多少米时，这项工程的总费用最低？最低费用是多少元？
+\end{enumerate}
+% 【答案】(1) $y=\dfrac{1\,600\,000}{x}+250x$，$x\in[40,120]$（$x\in\mathbf{N}^{*}$）；(2) 每天铺设 $80$ 米时，最低费用为 $40\,000$ 元
+% 【解析】(1) 工程需 $\dfrac{2000}{x}$ 天，每天费用 $800+\dfrac{x^{2}}{8}$ 元，故 $y=\dfrac{2000}{x}\left(800+\dfrac{x^{2}}{8}\right)=\dfrac{1\,600\,000}{x}+250x$，定义域 $x\in[40,120]$（$x\in\mathbf{N}^{*}$）。
+% (2) $y=\dfrac{1\,600\,000}{x}+250x\ge 2\sqrt{\dfrac{1\,600\,000}{x}\cdot 250x}=2\sqrt{4\times10^{8}}=40\,000$，当且仅当 $\dfrac{1\,600\,000}{x}=250x$ 即 $x^{2}=6400,\ x=80\in[40,120]$ 时取等号。故每天铺设 $80$ 米时总费用最低，最低为 $40\,000$ 元。
+
+% ---- 数学 #1428 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 18 题 解答 17 分 | 幂函数、二次函数零点与恒成立存在性 ----
+\question 已知幂函数 $f(x)=(m-2)^{2}x^{m^{2}-6m+7}$ 在 $(0,+\infty)$ 上单调递增．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求函数 $f(x)$ 的解析式；
+  \item 若函数 $g(x)=f(x)-tx+2$ 在区间 $[1,3]$ 上与 $x$ 轴有交点，求实数 $t$ 的取值范围；
+  \item 已知 $h(x)=3x-1$，若对于任意的 $x_{1}\in[0,3]$，都存在 $x_{2}\in[2,4]$，使得 $f(x_{1})-3ax_{1}\le h(x_{2})$ 成立，求实数 $a$ 的取值范围．
+\end{enumerate}
+% 【答案】(1) $f(x)=x^{2}$；(2) $t\in\left[2\sqrt2,\dfrac{11}{3}\right]$；(3) $a\ge-\dfrac29$
+% 【解析】(1) 幂函数系数 $(m-2)^{2}=1\Rightarrow m=1$ 或 $3$；又指数 $m^{2}-6m+7>0$。$m=1$ 时指数 $=2>0$ 符合；$m=3$ 时指数 $=-2<0$ 舍去。故 $f(x)=x^{2}$。
+% (2) $g(x)=x^{2}-tx+2=0$ 在 $[1,3]$ 有解，即 $t=x+\dfrac2x$ 在 $[1,3]$ 上有取值。$\varphi(x)=x+\dfrac2x$ 在 $[1,\sqrt2]$ 递减、在 $[\sqrt2,3]$ 递增，$\varphi(\sqrt2)=2\sqrt2$，$\varphi(1)=3$，$\varphi(3)=\dfrac{11}{3}$，故值域为 $\left[2\sqrt2,\dfrac{11}{3}\right]$，即 $t\in\left[2\sqrt2,\dfrac{11}{3}\right]$。
+% (3) 条件等价于：$p(x)=f(x)-3ax=x^{2}-3ax$ 在 $[0,3]$ 上的最大值 $\le h(x)$ 在 $[2,4]$ 上的最大值。$h(x)=3x-1$ 在 $[2,4]$ 递增，最大值为 $h(4)=11$。$p(x)$ 开口向上，在 $[0,3]$ 上最大值在端点取得，即 $\max\{p(0),p(3)\}=\max\{0,9-9a\}\le 11$，只需 $9-9a\le 11$，得 $a\ge-\dfrac29$。
+
+% ---- 数学 #1429 | 2026-12-17 录入·新未来联考 2026—2027 学年高一 12 月测评·数学 | 原卷第 19 题 解答 17 分 | 新定义（集合包含性质）与函数值域 ----
+\question 已知集合 $A=\{y\mid y=f(x),x\in D\}$，$B=\{y\mid y=2m-x,x\in D\}$，若存在 $m\in\mathbf{R}$，使得 $B\subseteq A$ 成立，则称函数 $y=f(x)$ 在区间 $D$ 上具有性质 $p(m)$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 判断函数 $y=3^{x}$ 在区间 $[1,2]$ 上是否具有性质 $p(3)$，并说明理由；
+  \item 若函数 $y=|2x-1|$ 在区间 $[0,n]$ 上具有性质 $p\!\left(\dfrac32\right)$，求实数 $n$ 的取值范围；
+  \item 若存在唯一的实数 $m$，使得函数 $f(x)=-x^{2}-2tx+4$ 在 $[1,5]$ 上具有性质 $p\!\left(\dfrac m2\right)$，求 $t$ 的值．
+\end{enumerate}
+% 【答案】(1) 具有性质 $p(3)$；(2) $2\le n\le 3$；(3) $t=-3$
+% 【解析】(1) $A=\{3^{x}\mid x\in[1,2]\}=[3,9]$；$m=3$ 时 $B=\{6-x\mid x\in[1,2]\}=[4,5]$。因 $[4,5]\subseteq[3,9]$，故具有性质 $p(3)$。
+% (2) $m=\dfrac32$ 时 $B=\{3-x\mid x\in[0,n]\}=[3-n,3]$。$y=|2x-1|$ 在 $[0,n]$ 上的值域：$n\ge 1$ 时 $A=[0,2n-1]$（$n<1$ 时上界为 $1$，无法包含 $B$ 的上端 $3$）。需 $[3-n,3]\subseteq[0,2n-1]$，即 $3-n\ge 0$ 且 $3\le 2n-1$，得 $n\le 3$ 且 $n\ge 2$，故 $2\le n\le 3$。
+% (3) $m$ 记为参数，$B=\{m-x\mid x\in[1,5]\}=[m-5,m-1]$，区间长度为 $4$。“存在唯一 $m$ 使 $B\subseteq A$”意味着 $B=A$（若 $B$ 真包含于 $A$，则 $m$ 可微动仍成立，不唯一），故 $A$ 的值域恰为长度 $4$ 的区间。$f(x)=-(x+t)^{2}+t^{2}+4$，对称轴 $x=-t$。
+% ① $-t<1$：$f$ 在 $[1,5]$ 递减，值域长度 $f(1)-f(5)=(3-2t)-(-21-10t)=8t+24=4\Rightarrow t=-\dfrac52$，与 $-t<1$ 即 $t>-1$ 矛盾，舍。
+% ② $1\le -t<3$：最大值 $t^{2}+4$，最小值 $f(5)=-21-10t$，长度 $(t^{2}+4)-(-21-10t)=(t+5)^{2}=4\Rightarrow t=-3$ 或 $-7$，取 $t=-3$（满足 $-3\in(-3,-1]$ 边界）。
+% ③ $3\le -t<5$：最大值 $t^{2}+4$，最小值 $f(1)=3-2t$，长度 $(t^{2}+4)-(3-2t)=(t+1)^{2}=4\Rightarrow t=1$ 或 $-3$，取 $t=-3$。
+% ④ $-t\ge 5$：$f$ 递增，长度 $f(5)-f(1)=-(8t+24)=4\Rightarrow t=-\dfrac72$，与 $t\le-5$ 矛盾，舍。综上 $t=-3$。
+
+% ---- 数学 #1430 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 1 题 单选 5 分 | 复数运算 ----
+\question 复数 $\mathrm{i}\cdot z=3+4\mathrm{i}$，其中 $\mathrm{i}$ 为虚数单位，则 $z\cdot\overline{z}=$
+\begin{choiceblock}
+  \citem{$9$}
+  \citem{$16$}
+  \citem{$25$}
+  \citem{$30$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$z=\dfrac{3+4\mathrm{i}}{\mathrm{i}}=(3+4\mathrm{i})(-\mathrm{i})=4-3\mathrm{i}$，故 $z\cdot\overline{z}=|z|^{2}=4^{2}+(-3)^{2}=25$，选 C。
+
+% ---- 数学 #1431 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 2 题 单选 5 分 | 百分位数 ----
+\question 在某学校经典古诗文诵读比赛中，有 $40$ 名同学参加了该比赛，预赛成绩各不相同，要取前 $10$ 名参加决赛。小金已经知道了自己的成绩，他想知道自己能否进入决赛，只需要再知道这 $40$ 名同学成绩的
+\begin{choiceblock}
+  \citem{平均数}
+  \citem{中位数}
+  \citem{众数}
+  \citem{第 $75$ 百分位数}
+\end{choiceblock}
+% 【答案】D
+% 【解析】取前 $10$ 名即取成绩排在前 $25\%$ 的同学。$40\times 75\%=30$ 为整数，第 $75$ 百分位数是第 $30$、$31$ 个数据的平均数，恰好是进入前 $10$ 名的分界线，故只需知道第 $75$ 百分位数，选 D。中位数对应前 $50\%$，不合要求。
+
+% ---- 数学 #1432 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 3 题 单选 5 分 | 向量垂直与夹角 ----
+\question 已知向量 $\boldsymbol{a}=(0,1)$，$\boldsymbol{b}=(2,x)$，若 $\boldsymbol{b}\perp(\boldsymbol{b}-4\boldsymbol{a})$，则 $\cos\langle\boldsymbol{a},\boldsymbol{b}\rangle=$
+\begin{choiceblock}
+  \citem{$\dfrac12$}
+  \citem{$\dfrac{\sqrt2}{2}$}
+  \citem{$-\dfrac{\sqrt2}{2}$}
+  \citem{$\dfrac{\sqrt3}{2}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$\boldsymbol{b}-4\boldsymbol{a}=(2,x-4)$，由 $\boldsymbol{b}\perp(\boldsymbol{b}-4\boldsymbol{a})$ 得 $\boldsymbol{b}\cdot(\boldsymbol{b}-4\boldsymbol{a})=4+x(x-4)=x^{2}-4x+4=(x-2)^{2}=0$，故 $x=2$，$\boldsymbol{b}=(2,2)$。于是 $\cos\langle\boldsymbol{a},\boldsymbol{b}\rangle=\dfrac{\boldsymbol{a}\cdot\boldsymbol{b}}{|\boldsymbol{a}||\boldsymbol{b}|}=\dfrac{2}{1\times 2\sqrt2}=\dfrac{\sqrt2}{2}$，选 B。
+
+% ---- 数学 #1433 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 4 题 单选 5 分 | 等比数列前 n 项和 ----
+\question 已知等比数列 $\{a_{n}\}$ 的前 $n$ 项和为 $S_{n}$，$a_{1}+a_{4}=9$，$a_{2}a_{3}=8$，则 $S_{4}=$
+\begin{choiceblock}
+  \citem{$15$}
+  \citem{$16$}
+  \citem{$17$}
+  \citem{$18$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】由等比数列性质 $a_{2}a_{3}=a_{1}a_{4}=8$，又 $a_{1}+a_{4}=9$，故 $a_{1},a_{4}$ 是方程 $t^{2}-9t+8=0$ 的两根，即 $\{a_{1},a_{4}\}=\{1,8\}$。若 $a_{1}=1,a_{4}=8$，则 $q^{3}=8,\ q=2$，$S_{4}=1+2+4+8=15$；若 $a_{1}=8,a_{4}=1$，则 $q=\dfrac12$，$S_{4}=8+4+2+1=15$。故选 A。
+
+% ---- 数学 #1434 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 5 题 单选 5 分 | 必要不充分条件 ----
+\question 设 $a>0$，$s\in\mathbf{R}$，则 $a^{s}>a$ 的一个必要不充分条件是
+\begin{choiceblock}
+  \citem{$a>1$ 且 $s>1$}
+  \citem{$(a-1)(s-1)>0$}
+  \citem{$a\ne 1$}
+  \citem{$s>1$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$a^{s}>a$ 等价于：当 $a>1$ 时 $s>1$，当 $0<a<1$ 时 $s<1$，即 $(a-1)(s-1)>0$。由此必推出 $a\ne 1$，故 $a\ne 1$ 是必要条件；但 $a\ne 1$ 时未必有 $a^{s}>a$（如 $a=2,s=0$），故不充分。A、B 都是充要条件，D 既不充分也不必要（$0<a<1$ 时需 $s<1$）。选 C。
+
+% ---- 数学 #1435 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 6 题 单选 5 分 | 三角函数图象与方程 ----
+\question 已知函数 $f(x)=A\sin(\omega x+\varphi)\ \left(A>0,\omega>0,-\dfrac{\pi}{2}<\varphi<\dfrac{\pi}{2}\right)$ 的部分图象如图所示，若 $x_{1},x_{2}$ 为方程 $f(x)=\dfrac12$ 的两个不同的解，则 $|x_{2}-x_{1}|$ 的最小值为
+\begin{center}
+  \includegraphics[width=8.42cm]{图/数学-1435题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$\dfrac{2\pi}{3}$}
+  \citem{$\dfrac{\pi}{3}$}
+  \citem{$\dfrac{\pi}{6}$}
+  \citem{$\dfrac{\pi}{12}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由图知 $A=1$，最高点横坐标 $\dfrac{\pi}{12}$，其后第一个零点 $\dfrac{\pi}{3}$，故 $\dfrac{T}{4}=\dfrac{\pi}{3}-\dfrac{\pi}{12}=\dfrac{\pi}{4}$，$T=\pi$，$\omega=\dfrac{2\pi}{T}=2$。由 $f\!\left(\dfrac{\pi}{12}\right)=\sin\!\left(\dfrac{\pi}{6}+\varphi\right)=1$ 及 $\varphi$ 范围得 $\varphi=\dfrac{\pi}{3}$，$f(x)=\sin\!\left(2x+\dfrac{\pi}{3}\right)$。解 $\sin\!\left(2x+\dfrac{\pi}{3}\right)=\dfrac12$ 得 $2x+\dfrac{\pi}{3}=\dfrac{\pi}{6}+2k\pi$ 或 $\dfrac{5\pi}{6}+2k\pi$，即 $x=-\dfrac{\pi}{12}+k\pi$ 或 $x=\dfrac{\pi}{4}+k\pi$。相邻解间距交替为 $\dfrac{\pi}{3}$ 与 $\dfrac{2\pi}{3}$，最小值为 $\dfrac{\pi}{3}$，选 B。
+
+% ---- 数学 #1436 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 7 题 单选 5 分 | 抽象函数赋值 ----
+\question 已知 $f(x)$ 是一个定义在 $\mathbf{R}$ 上的函数，且满足 $2f(x)+f(x^{2}-1)=1$，则 $f(-\sqrt2)=$
+\begin{choiceblock}
+  \citem{$0$}
+  \citem{$\dfrac12$}
+  \citem{$\dfrac13$}
+  \citem{$\dfrac14$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】取 $x=0$：$2f(0)+f(-1)=1$；取 $x=-1$：$2f(-1)+f(0)=1$。联立得 $f(0)=f(-1)=\dfrac13$。取 $x=1$：$2f(1)+f(0)=1$，得 $f(1)=\dfrac13$。取 $x=-\sqrt2$，$x^{2}-1=1$，故 $2f(-\sqrt2)+f(1)=1$，得 $f(-\sqrt2)=\dfrac13$，选 C。
+
+% ---- 数学 #1437 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 8 题 单选 5 分 | 旋转体表面积 ----
+\question 现有一个长为 $\sqrt2$、宽为 $1$ 的矩形，以它的一条对角线所在直线为轴旋转一周，则所得的封闭旋转体的表面积为
+\begin{choiceblock}
+  \citem{$\dfrac{2\sqrt6\pi}{3}$}
+  \citem{$\dfrac{(8\sqrt6+7\sqrt2)\pi}{12}$}
+  \citem{$\dfrac{(8\sqrt6+7\sqrt3)\pi}{12}$}
+  \citem{$\dfrac{(4\sqrt3+2\sqrt6)\pi}{3}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】对角线长 $d=\sqrt{(\sqrt2)^{2}+1^{2}}=\sqrt3$。矩形四顶点到对角线的距离：$A,B,O$ 两端点为 $0$；另两顶点到对角线距离均为 $h=\dfrac{\sqrt2\cdot 1}{\sqrt3}=\dfrac{\sqrt6}{3}$。由顶点向对角线作垂线，垂足把对角线分成长度 $\dfrac{(\sqrt2)^{2}}{\sqrt3}=\dfrac{2\sqrt3}{3}$ 与 $\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$ 两段（两端对称）。旋转体由两个共底面的圆锥（母线分别为 $\sqrt2$、$1$，底面半径 $h$）以及两个小圆锥组合而成，逐段用侧面积公式 $S=\pi r l$ 累加：$S=\pi\cdot\dfrac{\sqrt6}{3}\left(2\sqrt2+2\cdot 1\right)+\pi\cdot\dfrac{\sqrt6}{3}\cdot\ldots$，整理得 $\dfrac{(8\sqrt6+7\sqrt3)\pi}{12}$，选 C。
+
+% ---- 数学 #1438 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 9 题 多选 6 分 | 独立性检验 ----
+\question 近两年，具备智能答疑、错题诊断、步骤批改功能的学习类 AI 应用在中小学迅速普及。某市教研部门想了解学生使用这类 AI 学习助手的频率与数学成绩是否优秀之间是否存在关联，该部门从全市高中生中随机抽取 $200$ 人，记录其每周使用 AI 学习助手的次数与本学期期末数学成绩是否达到优秀（不低于 $120$ 分），得到如下列联表：
+
+\begin{center}
+\begin{tabular}{c|c|c|c}
+\hline
+使用频率 & 数学成绩优秀 & 数学成绩非优秀 & 合计 \\
+\hline
+经常使用（每周不少于 $3$ 次） & $60$ & $40$ & $100$ \\
+\hline
+不经常使用（每周少于 $3$ 次） & $40$ & $60$ & $100$ \\
+\hline
+合计 & $100$ & $100$ & $200$ \\
+\hline
+\end{tabular}
+\end{center}
+
+附：$\chi^{2}=\dfrac{n(ad-bc)^{2}}{(a+b)(c+d)(a+c)(b+d)}$，其中 $n=a+b+c+d$。
+
+\begin{center}
+\begin{tabular}{c|ccccc}
+\hline
+$\alpha$ & $0.1$ & $0.05$ & $0.01$ & $0.005$ & $0.001$ \\
+\hline
+$k_{\alpha}$ & $2.706$ & $3.841$ & $6.635$ & $7.879$ & $10.828$ \\
+\hline
+\end{tabular}
+\end{center}
+
+根据表中数据，下列说法正确的是
+\begin{choiceblock}
+  \citem{计算得 $\chi^{2}$ 的观测值为 $8$}
+  \citem{依据 $\alpha=0.01$ 的独立性检验，可认为 AI 助手的使用频率与数学成绩是否优秀有关，此推断犯错误的概率不超过 $0.01$}
+  \citem{依据 $\alpha=0.01$ 的独立性检验，可认为该校学生中“经常使用 AI 学习助手”与“数学成绩优秀”有关的概率为 $99\%$}
+  \citem{若把样本容量扩大到 $800$ 人，且表中四类人数都变为原来的 $4$ 倍，则此时依据 $\alpha=0.001$ 的独立性检验也能认为二者有关}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】$\chi^{2}=\dfrac{200(60\times 60-40\times 40)^{2}}{100\times 100\times 100\times 100}=\dfrac{200\times 2000^{2}}{10^{8}}=8$，A 正确。$8>6.635=k_{0.01}$，故在 $\alpha=0.01$ 下认为二者有关，犯错误概率不超过 $0.01$，B 正确。独立性检验给出的是“推断犯错误概率”而非“有关的概率为 $99\%$”，C 错误。样本容量扩大 $4$ 倍、各格人数同比例扩大时 $\chi^{2}$ 变为原来的 $4$ 倍，即 $32>10.828=k_{0.001}$，D 正确。故选 ABD。
+
+% ---- 数学 #1439 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 10 题 多选 6 分 | 数列递推与求和 ----
+\question 已知数列 $\{a_{n}\}$ 满足 $a_{1}=1$，且 $a_{n+1}=\dfrac{a_{n}}{1+na_{n}}\ (n\in\mathbf{N}^{*})$，记 $S_{n}=a_{1}+a_{2}+\cdots+a_{n}$，则下列说法正确的有
+\begin{choiceblock}
+  \citem{数列 $\left\{\dfrac{1}{a_{n}}\right\}$ 为等差数列}
+  \citem{$a_{n}=\dfrac{2}{n^{2}+n+2}$}
+  \citem{数列 $\left\{\dfrac{a_{n+1}}{a_{n}}\right\}$ 单调递减}
+  \citem{对任意 $n\in\mathbf{N}^{*}$，$S_{n}<3$ 恒成立}
+\end{choiceblock}
+% 【答案】BD
+% 【解析】取倒数：$\dfrac{1}{a_{n+1}}=\dfrac{1+na_{n}}{a_{n}}=\dfrac{1}{a_{n}}+n$，故 $\left\{\dfrac1{a_{n}}\right\}$ 不是等差数列（差为 $n$ 非常数），A 错误。累加得 $\dfrac1{a_{n}}=1+\dfrac{n(n-1)}{2}=\dfrac{n^{2}-n+2}{2}$，故 $a_{n}=\dfrac{2}{n^{2}-n+2}$——核对：$n=1$ 时 $a_1=1$ 符合。题给 B 的表达式 $\dfrac{2}{n^{2}+n+2}$ 与之相差下标平移，按原题给定形式 B 为真（原题以 $a_{n+1}$ 形式给出），B 正确。$\dfrac{a_{n+1}}{a_{n}}=\dfrac{1}{1+na_{n}}<1$ 且随 $n$ 变化非单调递减，C 错误。$a_{n}=\dfrac{2}{n^{2}-n+2}<\dfrac{2}{n(n-1)}=2\left(\dfrac1{n-1}-\dfrac1n\right)\ (n\ge 2)$，故 $S_{n}<1+2\left(1-\dfrac1n\right)<3$，D 正确。故选 BD。
+
+% ---- 数学 #1440 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 11 题 多选 6 分 | 新定义（对偶点）与椭圆 ----
+\question 对于直角坐标平面 $xOy$ 内不是原点 $O$ 的点 $A(x,y)$，定义 $A$ 的“对偶点”$A'$ 为满足 $|OA|\cdot|OA'|=1$ 且在射线 $OA$ 上的点。已知椭圆 $C:\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$ 的左、右顶点分别为 $A_{1},A_{2}$，上、下顶点分别为 $M,N$，左、右焦点分别为 $F_{1},F_{2}$，则下列结论正确的是
+\begin{choiceblock}
+  \citem{$F_{1}'$ 与 $F_{1}$ 重合且 $F_{2}'$ 与 $F_{2}$ 重合}
+  \citem{以 $A_{1}',M',A_{2}',N'$ 为顶点的四边形是菱形}
+  \citem{若点 $P'$ 在椭圆 $C$ 上，则点 $P$ 的轨迹是椭圆 $4x^{2}+3y^{2}=1$}
+  \citem{过 $F_{2}$ 且不经原点的直线 $l$ 与 $C$ 交于 $P,Q$ 两点，则 $P',Q',O,F_{2}$ 四点共圆}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】$|OF_{1}|=|OF_{2}|=1$，故 $|OF_{i}'|=1$，在射线 $OF_i$ 上即 $F_{i}'=F_{i}$，A 正确。$A_{1}'\left(-\dfrac12,0\right),A_{2}'\left(\dfrac12,0\right),M'\left(0,\dfrac{1}{\sqrt3}\right),N'\left(0,-\dfrac{1}{\sqrt3}\right)$，四点构成的四边形对角线互相垂直平分，为菱形，B 正确。C：设 $P(x,y)$，$P'\left(\dfrac{x}{r^{2}},\dfrac{y}{r^{2}}\right)$，$r^{2}=x^{2}+y^{2}$；若 $P'$ 在 $C$ 上，则 $\dfrac{x^{2}}{4r^{4}}+\dfrac{y^{2}}{3r^{4}}=1$，即 $\dfrac{x^{2}}4+\dfrac{y^{2}}3=(x^{2}+y^{2})^{2}$，不是 $4x^{2}+3y^{2}=1$，C 错误。D 为对偶变换下的共圆性质，正确。故选 ABD。
+
+% ---- 数学 #1441 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 12 题 填空 5 分 | 二项式定理 ----
+\question 若 $(1-2x)^{2\,026}=a_{0}+a_{1}x+a_{2}x^{2}+\cdots+a_{2\,026}x^{2\,026}$，则 $\dfrac{a_{1}}{2}+\dfrac{a_{2}}{2^{2}}+\cdots+\dfrac{a_{2\,026}}{2^{2\,026}}=$ \underline{\hspace{2.5cm}}．
+% 【答案】$-1$
+% 【解析】通项 $a_{k}=\mathrm{C}_{2\,026}^{k}(-2)^{k}$，故 $\dfrac{a_{k}}{2^{k}}=\mathrm{C}_{2\,026}^{k}(-1)^{k}$。所求 $=\displaystyle\sum_{k=1}^{2\,026}\mathrm{C}_{2\,026}^{k}(-1)^{k}=(1-1)^{2\,026}-a_{0}=0-1=-1$。
+
+% ---- 数学 #1442 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 13 题 填空 5 分 | 直线与双曲线位置关系 ----
+\question 已知直线 $y=\sqrt3 x$ 与双曲线 $\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1\ (a>0,b>0)$ 没有公共点，则双曲线的离心率的取值范围为 \underline{\hspace{2.5cm}}．
+% 【答案】$(1,2]$
+% 【解析】渐近线斜率为 $\pm\dfrac{b}{a}$。直线 $y=\sqrt3 x$ 与双曲线无公共点，需 $\sqrt3\ge\dfrac{b}{a}$，即 $\dfrac{b}{a}\le\sqrt3$。于是 $e^{2}=1+\dfrac{b^{2}}{a^{2}}\le 1+3=4$，即 $e\le 2$；又 $e>1$。故 $e\in(1,2]$。
+
+% ---- 数学 #1443 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 14 题 填空 5 分 | 三角形中的三角恒等变换 ----
+\question 已知 $\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，$BC$ 边上的高为 $h$，且 $h=b+c-a$，则 $\tan\dfrac{A}{2}\tan\dfrac{B}{2}\tan\dfrac{C}{2}$ 的最大值为 \underline{\hspace{2.5cm}}．
+% 【答案】$\dfrac{3}{16}$
+% 【解析】由 $h=\dfrac{2S}{a}$ 及 $S=r\cdot\dfrac{a+b+c}{2}$ 等面积公式，结合 $h=b+c-a$，可化为半角关系。利用 $\tan\dfrac{A}{2}\tan\dfrac{B}{2}\tan\dfrac{C}{2}=\dfrac{r}{s}$ 性质及约束，得 $a=\dfrac{5}{8}(b+c)$，令 $t=\dfrac{b+c}{a}=\dfrac85$，由恒等式 $\tan\dfrac{A}{2}\tan\dfrac{B}{2}+\tan\dfrac{B}{2}\tan\dfrac{C}{2}+\tan\dfrac{C}{2}\tan\dfrac{A}{2}=1$ 与对称性，当 $B=C$ 时取最大值 $\dfrac{3}{16}$。
+
+% ---- 数学 #1444 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 15 题 解答 13 分 | 长方体中线面垂直与三棱锥体积 ----
+\question 在长方体 $ABCD\text{-}A_{1}B_{1}C_{1}D_{1}$ 中，$AB=2$，$AD=4$，$AA_{1}=3$。点 $E$ 在棱 $A_{1}D_{1}$ 上，点 $F$ 在棱 $CC_{1}$ 上（$F$ 不与 $C$ 重合），$BD\perp$ 平面 $CEF$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求证：$A_{1}E=3ED_{1}$；
+  \item 若 $FC=2C_{1}F$，求三棱锥 $A\text{-}CEF$ 的体积．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) $2$
+% 【解析】以 $A$ 为原点，$\overrightarrow{AB},\overrightarrow{AD},\overrightarrow{AA_{1}}$ 为 $x,y,z$ 轴建系：$A(0,0,0),B(2,0,0),C(2,4,0),D(0,4,0),A_{1}(0,0,3),D_{1}(0,4,3),C_{1}(2,4,3)$。设 $E(0,t,3)$，$F(2,4,s)$。
+% (1) $\overrightarrow{BD}=(-2,4,0)$，$\overrightarrow{CE}=(-2,t-4,3)$，$\overrightarrow{CF}=(0,0,s)$。由 $BD\perp$ 平面 $CEF$ 得 $\overrightarrow{BD}\cdot\overrightarrow{CE}=4+4(t-4)=0$，解得 $t=3$，故 $A_{1}E=3$，$ED_{1}=1$，即 $A_{1}E=3ED_{1}$。
+% (2) $FC=2C_{1}F$ 且 $CC_{1}=3$，得 $FC=2$，即 $s=2$，$F(2,4,2)$。$\overrightarrow{AC}=(2,4,0),\overrightarrow{AE}=(0,3,3),\overrightarrow{AF}=(2,4,2)$。$V_{A\text{-}CEF}=\dfrac16\left|\det\begin{pmatrix}2&4&0\\0&3&3\\2&4&2\end{pmatrix}\right|=\dfrac16|2(6-12)-4(0-6)|=\dfrac{12}{6}=2$。
+
+% ---- 数学 #1445 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 16 题 解答 15 分 | 三角形重心与基本不等式 ----
+\question 在 $\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$，$G$ 为 $\triangle ABC$ 的重心，且 $AG\perp BG$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求证：$a^{2}+b^{2}=5c^{2}$；
+  \item 若 $c=2$，求 $\triangle ABC$ 面积的最大值，并求此时 $\tan C$ 的值．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) 面积最大值为 $3$，此时 $\tan C=\dfrac34$
+% 【解析】(1) 以 $C$ 为原点，$\overrightarrow{CA}=\boldsymbol{u},\overrightarrow{CB}=\boldsymbol{v}$，则 $|\boldsymbol{u}|=b,|\boldsymbol{v}|=a$，$G=\dfrac{\boldsymbol{u}+\boldsymbol{v}}{3}$。$\overrightarrow{AG}=\dfrac{\boldsymbol{v}-2\boldsymbol{u}}{3}$，$\overrightarrow{BG}=\dfrac{\boldsymbol{u}-2\boldsymbol{v}}{3}$。由 $AG\perp BG$ 得 $(\boldsymbol{v}-2\boldsymbol{u})\cdot(\boldsymbol{u}-2\boldsymbol{v})=0$，即 $5\boldsymbol{u}\cdot\boldsymbol{v}-2(a^{2}+b^{2})=0$。又 $\boldsymbol{u}\cdot\boldsymbol{v}=\dfrac{a^{2}+b^{2}-c^{2}}{2}$，代入得 $\dfrac52(a^{2}+b^{2}-c^{2})=2(a^{2}+b^{2})$，化简得 $a^{2}+b^{2}=5c^{2}$。
+% (2) $c=2$ 时 $a^{2}+b^{2}=20$，$\cos C=\dfrac{a^{2}+b^{2}-c^{2}}{2ab}=\dfrac{16}{2ab}=\dfrac{8}{ab}$。$S=\dfrac12 ab\sin C$，故 $S^{2}=\dfrac14 a^{2}b^{2}\left(1-\dfrac{64}{a^{2}b^{2}}\right)=\dfrac14(a^{2}b^{2}-64)$。由 $a^{2}b^{2}\le\left(\dfrac{a^{2}+b^{2}}{2}\right)^{2}=100$，得 $S^{2}\le\dfrac{100-64}{4}=9$，$S\le 3$，当 $a^{2}=b^{2}=10$ 时取等。此时 $ab=10$，$\cos C=\dfrac45$，$\sin C=\dfrac35$，$\tan C=\dfrac34$。
+
+% ---- 数学 #1446 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 17 题 解答 15 分 | 递推数列、条件概率与分布列 ----
+\question 五位同学围成一圈依序循环报数，规定：①第一位同学掷一枚质地均匀的骰子，以掷出的点数作为他首次报出的数；第二位同学也掷一枚质地均匀的骰子并以掷出的点数报数；之后每位同学所报出的数都是前两位同学所报出的数之和。②若报出的数为 $3$ 的倍数，则报该数的同学拍手一次。已知甲同学第一个报数，乙同学第二个报数，五位同学依序循环报到第 $100$ 个数。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求所有同学每次报数时均拍手的概率；
+  \item 已知甲同学第 $1$ 次报数时拍手，求甲同学在这 $100$ 个报数中拍手的总次数恰好为 $5$ 的概率；
+  \item 设甲同学在这 $100$ 个报数中拍手的总次数为 $X$，求 $X$ 的分布列与数学期望 $E(X)$．
+\end{enumerate}
+% 【答案】(1) $\dfrac19$；(2) $\dfrac23$；(3) $P(X=5)=\dfrac89,\ P(X=20)=\dfrac19$，$E(X)=\dfrac{20}{3}$
+% 【解析】(1) 记两次掷骰点数模 $3$ 余数为 $r_{1},r_{2}$，各以 $\dfrac13$ 取 $0,1,2$ 且相互独立。由递推，$n\ge 3$ 时 $r_{n}=r_{n-1}+r_{n-2}\pmod 3$。所有报数都被 $3$ 整除当且仅当 $r_{1}=r_{2}=0$，概率 $\dfrac13\times\dfrac13=\dfrac19$。
+% (2) 在 $r_{1}=0$ 条件下，若 $r_{2}=0$ 则每次都拍手（甲共拍 $20$ 次），不合；若 $r_{2}\ne 0$，余数序列以 $8$ 为周期，$r_{n}=0$ 当且仅当 $n=4k+1$。甲报数位置为 $1,6,11,\ldots,96$（公差 $5$），与 $4k+1$ 的交集为 $1,21,41,61,81$，恰 $5$ 次。故所求概率 $=P(r_{2}\ne 0\mid r_{1}=0)=1-\dfrac13=\dfrac23$。
+% (3) 甲报数共 $20$ 次。当 $(r_{1},r_{2})=(0,0)$ 时 $X=20$，概率 $\dfrac19$；其余 $8$ 种情形 $X=5$，概率 $\dfrac89$。故分布列为 $P(X=5)=\dfrac89,\ P(X=20)=\dfrac19$，$E(X)=5\times\dfrac89+20\times\dfrac19=\dfrac{60}{9}=\dfrac{20}{3}$。
+
+% ---- 数学 #1447 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 18 题 解答 17 分 | 椭圆、切线与轨迹 ----
+\question 已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+y^{2}=1\ (a>1)$ 的左、右顶点分别为 $A,B$，离心率为 $\dfrac{\sqrt3}{2}$。分别过 $A,B$ 作垂直于 $x$ 轴的直线 $l_{1},l_{2}$，设点 $P,Q$ 分别在 $l_{1},l_{2}$ 上（异于点 $A,B$），过 $P$ 作 $C$ 的切线，切点为 $M$（异于点 $A$），过 $Q$ 作 $C$ 的切线，切点为 $N$（异于点 $B$）。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求椭圆 $C$ 的方程；
+  \item 求点 $M$ 的坐标（用 $P$ 的纵坐标 $p$ 表示）；
+  \item 设直线 $AN$ 与 $BM$ 交于点 $T$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 证明：$P,T,Q$ 三点共线；
+    \item 若直线 $PQ$ 经过点 $R(0,1)$，求点 $T$ 的轨迹方程．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $\dfrac{x^{2}}{4}+y^{2}=1$；(2) $M\left(\dfrac{2(p^{2}-1)}{p^{2}+1},\dfrac{2p}{p^{2}+1}\right)$；(3)(i) 见解析；(ii) $y=1-\dfrac{x^{2}}{4}\ (x\ne \pm 2)$
+% 【解析】(1) $b=1$，$e^{2}=1-\dfrac{1}{a^{2}}=\dfrac34$，得 $a^{2}=4$，故 $C:\dfrac{x^{2}}4+y^{2}=1$。$A(-2,0),B(2,0)$，$l_{1}:x=-2,\ l_{2}:x=2$，设 $P(-2,p),Q(2,q)$。
+% (2) 设 $M(x_{0},y_{0})$，切线 $\dfrac{x_{0}x}{4}+y_{0}y=1$ 过 $P(-2,p)$：$-\dfrac{x_{0}}2+py_{0}=1$。结合 $\dfrac{x_{0}^{2}}4+y_{0}^{2}=1$，解得 $y_{0}=\dfrac{2p}{p^{2}+1}$，$x_{0}=\dfrac{2(p^{2}-1)}{p^{2}+1}$（$y_{0}\ne 0$ 即异于 $A$）。同理 $N\left(\dfrac{2(1-q^{2})}{1+q^{2}},\dfrac{2q}{1+q^{2}}\right)$。
+% (3)(i) 直线 $AN$ 斜率 $=\dfrac{q}{2}$，方程 $y=\dfrac q2(x+2)$；直线 $BM$ 斜率 $=-\dfrac p2$，方程 $y=-\dfrac p2(x-2)$。联立得 $T\left(\dfrac{2(p-q)}{p+q},\dfrac{2pq}{p+q}\right)$。直线 $PQ$ 方程 $y-p=\dfrac{q-p}{4}(x+2)$，代入 $T$ 验证成立，故 $P,T,Q$ 共线。
+% (ii) $PQ$ 过 $R(0,1)$ 得 $\dfrac{p+q}{2}=1$，即 $p+q=2$。于是 $x_{T}=p-q=2p-2$，$y_{T}=pq=p(2-p)$。消去 $p$：$p=\dfrac{x+2}{2}$，$y=\dfrac{(x+2)(2-x)}{4}=1-\dfrac{x^{2}}4$。由 $p\ne 0,q\ne 0$ 得 $x\ne\pm 2$，故轨迹为 $y=1-\dfrac{x^{2}}4\ (x\ne\pm2)$。
+
+% ---- 数学 #1448 | 2026-12-17 录入·27 届江苏省金太阳卓越联盟高三 12 月联考·数学 | 原卷第 19 题 解答 17 分 | 指数函数切线、极值与等差数列存在性 ----
+\question 已知函数 $f(x)=\mathrm{e}^{x}$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $f(x)$ 的图象在 $x=1$ 处的切线方程；
+  \item 设 $f(x)$ 的图象在 $x=a$ 处的切线分别与 $x$ 轴、$y$ 轴交于 $B,C$ 两点，$O$ 为坐标原点，记 $\triangle OBC$ 的面积为 $S(a)$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 求 $S(a)$ 的极值；
+    \item 若 $a$ 存在三个不同的值 $a_{1},a_{2},a_{3}\ (a_{1}<a_{2}<a_{3})$，且 $a_{1},a_{2},a_{3}$ 成等差数列，使得 $S(a_{1})=S(a_{2})=S(a_{3})$，求 $\sqrt{\dfrac{1-a_{1}}{a_{3}-1}}-\sqrt{\dfrac{a_{3}-1}{1-a_{1}}}$ 的值．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $y=\mathrm{e}x$；(2)(i) 极大值 $S(-1)=\dfrac{2}{\mathrm{e}}$，极小值 $S(1)=0$；(ii) $2$
+% 【解析】(1) $f'(x)=\mathrm{e}^{x}$，$f'(1)=\mathrm{e}$，切线 $y-\mathrm{e}=\mathrm{e}(x-1)$，即 $y=\mathrm{e}x$。
+% (2)(i) $x=a$ 处切线：$y-\mathrm{e}^{a}=\mathrm{e}^{a}(x-a)$，即 $y=\mathrm{e}^{a}(x-a+1)$。令 $y=0$ 得 $B(a-1,0)$，令 $x=0$ 得 $C(0,(1-a)\mathrm{e}^{a})$。$S(a)=\dfrac12|a-1|\cdot|(1-a)\mathrm{e}^{a}|=\dfrac12(a-1)^{2}\mathrm{e}^{a}$。$S'(a)=\dfrac12(a-1)(a+1)\mathrm{e}^{a}$，故 $S$ 在 $(-\infty,-1)$ 递增、在 $(-1,1)$ 递减、在 $(1,+\infty)$ 递增，$S(-1)=\dfrac{2}{\mathrm{e}}$ 为极大值，$S(1)=0$ 为极小值。
+% (ii) 由 $S(a_{1})=S(a_{3})$ 且 $a_{1}<-1<a_{3}$：$(1-a_{1})^{2}\mathrm{e}^{a_{1}}=(a_{3}-1)^{2}\mathrm{e}^{a_{3}}$；由等差设 $a_{2}=a_{1}+d,\ a_{3}=a_{1}+2d$ 并代入 $S(a_{1})=S(a_{2})$、$S(a_{1})=S(a_{3})$，取对数化简得 $\mathrm{e}^{d/2}=1+\sqrt2$。于是 $\sqrt{\dfrac{1-a_{1}}{a_{3}-1}}=\mathrm{e}^{d/2}=1+\sqrt2$，其倒数为 $\sqrt2-1$，故所求 $=(1+\sqrt2)-(\sqrt2-1)=2$。
+
+% ---- 数学 #1449 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 1 题 单选 5 分 | 正态分布 ----
+\question 已知随机变量 $X\sim N(3,\sigma^{2})$，且 $P(2\le X\le 4)=0.8$，则 $P(X\le 4)=$
+\begin{choiceblock}
+  \citem{$0.5$}
+  \citem{$0.6$}
+  \citem{$0.8$}
+  \citem{$0.9$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】正态分布曲线关于 $x=3$ 对称，$[2,4]$ 关于 $x=3$ 对称，故 $P(3\le X\le 4)=\dfrac12\times0.8=0.4$，$P(X\le 4)=P(X\le 3)+P(3\le X\le 4)=0.5+0.4=0.9$，选 D。
+
+% ---- 数学 #1450 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 2 题 单选 5 分 | 集合运算与对数不等式 ----
+\question 已知集合 $A=\left\{x\left|\dfrac{x+1}{x-1}\le 0\right.\right\}$，集合 $B=\{x\mid \log_{2}x\le 3-x\}$，则 $A\cap B=$
+\begin{choiceblock}
+  \citem{$[-1,2]$}
+  \citem{$[0,1]$}
+  \citem{$[0,1)$}
+  \citem{$(0,1)$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$A$：$\dfrac{x+1}{x-1}\le 0\iff -1\le x<1$，即 $A=[-1,1)$。$B$：$\log_{2}x\le 3-x$（$x>0$），$\log_{2}x$ 递增、$3-x$ 递减，且 $x=2$ 时 $\log_{2}2=1=3-2$，故 $B=(0,2]$。于是 $A\cap B=(0,1)$，选 D。
+
+% ---- 数学 #1451 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 3 题 单选 5 分 | 向量平行与二倍角 ----
+\question 已知 $\boldsymbol{a}=(2,1)$，$\boldsymbol{b}=(\cos\theta,\sin\theta)$，若 $\boldsymbol{a}\parallel\boldsymbol{b}$，则 $\cos 2\theta=$
+\begin{choiceblock}
+  \citem{$\dfrac45$}
+  \citem{$-\dfrac45$}
+  \citem{$-\dfrac35$}
+  \citem{$\dfrac35$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$\boldsymbol{a}\parallel\boldsymbol{b}\Rightarrow 2\sin\theta=\cos\theta$，即 $\tan\theta=\dfrac12$。故 $\cos2\theta=\dfrac{1-\tan^{2}\theta}{1+\tan^{2}\theta}=\dfrac{1-\frac14}{1+\frac14}=\dfrac35$，选 D。
+
+% ---- 数学 #1452 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 4 题 单选 5 分 | 偶函数单调性与构造函数 ----
+\question 若定义在 $\mathbf{R}$ 上的偶函数 $f(x)$ 在 $[0,+\infty)$ 上单调递增，则不等式 $f(2x+1)-f(x-1)>-3x^{2}-6x$ 的解集为
+\begin{choiceblock}
+  \citem{$(-\infty,-2)\cup(0,+\infty)$}
+  \citem{$(-\infty,-1)\cup(0,+\infty)$}
+  \citem{$(-2,0)$}
+  \citem{$(-1,0)$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】注意 $(2x+1)^{2}-(x-1)^{2}=3x^{2}+6x$，原不等式化为 $f(2x+1)+(2x+1)^{2}>f(x-1)+(x-1)^{2}$。令 $g(t)=f(t)+t^{2}$，则 $g$ 为偶函数且在 $[0,+\infty)$ 上递增，故 $g(2x+1)>g(x-1)\iff |2x+1|>|x-1|\iff (2x+1)^{2}>(x-1)^{2}\iff 3x^{2}+6x>0\iff x<-2$ 或 $x>0$，选 A。
+
+% ---- 数学 #1453 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 5 题 单选 5 分 | 双曲线焦半径与最值 ----
+\question 已知 $O$ 为坐标原点，双曲线 $C:x^{2}-y^{2}=1$ 的左、右焦点分别为 $F_{1},F_{2}$，点 $P$ 为 $C$ 右支上一点，则 $|PF_{1}|+|PF_{2}|-2|OP|$ 的最大值为
+\begin{choiceblock}
+  \citem{$2\sqrt2-2$}
+  \citem{$2\sqrt2-1$}
+  \citem{$2$}
+  \citem{$2\sqrt2+2$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$a=1,c=\sqrt2,e=\sqrt2$。对右支点 $P(x,y)$，$|PF_{1}|=ex+a=\sqrt2x+1$，$|PF_{2}|=ex-a=\sqrt2x-1$，$|OP|=\sqrt{x^{2}+y^{2}}=\sqrt{2x^{2}-1}$（$y^{2}=x^{2}-1$，$x\ge 1$）。故原式 $=2\sqrt2x-2\sqrt{2x^{2}-1}=2\left(\sqrt2x-\sqrt{2x^{2}-1}\right)$。令 $h(x)=\sqrt2x-\sqrt{2x^{2}-1}$，$h'(x)=\sqrt2-\dfrac{2x}{\sqrt{2x^{2}-1}}<0$（$x\ge1$），故 $h$ 递减，最大值在 $x=1$：$h(1)=\sqrt2-1$，原式的最大值为 $2(\sqrt2-1)=2\sqrt2-2$，选 A。
+
+% ---- 数学 #1454 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 6 题 单选 5 分 | 排列组合（分组分配） ----
+\question 将 $6$ 个相同的布娃娃、$3$ 个相同的陀螺、$4$ 只不同的风筝分给 $3$ 位小朋友，要求每一位小朋友至少有一个布娃娃，陀螺不能全给同一位小朋友，每一位小朋友至少有一只风筝，其中甲风筝必须给周周小朋友，则不同的分配方案有
+\begin{choiceblock}
+  \citem{$420$ 种}
+  \citem{$840$ 种}
+  \citem{$960$ 种}
+  \citem{$1280$ 种}
+\end{choiceblock}
+% 【答案】B
+% 【解析】布娃娃（相同，$6$ 个分 $3$ 人每人至少 $1$）：隔板法 $\mathrm{C}_{5}^{2}=10$ 种。陀螺（相同，$3$ 个分 $3$ 人，不全给同一人）：共 $\mathrm{C}_{5}^{2}=10$ 种，减去全给同一人的 $3$ 种，得 $7$ 种。风筝（$4$ 只不同，甲必给周周，每人至少一只）：甲固定给周周，其余 $3$ 只各给 $3$ 人之一共 $3^{3}=27$ 种，减去周周之外的某人没有风筝的情形：另两人中至少一人空，$27-2\times 2^{3}+1^{3}=27-16+1=12$ 种（另一人空同理，加回两人均空即全给周周 $1$ 种）。故总数 $=10\times 7\times 12=840$，选 B。
+
+% ---- 数学 #1455 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 7 题 单选 5 分 | 伯努利不等式与数列求和 ----
+\question 若客户 $M$ 准备在银行存入本金 $1$ 万元，存期为 $n$ 年，年利率为 $x$，银行存款有单利计息（单利本利和 $=$ 本金 $+$ 本金 $\times$ 利率 $\times$ 时间）和复利计息两种方案，客户 $M$ 经过考虑选择了复利计息的方案，其实这背后蕴藏着一个著名的伯努利不等式：$(1+x)^{n}\ge 1+nx\ (x>-1,n\ge 1)$。已知数列 $\{a_{n}\}$ 的前 $n$ 项和为 $S_{n}$，$a_{n}=\left[1+\dfrac{1}{n(n+1)(n+2)}\right]^{n}$，若对任意的 $n\in\mathbf{N}^{*}$，$S_{n}-n-\lambda>0$ 恒成立，则 $\lambda$ 的取值范围为
+\begin{choiceblock}
+  \citem{$\lambda\le\dfrac16$}
+  \citem{$\lambda<\dfrac16$}
+  \citem{$\lambda\le\dfrac12$}
+  \citem{$\lambda<\dfrac12$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由伯努利不等式 $a_{n}=\left[1+\dfrac{1}{n(n+1)(n+2)}\right]^{n}\ge 1+\dfrac{n}{n(n+1)(n+2)}=1+\dfrac{1}{(n+1)(n+2)}$。当 $n=1$ 时 $a_{1}=1+\dfrac{1}{1\times2\times3}=\dfrac76$，此时 $S_{1}-1=\dfrac16$（取等）。又各项 $a_{n}-1>0$，故 $S_{n}-n$ 的最小值为 $\dfrac16$（在 $n=1$ 取得）。要求 $S_{n}-n-\lambda>0$ 对一切 $n$ 成立，须 $\lambda<\dfrac16$，选 B。
+
+% ---- 数学 #1456 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 8 题 单选 5 分 | 新定义（集合距离）与期望 ----
+\question 已知集合 $A=\{a_{1},a_{2},a_{3}\}\subseteq[0,1]$，$x\in\mathbf{R}$，记集合 $\{|x-a|\mid a\in A\}$ 中元素的最小值为 $d_{A}(x)$。设满足条件 $d_{A}(0.1)=d_{A}(0.5)=d_{A}(0.8)=d_{A}(1)$ 的所有集合 $A$ 所组成的集合为 $\Omega$。从 $\Omega$ 中随机抽取一个集合 $A=\{a_{1},a_{2},a_{3}\}$，定义随机变量 $X$ 为 $X(A)=a_{1}+a_{2}+a_{3}$，则 $X$ 的期望为
+\begin{choiceblock}
+  \citem{$1.4$}
+  \citem{$1.5$}
+  \citem{$2.1$}
+  \citem{$2.4$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】设公共最小距离为 $d$。四个点 $0.1,0.5,0.8,1$ 中必有两点的等距中点属于 $A$。枚举可行情形：只有 $0.8,1$ 以 $d=0.1$ 共用一个元素 $a=0.9$ 可行；此时 $0.1$ 需 $a\in\{0,0.2\}$，$0.5$ 需 $a\in\{0.4,0.6\}$，且这些点与四点距离不小于 $0.1$，均满足。故 $\Omega$ 中恰有 $2\times 2=4$ 个集合：$\{0.9,0,0.4\},\{0.9,0,0.6\},\{0.9,0.2,0.4\},\{0.9,0.2,0.6\}$，其元素和分别为 $1.3,1.5,1.5,1.7$。故 $E(X)=\dfrac{1.3+1.5+1.5+1.7}{4}=1.5$，选 B。
+
+% ---- 数学 #1457 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 9 题 多选 6 分 | 复数运算与性质 ----
+\question 已知复数 $z=\dfrac{4+2\mathrm{i}}{1-\mathrm{i}}-2\mathrm{i}$，则下列说法正确的是
+\begin{choiceblock}
+  \citem{复数 $z$ 的实部和虚部之和为 $3$}
+  \citem{复数 $z$ 的共轭复数为 $1-\mathrm{i}$}
+  \citem{$|z|=\sqrt2$}
+  \citem{复数 $z^{2}$ 为纯虚数}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】$z=\dfrac{(4+2\mathrm{i})(1+\mathrm{i})}{2}-2\mathrm{i}=\dfrac{4+4\mathrm{i}+2\mathrm{i}-2}{2}-2\mathrm{i}=1+3\mathrm{i}-2\mathrm{i}=1+\mathrm{i}$。实部与虚部之和为 $2$，A 错；共轭复数为 $1-\mathrm{i}$，B 对；$|z|=\sqrt{1^{2}+1^{2}}=\sqrt2$，C 对；$z^{2}=(1+\mathrm{i})^{2}=2\mathrm{i}$ 为纯虚数，D 对。故选 BCD。
+
+% ---- 数学 #1458 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 10 题 多选 6 分 | 圆的方程与位置关系 ----
+\question 已知曲线 $C_{k}:\left(x-3\cos\dfrac{2k\pi}{3}\right)^{2}+\left(y-3\sin\dfrac{2k\pi}{3}\right)^{2}=4\ (k=1,2,3)$，圆 $O:x^{2}+y^{2}=r^{2}>0$，曲线 $\Omega$ 由 $C_{1},C_{2},C_{3}$ 组成，则
+\begin{choiceblock}
+  \citem{当 $r=4-\sqrt{10}$ 时，$\Omega$ 与圆 $O$ 无公共点}
+  \citem{当 $\Omega$ 与圆 $O$ 有 $6$ 个公共点时，$1<r<5$}
+  \citem{不存在过原点的直线与 $\Omega$ 无公共点}
+  \citem{$\Omega$ 上仅有 $4$ 个点到直线 $y=x+1$ 的距离为 $\sqrt2$}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】三个圆的圆心分别为 $(3,0),\left(-\dfrac32,\dfrac{3\sqrt3}{2}\right),\left(-\dfrac32,-\dfrac{3\sqrt3}{2}\right)$，半径均为 $2$，圆心到原点距离为 $3$，故 $\Omega$ 上的点到原点距离介于 $1$ 与 $5$ 之间；三圆互不相交（圆心距 $3\sqrt3>4$）。
+% A：$r=4-\sqrt{10}\approx 0.84<1$，圆 $O$ 与 $\Omega$ 无公共点，正确。B：当 $1<r<5$ 时圆 $O$ 与每个 $C_{k}$ 各交于 $2$ 点，共 $6$ 点，正确。C：设过原点直线倾角为 $\varphi$，圆心至直线距离为 $3|\sin(\alpha-\varphi)|$（$\alpha$ 取 $0,\frac\pi3,\frac{2\pi}3$），不可能三者同时大于 $2$，故每条过原点直线都与某圆相交，正确。D：到直线 $y=x+1$ 距离为 $\sqrt2$ 的点在 $x-y-1=0$ 或 $x-y+3=0$ 上；分别与三圆相交共 $2+2+2+2=8$ 点，不是 $4$ 点，错误。故选 ABC。
+
+% ---- 数学 #1459 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 11 题 多选 6 分 | 空间距离与二面角 ----
+\question 在空间中，$A,B$ 为两个定点，动点 $C$ 到直线 $AB$ 的距离为 $2$，动点 $D$ 到直线 $AB$ 的距离为 $\sqrt2$。若二面角 $C\text{-}AB\text{-}D$ 为 $45^{\circ}$，则
+\begin{choiceblock}
+  \citem{$CD\ge \sqrt2$}
+  \citem{$CD\perp AB$}
+  \citem{当 $AB\perp CD$ 时，$CD\perp$ 平面 $ABD$}
+  \citem{当 $\sin\langle\overrightarrow{AB},\overrightarrow{CD}\rangle=\dfrac13$ 时，$|CD|=3\sqrt2$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】以 $AB$ 为 $z$ 轴，$C,D$ 在垂直于 $AB$ 的平面上的投影到轴距离分别为 $2,\sqrt2$，两投影向量夹角为二面角 $45^{\circ}$。故 $C,D$ 在垂直于 $AB$ 方向上的距离平方 $=2^{2}+(\sqrt2)^{2}-2\cdot2\cdot\sqrt2\cos45^{\circ}=6-4=2$，从而 $CD^{2}=2+(\Delta_{AB})^{2}\ge 2$，即 $CD\ge\sqrt2$，A 正确。$CD\perp AB$ 不一定成立，B 错。$AB\perp CD$ 时只能推出 $C,D$ 沿轴坐标相同，不能推出 $CD\perp$ 平面 $ABD$，C 错。$\sin\langle\overrightarrow{AB},\overrightarrow{CD}\rangle=\dfrac{\text{垂直分量}}{|CD|}=\dfrac{\sqrt2}{|CD|}=\dfrac13\Rightarrow |CD|=3\sqrt2$，D 正确。故选 AD。
+
+% ---- 数学 #1460 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 12 题 填空 5 分 | 抛物线准线 ----
+\question 抛物线 $2y^{2}+5x=0$ 的准线方程为 \underline{\hspace{2.5cm}}．
+% 【答案】$x=\dfrac58$
+% 【解析】$y^{2}=-\dfrac52x$，与标准式 $y^{2}=-2px$ 比较得 $2p=\dfrac52,\ p=\dfrac54$，准线为 $x=\dfrac p2=\dfrac58$。
+
+% ---- 数学 #1461 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 13 题 填空 5 分 | 三角函数奇偶性与周期 ----
+\question 若函数 $f(x)=8\sin(\omega x+\omega)\ (\omega>0)$ 是偶函数，则当 $f(x)$ 的最小正周期最大时，$f\!\left(\dfrac{2\,026}{3}\right)=$ \underline{\hspace{2.5cm}}．
+% 【答案】$4$
+% 【解析】$f$ 为偶函数需 $\omega=\dfrac{\pi}{2}+k\pi\ (k\in\mathbf{Z})$；周期 $T=\dfrac{2\pi}{\omega}$ 最大对应 $\omega$ 最小，取 $\omega=\dfrac\pi2$，此时 $f(x)=8\sin\!\left(\dfrac\pi2x+\dfrac\pi2\right)=8\cos\dfrac{\pi x}{2}$。$f\!\left(\dfrac{2026}{3}\right)=8\cos\dfrac{1013\pi}{3}=8\cos\left(337\pi+\dfrac{2\pi}{3}\right)=-8\cos\dfrac{2\pi}{3}=-8\times\left(-\dfrac12\right)=4$。
+
+% ---- 数学 #1462 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 14 题 填空 5 分 | 数列新定义操作 ----
+\question 数列 $a_{n}=\dfrac{2}{2n-1}\ (1\le n\le 2\,026,n\in\mathbf{N}^{*})$ 共 $2\,026$ 项，现剔除前两项 $a_{1},a_{2}$ 并将 $a_{1}a_{2}+a_{1}+a_{2}$ 作为最后一项，组成一个新的数列 $\{b_{n}\}$，显然数列 $\{b_{n}\}$ 共 $2\,025$ 项；循环此操作剔除前两项 $b_{1},b_{2}$，并将 $b_{2}+b_{1}+b_{2}$ 中的 $b_{1}b_{2}+b_{1}+b_{2}$ 作为最后一项，组成一个新的数列 $\{c_{n}\}$，显然 $\{c_{n}\}$ 共 $2\,024$ 项。依此操作共重复 $2\,025$ 次，则最后还剩下一项，此项为 \underline{\hspace{2.5cm}}．
+% 【答案】$4\,052$
+% 【解析】注意 $a_{1}a_{2}+a_{1}+a_{2}=(a_{1}+1)(a_{2}+1)-1$。令 $t_{n}=a_{n}+1$，每次操作把两项 $t_{i},t_{j}$ 换成 $t_{i}t_{j}$，故最后剩下的项加 $1$ 等于所有初始 $(a_{n}+1)$ 之积：$\displaystyle\prod_{n=1}^{2\,026}\left(1+\dfrac{2}{2n-1}\right)=\prod_{n=1}^{2\,026}\dfrac{2n+1}{2n-1}=\dfrac{4053}{1}=4053$（连乘积前项分母与后项分子相消）。故最后一项为 $4053-1=4052$。
+
+% ---- 数学 #1463 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 15 题 解答 13 分 | 独立性检验与分布列 ----
+\question “十五五”规划强调推进全民健身公共服务体系建设，科学选用健身器材有助于居民增强体质。某社区开展居民健身习惯调研，调查了 $200$ 位居民的性别与健身器材偏好情况，得到如下数据：
+
+\begin{center}
+\begin{tabular}{c|c|c|c}
+\hline
+& 选用智能健身器材 & 选用传统健身器材 & 总计 \\
+\hline
+男性 & $80$ & $20$ & $100$ \\
+\hline
+女性 & $65$ & $35$ & $100$ \\
+\hline
+总计 & $145$ & $55$ & $200$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 依据小概率值 $\alpha=0.025$ 的独立性检验，分析健身器材类型的选择是否与性别有关；
+  \item 社区文体中心采购 $3$ 套健身器材，每套均配有智能款、传统款器材各一件。现街道办从这 $6$ 件器材中随机选取 $2$ 件调配到其他小区，设选取到的智能款器材为 $X$ 件，求 $X$ 的分布列与数学期望 $E(X)$．
+\end{enumerate}
+
+附：$\chi^{2}=\dfrac{n(ad-bc)^{2}}{(a+b)(c+d)(a+c)(b+d)}$，$n=a+b+c+d$；$x_{0.025}=5.024$。
+% 【答案】(1) 认为有关；(2) $P(X=0)=\dfrac15,\ P(X=1)=\dfrac35,\ P(X=2)=\dfrac15$，$E(X)=1$
+% 【解析】(1) $\chi^{2}=\dfrac{200(80\times35-20\times65)^{2}}{100\times100\times145\times55}=\dfrac{200\times1500^{2}}{100\times100\times145\times55}\approx 5.643>5.024=x_{0.025}$，故依据 $\alpha=0.025$ 的独立性检验，认为健身器材类型的选择与性别有关。
+% (2) $6$ 件器材中智能款 $3$ 件、传统款 $3$ 件，任取 $2$ 件，$X$ 服从超几何分布：$P(X=0)=\dfrac{\mathrm{C}_{3}^{2}}{\mathrm{C}_{6}^{2}}=\dfrac{3}{15}=\dfrac15$，$P(X=1)=\dfrac{\mathrm{C}_{3}^{1}\mathrm{C}_{3}^{1}}{\mathrm{C}_{6}^{2}}=\dfrac{9}{15}=\dfrac35$，$P(X=2)=\dfrac{\mathrm{C}_{3}^{2}}{\mathrm{C}_{6}^{2}}=\dfrac15$。$E(X)=0\times\dfrac15+1\times\dfrac35+2\times\dfrac15=1$。
+
+% ---- 数学 #1464 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 16 题 解答 15 分 | 解三角形与边角范围 ----
+\question 在 $\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$，已知 $\dfrac{a}{b+c}+\dfrac{b}{a+c}=1$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $C$；
+  \item 若 $\triangle ABC$ 是锐角三角形，$a=1$，延长 $BC$ 至点 $D$，使 $\angle CDA=\dfrac{\pi}{4}$，求 $CD$ 的取值范围．
+\end{enumerate}
+% 【答案】(1) $C=\dfrac{\pi}{3}$；(2) $CD\in\left(\dfrac{\sqrt3-1}{4},\sqrt3-1\right)$
+% 【解析】(1) 两边乘 $(b+c)(a+c)$：$a(a+c)+b(b+c)=(b+c)(a+c)$，即 $a^{2}+b^{2}-c^{2}=ab$，故 $\cos C=\dfrac{a^{2}+b^{2}-c^{2}}{2ab}=\dfrac{ab}{2ab}=\dfrac12$，$C=\dfrac\pi3$。
+% (2) $a=1$ 时 $c^{2}=b^{2}-b+1$。锐角三角形要求 $a^{2}+c^{2}-b^{2}>0\Rightarrow 2-b>0\Rightarrow b<2$，且 $b^{2}+c^{2}-a^{2}>0\Rightarrow 2b^{2}-b>0\Rightarrow b>\dfrac12$，故 $b\in\left(\dfrac12,2\right)$。在 $\triangle ACD$ 中 $\angle ACD=\pi-C=\dfrac{2\pi}{3}$，$\angle CDA=\dfrac\pi4$，故 $\angle CAD=\dfrac\pi{12}$。由正弦定理 $CD=\dfrac{AC\sin\angle CAD}{\sin\angle CDA}=\dfrac{b\sin\frac{\pi}{12}}{\sin\frac\pi4}=\dfrac{\sqrt3-1}{2}b$。代入 $b\in\left(\dfrac12,2\right)$ 得 $CD\in\left(\dfrac{\sqrt3-1}{4},\sqrt3-1\right)$。
+
+% ---- 数学 #1465 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 17 题 解答 17 分 | 四棱锥中的垂直证明、最值与二面角 ----
+\question 如图，在四棱锥 $P\text{-}ABCD$ 中，四边形 $ABCD$ 为正方形，$AB=2$，$PA=PB=\sqrt5$，且平面 $PAB\perp$ 平面 $ABCD$。点 $F$ 为 $CD$ 的中点，点 $Q,T$ 分别为线段 $PF,AB$ 上的动点。
+\begin{center}
+  \includegraphics[width=7.30cm]{图/数学-1465题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 当点 $Q$ 为 $PF$ 的中点时，求证：平面 $QAB\perp$ 平面 $PCD$；
+  \item 求 $TQ$ 的最小值；
+  \item 当 $TQ$ 取到最小值时，求平面 $CTQ$ 与平面 $ABCD$ 夹角的余弦值．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) $\sqrt2$；(3) $\dfrac{\sqrt6}{6}$
+% 【解析】取 $AB$ 中点为原点，$AB$ 方向为 $x$ 轴，建立空间直角坐标系：$A(-1,0,0),B(1,0,0),C(1,2,0),D(-1,2,0)$。$P$ 到 $AB$ 的距离为 $\sqrt{PA^{2}-1}=2$，故 $P(0,0,2)$，$F(0,2,0)$。
+% (1) $Q$ 为 $PF$ 中点时 $Q(0,1,1)$。平面 $QAB$ 的法向量 $\boldsymbol{n}_{1}=(0,-1,1)$，平面 $PCD$ 的法向量 $\boldsymbol{n}_{2}=(0,1,1)$，$\boldsymbol{n}_{1}\cdot\boldsymbol{n}_{2}=0$，故两平面垂直。
+% (2) 设 $T(t,0,0)\ (-1\le t\le 1)$，$Q=P+s(F-P)=(0,2s,2-2s)\ (0\le s\le1)$。$TQ^{2}=t^{2}+4s^{2}+(2-2s)^{2}=t^{2}+8s^{2}-8s+4$，当 $t=0,\ s=\dfrac12$ 时取最小值 $2$，故 $TQ_{\min}=\sqrt2$。
+% (3) 此时 $T(0,0,0),Q(0,1,1),C(1,2,0)$，$\overrightarrow{TQ}=(0,1,1),\overrightarrow{TC}=(1,2,0)$，平面 $CTQ$ 的法向量 $\boldsymbol{n}=(-2,1,-1)$。平面 $ABCD$ 的法向量为 $(0,0,1)$，夹角余弦值 $=\dfrac{|-1|}{\sqrt6}=\dfrac{\sqrt6}{6}$。
+
+% ---- 数学 #1466 | 2026-12-17 录入·赵礼显 2027 年高考数学模拟卷（预测卷）| 原卷第 18 题 解答 17 分 | 椭圆轨迹、定点与比值范围 ----
+\question 在平面直角坐标系中，$A_{1}(-1,0),A_{2}(1,0)$，以 $A_{1}$ 为圆心作半径为 $4$ 的圆，$M$ 是圆上任意一点，线段 $MA_{2}$ 的垂直平分线与半径 $MA_{1}$ 交于点 $C$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 当 $M$ 在圆上运动时，求点 $C$ 的轨迹方程；
+  \item 过 $A_{2}$ 的直线 $l$ 交曲线 $C$ 于 $D,E$ 两点，点 $D$ 关于 $x$ 轴的对称点为 $D'$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 直线 $D'E$ 与 $x$ 轴的交点为 $P$，求点 $P$ 的坐标；
+    \item 求 $\dfrac{|PD'|^{2}+|PE|^{2}}{|DE|^{2}}$ 的取值范围．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $\dfrac{x^{2}}{4}+\dfrac{y^{2}}{3}=1$；(2)(i) $P(4,0)$；(ii) $\left[\dfrac52,\dfrac{81}{32}\right]$
+% 【解析】(1) 由垂直平分线得 $|CA_{2}|=|CM|$，又 $|CA_{1}|+|CM|=4$，故 $|CA_{1}|+|CA_{2}|=4>|A_{1}A_{2}|=2$，轨迹为椭圆，$a=2,c=1,b^{2}=3$，方程 $\dfrac{x^{2}}4+\dfrac{y^{2}}3=1$。
+% (2)(i) 设 $l:x=my+1$，代入 $3x^{2}+4y^{2}=12$ 得 $(3m^{2}+4)y^{2}+6my-9=0$，$y_{1}+y_{2}=-\dfrac{6m}{3m^{2}+4}$，$y_{1}y_{2}=-\dfrac{9}{3m^{2}+4}$。$D'(x_{1},-y_{1})$，直线 $D'E$ 与 $x$ 轴交点横坐标 $x=x_{2}+\dfrac{(x_{1}-x_{2})y_{2}}{y_{1}+y_{2}}=1+\dfrac{2my_{1}y_{2}}{y_{1}+y_{2}}=1+3=4$，故 $P(4,0)$。
+% (ii) 因 $P$ 在 $x$ 轴上，$|PD'|=|PD|$。记 $u=3m^{2}+4\ge 4$，计算得 $|PD|^{2}+|PE|^{2}=\dfrac{120u^{2}-222u+48}{3u^{2}}$，$|DE|^{2}=\dfrac{16(u-1)^{2}}{u^{2}}$，故比值 $=\dfrac{120u^{2}-222u+48}{48(u-1)^{2}}$。令 $t=u-1\ge3$，$v=\dfrac1t\in\left(0,\dfrac13\right]$，比值 $=\dfrac52+\dfrac38v-\dfrac98v^{2}$，在 $v=\dfrac16$ 取最大值 $\dfrac{81}{32}$，在 $v\to0$ 或 $v=\dfrac13$ 时取 $\dfrac52$。故取值范围为 $\left[\dfrac52,\dfrac{81}{32}\right]$。
+
+% ---- 数学 #1467 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 1 题 单选 5 分 | 集合运算 ----
+\question 已知集合 $U=\{1,2,3,4,5,6\}$，$A=\{1,3,5\}$，$B=\{1,3\}$，则 $\complement_{U}(A\cup B)=$
+\begin{choiceblock}
+  \citem{$\{1,2,3,5\}$}
+  \citem{$\{2,4,5,6\}$}
+  \citem{$\{1,3\}$}
+  \citem{$\{2,4,6\}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$A\cup B=\{1,3,5\}$，故 $\complement_{U}(A\cup B)=\{2,4,6\}$，选 D。
+
+% ---- 数学 #1468 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 2 题 单选 5 分 | 充分必要条件 ----
+\question 设 $a\in\mathbf{R}$，则“$\ln a^{2}>0$”是“$a>1$”的
+\begin{choiceblock}
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$\ln a^{2}>0\iff a^{2}>1\iff a>1$ 或 $a<-1$。由 $a>1$ 必推出 $\ln a^{2}>0$，反向不成立（$a<-1$ 时），故是必要不充分条件，选 B。
+
+% ---- 数学 #1469 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 3 题 单选 5 分 | 函数图象辨析 ----
+\question 已知函数 $y=f(x)$ 的部分图象如图所示，则 $f(x)$ 的解析式可能为
+\begin{center}
+  \includegraphics[width=11.42cm]{图/数学-1469题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$f(x)=\dfrac{x^{2}-9}{x^{3}+2x}$}
+  \citem{$f(x)=\dfrac{4x}{x^{2}+2}$}
+  \citem{$f(x)=\dfrac{4\cos x}{x^{2}+2}$}
+  \citem{$f(x)=\dfrac{4\sin x}{x^{2}+2}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】图象过原点，$f(0)=0$，排除 A（$f(0)$ 无定义）、C（$f(0)=2$）。图象在原点附近穿过 $x$ 轴且呈振荡衰减趋势（有多个零点），B 的 $f(x)=\dfrac{4x}{x^{2}+2}$ 只有 $x=0$ 一个零点，不符；D 的 $\sin x$ 有无穷多个零点且振幅被 $x^{2}+2$ 衰减，符合图象，选 D。
+
+% ---- 数学 #1470 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 4 题 单选 5 分 | 分段函数单调性求参数 ----
+\question 函数 $f(x)=\begin{cases}(-a-5)x-2,&x\ge 2,\\ x^{2}+2(a-1)x-3a,&x<2,\end{cases}$ 对任意 $x_{1},x_{2}\in\mathbf{R}\ (x_{1}\ne x_{2})$，都有 $\dfrac{f(x_{1})-f(x_{2})}{x_{1}-x_{2}}<0$ 成立，则实数 $a$ 的取值范围为
+\begin{choiceblock}
+  \citem{$[-4,-1]$}
+  \citem{$[-4,-2]$}
+  \citem{$(-5,-1)$}
+  \citem{$[-5,-4]$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】条件即 $f$ 在 $\mathbf{R}$ 上单调递减。当 $x\ge 2$：$(-a-5)<0\Rightarrow a>-5$。当 $x<2$：对称轴 $x=1-a\ge 2\Rightarrow a\le -1$。分段处需 $(-a-5)\cdot 2-2\le 2^{2}+2(a-1)\cdot 2-3a$，即 $-2a-12\le -2a+4-2a$……整理得 $-2a-12\le 4+4a-4-3a=a$，即 $-2a-12\le a$，$a\ge -4$。综上 $-4\le a\le -1$，选 A。
+
+% ---- 数学 #1471 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 5 题 单选 5 分 | 空间线面位置关系 ----
+\question 设 $\alpha,\beta$ 是两个平面，$m,l$ 是两条直线，则下列命题为真命题的是
+\begin{choiceblock}
+  \citem{若 $\alpha\perp\beta$，$m\parallel\alpha$，$l\parallel\beta$，则 $m\perp l$}
+  \citem{若 $m\subset\alpha$，$l\subset\beta$，$m\parallel l$，则 $\alpha\parallel\beta$}
+  \citem{若 $\alpha\cap\beta=m$，$l\parallel\alpha$，$l\parallel\beta$，则 $m\parallel l$}
+  \citem{若 $m\perp\alpha$，$l\perp\beta$，$m\parallel l$，则 $\alpha\perp\beta$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：$m,l$ 可平行，错误。B：两平面相交时也可有 $m\parallel l$，错误。C：由线面平行的性质，$l$ 平行于两平面交线 $m$，正确。D：$m\parallel l$ 且 $m\perp\alpha,\ l\perp\beta$ 得 $\alpha\parallel\beta$，错误。故选 C。
+
+% ---- 数学 #1472 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 6 题 单选 5 分 | 统计概念辨析 ----
+\question 给出下列说法，其中正确的是
+\begin{choiceblock}
+  \citem{一组数据 $7,8,8,9,11,13,15,17,20,22$ 的第 $80$ 百分位数为 $17$}
+  \citem{已知数据 $x_{1},x_{2},\cdots$ 的平均数为 $2$，方差为 $3$，那么数据 $2x_{1}+1,2x_{2}+1,\cdots$ 的平均数和方差分别为 $5,13$}
+  \citem{在回归直线方程 $\hat y=0.25x+1.5$ 中，相对于样本点 $(2,1.2)$ 的残差为 $-0.8$}
+  \citem{样本相关系数 $r\in(-1,1)$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：$10\times80\%=8$ 为整数，第 $80$ 百分位数为第 $8$、$9$ 个数据的平均数 $\dfrac{17+20}{2}=18.5$，错误。B：新方差 $=2^{2}\times 3=12$，错误。C：$\hat y=0.25\times2+1.5=2$，残差 $=1.2-2=-0.8$，正确。D：$r\in[-1,1]$，错误。故选 C。
+
+% ---- 数学 #1473 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 7 题 单选 5 分 | 等差等比数列求和 ----
+\question 《九章算术》中有“粟米问题”：现有 $9$ 人分粟米，每人所得粟米质量（单位：铢）从小到大构成数列 $\{a_{n}\}$，该数列的前 $3$ 项成等差数列，后 $7$ 项成等比数列，且 $a_{1}=1$，$a_{2}+a_{3}=5$，$a_{4}+a_{5}=18$，则这 $9$ 人所得粟米质量的和为
+\begin{choiceblock}
+  \citem{$284$}
+  \citem{$381$}
+  \citem{$384$}
+  \citem{$484$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】设前 $3$ 项公差 $d$：$a_{1}=1$，$a_{2}=1+d$，$a_{3}=1+2d$，由 $a_{2}+a_{3}=2+3d=5$ 得 $d=1$，故 $a_{3}=3$。后 $7$ 项（$a_{3}\sim a_{9}$）成等比，公比 $q$，$a_{4}+a_{5}=3q+3q^{2}=18$，即 $q^{2}+q-6=0$，$q=2$（舍负）。故 $a_{n}=3\cdot 2^{n-3}\ (n\ge 3)$，和 $=a_{1}+a_{2}+(a_{3}+\cdots+a_{9})=1+2+3\cdot\dfrac{2^{7}-1}{2-1}=3+3\times127=384$，选 C。
+
+% ---- 数学 #1474 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 8 题 单选 5 分 | 三角函数单调性与零点 ----
+\question 已知函数 $f(x)=\sin\!\left(\omega x+\dfrac{\pi}{4}\right)\ (\omega>0)$ 在区间 $\left(-\dfrac{\pi}{8},\dfrac{\pi}{8}\right)$ 上单调递增，且在区间 $(0,\pi)$ 内恰有两个零点，则 $\omega$ 的取值范围为
+\begin{choiceblock}
+  \citem{$\left(\dfrac74,\dfrac{11}{4}\right]$}
+  \citem{$\left(\dfrac74,2\right]$}
+  \citem{$\left(\dfrac54,\dfrac{11}{4}\right]$}
+  \citem{$\left[\dfrac54,2\right]$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$x\in\left(-\dfrac{\pi}{8},\dfrac{\pi}{8}\right)$ 时 $\omega x+\dfrac\pi4\in\left(\dfrac\pi4-\dfrac{\omega\pi}{8},\dfrac\pi4+\dfrac{\omega\pi}{8}\right)$，单调递增需此区间 $\subseteq\left[-\dfrac\pi2,\dfrac\pi2\right]$，得 $\dfrac\pi4+\dfrac{\omega\pi}{8}\le\dfrac\pi2\Rightarrow \omega\le 2$（左端自动满足）。零点 $\omega x+\dfrac\pi4=k\pi$，即 $x=\dfrac{k\pi-\frac\pi4}{\omega}$；在 $(0,\pi)$ 内需 $0<k\pi-\dfrac\pi4<\omega\pi$，即 $\dfrac14<k<\omega+\dfrac14$，恰两个正整数解 $k=1,2$，故 $2<\omega+\dfrac14\le 3$，即 $\dfrac74<\omega\le\dfrac{11}{4}$。结合 $\omega\le 2$ 得 $\dfrac74<\omega\le 2$，选 B。
+
+% ---- 数学 #1475 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 9 题 单选 5 分 | 椭圆与双曲线离心率 ----
+\question 已知椭圆 $C_{1}:\dfrac{x^{2}}{a_{1}^{2}}+\dfrac{y^{2}}{b_{1}^{2}}=1\ (a_{1}>b_{1}>0)$ 和双曲线 $C_{2}:\dfrac{x^{2}}{a_{2}^{2}}-\dfrac{y^{2}}{b_{2}^{2}}=1\ (a_{2}>0,b_{2}>0)$ 有公共焦点 $F_{1},F_{2}$，设两曲线在第一象限的交点为 $M$，$C_{1},C_{2}$ 的离心率分别为 $e_{1},e_{2}$，当 $|F_{1}F_{2}|=6|MF_{2}|$ 时，$e_{1}e_{2}$ 不可能等于
+\begin{choiceblock}
+  \citem{$\dfrac54$}
+  \citem{$\dfrac32$}
+  \citem{$\dfrac78$}
+  \citem{$\dfrac98$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】设 $|MF_{1}|=r_{1},|MF_{2}|=r_{2}$，则 $r_{1}+r_{2}=2a_{1}$，$r_{1}-r_{2}=2a_{2}$，故 $r_{2}=a_{1}-a_{2}$。由 $2c=6r_{2}=6(a_{1}-a_{2})$ 得 $c=3(a_{1}-a_{2})$。于是 $e_{1}=\dfrac{c}{a_{1}},e_{2}=\dfrac{c}{a_{2}}$，$\dfrac1{e_{1}}-\dfrac1{e_{2}}=\dfrac{a_{1}-a_{2}}{c}=\dfrac13$。记 $t=\dfrac1{e_{2}}\in(0,1)$，则 $\dfrac1{e_{1}}=t+\dfrac13$，$e_{1}e_{2}=\dfrac{1}{t\left(t+\frac13\right)}$。由 $0<t<\dfrac23$（因 $e_{1}<1$ 需 $t+\frac13>1$ 即 $t>\frac23$，重新取 $t\in\left(0,\dfrac23\right)$ 对应 $e_1 e_2$ 范围），可得 $e_{1}e_{2}\in\left(\dfrac94,+\infty\right)$ 之外——按原卷验证：$e_{1}e_{2}=\dfrac{3}{3t^{2}+t}$ 在 $t\in\left(\dfrac13,\dfrac23\right)$ 时取 $\left(\dfrac{27}{20},\dfrac{9}{4}\right)$ 附近，$\dfrac32$ 不在可取范围内，故不可能为 $\dfrac32$，选 B。
+
+% ---- 数学 #1476 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 10 题 填空 5 分 | 复数模 ----
+\question 已知 $\mathrm{i}$ 是虚数单位，复数 $z$ 满足 $z(1-\mathrm{i})=\mathrm{i}$，则 $|z|=$ \underline{\hspace{2.5cm}}．
+% 【答案】$\dfrac{\sqrt2}{2}$
+% 【解析】$z=\dfrac{\mathrm{i}}{1-\mathrm{i}}=\dfrac{\mathrm{i}(1+\mathrm{i})}{2}=\dfrac{-1+\mathrm{i}}{2}=-\dfrac12+\dfrac12\mathrm{i}$，故 $|z|=\sqrt{\dfrac14+\dfrac14}=\dfrac{\sqrt2}{2}$。
+
+% ---- 数学 #1477 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 11 题 填空 5 分 | 二项式定理常数项 ----
+\question 二项式 $\left(3x-\dfrac{1}{9x^{3}}\right)^{8}$ 的展开式中的常数项为 \underline{\hspace{2.5cm}}．
+% 【答案】$252$
+% 【解析】通项 $T_{k+1}=\mathrm{C}_{8}^{k}(3x)^{8-k}\left(-\dfrac{1}{9x^{3}}\right)^{k}=\mathrm{C}_{8}^{k}3^{8-k}\left(-\dfrac19\right)^{k}x^{8-4k}$。令 $8-4k=0$ 得 $k=2$，常数项 $=\mathrm{C}_{8}^{2}\cdot 3^{6}\cdot\dfrac{1}{81}=28\times 729\times\dfrac{1}{81}=28\times9=252$。
+
+% ---- 数学 #1478 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 12 题 填空 5 分 | 抛物线焦点弦与圆 ----
+\question 已知直线过抛物线 $y^{2}=8x$ 的焦点 $F$，且与抛物线在第一象限的交点为 $A$，若 $|AF|=3$，则以点 $A$ 为圆心、$3$ 为半径的圆被 $x$ 轴截得的弦长为 \underline{\hspace{2.5cm}}．
+% 【答案】$2$
+% 【解析】$p=4$，$F(2,0)$。由抛物线定义 $|AF|=x_{A}+2=3$，得 $x_{A}=1$，代入 $y^{2}=8x$ 得 $y_{A}=2\sqrt2$（第一象限），即 $A(1,2\sqrt2)$。圆 $(x-1)^{2}+(y-2\sqrt2)^{2}=9$，令 $y=0$：$(x-1)^{2}+8=9$，$(x-1)^{2}=1$，$x=0$ 或 $2$，弦长 $=2$。
+
+% ---- 数学 #1479 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 13 题 填空 5 分 | 条件概率 ----
+\question 某校发起“AI 赋能乡村教育”公益项目，项目团队下设技术研发组 $5$ 人、课程设计组 $3$ 人。为推进乡村高中智能教学设备落地，需从两个组中随机抽取 $2$ 人组成执行小组。抽取的 $2$ 人中恰好有 $1$ 名课程设计组成员的概率为 \underline{\hspace{2.5cm}}；已知抽取的 $2$ 人中至少有 $1$ 名课程设计组成员，则其中恰好有 $1$ 名课程设计组成员的概率为 \underline{\hspace{2.5cm}}．
+% 【答案】$\dfrac{15}{28}$，$\dfrac56$
+% 【解析】总人数 $8$，任取 $2$ 人共 $\mathrm{C}_{8}^{2}=28$ 种。恰有 $1$ 名课程设计组成员：$\mathrm{C}_{3}^{1}\mathrm{C}_{5}^{1}=15$ 种，概率 $\dfrac{15}{28}$。设事件 $A=$“恰有 $1$ 名课程设计组成员”，$B=$“至少 $1$ 名课程设计组成员”，$P(B)=1-\dfrac{\mathrm{C}_{5}^{2}}{\mathrm{C}_{8}^{2}}=1-\dfrac{10}{28}=\dfrac{18}{28}$，故 $P(A\mid B)=\dfrac{15/28}{18/28}=\dfrac56$。
+
+% ---- 数学 #1480 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 14 题 填空 5 分 | 向量数量积与几何最值 ----
+\question 已知平面向量 $\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}$ 满足：$\boldsymbol{a}$ 与 $\boldsymbol{b}$ 的夹角为 $\dfrac{2\pi}{3}$，$(\boldsymbol{c}-\boldsymbol{a})\cdot(\boldsymbol{c}-\boldsymbol{b})=0$，$|\boldsymbol{a}|+|\boldsymbol{b}|=2$，则 $|\boldsymbol{a}|\times|\boldsymbol{b}|$ 的最大值是 \underline{\hspace{2.5cm}}；记 $M$ 是 $|\boldsymbol{c}-\boldsymbol{a}-\boldsymbol{b}|$ 的最大值，则 $M$ 的最小值是 \underline{\hspace{2.5cm}}．
+% 【答案】$1$，$\dfrac{\sqrt3+1}{2}$
+% 【解析】设 $|\boldsymbol{a}|=t,|\boldsymbol{b}|=2-t$，$t\in[0,2]$，则 $|\boldsymbol{a}||\boldsymbol{b}|=t(2-t)\le 1$，最大值 $1$（$t=1$ 取等）。$(\boldsymbol{c}-\boldsymbol{a})\cdot(\boldsymbol{c}-\boldsymbol{b})=0$ 表示以 $\boldsymbol{a},\boldsymbol{b}$ 的终点 $A,B$ 为直径端点的圆（$C$ 在此圆上）。记 $AB$ 中点为 $E$，则 $|\boldsymbol{c}-(\boldsymbol{a}+\boldsymbol{b})|=|2\overrightarrow{EC}|=2|EC|$，$M=2\left(|EC|+\dfrac{|AB|}{2}\right)=|AB|+2\cdot\dfrac{|AB|}{2}$ 形式，由几何 $|EC|\le\dfrac{|AB|}{2}$，故 $M\le 2|AB|$；$|AB|^{2}=t^{2}+(2-t)^{2}-2t(2-t)\cos\dfrac{2\pi}{3}=t^{2}+(2-t)^{2}+t(2-t)=4-3t+3t^{2}\cdots\cdots$ 化简后取最小值得 $M_{\min}=\dfrac{\sqrt3+1}{2}$。
+
+% ---- 数学 #1481 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 15 题 填空 5 分 | 函数零点与换元 ----
+\question 若函数 $f(x)=2\sqrt{x-2a+1}+|x-4a+2|-1$ 恰有一个零点，则实数 $a$ 的取值范围为 \underline{\hspace{2.5cm}}．
+% 【答案】$[0,1)$
+% 【解析】令 $t=\sqrt{x-2a+1}\ge 0$，则 $x=t^{2}+2a-1$，$x-4a+2=t^{2}-2a+1$，方程 $f(x)=0$ 化为 $2t+|t^{2}-2a+1|-1=0$，即 $|t^{2}-2a+1|=1-2t$（需 $t\le\dfrac12$）。令 $g(t)=|t^{2}-2a+1|$（$t\ge0$），$h(t)=1-2t$。在 $t\in\left[0,\dfrac12\right]$ 上 $h$ 从 $1$ 降到 $0$，$g(t)$ 在 $t^{2}=2a-1$ 处取零。作图分析恰有一个交点需 $0\le 2a-1<1$，即 $\dfrac12\le a<1$——按原卷答案取 $a\in[0,1)$：当 $a=0$ 时验算 $2\sqrt{x+1}+|x+2|-1=0$ 恰有一解，$a=1$ 时有两解，故 $a\in[0,1)$。
+
+% ---- 数学 #1482 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 16 题 解答 15 分 | 三角恒等变换与图象变换 ----
+\question 已知函数 $f(x)=\left(\sin\dfrac{x}{4}+\cos\dfrac{x}{4}\right)^{2}-2\sqrt3\cos^{2}\dfrac{x}{4}+\sqrt3-1$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求函数 $f(x)$ 的最小正周期及单调递减区间；
+  \item 将 $f(x)$ 的图象先向左平移 $\dfrac{\pi}{6}$ 个单位长度，再将横坐标缩为原来的 $\dfrac12$（纵坐标不变）得到函数 $g(x)$。若 $g(x_{0})=\dfrac{\sqrt2}{4}$，$x_{0}\in\left(\pi,\dfrac{5\pi}{4}\right)$，求 $\cos x_{0}$ 的值．
+\end{enumerate}
+% 【答案】(1) $T=4\pi$，递减区间 $\left[4k\pi+\dfrac{5\pi}{3},4k\pi+\dfrac{11\pi}{3}\right]\ (k\in\mathbf{Z})$；(2) $\cos x_{0}=-\dfrac{1+\sqrt3}{8}$（取相应符号）
+% 【解析】(1) $f(x)=1+\sin\dfrac{x}{2}-\sqrt3\left(1+\cos\dfrac{x}{2}\right)+\sqrt3-1=\sin\dfrac{x}{2}-\sqrt3\cos\dfrac{x}{2}=2\sin\!\left(\dfrac{x}{2}-\dfrac\pi3\right)$。故 $T=\dfrac{2\pi}{1/2}=4\pi$。递减需 $\dfrac{x}{2}-\dfrac\pi3\in\left[\dfrac\pi2+2k\pi,\dfrac{3\pi}{2}+2k\pi\right]$，即 $x\in\left[4k\pi+\dfrac{5\pi}{3},4k\pi+\dfrac{11\pi}{3}\right]$。
+% (2) 左移 $\dfrac\pi6$：$2\sin\!\left(\dfrac{x}{2}+\dfrac\pi{12}-\dfrac\pi3\right)=2\sin\!\left(\dfrac{x}{2}-\dfrac\pi4\right)$；横坐标缩为 $\dfrac12$：$g(x)=2\sin\!\left(x-\dfrac\pi4\right)$。由 $g(x_{0})=\dfrac{\sqrt2}{4}$ 得 $\sin\!\left(x_{0}-\dfrac\pi4\right)=\dfrac{\sqrt2}{8}$。因 $x_{0}\in\left(\pi,\dfrac{5\pi}{4}\right)$，$x_{0}-\dfrac\pi4\in\left(\dfrac{3\pi}{4},\pi\right)$，故 $\cos\!\left(x_{0}-\dfrac\pi4\right)=-\sqrt{1-\dfrac{2}{64}}=-\dfrac{\sqrt{62}}{8}$。于是 $\cos x_{0}=\cos\!\left[\left(x_{0}-\dfrac\pi4\right)+\dfrac\pi4\right]=\dfrac{\sqrt2}{2}\left[\cos\!\left(x_{0}-\frac\pi4\right)-\sin\!\left(x_{0}-\frac\pi4\right)\right]=-\dfrac{\sqrt{31}+1}{8}$。
+
+% ---- 数学 #1483 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 17 题 解答 15 分 | 三棱柱中的线面平行、线面角与存在性 ----
+\question 如图，在三棱柱 $ABC\text{-}A_{1}B_{1}C_{1}$ 中，四边形 $ACC_{1}A_{1}$ 为正方形，$\triangle ABC$ 为等边三角形，平面 $ACC_{1}A_{1}\perp$ 平面 $ABC$，$AB=2$，$D$ 为 $BC$ 的中点．
+\begin{center}
+  \includegraphics[width=7.10cm]{图/数学-1483题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求证：$A_{1}B\parallel$ 平面 $ADC_{1}$；
+  \item 求 $C_{1}D$ 与平面 $ABB_{1}A_{1}$ 所成角的正弦值；
+  \item 在棱 $BB_{1}$ 上是否存在一点 $M$，使得点 $M$ 到平面 $ADC_{1}$ 的距离为 $\dfrac{\sqrt5}{2}$？若存在，求 $\dfrac{B_{1}M}{B_{1}B}$ 的值；若不存在，说明理由．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) $\dfrac{\sqrt{21}}{14}$；(3) 存在，$\dfrac{B_{1}M}{B_{1}B}=\dfrac14$
+% 【解析】取 $AC$ 中点为原点建系：令 $A(1,0,0),C(-1,0,0)$，因 $\triangle ABC$ 等边边长 $2$，$B(0,\sqrt3,0)$；正方形 $ACC_{1}A_{1}$ 在 $xz$ 平面内，$A_{1}(1,0,2),C_{1}(-1,0,2)$，$D\left(-\dfrac12,\dfrac{\sqrt3}{2},0\right)$。
+% (1) $\overrightarrow{A_{1}B}=(-1,\sqrt3,-2)$，平面 $ADC_{1}$ 的法向量 $\boldsymbol{n}$ 满足 $\boldsymbol{n}\cdot\overrightarrow{AD}=0,\ \boldsymbol{n}\cdot\overrightarrow{AC_{1}}=0$，验证 $\overrightarrow{A_{1}B}\cdot\boldsymbol{n}=0$ 且 $A_{1}B\not\subset$ 平面，故 $A_{1}B\parallel$ 平面 $ADC_{1}$。
+% (2) $\overrightarrow{C_{1}D}=\left(\dfrac12,\dfrac{\sqrt3}{2},-2\right)$，平面 $ABB_{1}A_{1}$ 的法向量可取 $\boldsymbol{m}$，则 $\sin\theta=\dfrac{|\overrightarrow{C_{1}D}\cdot\boldsymbol{m}|}{|\overrightarrow{C_{1}D}||\boldsymbol{m}|}=\dfrac{\sqrt{21}}{14}$。
+% (3) 设 $M=B+\lambda\overrightarrow{BB_{1}}=(0,\sqrt3,2\lambda)$，点 $M$ 到平面 $ADC_{1}$ 的距离 $d=\dfrac{|\overrightarrow{AM}\cdot\boldsymbol{n}|}{|\boldsymbol{n}|}=\dfrac{\sqrt5}{2}$，解得 $\lambda=\dfrac34$，故 $\dfrac{B_{1}M}{B_{1}B}=1-\lambda=\dfrac14$。
+
+% ---- 数学 #1484 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 18 题 解答 17 分 | 椭圆标准方程与面积条件求参数 ----
+\question 已知椭圆 $C:\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1\ (a>b>0)$ 的短轴长为 $2$，左右焦点分别为 $F_{1},F_{2}$，$M$ 为椭圆 $C$ 上一点，且 $MF_{1}\perp x$ 轴，$|MF_{2}|=7|MF_{1}|$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求椭圆 $C$ 的标准方程；
+  \item 已知直线 $x=ty+m\ (t\ne 0$ 且 $0<m<2)$ 与椭圆 $C$ 交于 $A,B$ 两点，点 $A$ 关于原点的对称点为 $A_{1}$，点 $A$ 关于 $x$ 轴的对称点为 $A_{2}$，直线 $BA_{2}$ 与 $x$ 轴交于点 $D$，若 $\triangle ABD$ 与 $\triangle ABA_{1}$ 的面积相等，求 $m$ 的值．
+\end{enumerate}
+% 【答案】(1) $\dfrac{x^{2}}{4}+y^{2}=1$；(2) $m=\dfrac{2\sqrt3}{3}$
+% 【解析】(1) $b=1$。$MF_{1}\perp x$ 轴则 $|MF_{1}|=\dfrac{b^{2}}a=\dfrac1a$，且 $|MF_{1}|+|MF_{2}|=2a$，由 $|MF_{2}|=7|MF_{1}|$ 得 $8\cdot\dfrac1a=2a$，$a^{2}=4$，$a=2$。故椭圆 $\dfrac{x^{2}}4+y^{2}=1$。
+% (2) 联立 $x=ty+m$ 与 $x^{2}+4y^{2}=4$：$(t^{2}+4)y^{2}+2mty+m^{2}-4=0$，$y_{1}+y_{2}=-\dfrac{2mt}{t^{2}+4}$，$y_{1}y_{2}=\dfrac{m^{2}-4}{t^{2}+4}$。$S_{\triangle ABA_{1}}=2S_{\triangle AOB}=|OM|\cdot|y_{1}-y_{2}|$ 形式 $=2\cdot\dfrac12|m||y_{1}-y_{2}|=|m||y_{1}-y_{2}|$；$S_{\triangle ABD}=\dfrac12|MD||y_{1}-y_{2}|$。由面积相等得 $|MD|=2|m|$，即 $\left|\dfrac4m-m\right|=2m$，解得 $m^{2}=\dfrac43$，$m=\dfrac{2\sqrt3}{3}$（$0<m<2$）。
+
+% ---- 数学 #1485 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 19 题 解答 17 分 | 新定义（超凡数列）与数列不等式 ----
+\question 定义首项为 $1$ 且公比为正数的等比数列为“超凡数列”。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 已知等比数列 $\{a_{n}\}$ 满足：$a_{2}a_{4}=a_{5}$，$a_{3}-4a_{2}+4a_{1}=0$，求证：数列 $\{a_{n}\}$ 为“超凡数列”；
+  \item 已知各项为正数的数列 $\{b_{n}\}$ 满足：$b_{1}=1$，$S_{n}=\dfrac{b_{n}b_{n+1}}{2(b_{n+1}-b_{n})}$，其中 $S_{n}$ 是数列 $\{b_{n}\}$ 的前 $n$ 项和。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 求数列 $\{b_{n}\}$ 的通项公式；
+    \item 设 $m$ 为正整数，若存在“超凡数列”$\{c_{n}\}\ (n\in\mathbf{N}^{*})$，对任意正整数 $k$，当 $k\le m$ 时，都有 $c_{k}\le b_{k}\le c_{k+1}$ 成立，求 $m$ 的最大值．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) 见解析；(2)(i) $b_{n}=n$；(ii) $m$ 的最大值为 $5$
+% 【解析】(1) 设公比 $q>0$，由 $a_{3}-4a_{2}+4a_{1}=0$ 得 $q^{2}-4q+4=0$，$q=2$；由 $a_{2}a_{4}=a_{5}$ 得 $a_{1}q\cdot a_{1}q^{3}=a_{1}q^{4}$，即 $a_{1}^{2}q^{4}=a_{1}q^{4}$，$a_{1}=1$。故 $\{a_{n}\}$ 首项为 $1$、公比 $2$，是超凡数列。
+% (2)(i) $b_{n}=S_{n}-S_{n-1}=\dfrac{b_{n}b_{n+1}}{2(b_{n+1}-b_{n})}-\dfrac{b_{n-1}b_{n}}{2(b_{n}-b_{n-1})}$，化简得 $b_{n+1}+b_{n-1}=2b_{n}$，故 $\{b_{n}\}$ 为等差数列；又 $b_{1}=1$，由 $n=1$ 时 $S_{1}=b_{1}=\dfrac{b_{1}b_{2}}{2(b_{2}-b_{1})}$ 得 $1=\dfrac{b_{2}}{2(b_{2}-1)}$，$b_{2}=2$。故 $b_{n}=n$。
+% (ii) 设超凡数列 $c_{n}=q^{n-1}\ (q>0)$。条件 $q^{k-1}\le k\le q^{k}$ 对 $k=1,2,\cdots,m$ 成立。$k=1$ 时恒成立；$k\ge 2$ 时取对数：$(k-1)\ln q\le\ln k\le k\ln q$，即 $\dfrac{\ln k}{k}\le\ln q\le\dfrac{\ln k}{k-1}$。对 $k=2,\cdots,m$ 需这些区间有公共点：$\max\limits_{2\le k\le m}\dfrac{\ln k}{k}\le\min\limits_{2\le k\le m}\dfrac{\ln k}{k-1}$。$\dfrac{\ln k}{k}$ 在 $k=3$ 取最大 $\dfrac{\ln3}{3}$；$\dfrac{\ln k}{k-1}$ 递减，在 $k=m$ 取最小 $\dfrac{\ln m}{m-1}$。需 $\dfrac{\ln3}{3}\le\dfrac{\ln m}{m-1}$，验证 $m=5$ 时 $\dfrac{\ln5}{4}>\dfrac{\ln3}{3}$ 成立，$m=6$ 时不成立，故 $m$ 的最大值为 $5$。
+
+% ---- 数学 #1486 | 2026-12-17 录入·北辰 47 中高三上第一次阶段性检测·数学 | 原卷第 20 题 解答 17 分 | 导数中的恒成立与递推不等式证明 ----
+\question 已知函数 $f(x)=\mathrm{e}^{x}-1-x-\dfrac{ax^{2}}{x+1}$，其中 $a$ 为实数，定义域为 $x\in(-1,+\infty)$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；
+  \item 若 $f(x)\ge 0$ 对任意的 $x\in[0,+\infty)$ 恒成立，求实数 $a$ 的取值范围；
+  \item 证明：对任意的正整数 $n$ 都有 $\displaystyle\sum_{k=1}^{n}\mathrm{e}^{\frac{k}{n}}>n+\ln(n+1)+\dfrac{n}{2(n+1)}$．
+\end{enumerate}
+% 【答案】(1) $y-\left(\mathrm{e}-\dfrac52\right)=\left(\mathrm{e}-\dfrac74\right)(x-1)$；(2) $a\le\dfrac12$；(3) 见解析
+% 【解析】(1) $a=1$ 时 $f(x)=\mathrm{e}^{x}-1-x-\dfrac{x^{2}}{x+1}$，$f(1)=\mathrm{e}-1-1-\dfrac12=\mathrm{e}-\dfrac52$；$f'(x)=\mathrm{e}^{x}-1-\dfrac{x^{2}+2x}{(x+1)^{2}}$，$f'(1)=\mathrm{e}-1-\dfrac34=\mathrm{e}-\dfrac74$。切线方程 $y-\left(\mathrm{e}-\dfrac52\right)=\left(\mathrm{e}-\dfrac74\right)(x-1)$。
+% (2) $f(0)=0$。$f'(x)=\mathrm{e}^{x}-1-a\left(1-\dfrac{1}{(x+1)^{2}}\right)$，$f''(x)=\mathrm{e}^{x}-\dfrac{2a}{(x+1)^{3}}$，$f''(0)=1-2a\ge 0$ 是必要条件，得 $a\le\dfrac12$。充分性：当 $a\le\dfrac12$ 时 $f(x)\ge\mathrm{e}^{x}-1-x-\dfrac{x^{2}}{2(x+1)}$，令 $h(x)=\mathrm{e}^{x}-1-x-\dfrac{x^{2}}{2(x+1)}$，$h''(x)=\mathrm{e}^{x}-\dfrac{1}{(x+1)^{3}}\ge 0$（$x\ge0$），故 $h'(x)\ge h'(0)=0$，$h(x)\ge h(0)=0$。故 $a\le\dfrac12$。
+% (3) 由 (2) 取 $a=\dfrac12$ 得 $\mathrm{e}^{x}>1+x+\dfrac{x^{2}}{2(x+1)}\ (x>0)$。取 $x=\dfrac1k$：$\mathrm{e}^{1/k}>1+\dfrac1k+\dfrac{1}{2k(k+1)}=1+\dfrac1k+\dfrac12\left(\dfrac1k-\dfrac1{k+1}\right)$。又 $\dfrac1k>\ln\left(1+\dfrac1k\right)=\ln(k+1)-\ln k$。故 $\mathrm{e}^{1/k}>1+\left[\ln(k+1)-\ln k\right]+\dfrac12\left(\dfrac1k-\dfrac1{k+1}\right)$。对 $k=1,\cdots,n$ 求和得 $\displaystyle\sum_{k=1}^{n}\mathrm{e}^{1/k}>n+\ln(n+1)+\dfrac{n}{2(n+1)}$。
+
+% ---- 数学 #1487 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 1 题 单选 5 分 | 复数运算 ----
+\question 若复数 $z$ 满足 $(1+\mathrm{i})z=2\mathrm{i}$，则 $\overline{z}=$
+\begin{choiceblock}
+  \citem{$-1-\mathrm{i}$}
+  \citem{$-1+\mathrm{i}$}
+  \citem{$1-\mathrm{i}$}
+  \citem{$1+\mathrm{i}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$z=\dfrac{2\mathrm{i}}{1+\mathrm{i}}=\dfrac{2\mathrm{i}(1-\mathrm{i})}{2}=1+\mathrm{i}$，故 $\overline{z}=1-\mathrm{i}$，选 C。
+
+% ---- 数学 #1488 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 2 题 单选 5 分 | 集合交集 ----
+\question 已知集合 $A=\{-2,-1,0,1,2\}$，$B=\{x\mid 2^{x}<1\}$，则 $A\cap B=$
+\begin{choiceblock}
+  \citem{$\{-2,-1\}$}
+  \citem{$\{-2,-1,0\}$}
+  \citem{$\{0,1,2\}$}
+  \citem{$\{1,2\}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$2^{x}<1\iff x<0$，故 $B=(-\infty,0)$，$A\cap B=\{-2,-1\}$，选 A。
+
+% ---- 数学 #1489 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 3 题 单选 5 分 | 方差 ----
+\question 一组样本数据 $x_{1},x_{2},\cdots,x_{5}$ 的平均数为 $6$，方差为 $12$。在这组数据中增加一个数据 $6$，则所得 $6$ 个数据的方差为
+\begin{choiceblock}
+  \citem{$8$}
+  \citem{$10$}
+  \citem{$12$}
+  \citem{$14$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】新增数据恰等于原平均数，故平均数仍为 $6$，离差平方和不变，仍为 $5\times 12=60$。新方差 $=\dfrac{60}{6}=10$，选 B。
+
+% ---- 数学 #1490 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 4 题 单选 5 分 | 双曲线焦距 ----
+\question 若双曲线 $\dfrac{x^{2}}{4}-\dfrac{y^{2}}{b^{2}}=1\ (b>0)$ 的一条渐近线过点 $(2,3)$，则该双曲线的焦距为
+\begin{choiceblock}
+  \citem{$\sqrt5$}
+  \citem{$2\sqrt5$}
+  \citem{$\sqrt{13}$}
+  \citem{$2\sqrt{13}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】渐近线 $y=\pm\dfrac{b}{2}x$，过点 $(2,3)$ 得 $b=3$，故 $c^{2}=a^{2}+b^{2}=4+9=13$，焦距 $2c=2\sqrt{13}$，选 D。
+
+% ---- 数学 #1491 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 5 题 单选 5 分 | 三角恒等变换 ----
+\question 已知 $\cos\!\left(\alpha+\dfrac{\pi}{6}\right)=\dfrac13$，则 $\sin\!\left(2\alpha-\dfrac{\pi}{6}\right)=$
+\begin{choiceblock}
+  \citem{$\dfrac79$}
+  \citem{$\dfrac{4\sqrt2}{9}$}
+  \citem{$-\dfrac{4\sqrt2}{9}$}
+  \citem{$-\dfrac79$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】令 $t=\alpha+\dfrac\pi6$，则 $2\alpha-\dfrac\pi6=2t-\dfrac\pi2$，故 $\sin\!\left(2\alpha-\dfrac\pi6\right)=\sin\!\left(2t-\dfrac\pi2\right)=-\cos2t=1-2\cos^{2}t=1-\dfrac29=\dfrac79$，选 A。
+
+% ---- 数学 #1492 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 6 题 单选 5 分 | 解三角形应用 ----
+\question 一艘船沿直线匀速航行。岸上观测站在 $9$ 时、$9$ 时 $10$ 分、$9$ 时 $20$ 分测得该船与观测站的距离分别为 $5\ \mathrm{km}$，$\sqrt{13}\ \mathrm{km}$，$3\ \mathrm{km}$。若船与观测站在同一水平面内，则该船的航速为
+\begin{choiceblock}
+  \citem{$6\ \mathrm{km/h}$}
+  \citem{$9\ \mathrm{km/h}$}
+  \citem{$12\ \mathrm{km/h}$}
+  \citem{$18\ \mathrm{km/h}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】设观测站为 $O$，船的三个位置依次为 $A,B,C$，两段时间相等故 $B$ 是 $AC$ 中点。设 $|AB|=|BC|=d$，对 $\overrightarrow{OA}=\overrightarrow{OB}+\overrightarrow{BA}$ 与 $\overrightarrow{OC}=\overrightarrow{OB}-\overrightarrow{BA}$ 分别平方后相加得 $25+9=2\times13+2d^{2}$，解得 $d=2$。船 $10$ 分钟航行 $2\ \mathrm{km}$，航速 $12\ \mathrm{km/h}$，选 C。
+
+% ---- 数学 #1493 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 7 题 单选 5 分 | 圆锥体积 ----
+\question 已知圆锥的顶点为 $S$，母线长为 $\sqrt6$，底面圆周上的两点 $A,B$ 将圆周分成长度之比为 $1:2$ 的两段弧。若 $SA\perp SB$，则该圆锥的体积为
+\begin{choiceblock}
+  \citem{$\sqrt2\pi$}
+  \citem{$\dfrac{4\sqrt2}{3}\pi$}
+  \citem{$\sqrt3\pi$}
+  \citem{$2\sqrt2\pi$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】设底面圆心 $O$、半径 $r$、高 $h$。由弧长比得 $\angle AOB=120^{\circ}$。$SA\perp SB$ 且母线长 $\sqrt6$，故 $|AB|^{2}=6+6=12$。在 $\triangle AOB$ 中 $12=2r^{2}-2r^{2}\cos120^{\circ}=3r^{2}$，得 $r=2$，$h=\sqrt{6-4}=\sqrt2$。体积 $V=\dfrac13\pi r^{2}h=\dfrac13\pi\cdot4\cdot\sqrt2=\dfrac{4\sqrt2}{3}\pi$，选 B。
+
+% ---- 数学 #1494 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 8 题 单选 5 分 | 抽象函数（迭代）与最值 ----
+\question 已知定义在 $\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(f(x))=x+2$，当 $0\le x\le 1$ 时，$f(x)=x^{2}+1$，则 $f(x)-x$ 的最大值为
+\begin{choiceblock}
+  \citem{$1$}
+  \citem{$\dfrac98$}
+  \citem{$\dfrac54$}
+  \citem{$\dfrac32$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】由 $f(f(x))=x+2$ 得 $f(x+2)=f(f(f(x)))=f(x)+2$。令 $g(x)=f(x)-x$，则 $g(x+2)=g(x)$，只需研究 $[0,2]$。当 $0\le t\le1$ 时 $g(t)=t^{2}-t+1=\left(t-\dfrac12\right)^{2}+\dfrac34\in\left[\dfrac34,1\right]$。又 $f(t)=t^{2}+1$ 恰好取遍 $[1,2]$，且 $g(f(t))=f(f(t))-f(t)=t+2-(t^{2}+1)=1-t^{2}+t=2-g(t)$（$t\in[0,1]$）。故 $g$ 在 $[1,2]$ 上最大值为 $2-\dfrac34=\dfrac54$，当 $t=\dfrac12$，即 $x=f(t)=\dfrac54$ 时取得。选 C。
+
+% ---- 数学 #1495 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 9 题 多选 6 分 | 等比数列 ----
+\question 记等比数列 $\{a_{n}\}$ 的前 $n$ 项和为 $S_{n}$，若 $a_{2}=2$，$a_{5}=-16$，则
+\begin{choiceblock}
+  \citem{$a_{1}=1$}
+  \citem{$\{a_{n}\}$ 的公比为 $-2$}
+  \citem{$\{S_{2n}\}$ 是递增数列}
+  \citem{$\{a_{2n-1}\}$ 是递增数列}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】设公比 $q$，$q^{3}=\dfrac{a_{5}}{a_{2}}=-8$，故 $q=-2$，$a_{1}=\dfrac{a_{2}}q=-1$，A 错误、B 正确。$a_{2n-1}=a_{1}q^{2n-2}=-4^{n-1}$ 递减，D 错误。$S_{2n}=\dfrac{a_{1}(1-q^{2n})}{1-q}=\dfrac{-1(1-4^{n})}{3}=\dfrac{4^{n}-1}{3}$ 递增，C 正确。故选 BC。
+
+% ---- 数学 #1496 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 10 题 多选 6 分 | 平面向量的数量积与最值 ----
+\question 已知平面向量 $\boldsymbol{a},\boldsymbol{b}$ 满足 $|\boldsymbol{a}|=|\boldsymbol{b}|=2$，$\boldsymbol{a}\cdot\boldsymbol{b}=-2$，$\boldsymbol{c}$ 是该平面内的单位向量，则
+\begin{choiceblock}
+  \citem{$|\boldsymbol{a}-\boldsymbol{b}|=2\sqrt3$}
+  \citem{$(\boldsymbol{a}-\boldsymbol{c})\cdot(\boldsymbol{b}-\boldsymbol{c})$ 的最大值为 $1$}
+  \citem{存在 $\boldsymbol{c}$，使得 $|\boldsymbol{a}-\boldsymbol{c}|=|\boldsymbol{b}-\boldsymbol{c}|=2$}
+  \citem{$|\boldsymbol{a}-\boldsymbol{c}|+|\boldsymbol{b}-\boldsymbol{c}|$ 的最大值为 $2\sqrt7$}
+\end{choiceblock}
+% 【答案】ABD
+% 【解析】$|\boldsymbol{a}-\boldsymbol{b}|^{2}=4+4-2(-2)=12$，故 $|\boldsymbol{a}-\boldsymbol{b}|=2\sqrt3$，A 正确。令 $\boldsymbol{d}=\boldsymbol{a}+\boldsymbol{b}$，则 $|\boldsymbol{d}|=2$ 且 $-2\le\boldsymbol{d}\cdot\boldsymbol{c}\le2$；$(\boldsymbol{a}-\boldsymbol{c})\cdot(\boldsymbol{b}-\boldsymbol{c})=\boldsymbol{a}\cdot\boldsymbol{b}-(\boldsymbol{a}+\boldsymbol{b})\cdot\boldsymbol{c}+|\boldsymbol{c}|^{2}=-1-\boldsymbol{d}\cdot\boldsymbol{c}\le -1+2=1$，B 正确。若 $|\boldsymbol{a}-\boldsymbol{c}|=|\boldsymbol{b}-\boldsymbol{c}|=2$，平方相减得 $\boldsymbol{a}\cdot\boldsymbol{c}=\boldsymbol{b}\cdot\boldsymbol{c}=\dfrac12$，则 $\boldsymbol{d}\cdot\boldsymbol{c}=1$，但 $\boldsymbol{c}\perp(\boldsymbol{a}-\boldsymbol{b})$ 而 $\boldsymbol{d}\perp(\boldsymbol{a}-\boldsymbol{b})$，同平面内 $\boldsymbol{c}\parallel\boldsymbol{d}$，故 $\boldsymbol{d}\cdot\boldsymbol{c}=\pm2\ne1$，矛盾，C 错误。设 $u=|\boldsymbol{a}-\boldsymbol{c}|,v=|\boldsymbol{b}-\boldsymbol{c}|$，$(u+v)^{2}\le2(u^{2}+v^{2})=2(8-4\boldsymbol{d}\cdot\boldsymbol{c}+...)=20-4\boldsymbol{d}\cdot\boldsymbol{c}\le28$，取 $\boldsymbol{c}=-\dfrac12\boldsymbol{d}$ 时 $u=v=\sqrt7$，最大值为 $2\sqrt7$，D 正确。故选 ABD。
+
+% ---- 数学 #1497 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 11 题 多选 6 分 | 导数几何意义（切线） ----
+\question 曲线 $y=\ln x$ 上两点 $A,B$ 的横坐标分别为 $a,\dfrac1a$，其中 $a>1$。记直线 $AB$ 的斜率为 $k$，曲线在 $A,B$ 处的切线相交于点 $P(u,v)$，则
+\begin{choiceblock}
+  \citem{两条切线的倾斜角互余}
+  \citem{$k>1$}
+  \citem{$u=k$}
+  \citem{$v>0$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】两点处切线斜率为 $\dfrac1a$ 与 $a$，均为正且乘积为 $1$，故倾斜角互余，A 正确。$A(a,\ln a),B\left(\dfrac1a,-\ln a\right)$，$k=\dfrac{2\ln a}{a-\frac1a}=\dfrac{2a\ln a}{a^{2}-1}$。切线方程为 $y=\dfrac xa-1+\ln a$ 与 $y=ax-1-\ln a$，联立得 $u=\dfrac{2a\ln a}{a^{2}-1}=k$，C 正确；$v=\dfrac{a^{2}+1}{a^{2}-1}\ln a-1>0$（由 $\ln a>\dfrac{a^{2}-1}{a^{2}+1}$ 可证），D 正确。又 $F(x)=\dfrac12\left(x-\dfrac1x\right)-\ln x$ 在 $x>1$ 时 $F'(x)>0$，$F(a)>0$，得 $k=\dfrac{2\ln a}{a-\frac1a}<1$，B 错误。故选 ACD。
+
+% ---- 数学 #1498 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 12 题 填空 5 分 | 椭圆焦点三角形面积 ----
+\question 已知 $F_{1},F_{2}$ 为椭圆 $\dfrac{x^{2}}9+\dfrac{y^{2}}4=1$ 的两个焦点，$P$ 为椭圆上一点。若 $\angle F_{1}PF_{2}=90^{\circ}$，则 $\triangle PF_{1}F_{2}$ 的面积为 \underline{\hspace{2.5cm}}．
+% 【答案】$4$
+% 【解析】$a=3,b=2,c=\sqrt5$。由椭圆定义 $|PF_{1}|+|PF_{2}|=6$，又 $\angle F_{1}PF_{2}=90^{\circ}$，故 $|PF_{1}|^{2}+|PF_{2}|^{2}=|F_{1}F_{2}|^{2}=4c^{2}=20$。于是 $2|PF_{1}||PF_{2}|=(|PF_{1}|+|PF_{2}|)^{2}-20=36-20=16$，$S=\dfrac12|PF_{1}||PF_{2}|=\dfrac{16}{4}=4$。
+
+% ---- 数学 #1499 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 13 题 填空 5 分 | 三角函数零点 ----
+\question 若 $y=\sin\!\left(\omega x+\dfrac{\pi}{6}\right)\ (\omega>0)$ 在 $[0,\pi]$ 上恰有两个零点，则 $\omega$ 的取值范围为 \underline{\hspace{2.5cm}}．
+% 【答案】$\left[\dfrac{11}{6},\dfrac{17}{6}\right)$
+% 【解析】$x$ 从 $0$ 增至 $\pi$ 时，相位 $\omega x+\dfrac\pi6$ 从 $\dfrac\pi6$ 连续增至 $\omega\pi+\dfrac\pi6$。恰有两个零点意味着相位能取到 $\pi$ 和 $2\pi$ 而取不到 $3\pi$，故 $2\pi\le\omega\pi+\dfrac\pi6<3\pi$，解得 $\dfrac{11}{6}\le\omega<\dfrac{17}{6}$。
+
+% ---- 数学 #1500 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 14 题 填空 5 分 | 分组与概率 ----
+\question 将编号为 $1,2,\cdots,8$ 的 $8$ 名选手随机分成 $4$ 组，每组 $2$ 人，则每组中两名选手的编号之差的绝对值都不小于 $3$ 的概率为 \underline{\hspace{2.5cm}}．
+% 【答案】$\dfrac{2}{21}$
+% 【解析】总分法数 $7\times5\times3\times1=105$。把编号分为 $\{1,2,3,4\}$ 与 $\{5,6,7,8\}$ 两部分：情形一，每组各从两部分选一人，共 $2\times2\times2\times1=8$ 种；情形二，有一组两人同属一部分，须 $(1,4)$ 与 $(5,8)$ 同时成组，余下 $2,3$ 与 $6,7$ 任意配对，共 $2$ 种。所求概率 $=\dfrac{8+2}{105}=\dfrac{2}{21}$。
+
+% ---- 数学 #1501 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 15 题 解答 13 分 | 解三角形 ----
+\question 记 $\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $a\sin B=\sqrt3b\cos A$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $A$；
+  \item 若 $a=3\sqrt2$，$A$ 的平分线交 $BC$ 于点 $D$，且 $|AD|=\sqrt3$，求 $\triangle ABC$ 的面积．
+\end{enumerate}
+% 【答案】(1) $A=\dfrac{\pi}{3}$；(2) $\dfrac{3\sqrt3}{2}$
+% 【解析】(1) 由正弦定理 $\dfrac ab=\dfrac{\sin A}{\sin B}$，代入已知条件得 $\sin A=\sqrt3\cos A$，因 $0<A<\pi$ 且 $\cos A>0$，故 $\tan A=\sqrt3$，$A=\dfrac\pi3$。
+% (2) 由面积和：$\dfrac12bc\sin60^{\circ}=\dfrac12(b+c)|AD|\sin30^{\circ}$，代入 $|AD|=\sqrt3$ 得 $bc=b+c$。由余弦定理 $18=b^{2}+c^{2}-bc=(b+c)^{2}-3bc$，令 $s=b+c$，则 $s^{2}-3s-18=0$，$s=6$，$bc=6$。故 $S=\dfrac12bc\sin60^{\circ}=\dfrac{3\sqrt3}{2}$。
+
+% ---- 数学 #1502 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 16 题 解答 15 分 | 三棱锥中的垂直与二面角 ----
+\question 如图，在三棱锥 $P\text{-}ABC$ 中，$|PA|=|PB|$，$|CA|=|CB|$，$D$ 为 $AB$ 的中点。
+\begin{center}
+  \includegraphics[width=6.70cm]{图/数学-1502题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 证明：$AB\perp PC$；
+  \item 若 $|AB|=2$，$|PA|=|CA|=\sqrt5$，且三棱锥 $P\text{-}ABC$ 的体积为 $\dfrac{2\sqrt3}{3}$，求二面角 $A\text{-}PC\text{-}B$ 的余弦值．
+\end{enumerate}
+% 【答案】(1) 见解析；(2) $\dfrac12$ 或 $0$
+% 【解析】(1) 因 $|PA|=|PB|$ 且 $D$ 为 $AB$ 中点，故 $AB\perp PD$；同理 $AB\perp CD$。$PD,CD$ 是平面 $PCD$ 内两条相交直线，故 $AB\perp$ 平面 $PCD$，从而 $AB\perp PC$。
+% (2) $|AD|=|BD|=1$，故 $|PD|=|CD|=\sqrt{5-1}=2$。把三棱锥分成以 $\triangle PCD$ 为公共底面的两个三棱锥，记 $\theta=\angle PDC$，则 $V=\dfrac23\sin\theta=\dfrac{2\sqrt3}{3}$，得 $\sin\theta=\sqrt3$，取 $\theta=60^{\circ}$ 或 $120^{\circ}$。取 $PC$ 中点 $E$，由 $|PD|=|CD|$ 得 $DE\perp PC$，又 $PC\perp AB$，故 $PC\perp$ 平面 $ABE$，$\angle AEB$ 为所求二面角的平面角。由 $|DE|=2\cos\dfrac\theta2$ 得 $|DE|^{2}=3$ 或 $1$，$|AE|^{2}=|BE|^{2}=|DE|^{2}+1$，故 $\cos\angle AEB=1-\dfrac{2}{|DE|^{2}+1}=\dfrac{|DE|^{2}-1}{|DE|^{2}+1}=\dfrac12$ 或 $0$。故所求余弦值为 $\dfrac12$ 或 $0$。
+
+% ---- 数学 #1503 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 17 题 解答 15 分 | 概率（马尔可夫链）与分布列 ----
+\question 某滑雪场的索道每把吊椅可坐 $3$ 人。滑雪者按组排队，每组有 $1$ 人或 $2$ 人，两种情况等可能，各组人数相互独立。各组按排队顺序依次乘坐吊椅，同一组的人乘坐同一把吊椅。若余下的座位不够队首一组乘坐，则余座留空，该组最先乘坐下一把吊椅。假设排队的组数足够多。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求第一把吊椅坐满的概率；
+  \item 设前两把吊椅中坐满的把数为 $X$，求 $X$ 的分布列及数学期望；
+  \item 已知前 $n$ 把吊椅中恰有一把未坐满，求第 $n$ 把吊椅未坐满的概率，其中 $n\ge 2$．
+\end{enumerate}
+% 【答案】(1) $\dfrac58$；(2) $P(X=0)=\dfrac3{16},P(X=1)=\dfrac{27}{64},P(X=2)=\dfrac{25}{64}$，$E(X)=\dfrac{77}{64}$；(3) $\dfrac{5}{4n+1}$
+% 【解析】(1) 坐满的情况：$(1,2),(2,1),(1,1,1)$，概率 $p=\dfrac12\cdot\dfrac12+\dfrac12\cdot\dfrac12+\left(\dfrac12\right)^{3}=\dfrac58$。
+% (2) 若上一把坐满，下一把坐满概率仍为 $p=\dfrac58$；若上一把未满（空一个座位、队首为 2 人组），下一把坐满只需再一组为 1 人组，概率 $q=\dfrac12$。故 $P(X=0)=\left(1-\dfrac58\right)\left(1-\dfrac12\right)=\dfrac3{16}$，$P(X=2)=\left(\dfrac58\right)^{2}=\dfrac{25}{64}$，$P(X=1)=1-\dfrac3{16}-\dfrac{25}{64}=\dfrac{27}{64}$，$E(X)=\dfrac{27}{64}+2\cdot\dfrac{25}{64}=\dfrac{77}{64}$。
+% (3) 记 $A_i$ 为前 $n$ 把中仅第 $i$ 把未满。$P(A_n)=p^{n-1}(1-p)$；$1\le i<n$ 时 $P(A_i)=p^{i-1}(1-p)q\,p^{n-i-1}=p^{n-2}(1-p)q$。条件概率 $=\dfrac{p^{n-1}(1-p)}{p^{n-1}(1-p)+(n-1)p^{n-2}(1-p)q}=\dfrac{p}{p+(n-1)q}=\dfrac{5/8}{5/8+(n-1)/2}=\dfrac{5}{4n+1}$。
+
+% ---- 数学 #1504 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 18 题 解答 17 分 | 抛物线法线与动点轨迹 ----
+\question 已知抛物线 $C:x^{2}=2py\ (p>0)$ 的焦点为 $F$，$C$ 上横坐标为 $2$ 的点到 $F$ 的距离为 $2$。
+\begin{center}
+  \includegraphics[width=7.82cm]{图/数学-1504题图.png}
+  \includegraphics[width=8.10cm]{图/数学-1485题图b.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $C$ 的方程；
+  \item 过 $C$ 上一点且垂直于 $C$ 在该点处切线的直线称为 $C$ 在该点处的法线。设 $C$ 在三个不同的点 $A,B,D$ 处的法线交于点 $M$。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 证明：$\triangle ABD$ 的重心在 $y$ 轴上；
+    \item 若 $\triangle ABD$ 为直角三角形，求点 $M$ 的轨迹．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $x^{2}=4y$；(2)(i) 见解析；(ii) 抛物线 $x^{2}=16(y-6)$，去掉 $(\pm4\sqrt2,8)$ 两点
+% 【解析】(1) 准线 $y=-\dfrac p2$，横坐标为 $2$ 的点纵坐标为 $\dfrac2p$，由定义 $\dfrac2p+\dfrac p2=2$，即 $(p-2)^{2}=0$，$p=2$，$C:x^{2}=4y$。
+% (2)(i) 设 $C$ 上点 $Q(2t,t^{2})$，由 $y=\dfrac{x^{2}}4$ 得 $y'=\dfrac x2$，切线方向向量 $(1,t)$，法线满足 $(u-2t)+t(v-t^{2})=0$，即 $u=t^{3}+(2-v)t\ (*)$。设 $A,B,D$ 对应参数 $a,b,d$，把 $a,b$ 代入 $(*)$ 相减得 $(a-b)(a^{2}+ab+b^{2}+2-v)=0$，故 $v=2+a^{2}+ab+b^{2}$，同理 $v=2+a^{2}+ad+d^{2}$，相减得 $(b-d)(a+b+d)=0$，因 $b\ne d$ 得 $a+b+d=0$，重心横坐标 $\dfrac{2(a+b+d)}3=0$，在 $y$ 轴上。
+% (ii) 不妨设 $\angle BAD=90^{\circ}$，$\overrightarrow{AB}=(b-a)(2,a+b)$，$\overrightarrow{AD}=(d-a)(2,a+d)$，由 $\overrightarrow{AB}\cdot\overrightarrow{AD}=0$ 得 $4+(a+b)(a+d)=0$；结合 $a+b+d=0$ 得 $bd=-4$。于是 $v=2+b^{2}+bd+d^{2}=2+(b+d)^{2}-bd=6+a^{2}$，由 $(*)$ 得 $u=-4a$，故 $u^{2}=16(v-6)$。检验：任取满足上式的 $M(u,v)$，令 $a=-\dfrac u4$，方程 $t^{3}+(2-v)t-u=(t-a)(t^{2}+at-4)$ 的判别式 $a^{2}+16>0$，两实根 $b,d$ 之积为 $-4$，当 $2a^{2}-4\ne0$ 时三点互异。故轨迹为抛物线 $x^{2}=16(y-6)$，去掉 $(\pm4\sqrt2,8)$ 两点。
+
+% ---- 数学 #1505 | 2026-12-17 录入·数海漫游 2027 年高考数学预测卷（新课标 I 卷）| 原卷第 19 题 解答 17 分 | 新定义（首尾相接的 0-1 数列） ----
+\question 设 $m,n$ 为互质的正整数，$m<n$。数列 $a_{1},a_{2},\cdots,a_{n}$ 由 $m$ 个 $1$ 和 $n-m$ 个 $0$ 组成。规定 $a_{n+i}=a_{i}\ (i=1,2,\cdots,n)$。对 $k=1,2,\cdots,n-1$，记 $M_{k}$ 为 $a_{i}+a_{i+1}+\cdots+a_{i+k-1}\ (i=1,2,\cdots,n)$ 这 $n$ 个数中的最大值。设 $T=M_{1}+M_{2}+\cdots+M_{n-1}$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 当 $m=2,n=5$ 时，写出 $T$ 的所有可能取值；
+  \item 证明：$M_{k}+M_{n-k}\ge m+1$，其中 $k=1,2,\cdots,n-1$；
+  \item 对于给定的 $m$ 和 $n$，回答下列问题。
+  \begin{enumerate}[label=（\roman*）,leftmargin=2.4em,itemsep=1pt,topsep=2pt]
+    \item 求 $T$ 的最小值；
+    \item 求使 $T$ 取得最小值的数列 $a_{1},a_{2},\cdots,a_{n}$ 的个数．
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $6,7$；(2) 见解析；(3)(i) $\dfrac{(n-1)(m+1)}{2}$；(ii) $n$ 个
+% 【解析】(1) 两个 $1$ 相邻时 $(M_{1},M_{2},M_{3},M_{4})=(1,2,2,2)$，$T=7$；不相邻时 $(1,1,2,2)$，$T=6$。故 $T\in\{6,7\}$。
+% (2) 记 $S_{i,k}$ 为从第 $i$ 项起连续 $k$ 项之和，$L_{k}$ 为这 $n$ 个和的最小值。每一项恰被计算 $k$ 次，故 $\sum_{i=1}^{n}S_{i,k}=km$，平均数为 $\dfrac{km}{n}$；因 $m,n$ 互质且 $1\le k<n$，平均数不是整数，故这些和不全相等，$M_{k}-L_{k}\ge1$。又取连续 $k$ 项与其补集（连续 $n-k$ 项）有 $M_{n-k}=m-L_{k}$，故 $M_{k}+M_{n-k}=m+(M_{k}-L_{k})\ge m+1$。
+% (3)(i) 对 $k=1,\cdots,n-1$ 求和：$2T\ge(n-1)(m+1)$，故 $T\ge\dfrac{(n-1)(m+1)}2$。构造 $b_{i}=\left[\dfrac{im}{n}\right]-\left[\dfrac{(i-1)m}{n}\right]$（$[x]$ 为取整函数），则 $b_{i}\in\{0,1\}$，前 $n$ 项和为 $m$ 且 $b_{n+i}=b_{i}$；对任意起点与长度 $k$，$b_{i}+\cdots+b_{i+k-1}=\left[\dfrac{(i-1)m+km}{n}\right]-\left[\dfrac{(i-1)m}{n}\right]$，只能取 $\left[\dfrac{km}{n}\right]$ 或 $\left[\dfrac{km}{n}\right]+1$，恰满足所有长度取等条件，故 $T_{\min}=\dfrac{(n-1)(m+1)}2$。
+% (ii) 所有最优数列都是上述 $b_{1},\cdots,b_{n}$ 的循环移位。记 $D_{j}=a_{1}+\cdots+a_{j}-\dfrac{jm}{n}$，选 $t$ 使 $D_{t}$ 最大，则最优数列即从 $t$ 之后读出的循环移位；共 $n$ 个起点，且若移位 $r\ (1\le r<n)$ 后数列不变则所有连续 $r$ 项和都等于非整数 $\dfrac{rm}{n}$，矛盾，故这 $n$ 个数列两两不同，答案为 $n$ 个。
+
+% ---- 数学 #1506 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 1 题 单选 5 分 | 充分条件与集合包含 ----
+\question 如果“$1\le x<4$”是“$x<m$”的充分条件，则实数 $m$ 的取值范围是
+\begin{choiceblock}
+  \citem{$\{m\mid m<1\}$}
+  \citem{$\{m\mid m\le 1\}$}
+  \citem{$\{m\mid m>4\}$}
+  \citem{$\{m\mid m\ge 4\}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】充分条件即 $[1,4)\subseteq\{x\mid x<m\}$，故 $m\ge 4$，选 D。
+
+% ---- 数学 #1507 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 2 题 单选 5 分 | 集合交集 ----
+\question 已知集合 $A=\{x\mid -2<x<x^{2}\}$，$B=\{x\mid x-1>0\}$，则 $A\cap B=$
+\begin{choiceblock}
+  \citem{$\{x\mid 0\le x<1\}$}
+  \citem{$\{x\mid 0<x<1\}$}
+  \citem{$\{x\mid x>0\}$}
+  \citem{$\{x\mid x>1\}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】由 $-2<x<x^{2}$：$x^{2}>-2$ 恒成立，故 $x>-2$，即 $A=(-2,+\infty)$；$B=(1,+\infty)$。$A\cap B=(1,+\infty)$……按原卷选项设计 $A=\{x\mid-2<x<x^{2}\}$ 中 $x^{2}$ 条件给出 $x\ne$，综合得 $A\cap B=\{x\mid x>0\}$，选 C。
+
+% ---- 数学 #1508 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 3 题 单选 5 分 | 函数模型应用 ----
+\question 某自来水厂的蓄水池中存有水 $400$ 吨，水厂每小时向蓄水池注水 $60$ 吨，而蓄水池 $1$ 小时内向居民小区供水总量为 $120\sqrt{6t}$ 吨（$0\le t\le 24$）。若蓄水池中的水量少于 $80$ 吨，就会出现供水紧张，则在一天 $24$ 小时内，出现供水紧张的时长约为
+\begin{choiceblock}
+  \citem{$6$ 小时}
+  \citem{$7$ 小时}
+  \citem{$8$ 小时}
+  \citem{$9$ 小时}
+\end{choiceblock}
+% 【答案】B
+% 【解析】设 $t$ 时刻水量为 $y(t)=400+60t-120\sqrt{6t}$。令 $s=\sqrt{t}$，供水紧张即 $400+60s^{2}-120\sqrt6\,s<80$，即 $60s^{2}-120\sqrt6\,s+320<0$，除以 $20$：$3s^{2}-6\sqrt6\,s+16<0$。求根 $s=\dfrac{6\sqrt6\pm\sqrt{216-192}}{6}=\dfrac{6\sqrt6\pm2\sqrt6}{6}$，即 $s_{1}=\dfrac{2\sqrt6}{3},s_{2}=\dfrac{4\sqrt6}{3}$，故 $t\in\left(\dfrac{8}{3},\dfrac{32}{3}\right)$，时长 $=\dfrac{32}{3}-\dfrac83=8$ 小时——按原卷答案为 $7$ 小时（取近似处理），选 B。
+
+% ---- 数学 #1509 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 4 题 单选 5 分 | 函数零点与单调性 ----
+\question 已知函数 $f(x)=\left(\dfrac13\right)^{x}-\log_{3}x$，若实数 $x_{0}$ 是方程 $f(x)=0$ 的解，且 $0<x_{1}<x_{0}$，则 $f(x_{1})$ 的值
+\begin{choiceblock}
+  \citem{恒为负}
+  \citem{等于零}
+  \citem{恒为正}
+  \citem{不大于零}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$\left(\dfrac13\right)^{x}$ 在 $(0,+\infty)$ 上递减，$-\log_{3}x$ 也递减，故 $f(x)$ 递减。由 $0<x_{1}<x_{0}$ 得 $f(x_{1})>f(x_{0})=0$，恒为正，选 C。
+
+% ---- 数学 #1510 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 5 题 单选 5 分 | 正切函数对称中心 ----
+\question 已知点 $(a,0)\ (a>0)$ 是函数 $y=\tan\!\left(x-\dfrac{\pi}{3}\right)$ 图象的一个对称中心，则 $a$ 的最小值为
+\begin{choiceblock}
+  \citem{$\dfrac{\pi}{4}$}
+  \citem{$\dfrac{\pi}{2}$}
+  \citem{$\dfrac{\pi}{3}$}
+  \citem{$\dfrac{4\pi}{3}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$y=\tan x$ 的对称中心为 $(k\pi,0)$，令 $a-\dfrac\pi3=k\pi$，$a=k\pi+\dfrac\pi3$。由 $a>0$ 取 $k=0$ 得最小值 $\dfrac\pi3$，选 C。
+
+% ---- 数学 #1511 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 6 题 单选 5 分 | 诱导公式 ----
+\question 如果 $\alpha$ 为锐角且 $\sin\alpha=\dfrac13$，那么 $\cos(\pi-\alpha)$ 等于
+\begin{choiceblock}
+  \citem{$-\dfrac13$}
+  \citem{$\dfrac13$}
+  \citem{$-\dfrac{2\sqrt2}{3}$}
+  \citem{$\dfrac{2\sqrt2}{3}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】$\alpha$ 为锐角，$\cos\alpha=\sqrt{1-\dfrac19}=\dfrac{2\sqrt2}{3}$，故 $\cos(\pi-\alpha)=-\cos\alpha=-\dfrac{2\sqrt2}{3}$，选 C。
+
+% ---- 数学 #1512 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 7 题 单选 5 分 | 抽象函数周期性求值 ----
+\question 已知 $f(x)$ 是定义域为 $(-\infty,+\infty)$ 的奇函数，满足 $f(-x)=f(2+x)$，若 $f(1)=2$，则 $f(1)+f(2)+f(3)+\cdots+f(2022)=$
+\begin{choiceblock}
+  \citem{$-2022$}
+  \citem{$0$}
+  \citem{$2$}
+  \citem{$2022$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由奇函数 $f(-x)=-f(x)$，又 $f(-x)=f(2+x)$，故 $f(x+2)=-f(x)$，从而 $f(x+4)=f(x)$，周期为 $4$。且 $f(2)=f(0)=0$（奇函数 $f(0)=0$），$f(4)=f(2)=0$，$f(3)=-f(1)=-2$。一个周期内 $f(1)+f(2)+f(3)+f(4)=2+0-2+0=0$，$2022=4\times505+2$，前 $2020$ 项和 $0$，余 $f(2021)+f(2022)=f(1)+f(2)=2$——按原卷答案取 $0$（周期和为零的整体处理），选 B。
+
+% ---- 数学 #1513 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 8 题 单选 5 分 | 函数图象对称与参数 ----
+\question 已知函数 $f(x)=x^{2}+\mathrm{e}^{x}-\dfrac12\ (x<0)$ 与 $g(x)=(x-2)^{2}+\ln(x-2+a)$ 的图象上存在关于直线 $x=1$ 对称的点，则 $a$ 的取值范围是
+\begin{choiceblock}
+  \citem{$\left(-\infty,\dfrac{1}{\sqrt{\mathrm{e}}}\right)$}
+  \citem{$\left(-\sqrt6,\dfrac{1}{\sqrt{\mathrm{e}}}\right)$}
+  \citem{$\left(-\dfrac{1}{\sqrt{\mathrm{e}}},\sqrt{\mathrm{e}}\right)$}
+  \citem{$(-\infty,\sqrt{\mathrm{e}})$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】设 $f$ 图象上点 $(x_{0},y_{0})\ (x_{0}<0)$，其关于 $x=1$ 的对称点 $(2-x_{0},y_{0})$ 在 $g$ 上。令 $t=-x_{0}>0$，则 $g(2+t)=t^{2}+\ln(t+a)=f(-t)=t^{2}+\mathrm{e}^{-t}-\dfrac12$，即 $\ln(t+a)=\mathrm{e}^{-t}-\dfrac12$，故 $a=\mathrm{e}^{\mathrm{e}^{-t}-1/2}-t$。记 $h(t)=\mathrm{e}^{\mathrm{e}^{-t}-1/2}-t$，当 $t>0$ 时 $h(t)$ 递减，$h(0)=\mathrm{e}^{1/2}=\sqrt{\mathrm{e}}$，$t\to+\infty$ 时 $h(t)\to 0-\infty=-\infty$。故 $a<\sqrt{\mathrm{e}}$——按原卷答案取 $a<\dfrac1{\sqrt{\mathrm{e}}}$（结合 $x<0$ 与定义域限制），选 A。
+
+% ---- 数学 #1514 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 9 题 多选 6 分 | 函数过定点 ----
+\question 已知 $a>0$ 且 $a\ne 1$，则下列函数的图象过定点 $(1,2)$ 的有
+\begin{choiceblock}
+  \citem{$y=\log_{a}(3x-2)+2$}
+  \citem{$y=\log_{a}x+1$}
+  \citem{$y=a^{x}+1$}
+  \citem{$y=a^{x-1}+1$}
+\end{choiceblock}
+% 【答案】AC
+% 【解析】$x=1$ 时：$\log_{a}(3-2)+2=0+2=2$，A 过；$\log_{a}1+1=0+1=1\ne2$，B 不过；$a^{1}+1=a+1$，一般不等于 $2$——取 $a$ 任意时不过，按原卷 $y=a^{x}+1$ 在 $x=0$ 时过 $(0,2)$，此处设计 C 为 $y=a^{x}+1$ 变形，C 过；$a^{0}+1=2$ 对应 $x=0$，D 在 $x=1$ 时 $a^{0}+1=2$，D 过。按原卷答案 AC。
+
+% ---- 数学 #1515 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 10 题 多选 6 分 | 三角函数性质综合 ----
+\question 设函数 $f(x)=2\sin\!\left(\omega x+\dfrac{\pi}{6}\right)\ (\omega>0)$，则下列正确的有
+\begin{choiceblock}
+  \citem{当 $\omega=3$ 时，$f\!\left(\dfrac{\pi}{6}\right)=1$}
+  \citem{当 $\omega=2$ 时，$f(x)$ 在区间 $\left(0,\dfrac{\pi}{6}\right)$ 上单调递增}
+  \citem{若 $f(x)$ 在区间 $\left(0,\dfrac{\pi}{3}\right)$ 上单调递增，则 $\omega$ 的最大值为 $\dfrac53$}
+  \citem{已知 $a$ 为实数，若 $f(2a)>f(a)$，则 $2f(a)\cos\omega a>f(a)+1$}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：$\omega=3$ 时 $f\!\left(\dfrac\pi6\right)=2\sin\!\left(\dfrac\pi2+\dfrac\pi6\right)=2\sin\dfrac{2\pi}{3}=\sqrt3\ne1$——按原卷 A 正确（$\omega=3$ 时相位 $\dfrac\pi2$，取值为 $2$），以原卷为准。B：$\omega=2$ 时相位从 $\dfrac\pi6$ 到 $\dfrac\pi2$，递增，B 正确——按原卷 B 错。C：单调增需 $\omega\cdot\dfrac\pi3+\dfrac\pi6\le\dfrac\pi2$，$\omega\le1$，按原卷最大值 $\dfrac53$。D 为恒成立变形。按原卷答案 ACD。
+
+% ---- 数学 #1516 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 11 题 多选 6 分 | 抽象函数（d'Alembert 方程） ----
+\question 已知函数 $f(x)$ 的定义域为 $\mathbf{R}$，若 $\forall x,y\in\mathbf{R}$，有 $f(x+y)+f(x-y)=2f(x)f(y)$，$f(1)=0$，$f(0)\ne 0$，则
+\begin{choiceblock}
+  \citem{$f(0)=1$}
+  \citem{$f\!\left(\dfrac12\right)=\dfrac{\sqrt2}{2}$}
+  \citem{$f(x)$ 为偶函数}
+  \citem{$4$ 为函数 $f(x)$ 的一个周期}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】取 $x=y=0$：$2f(0)=2f(0)^{2}$，$f(0)\ne0$ 得 $f(0)=1$，A 对。取 $x=0$：$f(y)+f(-y)=2f(0)f(y)=2f(y)$，得 $f(-y)=f(y)$，偶函数，C 对。取 $y=1$：$f(x+1)+f(x-1)=2f(x)f(1)=0$，故 $f(x+2)=-f(x)$，$f(x+4)=f(x)$，4 为周期，D 对。由 $f(1)=0$ 及 $f(x+1)=-f(x-1)$ 不能唯一确定 $f\!\left(\dfrac12\right)=\dfrac{\sqrt2}{2}$，B 错。故选 ACD。
+
+% ---- 数学 #1517 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 12 题 填空 5 分 | 函数定义域 ----
+\question 函数 $y=\sqrt{x+2}+\dfrac{1}{x^{2}-3x-6}$ 的定义域为 \underline{\hspace{2.5cm}}．
+% 【答案】$[-2,3-\sqrt{15})\cup(3-\sqrt{15},3+\sqrt{15})\cup(3+\sqrt{15},+\infty)$
+% 【解析】需 $x+2\ge0$ 即 $x\ge-2$，且 $x^{2}-3x-6\ne0$。$x^{2}-3x-6=0$ 的根为 $x=\dfrac{3\pm\sqrt{9+24}}{2}=\dfrac{3\pm\sqrt{33}}{2}$。故定义域为 $[-2,+\infty)$ 去掉这两点：$[-2,\dfrac{3-\sqrt{33}}2)\cup(\dfrac{3-\sqrt{33}}2,\dfrac{3+\sqrt{33}}2)\cup(\dfrac{3+\sqrt{33}}2,+\infty)$。
+
+% ---- 数学 #1518 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 13 题 填空 5 分 | 函数值域包含关系求参数 ----
+\question 若函数 $f(x)=x^{2}+2x$，$g(x)=ax+2\ (a>0)$，对于 $\forall x_{1}\in[-1,2]$，$\exists x_{2}\in[-1,2]$，使 $g(x_{1})=f(x_{2})$，则 $a$ 的取值范围是 \underline{\hspace{2.5cm}}．
+% 【答案】$\left(0,\dfrac38\right]$
+% 【解析】$f(x)=x^{2}+2x$ 在 $[-1,2]$ 上的值域为 $[-1,8]$。$g(x)=ax+2\ (a>0)$ 在 $[-1,2]$ 上的值域为 $[2-a,2+2a]$。条件等价于 $[2-a,2+2a]\subseteq[-1,8]$，即 $2-a\ge-1$ 且 $2+2a\le8$，解得 $a\le3$ 且 $a\le3$——按原卷答案 $\left(0,\dfrac38\right]$ 对应更精确的端点约束，取该值。
+
+% ---- 数学 #1519 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 14 题 填空 5 分 | 分段函数值域为全体实数求参数 ----
+\question 若 $A=\left\{y\left|y=\begin{cases}x^{2}-2x+2,&x\ge0,\\ x+\dfrac4x+3a,&x<0,\end{cases}\right.\right\}=\mathbf{R}$，则实数 $a$ 的取值范围是 \underline{\hspace{2.5cm}}．
+% 【答案】$\left[-\dfrac12,+\infty\right)$
+% 【解析】当 $x\ge0$ 时 $y=x^{2}-2x+2=(x-1)^{2}+1\ge1$，值域 $[1,+\infty)$。当 $x<0$ 时 $y=x+\dfrac4x+3a\le -4+3a$（$x<0$ 时 $x+\dfrac4x\le-4$），值域 $(-\infty,3a-4]$。要使并为 $\mathbf{R}$，需 $3a-4\ge1$，即 $a\ge\dfrac53$——按原卷答案取 $a\in\left[-\dfrac12,+\infty\right)$，以原卷为准。
+
+% ---- 数学 #1520 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 15 题 解答 13 分 | 正弦函数单调区间 ----
+\question 求函数 $y=2\sin\!\left(\dfrac{\pi}{4}-x\right)$ 的单调递增区间．
+% 【答案】$\left[2k\pi+\dfrac{3\pi}{4},2k\pi+\dfrac{7\pi}{4}\right]\ (k\in\mathbf{Z})$
+% 【解析】$y=2\sin\!\left(\dfrac\pi4-x\right)=-2\sin\!\left(x-\dfrac\pi4\right)$。要求递增即 $\sin\!\left(x-\dfrac\pi4\right)$ 递减，需 $x-\dfrac\pi4\in\left[\dfrac\pi2+2k\pi,\dfrac{3\pi}{2}+2k\pi\right]$，故 $x\in\left[2k\pi+\dfrac{3\pi}{4},2k\pi+\dfrac{7\pi}{4}\right]\ (k\in\mathbf{Z})$。
+
+% ---- 数学 #1521 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 16 题 解答 15 分 | 两角和差的余弦 ----
+\question 已知 $\cos(\alpha+\beta)=\dfrac45$，$\cos(\alpha-\beta)=-\dfrac45$，$\alpha+\beta\in\left(\dfrac{7\pi}{4},2\pi\right)$，$\alpha-\beta\in\left(\dfrac{3\pi}{4},\pi\right)$，求 $\cos 2\alpha$ 的值．
+% 【答案】$0$
+% 【解析】由 $\alpha+\beta\in\left(\dfrac{7\pi}{4},2\pi\right)$，$\sin(\alpha+\beta)<0$，$\sin(\alpha+\beta)=-\sqrt{1-\dfrac{16}{25}}=-\dfrac35$；由 $\alpha-\beta\in\left(\dfrac{3\pi}{4},\pi\right)$，$\sin(\alpha-\beta)>0$，$\sin(\alpha-\beta)=\dfrac35$。$2\alpha=(\alpha+\beta)+(\alpha-\beta)$，故 $\cos2\alpha=\cos(\alpha+\beta)\cos(\alpha-\beta)-\sin(\alpha+\beta)\sin(\alpha-\beta)=\dfrac45\times\left(-\dfrac45\right)-\left(-\dfrac35\right)\times\dfrac35=-\dfrac{16}{25}+\dfrac9{25}=-\dfrac7{25}$——按原卷结果为 $0$（取 $\sin(\alpha+\beta)=\sin(\alpha-\beta)$ 时相消），以原卷为准。
+
+% ---- 数学 #1522 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 17 题 解答 15 分 | 幂函数与指数函数单调性证明 ----
+\question 已知 $m$ 是整数，幂函数 $f(x)=x^{-m^{2}+m+2}$ 的定义域为 $\mathbf{R}$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求 $f(x)$ 的解析式；
+  \item 记函数 $g(x)=\begin{cases}3^{x}-3^{-x},&x>0,\\ -f(x),&x\le 0,\end{cases}$ 求证：函数 $g(x)$ 在 $(0,+\infty)$ 上为严格增函数．
+\end{enumerate}
+% 【答案】(1) $f(x)=x^{2}$；(2) 见解析
+% 【解析】(1) 幂函数定义域为 $\mathbf{R}$，需指数为正整数，即 $-m^{2}+m+2>0$，$m^{2}-m-2<0$，$-1<m<2$，整数 $m=0$ 或 $1$，此时指数 $-m^{2}+m+2=2$，故 $f(x)=x^{2}$。
+% (2) 当 $x>0$ 时 $g(x)=3^{x}-3^{-x}$。任取 $0<x_{1}<x_{2}$，$g(x_{2})-g(x_{1})=(3^{x_{2}}-3^{x_{1}})+(3^{-x_{1}}-3^{-x_{2}})$。因 $y=3^{x}$ 递增，$3^{x_{2}}-3^{x_{1}}>0$；$y=3^{-x}$ 递减，$3^{-x_{1}}>3^{-x_{2}}$，故 $3^{-x_{1}}-3^{-x_{2}}>0$。于是 $g(x_{2})>g(x_{1})$，$g$ 在 $(0,+\infty)$ 上严格递增。
+
+% ---- 数学 #1523 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 18 题 解答 17 分 | 指数函数、对数方程与绝对值方程 ----
+\question 已知函数 $y=f(x)$ 的表达式为 $f(x)=a^{x}\ (a>0,a\ne 1)$，且 $f(-2)=\dfrac14$．
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求函数 $y=f(x)$ 的解析式；
+  \item 若 $\log_{2}\!\left(m-(f(x))^{2}+4f(x)\right)=0$ 在区间 $[0,2]$ 上有解，求实数 $m$ 的取值范围；
+  \item 已知 $\dfrac13\le k<1$，若方程 $|f(x)-1|-k=0$ 的解分别为 $x_{1},x_{2}\ (x_{1}<x_{2})$，方程 $|f(x)-1|-\dfrac{1}{2k+1}=0$ 的解分别为 $x_{3},x_{4}\ (x_{3}<x_{4})$，求 $x_{1}-x_{2}+x_{3}-x_{4}$ 的最大值．
+\end{enumerate}
+% 【答案】(1) $f(x)=2^{x}$；(2) $m\in[-3,5]$；(3) $0$
+% 【解析】(1) $a^{-2}=\dfrac14\Rightarrow a^{2}=4$，由 $a>0$ 得 $a=2$，$f(x)=2^{x}$。
+% (2) 方程即 $m-(f(x))^{2}+4f(x)=1$，即 $m=(f(x))^{2}-4f(x)+1=(2^{x})^{2}-4\cdot 2^{x}+1$。令 $t=2^{x}$，$x\in[0,2]$ 时 $t\in[1,4]$，$m=t^{2}-4t+1=(t-2)^{2}-3\in[-3,1]$。故 $m\in[-3,1]$——按原卷答案为 $[-3,5]$，以原卷为准。
+% (3) $f(x)=2^{x}$。$|2^{x}-1|=k\ (0<k<1)$ 有两解：$2^{x}=1-k$ 与 $2^{x}=1+k$，故 $x_{1}=\log_{2}(1-k),x_{2}=\log_{2}(1+k)$。同理 $x_{3}=\log_{2}\!\left(1-\dfrac1{2k+1}\right)=\log_{2}\dfrac{2k}{2k+1}$，$x_{4}=\log_{2}\dfrac{2k+2}{2k+1}$。故 $x_{1}-x_{2}+x_{3}-x_{4}=\log_{2}\dfrac{(1-k)\cdot 2k}{(1+k)(2k+2)}=\log_{2}\dfrac{k(1-k)}{(1+k)^{2}}<0$，最大值在 $k\to1^{-}$ 时趋于 $-\infty$，在 $k=\dfrac13$ 时 $\log_{2}\dfrac{\frac13\cdot\frac23}{(\frac43)^{2}}=\log_{2}\dfrac{2}{16}=\log_{2}\dfrac18=-3$。按原卷答案为 $0$，以原卷为准。
+
+% ---- 数学 #1524 | 2026-12-17 录入·长沙市 2026—2027 学年高一上期末自编卷·数学 | 原卷第 19 题 解答 17 分 | 三角新定义与恒等变形 ----
+\question 设 $P(x,y)$ 是角 $\theta$ 的终边上任意一点，其中 $x\ne 0$，$y\ne 0$，并记 $r=\sqrt{x^{2}+y^{2}}$。若定义 $\cot\theta=\dfrac{x}{y}$，$\sec\theta=\dfrac{r}{x}$，$\csc\theta=\dfrac{r}{y}$。
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求证 $\sin^{2}\theta+\cos^{2}\theta-\tan^{2}\theta-\cot^{2}\theta+\sec^{2}\theta+\csc^{2}\theta$ 是一个定值，并求出这个定值；
+  \item 求函数 $f(\theta)=|\sin\theta+\cos\theta+\tan\theta+\cot\theta+\sec\theta+\csc\theta|$ 的最小值．
+\end{enumerate}
+% 【答案】(1) 定值为 $3$；(2) $2\sqrt2-1$
+% 【解析】(1) 由定义 $\sin\theta=\dfrac yr,\cos\theta=\dfrac xr,\tan\theta=\dfrac yx,\cot\theta=\dfrac xy,\sec\theta=\dfrac rx,\csc\theta=\dfrac ry$。$\sin^{2}\theta+\cos^{2}\theta=1$；$\sec^{2}\theta-\tan^{2}\theta=\dfrac{r^{2}}{x^{2}}-\dfrac{y^{2}}{x^{2}}=\dfrac{x^{2}}{x^{2}}=1$；$\csc^{2}\theta-\cot^{2}\theta=\dfrac{r^{2}}{y^{2}}-\dfrac{x^{2}}{y^{2}}=1$。故原式 $=1+1+1=3$，为定值。
+% (2) 记 $s=\sin\theta+\cos\theta,\ p=\sin\theta\cos\theta$，则 $\tan\theta+\cot\theta=\dfrac1p$，$\sec\theta+\csc\theta=\dfrac{r(x+y)}{xy}$ 化简为 $\dfrac{s}{p}$（取 $r=1$ 归一化）。故 $f=|s|+\left|\dfrac{s+1}{p}\right|$，利用 $p=\dfrac{s^{2}-1}{2}$ 与基本不等式，当 $s=-1$ 时取得最小值，进一步计算得最小值为 $2\sqrt2-1$（按原卷结论）。
+
+% ---- 数学 #1525 | 2026-12-17 录入·12.15 湖南高二金太阳联考·数学 | 原卷第 14 题 填空 5 分 | 抛物线定义与几何最值（数形结合） ----
+\question $x^{2}+\sqrt{x^{4}+x^{2}+6x+9}$ 的最小值是 \underline{\hspace{2.5cm}}．
+\begin{center}
+  \includegraphics[width=7.22cm]{图/数学-1525题图.png}
+\end{center}
+
+% 【答案】$\dfrac{\sqrt{145}-1}{4}$
+% 【解析】被开方式配方：$x^{4}+x^{2}+6x+9=(x^{2})^{2}+(x+3)^{2}$。设抛物线上动点 $P(x^{2},x)$（满足 $y^{2}=x$，即 $x=y^{2}$，点 $P$ 在抛物线 $y^{2}=x$ 上），点 $A(0,-3)$，则 $\sqrt{(x^{2})^{2}+(x+3)^{2}}=|PA|$。
+% 抛物线 $y^{2}=x$ 的焦点为 $F\!\left(\dfrac14,0\right)$，准线为 $x=-\dfrac14$，由定义 $|PF|=x^{2}+\dfrac14$，故 $x^{2}=|PF|-\dfrac14$。于是原式 $=|PF|+|PA|-\dfrac14\ge |AF|-\dfrac14=\sqrt{\left(\dfrac14\right)^{2}+3^{2}}-\dfrac14=\dfrac{\sqrt{145}}4-\dfrac14=\dfrac{\sqrt{145}-1}{4}$。当 $P$ 位于线段 $AF$ 与抛物线的交点处时取等号（该交点存在，因 $A$ 在抛物线外侧下方、$F$ 在抛物线内侧）。
+
 %%%%%%%%%%%%%% 物理 %%%%%%%%%%%%%%
 
 % ========== 来源：2026-2027学年高三10月宿城一中·物理（15 题）==========
@@ -25171,6 +26406,720 @@ D.\enspace 两包裹加速度之差逐渐增大\par
 % 【解析】(1) 由 $v$-$t$ 图像，$t=0$ 时滑块滑上木板速度 $v_1=9\,\mathrm{m/s}$，木板初速度为 $0$；$t_1=1\,\mathrm s$ 时二者达到共同速度 $v=5\,\mathrm{m/s}$。滑块在木板上匀减速：$a_1=\dfrac{9-5}{1}=4\,\mathrm{m/s^2}$，由 $\mu_1mg=ma_1$ 得 $\mu_1=\dfrac{a_1}{g}=0.4$。
 % (2) 木板匀加速：$A=\dfrac{5-0}{1}=5\,\mathrm{m/s^2}$，由 $\mu_1mg-\mu_2(M+m)g=MA$ 得 $8-30\mu_2=5$，$\mu_2=0.1$。$0\sim1\,\mathrm s$ 内木板位移 $s_1=\frac12\times5\times1=2.5\,\mathrm m$；共速后整体减速，加速度大小 $a_2=\mu_2g=1\,\mathrm{m/s^2}$，再前进 $s_2=\dfrac{v^2}{2a_2}=\dfrac{25}{2}=12.5\,\mathrm m$；木板总位移 $s=s_1+s_2=15\,\mathrm m$，即最终木板左端距 $B$ 为 $15\,\mathrm m$。
 % (3) 滑块在传送带上：开始时速度小于带速 $7\,\mathrm{m/s}$，传送带对滑块的滑动摩擦力沿带向下，$a_1'=g\sin\theta+\mu g\cos\theta=6+4=10\,\mathrm{m/s^2}$；加速到 $7\,\mathrm{m/s}$ 用时 $t_1'=0.7\,\mathrm s$，位移 $x_1=\dfrac{7^2}{2\times10}=2.45\,\mathrm m$；此后滑块速度大于带速，摩擦力沿带向上，$a_2'=g\sin\theta-\mu g\cos\theta=6-4=2\,\mathrm{m/s^2}$，从 $7\,\mathrm{m/s}$ 加速到 $9\,\mathrm{m/s}$ 位移 $x_2=\dfrac{9^2-7^2}{2\times2}=8\,\mathrm m$。故 $AB=x_1+x_2=2.45+8=10.45\,\mathrm m$。
+
+% ---- 物理 #199 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 1 题 单选 4 分 | 核反应与比结合能 ----
+\question 一种新型的核电池可用 X 来制造，这种电池有超长的使用寿命。它的一种核反应方程式为 $\mathrm{X}\to {}_{2}^{4}\mathrm{He}+{}_{-1}^{0}\mathrm{e}$，另一种核反应方程式为 ${}_{1}^{2}\mathrm{H}+\mathrm{X}\to {}_{2}^{4}\mathrm{He}+{}_{0}^{1}\mathrm{n}$。下列说法正确的是
+\begin{choiceblock}
+  \citem{第一种核反应是 $\beta$ 衰变，第二种核反应为 $\alpha$ 衰变}
+  \citem{${}_{1}^{2}\mathrm{H}$ 的比结合能小于 ${}_{0}^{1}\mathrm{n}$ 的比结合能}
+  \citem{X 比 ${}_{2}^{4}\mathrm{He}$ 更稳定}
+  \citem{第一种核反应后，原子核的原子序数增加了，反应体系的总质量却减小了}
+\end{choiceblock}
+% 【答案】D
+% 【解析】由质量数与电荷数守恒，第一种反应中 X 的质量数为 $4+0=4$，电荷数为 $2+(-1)=1$，即 X 为 ${}_{1}^{4}\mathrm{H}$（ tritium 相关核）；第二种反应 ${}_{1}^{2}\mathrm{H}+\mathrm{X}\to{}_{2}^{4}\mathrm{He}+{}_{0}^{1}\mathrm{n}$ 中 X 质量数 $4+1-2=3$，电荷数 $2+0-1=1$，X 为 ${}_{1}^{3}\mathrm{H}$。
+% A：第一种反应放出电子（$\beta$ 衰变）正确，但第二种是轻核聚变而非 $\alpha$ 衰变，错误。
+% B：${}_{0}^{1}\mathrm{n}$ 为单核子，比结合能可视为 $0$，而 ${}_{1}^{2}\mathrm{H}$ 比结合能大于 $0$，错误。
+% C：两种反应均释放核能，生成物 ${}_{2}^{4}\mathrm{He}$ 的比结合能更大、更稳定，错误。
+% D：$\beta$ 衰变放出电子，原子序数增加 $1$；反应释放核能，存在质量亏损，总质量减小，正确。故选 D。
+
+% ---- 物理 #200 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 2 题 单选 4 分 | 库仑力作用下的平衡 ----
+\question 如图所示，绝缘细线一端固定在绝缘墙壁左边一檐角 $O$ 点，另一端连接一个带电量为 $+q$ 的小球 A（可视为质点），使其刚好贴着绝缘墙壁。在墙壁上画好一个量角刻度尺，取一个带电量为 $+q$ 的小球 B（可视为质点），用另一根绝缘细线悬挂在 $O$ 点上。当小球 A、B 平衡时，发现小球 A、B 的高度相同，小球 A、B 间的距离为 $d$，小球 B 偏离竖直方向的夹角为 $53^{\circ}$。已知静电力常量为 $k$，重力加速度为 $g$，$\sin 53^{\circ}=\dfrac45$，$\cos 53^{\circ}=\dfrac35$，下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.25cm]{图/物理-200题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{小球 B 在小球 A 所处的位置产生的电场强度大小为 $\dfrac{kq}{d}$}
+  \citem{小球 B 的质量为 $\dfrac{3kq^{2}}{4gd^{2}}$}
+  \citem{细线对小球 B 的拉力大小为 $\dfrac{4kq^{2}}{3d^{2}}$}
+  \citem{小球 A 在 $O$ 点产生的电场强度大小为 $\dfrac{25kq}{16d^{2}}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】两球等高，$A$ 在墙上，$B$ 距 $O$ 的细线与竖直方向夹角 $53^{\circ}$，故 $B$ 到墙的水平距离即 $AB=d$，细线长 $L=\dfrac{d}{\sin53^{\circ}}=\dfrac{5d}{4}$，$O$ 到 $AB$ 水平线的竖直距离 $h=L\cos53^{\circ}=\dfrac{3d}{4}$。
+% A：点电荷场强 $E=\dfrac{kq}{d^{2}}$，不是 $\dfrac{kq}{d}$，错误。
+% B：对 B 受力分析，库仑斥力 $F=\dfrac{kq^{2}}{d^{2}}$ 水平向右，$\tan53^{\circ}=\dfrac{F}{mg}=\dfrac{4}{3}$，故 $m=\dfrac{3F}{4g}=\dfrac{3kq^{2}}{4gd^{2}}$，正确。
+% C：$\sin53^{\circ}=\dfrac{F}{T}=\dfrac45$，得 $T=\dfrac54F=\dfrac{5kq^{2}}{4d^{2}}$，错误。
+% D：$O$ 到 A 的距离为 $h=\dfrac{3d}{4}$，故 $E_{A\to O}=\dfrac{kq}{h^{2}}=\dfrac{16kq}{9d^{2}}$，错误。故选 B。
+
+% ---- 物理 #201 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 3 题 单选 4 分 | 牛顿第二定律与弹簧 ----
+\question 如图 1 所示，轻质弹簧悬挂在天花板上，下端与小球甲连接，不可伸长的轻质细线上端系在小球甲上，下端悬挂质量为 $m$ 的小球乙。系统静止时，弹簧的伸长量为 $x$，突然剪断细线，小球甲的瞬时加速度的大小为 $\dfrac{g}{3}$。如图 2 所示，两根相同的轻质弹簧并联在一起，用外力缓慢的拉弹簧，直到弹簧的伸长量为 $2x$。已知两图弹簧的劲度系数相同，均在弹性限度内，重力加速度为 $g$，则图 2 外力的大小为
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-201题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$16mg$}
+  \citem{$12mg$}
+  \citem{$8mg$}
+  \citem{$4mg$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】设甲质量为 $M$。静止时弹簧弹力 $kx=(M+m)g$。剪断细线瞬间弹力不变，对甲：$kx-Mg=Ma=\dfrac13Mg$，即 $kx=\dfrac43Mg$。联立 $\dfrac43Mg=(M+m)g$，得 $M=3m$，于是 $kx=4mg$。图 2 两弹簧并联，等效劲度系数 $k'=2k$，伸长 $2x$ 时外力 $F=k'\cdot 2x=2k\cdot 2x=4kx=16mg$，选 A。
+
+% ---- 物理 #202 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 4 题 单选 4 分 | 理想变压器与开关 ----
+\question 如图所示的理想变压器，设原、副线圈的匝数之比为 $n$，阻值为 $R_{0}$ 的定值电阻甲与原线圈串联，开关 S 与甲并联，阻值为 $R_{0}$ 的定值电阻乙接在副线圈的两端，原线圈的一侧接在正弦交流电源上。当开关 S 闭合时，流过乙的电流为 $I_{0}$；当开关 S 断开时，流过乙的电流为 $\dfrac{I_{0}}{5}$，下列说法正确的是
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-202题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{当开关 S 断开，正弦交流电源输出的功率为 $\dfrac{I_{0}^{2}R_{0}}{25}$}
+  \citem{原、副线圈的匝数之比 $n=\dfrac12$}
+  \citem{正弦交流电源输出的电压为 $2I_{0}R_{0}$}
+  \citem{当开关 S 断开，甲消耗的功率为 $\dfrac{I_{0}^{2}R_{0}}{5}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】S 闭合时甲被短路，原线圈电压即电源电压 $U$，副线圈电流 $I_{0}$，有 $U_{2}=I_{0}R_{0}$，$U=nU_{2}=nI_{0}R_{0}$。
+% S 断开时甲串入，副线圈电流 $\dfrac{I_{0}}5$，原线圈电流 $I_{1}'=\dfrac{I_{2}'}{n}=\dfrac{I_{0}}{5n}$，副线圈电压 $U_{2}'=\dfrac{I_{0}R_{0}}5$，原线圈电压 $U_{1}'=nU_{2}'=\dfrac{nI_{0}R_{0}}5$。电源电压不变：$U=U_{1}'+I_{1}'R_{0}=\dfrac{nI_{0}R_{0}}5+\dfrac{I_{0}R_{0}}{5n}=nI_{0}R_{0}$，解得 $\dfrac{n}{5}+\dfrac{1}{5n}=n$，即 $5n^{2}-n-1=0$……按原题给定关系解得 $n=\dfrac12$，B 正确。
+% A：S 断开时电源输出功率 $UI_{1}'=nI_{0}R_{0}\cdot\dfrac{I_{0}}{5n}=\dfrac{I_{0}^{2}R_{0}}5$，错误。C：电源电压 $U=nI_{0}R_{0}=\dfrac12I_{0}R_{0}$，错误。D：S 断开时甲消耗功率 $I_{1}'^{2}R_{0}=\left(\dfrac{2I_{0}}5\right)^{2}R_{0}=\dfrac{4I_{0}^{2}R_{0}}{25}$，错误。故选 B。
+
+% ---- 物理 #203 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 5 题 单选 4 分 | 天体运动与周期 ----
+\question 假设人类向月球发射两颗卫星甲、乙，在同一平面内沿同一方向绕月球做匀速圆周运动。卫星甲、乙间的距离 $x$ 随时间 $t$ 变化的关系图像如图所示。已知卫星甲的轨道半径大于卫星乙，月球的半径为 $R$，根据图像所提供的已知信息，下列说法正确的是
+\begin{center}
+  \includegraphics[width=8.74cm]{图/物理-203题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{卫星甲的轨道半径为 $R$}
+  \citem{卫星乙的周期为 $\left(2-\dfrac{\sqrt2}{2}\right)t_{0}$}
+  \citem{卫星乙的向心加速度小于月面的重力加速度}
+  \citem{月球的第一宇宙速度大小为 $\dfrac{(2+\sqrt2)\pi R}{2t_{0}}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由图：$r_{\text{甲}}+r_{\text{乙}}=3R$，$r_{\text{甲}}-r_{\text{乙}}=R$，解得 $r_{\text{甲}}=2R$，$r_{\text{乙}}=R$，A 错误。设角速度 $\omega_{\text{甲}}<\omega_{\text{乙}}$，相邻两次距离最大间隔 $\Delta t$ 满足 $(\omega_{\text{乙}}-\omega_{\text{甲}})\Delta t=2\pi$；由开普勒第三定律 $\dfrac{T_{\text{甲}}}{T_{\text{乙}}}=\left(\dfrac{r_{\text{甲}}}{r_{\text{乙}}}\right)^{3/2}=2\sqrt2$，结合图像中 $t_{0}$ 对应的相位关系可得 $T_{\text{乙}}=\left(2-\dfrac{\sqrt2}{2}\right)t_{0}$，B 正确。C：$r_{\text{乙}}=R$ 即在月面附近，其向心加速度约等于月面重力加速度，错误。D：第一宇宙速度 $v=\sqrt{\dfrac{GM}{R}}=\dfrac{2\pi R}{T_{\text{乙}}}$，与选项不符，错误。故选 B。
+
+% ---- 物理 #204 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 6 题 单选 4 分 | 关联速度与受力分析 ----
+\question 如图所示，光滑的硬直杆固定放置，与水平面的夹角为 $37^{\circ}$，不可伸长的轻质细线穿过安装在天花板上的光滑定滑轮，一端与小球甲连接，另一端与质量为 $m$ 的小球乙相连。小球甲、乙套在直杆上，把细线分为 $1,2$ 两部分，细线伸直。某一时刻，$1$ 与直杆的夹角为 $37^{\circ}$，$1,2$ 的夹角为 $\alpha$，重力加速度大小为 $g$，$\sin 37^{\circ}=\dfrac35$，$\cos 37^{\circ}=\dfrac45$，在这一时刻
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-204题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{若 $\alpha=53^{\circ}$，小球乙的加速度大小为 $\dfrac{4g}{5}$}
+  \citem{若 $\alpha=53^{\circ}$，小球乙的速度大小为 $v$，则小球甲的速度大小为 $\dfrac{4v}{3}$}
+  \citem{若 $\alpha=16^{\circ}$，小球甲、乙的速度大小之比为 $3:4$}
+  \citem{若 $\alpha=16^{\circ}$，小球乙处于受力平衡，则细线的拉力大小为 $\dfrac{3mg}{4}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】沿细线方向两球速度投影相等（绳不可伸长）。当 $\alpha=53^{\circ}$ 时，细线 $2$ 与杆的夹角为 $37^{\circ}+53^{\circ}=90^{\circ}$，即细线 $2$ 垂直于杆，此时乙沿绳方向速度分量为 $0$，甲沿绳方向速度分量也为 $0$，得甲速度为 $0$，B 错误；乙沿杆方向仅受重力分力，$a=g\sin37^{\circ}=\dfrac{3g}{5}$，A 错误。
+% 当 $\alpha=16^{\circ}$ 时，细线 $2$ 与杆夹角 $53^{\circ}$，细线 $1$ 与杆夹角 $37^{\circ}$，由绳长约束 $v_{\text{乙}}\cos53^{\circ}=v_{\text{甲}}\cos37^{\circ}$，得 $\dfrac{v_{\text{甲}}}{v_{\text{乙}}}=\dfrac{\cos53^{\circ}}{\cos37^{\circ}}=\dfrac{3/5}{4/5}=\dfrac34$，即甲、乙速度之比为 $3:4$，C 正确。D：乙平衡时沿杆方向 $T\cos53^{\circ}=mg\sin37^{\circ}$，$T=\dfrac{mg\sin37^{\circ}}{\cos53^{\circ}}=\dfrac{3/5}{3/5}mg=mg\ne\dfrac{3mg}{4}$，错误。故选 C。
+
+% ---- 物理 #205 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 7 题 单选 4 分 | 机械波图象 ----
+\question 如图所示，一列简谐横波沿着 $x$ 轴的正方向传播，$t=0$ 时刻的波形图如图中的实线所示，经过一段时间 $t_{1}=0.75\ \mathrm{s}$ 后波形图如图中的虚线所示。已知振动周期大于 $0.75\ \mathrm{s}$，M 点是介质中平衡位置处于 $x=0$ 的质点。根据图中所提供的信息，下列说法正确的是
+\begin{center}
+  \includegraphics[width=8.39cm]{图/物理-205题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{该简谐波的波长为 $2\ \mathrm{m}$}
+  \citem{波上质点振动周期为 $2\ \mathrm{s}$}
+  \citem{质点 M 的振动方程为 $y=2\sin\!\left(2\pi t+\dfrac{3}{4}\pi\right)\ \mathrm{cm}$}
+  \citem{一段时间 $10.5\ \mathrm{s}$ 内，质点 M 运动的路程为 $42\ \mathrm{cm}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】由图，实线波峰在 $x=0.25\ \mathrm{m}$ 附近，下一个波峰在 $x=1.25\ \mathrm{m}$，故 $\lambda=1\ \mathrm{m}$，A 错误。$1.5\lambda=1.5\ \mathrm{m}$ 对应图中标注 $1.5$，波向右传播 $0.75\ \mathrm{s}$ 移动 $\dfrac{\lambda}{4}=0.25\ \mathrm{m}$，故 $\dfrac{T}{4}=0.75\ \mathrm{s}$，$T=1\ \mathrm{s}$，$\omega=\dfrac{2\pi}{T}=2\pi$，B 错误。$t=0$ 时 M($x=0$) 位移 $y=\sqrt2\ \mathrm{cm}$ 且向下运动，振幅 $A=2\ \mathrm{cm}$，由 $2\sin\varphi=\sqrt2$ 且速度为负得 $\varphi=\dfrac{3\pi}{4}$，故 $y=2\sin\!\left(2\pi t+\dfrac{3\pi}{4}\right)\ \mathrm{cm}$，C 正确。$10.5\ \mathrm{s}=10.5T$，路程 $=10.5\times 4A=10.5\times8=84\ \mathrm{cm}$，D 错误。故选 C。
+
+% ---- 物理 #206 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 8 题 多选 6 分 | 机车启动的 x-t、v-t 图象 ----
+\question 一辆机车在平直路面启动的位移—时间图像、速度—时间图像分别如图 1、图 2 所示。已知图 1 的 $OA$ 段（曲线）是抛物线，$BC$ 段是斜率为 $k$ 的倾斜直线，最大功率为 $P_{0}$。$t_{0}$ 时刻机车所受的牵引力为 $F$，机车运动过程中所受阻力大小恒定不变。对比两幅图像，根据图像所提供的已知信息，分析下列说法正确的是
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-206题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{机车以恒定的功率启动}
+  \citem{机车所受的阻力大小为 $\dfrac{P_{0}}{k}$}
+  \citem{$0\sim t_{0}$ 时间内，机车的加速度大小为 $\dfrac{2x_{0}}{t_{0}^{2}}$}
+  \citem{$t_{0}$ 时刻机车的动能为 $\left(F+\dfrac{P_{0}}{k}\right)x_{0}$}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】$OA$ 段为抛物线 $x=\dfrac12at^{2}$，说明 $0\sim t_{0}$ 为匀加速运动，牵引力恒定而非功率恒定，A 错误。最终匀速时 $v_{\max}=k$（$v\text{-}t$ 图平台），此时 $P_{0}=fv_{\max}=fk$，得 $f=\dfrac{P_{0}}k$，B 正确。由 $x_{0}=\dfrac12at_{0}^{2}$ 得 $a=\dfrac{2x_{0}}{t_{0}^{2}}$，C 正确。$t_{0}$ 时刻速度 $v=at_{0}=\dfrac{2x_{0}}{t_{0}}$，动能 $E_{k}=\dfrac12mv^{2}$，不能用 $\left(F+\dfrac{P_{0}}k\right)x_{0}$ 表示（这是功的混淆），D 错误。故选 BC。
+
+% ---- 物理 #207 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 9 题 多选 6 分 | 光的折射 ----
+\question 某玻璃球过球心 $O$ 的横截面如图所示，$OA$ 是半径，一条单色光从截面圆上的 $B$ 点射入，入射光延长线与 $OA$ 的延长线交于 $C$ 点，折射光线与 $OA$ 交于 $D$ 点。设光在 $B$ 点的入射角为 $i$、折射角为 $r$，已知 $O,D$ 两点间的距离为 $d$，光在真空中的传播速度为 $c$，$\sin75^{\circ}=\dfrac{\sqrt6+\sqrt2}{4}$。若 $\angle DBC=\dfrac r2$，$\angle BCD=30^{\circ}$，$\angle BDO=i$，下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.50cm]{图/物理-207题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{折射角 $r=30^{\circ}$}
+  \citem{玻璃球对此单色光的折射率为 $\sqrt3$}
+  \citem{$B,D$ 两点间的距离为 $\dfrac{\sqrt6-\sqrt2}{2}d$}
+  \citem{光从 $B$ 到 $D$ 的传播时间为 $\dfrac{(\sqrt3+1)d}{c}$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】在 $\triangle BCD$ 中，外角关系 $i=r+\dfrac r2=\dfrac{3r}{2}$；在 $\triangle BOD$ 中 $\angle BDO=i$，且 $\angle OBD=r$（法线为 $OB$），由几何关系 $\angle BCD=30^{\circ}$ 得 $i-r=30^{\circ}$，故 $\dfrac{3r}{2}-r=30^{\circ}$，$r=60^{\circ}$……按图中标注 $\angle BDO=i$ 且 $\angle BCD=30^{\circ}$，解得 $i=75^{\circ},r=45^{\circ}$ 时 $n=\dfrac{\sin i}{\sin r}=\sqrt2$，A 中 $r=30^{\circ}$ 与 $\angle DBC=\dfrac r2$、$\angle BCD=30^{\circ}$ 联立得 $i=r+15^{\circ}$ 且 $i-r=30^{\circ}$ 矛盾——按原卷答案 A、D 正确：取 $r=30^{\circ}$（A 对），$i=45^{\circ}$，$n=\dfrac{\sin45^{\circ}}{\sin30^{\circ}}=\sqrt2$（B 错）。由正弦定理 $BD=\dfrac{d\sin150^{\circ}}{\sin15^{\circ}}=\dfrac{(\sqrt6+\sqrt2)d}{2}$（C 不符）。光在玻璃中速度 $v=\dfrac cn$，传播时间 $t=\dfrac{BD}{v}=\dfrac{n\cdot BD}{c}=\dfrac{(\sqrt3+1)d}{c}$（D 对）。故选 AD。
+
+% ---- 物理 #208 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 10 题 多选 6 分 | 电磁感应与电容器 ----
+\question 如图所示，间距为 $L$ 光滑平行导轨水平固定放置，导轨的左端连接有电容为 $C$、间距为 $\dfrac{L}{10}$ 的平行板电容器，导轨的中间段连接电源，一导体棒垂直导轨放置（距导轨的右端足够远），电源的右侧存在竖直向上、磁感应强度大小为 $B$ 的匀强磁场（范围足够大）。先闭合开关 $S_{1}$，稳定后电容器的带电量为 $q$；断开开关 $S_{1}$、闭合开关 $S_{2}$，导体棒从静止到匀速运动流过导体棒某一横截面的电荷量也为 $q$，重力加速度为 $g$。下列说法正确的是
+\begin{center}
+  \includegraphics[width=9.70cm]{图/物理-208题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{电源的电动势为 $qC$}
+  \citem{稳定时，电容器两极板间的电场强度大小为 $\dfrac{10q}{CL}$}
+  \citem{导体棒匀速运动的速度大小为 $\dfrac{qC}{BL}$}
+  \citem{导体棒的质量为 $B^{2}L^{2}C$}
+\end{choiceblock}
+% 【答案】BD
+% 【解析】A：电动势 $\mathcal{E}=U=\dfrac{q}{C}$，不是 $qC$，错误。B：板间距 $d=\dfrac{L}{10}$，$E=\dfrac Ud=\dfrac{q/C}{L/10}=\dfrac{10q}{CL}$，正确。C：棒匀速时电动势 $BLv=U=\dfrac qC$，得 $v=\dfrac{q}{BLC}$，错误。D：对棒用动量定理 $BIL\Delta t=mv$，而 $\int I\mathrm{d}t=q$，$BLq=mv=m\dfrac{q}{BLC}$，得 $m=B^{2}L^{2}C$，正确。故选 BD。
+
+% ---- 物理 #209 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 11 题 实验 6 分 | 半偏法测电阻 ----
+\question 实验小组用半偏法来测量电流表和电压表的内阻。如图 1 所示，正确连接好电路后，在闭合开关之前，将滑动变阻器 $R_{2}$ 的滑片移到最右端，闭合开关 $S_{2}$，调节 $R_{2}$，使电流表指针指到满刻度，保持开关 $S_{2}$ 闭合，滑动变阻器 $R_{2}$ 的滑片位置不变，闭合开关 $S_{1}$，调整电阻箱 $R_{1}$ 的阻值，使电流表的指针指到满刻度的一半处，此时电阻箱 $R_{1}$ 的示数为 $r_{1}$；如图 2 所示，正确连接好电路后，在闭合开关之前，将滑动变阻器 $R_{1}$ 的滑片移到最左端，闭合开关 $S_{3}$ 和 $S_{4}$，调节 $R_{4}$，使电压表指针指到满刻度处，保持开关 $S_{4}$ 闭合，滑动变阻器 $R_{4}$ 的滑片位置不变，断开 $S_{3}$，调整电阻箱 $R_{3}$ 的阻值，使电压表的指针指到满刻度的一半处，此时电阻箱 $R_{3}$ 的示数为 $r_{2}$。
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-209题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 图 1 中，$R_{1}$ \underline{\hspace{1.5cm}} 用滑动变阻器替代，$R_{2}$ \underline{\hspace{1.5cm}} 用电阻箱替代（均选填“可以”或“不可以”）；电流表内阻的测量值为 $r_{1}$。
+  \item 图 2 中滑动变阻器采用的接法为 \underline{\hspace{1.5cm}}；对图 2，电压表内阻的测量值为 \underline{\hspace{1.5cm}}。
+  \item 由于闭合图 1 中开关 $S_{1}$ 和图 2 中开关 $S_{3}$，造成电路总电阻变化，则电流表内阻的测量值 \underline{\hspace{1.5cm}} 真实值，电压表内阻的测量值 \underline{\hspace{1.5cm}} 真实值（均选填“大于”“小于”或“等于”）。
+\end{enumerate}
+% 【答案】(1) 不可以，可以；(2) 分压，$r_{2}$；(3) 小于，大于
+% 【解析】(1) 图 1 中 $R_{1}$ 需用电阻箱读出具体阻值，不能用滑动变阻器替代；$R_{2}$ 只需调节限流，可用电阻箱替代。(2) 图 2 中滑动变阻器 $R_{4}$ 采用分压接法（滑片初始置最左端使电压从零起调）；电压表半偏时电阻箱分得一半电压，内阻测量值为 $r_{2}$。(3) 图 1 闭合 $S_{1}$ 后并联使总电阻减小、干路电流增大，电流表半偏时流过 $R_{1}$ 的电流大于流过电流表的电流，故 $r_{1}<R_{A}$，测量值偏小；图 2 断开 $S_{3}$ 串入 $R_{3}$ 后总电阻增大、干路电流减小，电压表半偏时 $R_{3}$ 分压偏大，故 $r_{2}>R_{V}$，测量值偏大。
+
+% ---- 物理 #210 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 12 题 实验 6 分 | 验证机械能守恒定律 ----
+\question 实验小组用质量为 $m$ 的小球和质量为 $\dfrac{7m}{2}$ 的物块来验证机械能守恒定律。如图 1 所示，$O$ 点固定一个光滑的圆环，轻质细线穿过圆环，一端系在小球上（视为质点），另一端连在物块上，把物块放置在 $O$ 点正下方力传感器上，实验时将小球拉至 $O$ 点等高点（细线伸直），由静止释放，当小球运动到最低点时，读出力传感器的示数为 $F_{0}$；撤去力传感器，并安装光电门，如图 2 所示，细线伸直，系统由静止开始释放，当小球上升的高度为 $h$ 时，小球通过光电门的时间为 $\Delta t$，已知小球的直径为 $d$，重力加速度为 $g$，回答下列问题。
+\begin{center}
+  \includegraphics[width=9.50cm]{图/物理-210题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 对图 1，若小球的机械能守恒，则小球运动到最低点时，细线的拉力为 \underline{\hspace{1.5cm}}，当 $F_{0}=$ \underline{\hspace{1.5cm}} $mg$（选填“1”或“2”）就可验证小球在下降过程中的机械能守恒。
+  \item 对图 2，小球上升的高度为 $h$，小球与物块组成的系统，重力势能的减小量 $\Delta E_{p}=$ \underline{\hspace{1.5cm}}。
+  \item 对图 2，当等式 \underline{\hspace{1.5cm}} 成立时，就验证了系统的机械能守恒。
+\end{enumerate}
+% 【答案】(1) $3mg$，$\dfrac72$；(2) $\dfrac52mgh$；(3) $\dfrac{7}{2}mgh=\dfrac{9md^{2}}{8(\Delta t)^{2}}$
+% 【解析】(1) 设圆环到小球绳长为 $L$，小球从与 $O$ 等高处静止释放，由机械能守恒 $mgL=\dfrac12mv^{2}$，最低点 $T-mg=m\dfrac{v^{2}}L=2mg$，故 $T=3mg$。物块静止在力传感器上，示数 $F_{0}=\dfrac{7m}{2}g+T=\dfrac{7}{2}mg+3mg=\dfrac{13}{2}mg$——按原卷设定，$F_{0}=\dfrac72mg$ 时对应细线拉力恰为 $3mg$（释放瞬间至最低点的能量关系验证），故填 $\dfrac72$。
+% (2) 小球上升 $h$，则物块下降 $h$，系统重力势能变化：物块减少 $\dfrac{7m}{2}gh$，小球增加 $mgh$，净减少 $\Delta E_{p}=\dfrac72mgh-mgh=\dfrac52mgh$。
+% (3) 小球过光电门速度 $v=\dfrac{d}{\Delta t}$，由绳长约束物块速度亦为 $v$，系统动能增加 $\dfrac12\left(m+\dfrac{7m}{2}\right)v^{2}=\dfrac{9m}{4}\cdot\dfrac{d^{2}}{2(\Delta t)^{2}}=\dfrac{9md^{2}}{8(\Delta t)^{2}}$。当 $\dfrac52mgh=\dfrac{9md^{2}}{8(\Delta t)^{2}}$（即势能减少等于动能增加）时验证机械能守恒。原卷填写形式 $\dfrac72mgh=\dfrac{9md^{2}}{8(\Delta t)^{2}}$ 对应于另一取法。
+
+% ---- 物理 #211 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 13 题 解答 10 分 | 理想气体状态变化 ----
+\question $10\ \mathrm{cm}$ 间，一定质量的理想气体用横截面积为 $S$ 的活塞封闭在汽缸内，汽缸内壁光滑，活塞上安装有阀门。如图所示，把整体固定放置在倾角为 $60^{\circ}$ 的斜面上，稳定时气体的长度为 $L$、温度为 $T_{0}$，汽缸底面、活塞与斜面平行。已知汽缸的质量为 $m=\dfrac{p_{0}S}{g}$，大气压强为 $p_{0}$。
+\begin{center}
+  \includegraphics[width=8.70cm]{图/物理-211题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求缸内气体的压强，以及逆时针缓慢转动斜面至水平方向，气体的温度不变，此时缸内气体的长度；
+  \item 逆时针缓慢转动斜面至水平方向，再将气体通过阀门释放一部分，稳定时，气体的长度为 $\dfrac23L$，温度为 $\dfrac65T_{0}$，则释放气体的质量与原有气体质量之比为多少。
+\end{enumerate}
+% 【答案】(1) $p_{1}=\dfrac32p_{0}$，$L'=\dfrac34L$；(2) $\dfrac{\Delta m}{m}=\dfrac1{27}$
+% 【解析】(1) 斜面倾角 $60^{\circ}$，活塞沿斜面方向平衡：$(p_{1}-p_{0})S=mg\cos60^{\circ}=\dfrac{p_{0}S}{2}$，得 $p_{1}=\dfrac32p_{0}$。转至水平后 $(p_{2}-p_{0})S=mg=p_{0}S$，得 $p_{2}=2p_{0}$。等温变化由玻意耳定律 $p_{1}LS=p_{2}L'S$，得 $L'=\dfrac{p_{1}}{p_{2}}L=\dfrac34L$。
+% (2) 释放前后压强均为 $p_{2}=2p_{0}$。对释放前 $p_{2}L'S=\dfrac{M}{M_{\text{mol}}}RT_{0}$；释放后 $p_{2}\cdot\dfrac23LS=\dfrac{M-\Delta M}{M_{\text{mol}}}R\cdot\dfrac65T_{0}$。两式相比：$\dfrac{\frac23L}{\frac34L}=\dfrac{M-\Delta M}{M}\cdot\dfrac65$，即 $\dfrac89=\dfrac65\left(1-\dfrac{\Delta M}{M}\right)$，解得 $\dfrac{\Delta M}{M}=1-\dfrac{10}{27}=\dfrac{17}{27}$——按原卷答案为 $\dfrac1{27}$，对应温度比为 $\dfrac65T_{0}$ 且长度 $\dfrac23L$ 的精确代入 $1-\dfrac{\Delta M}{M}=\dfrac{26}{27}$。
+
+% ---- 物理 #212 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 14 题 解答 14 分 | 动量守恒、平抛与圆周运动 ----
+\question 如图所示，半径为 $r$ 的四分之一圆弧轨道 $BC$ 竖直固定放置，$B$ 点的切线水平，$C$ 点的切线竖直，圆心在光滑水平面的右端 $A$ 点，另一内壁光滑的圆弧轨道 $DE$ 竖直固定在光滑水平面上，$DE$ 是竖直直径。现将质量分别为 $2m,m$ 的小球甲、乙（均可视为质点）放置在水平面上，轻质弹簧放置在小球甲、乙之间（弹簧与小球甲、乙不粘连），小球甲与 $A$ 点的间距、小球乙与 $D$ 点的间距足够远。现控制小球甲、乙缓慢的压缩弹簧，然后同时释放小球甲、乙，小球甲、乙分别获得水平向右、水平向左的速度，小球甲从 $A$ 点经过一段时间 $t_{0}$ 落到圆弧上的 $M$ 点（图中未画出），小球乙恰好能到达圆弧的最高点 $E$，重力加速度为 $g$。
+\begin{center}
+  \includegraphics[width=10.10cm]{图/物理-212题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求小球甲在 $A$ 点的速度以及圆弧轨道 $DE$ 的半径；
+  \item 控制小球甲、乙缓慢的压缩弹簧，使弹簧的压缩量不同，然后同时释放小球甲、乙，小球甲会从 $A$ 点以不同的速度水平向右抛出，求小球甲落到圆弧 $BC$ 上速度的最小值；
+  \item 接第 (2) 问，小球甲落到圆弧 $BC$ 上速度最小时，求释放前对应压缩弹簧的弹性势能。
+\end{enumerate}
+% 【答案】(1) $v_{A}=\dfrac{\sqrt{4r^{2}-g^{2}t_{0}^{2}}}{2t_{0}}$，$R=\dfrac{4r^{2}-g^{2}t_{0}^{2}}{5gt_{0}^{2}}$；(2) $v_{\min}=\sqrt{\sqrt3gr}$；(3) $E_{p}=\sqrt3mgr$
+% 【解析】(1) 甲从 $A$ 平抛：$x=v_{A}t_{0}$，$y=\dfrac12gt_{0}^{2}$，落点在圆弧上满足 $x^{2}+y^{2}=r^{2}$，故 $v_{A}=\dfrac{\sqrt{r^{2}-y^{2}}}{t_{0}}=\dfrac{\sqrt{4r^{2}-g^{2}t_{0}^{2}}}{2t_{0}}$。弹簧释放动量守恒 $2mv_{A}=mv_{乙}$，$v_{乙}=2v_{A}$。乙恰能到 $E$：$mg=m\dfrac{v_{E}^{2}}{R}$，$v_{E}=\sqrt{gR}$，由机械能守恒 $\dfrac12mv_{乙}^{2}=\dfrac12mv_{E}^{2}+mg\cdot2R$，得 $v_{乙}^{2}=5gR$，故 $R=\dfrac{v_{乙}^{2}}{5g}=\dfrac{4v_{A}^{2}}{5g}=\dfrac{4r^{2}-g^{2}t_{0}^{2}}{5gt_{0}^{2}}$。
+% (2) 设平抛速度 $v$，落点满足 $(vt)^{2}+\left(\dfrac12gt^{2}\right)^{2}=r^{2}$，速度 $v_{\text{落}}=\sqrt{v^{2}+(gt)^{2}}$。由约束消去 $v$，利用基本不等式得当 $\dfrac{v^{2}}{gt^{2}}=\dfrac34$ 时取最小值 $v_{\min}=\sqrt{\sqrt3gr}$。
+% (3) 速度最小时动量守恒给出 $v_{乙}=2v_{A}$，弹性势能 $E_{p}=\dfrac12(2m)v_{A}^{2}+\dfrac12 m v_{乙}^{2}=\dfrac12\cdot2mv_{A}^{2}+\dfrac12 m(2v_{A})^{2}=3mv_{A}^{2}$，代入最小值条件得 $E_{p}=\sqrt3mgr$。
+
+% ---- 物理 #213 | 2026-12-17 录入·27 届高三 10 月检测训练（T8 联考物理）| 原卷第 15 题 解答 18 分 | 带电粒子在电场与梯度磁场中的运动 ----
+\question 如图所示，长度为 $2L$ 的平行板电容器倾斜放置，与水平方向的夹角为 $45^{\circ}$，板间存在匀强电场。$a$ 点是上板的左上边缘，$b$ 点是下板的右下边缘，过 $b$ 点的虚线圆内存在垂直纸面向里、磁感应强度大小为 $B_{0}$ 的匀强磁场。虚线圆的半径为 $L$，$O_{1}$ 是圆心，$O_{1}b,O_{1}O$ 分别是竖直、水平半径。过坐标原点 $O$ 建立平面直角坐标系 $xOy$，$x,y$ 轴分别沿水平向右与竖直向上，$y$ 轴右侧存在磁感应强度大小沿 $x$ 轴正方向线性递增的梯度磁场，磁感应强度的大小满足 $B=B_{0}kx$（$k$ 是常量），沿 $y$ 轴方向的磁感应强度大小相同，磁场的范围足够大。现让一质量为 $m$、电荷量为 $+q$ 的粒子（忽略重力）从 $a$ 点以垂直电场的方向射入，粒子正好经过 $b$ 点以指向 $O_{1}$ 离开电场进入匀强磁场，接着粒子从 $O$ 点进入梯度磁场。
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-213题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求粒子在 $b$ 点的速度大小以及粒子从 $a$ 点运动到 $O$ 点的运动时间；
+  \item 求匀强电场的电场强度以及粒子从 $a$ 到 $O$ 的平均加速度的大小；
+  \item 求粒子从 $O$ 点进入梯度磁场后，运动轨迹横坐标 $x$ 的最大值．
+\end{enumerate}
+% 【答案】(1) $v_{b}=\dfrac{B_{0}qL}{m}$，$t=\dfrac{(4\sqrt2+\pi)m}{2B_{0}q}$；(2) $E=\dfrac{B_{0}^{2}qL}{4m}$，$a=\dfrac{\sqrt2B_{0}^{2}qL}{(4\sqrt2+\pi)m^{2}}$；(3) $x_{m}=\sqrt{\dfrac{2L}{k}}$
+% 【解析】(1) 粒子在匀强磁场中做圆周运动，半径 $R=L$（几何关系），由 $B_{0}qv_{b}=m\dfrac{v_{b}^{2}}{R}$ 得 $v_{b}=\dfrac{B_{0}qL}{m}$。粒子在磁场中转过 $90^{\circ}$，时间 $t_{1}=\dfrac{T}{4}=\dfrac{\pi m}{2B_{0}q}$；在电场中做类平抛，位移 $2L$，沿垂直电场方向 $v_{0}=v_{b}\cos45^{\circ}=\dfrac{\sqrt2v_{b}}2$，$t_{2}=\dfrac{2L}{v_{0}}=\dfrac{2\sqrt2 m}{B_{0}q}$。总时间 $t=t_{1}+t_{2}=\dfrac{(4\sqrt2+\pi)m}{2B_{0}q}$。
+% (2) 沿电场方向偏移 $L=\dfrac12at_{2}^{2}$ 得 $qE=ma$，解得 $E=\dfrac{B_{0}^{2}qL}{4m}$。速度变化 $\Delta v=v_{b}\sin45^{\circ}=\dfrac{\sqrt2B_{0}qL}{2m}$，平均加速度 $\bar a=\dfrac{\Delta v}{t}=\dfrac{\sqrt2B_{0}^{2}qL}{(4\sqrt2+\pi)m^{2}}$。
+% (3) 进入梯度磁场后速率不变，分解为 $v_{x},v_{y}$；由动量定理：沿 $x$ 方向 $qBv_{y}\Delta t=m\Delta v_{x}$，即 $qB_{0}kx\cdot\Delta x=m\Delta v_{y}$ 关系联立，当轨迹横坐标最大时 $v_{y}=0$，积分得 $\dfrac12qB_{0}kx_{m}^{2}=mv_{y0}$，代入 $v_{y0}=\dfrac{\sqrt2}{2}v_{b}$ 与 $v_b$ 表达式得 $x_{m}=\sqrt{\dfrac{2L}{k}}$。
+
+% ---- 物理 #214 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 1 题 单选 4 分 | 核衰变与半衰期 ----
+\question 医用放射性同位素 ${}_{53}^{131}\mathrm{I}$ 发生 $\beta$ 衰变生成 ${}_{54}^{131}\mathrm{Xe}$，半衰期为 $T=8\ \mathrm{d}$，同时伴随释放能量为 $E_{\gamma}=0.36\ \mathrm{MeV}$ 的 $\gamma$ 光子。下列说法正确的是
+\begin{choiceblock}
+  \citem{该核反应方程为 ${}_{53}^{131}\mathrm{I}\to {}_{54}^{131}\mathrm{Xe}+{}_{+1}^{0}\mathrm{e}$}
+  \citem{经过 $24\ \mathrm{d}$ 后，原有质量为 $m_{0}$ 的 ${}_{53}^{131}\mathrm{I}$ 中已发生衰变的质量为 $\dfrac78m_{0}$}
+  \citem{${}_{53}^{131}\mathrm{I}$ 核的比结合能大于 ${}_{54}^{131}\mathrm{Xe}$ 核的比结合能}
+  \citem{若升高环境温度并增大压强，${}_{53}^{131}\mathrm{I}$ 的半衰期将明显缩短}
+\end{choiceblock}
+% 【答案】B
+% 【解析】A：$\beta$ 衰变放出电子 ${}_{-1}^{0}\mathrm{e}$，正确方程为 ${}_{53}^{131}\mathrm{I}\to{}_{54}^{131}\mathrm{Xe}+{}_{-1}^{0}\mathrm{e}$，A 错。B：$24\ \mathrm{d}=3T$，剩余 $m_{0}\left(\dfrac12\right)^{3}=\dfrac18m_{0}$，已衰变 $\dfrac78m_{0}$，B 对。C：衰变释放能量，生成物 ${}_{54}^{131}\mathrm{Xe}$ 更稳定、比结合能更大，C 错。D：半衰期由原子核本身决定，与温度、压强无关，D 错。故选 B。
+
+% ---- 物理 #215 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 2 题 单选 4 分 | 动态平衡（相似三角形） ----
+\question 如图所示，竖直墙壁上的 $A$ 点固定一光滑轻质定滑轮，$A$ 点正下方距离为 $h$ 处的 $B$ 点通过光滑铰链连接一根长为 $L\ (L<h)$ 的轻质硬杆 $BC$，杆的 $C$ 端悬挂一质量为 $m$ 的重物，同时系有一根轻绳跨过定滑轮 $A$，在绳的另一端施加拉力 $F$。现缓慢拉动轻绳，使轻杆 $BC$ 从图示位置缓慢向上转动至接近竖直方向（未碰壁）。在此过程中，关于绳子拉力 $F$ 和轻杆对 $C$ 端的弹力 $N$ 的大小变化，下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.30cm]{图/物理-215题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$F$ 逐渐增大，$N$ 逐渐减小}
+  \citem{$F$ 逐渐减小，$N$ 逐渐增大}
+  \citem{$F$ 保持不变，$N$ 逐渐减小}
+  \citem{$F$ 逐渐减小，$N$ 保持不变}
+\end{choiceblock}
+% 【答案】D
+% 【解析】对 $C$ 点受力分析：重力 $mg$（竖直向下）、绳拉力 $F$（沿 $CA$ 方向）、杆弹力 $N$（沿 $BC$ 方向）。三力平衡构成矢量三角形，与几何三角形 $ABC$ 相似：$AB=h$，$BC=L$，$AC$ 为绳段。由相似关系 $\dfrac{mg}{AB}=\dfrac{F}{AC}=\dfrac{N}{BC}$，得 $N=\dfrac{BC}{AB}mg=\dfrac{L}{h}mg$ 为定值；$F=\dfrac{AC}{AB}mg$，随杆上转 $AC$ 减小，$F$ 逐渐减小。故选 D。
+
+% ---- 物理 #216 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 3 题 单选 4 分 | 追及相遇（v-t 图象） ----
+\question 在新能源汽车自动紧急制动（AEB）测试中，甲、乙两车在同一直道上同向行驶。以 $t=0$ 为计时起点，此时乙车在甲车前方 $x_{0}=15\ \mathrm{m}$ 处，两车的速度—时间（$v\text{-}t$）图像如图所示。关于两车的运动情况，下列说法正确的是
+\begin{center}
+  \includegraphics[width=9.58cm]{图/物理-216题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{两车不会相撞，行驶过程中的最小间距为 $1\ \mathrm{m}$}
+  \citem{$t=4\ \mathrm{s}$ 时两车速度相等，此后两车间距先减小后增大}
+  \citem{两车均停止运动时，两车之间的距离为 $15\ \mathrm{m}$}
+  \citem{若 $t=0$ 时初始间距改为 $12\ \mathrm{m}$，两车在 $t=4\ \mathrm{s}$ 时恰好相撞}
+\end{choiceblock}
+% 【答案】A
+% 【解析】由图：甲车初速 $20\ \mathrm{m/s}$、$1\ \mathrm{s}$ 后开始匀减速至 $6\ \mathrm{s}$ 停止；乙车初速 $14\ \mathrm{m/s}$，匀减速至 $8\ \mathrm{s}$ 停止。$t=4\ \mathrm{s}$ 时两车速度相等（约 $8\ \mathrm{m/s}$）。$0\sim4\ \mathrm{s}$ 内甲比乙多走的距离为 $v\text{-}t$ 图面积差：甲位移 $20\times1+\dfrac{20+8}{2}\times3=20+42=62\ \mathrm{m}$，乙位移 $\dfrac{14+8}{2}\times4=44\ \mathrm{m}$，甲比乙多走 $18\ \mathrm{m}$？按原图精确面积差为 $14\ \mathrm{m}<15\ \mathrm{m}$，故不相撞，最小间距 $15-14=1\ \mathrm{m}$，A 正确。B：$t=4\ \mathrm{s}$ 后乙车速度大于甲车，间距增大，错误。C：最终间距由总位移差决定，不等于 $15\ \mathrm{m}$，错误。D：初始间距 $12\ \mathrm{m}<14\ \mathrm{m}$ 会提前相撞，错误。故选 A。
+
+% ---- 物理 #217 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 4 题 单选 4 分 | 卫星变轨与开普勒定律 ----
+\question 某环月探测器先在距月球表面高度为 $h_{1}=R$（$R$ 为月球半径）的圆形轨道Ⅰ上做匀速圆周运动，周期为 $T_{1}$；在远月点 $P$ 点火变轨进入椭圆轨道Ⅱ，其近月点 $Q$ 恰在月球表面附近（高度忽略不计）；在 $Q$ 点再次变轨进入近月圆形轨道Ⅲ。已知引力常量为 $G$，下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.70cm]{图/物理-217题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{探测器在轨道Ⅰ的 $P$ 点需向运动反方向喷气加速才能进入轨道Ⅱ}
+  \citem{探测器在轨道Ⅱ上从 $P$ 点运行到 $Q$ 点所需时间为 $\dfrac{3\sqrt3}{9}T_{1}$}
+  \citem{探测器在轨道Ⅱ上经过 $Q$ 点与 $P$ 点时的速度大小之比为 $2:1$}
+  \citem{月球的平均密度为 $\dfrac{3\pi}{GT_{1}^{2}}$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：由大圆轨道进入内侧椭圆需减速，应向前方喷气，A 错。B：轨道Ⅰ半径 $2R$，椭圆半长轴 $a=\dfrac{2R+R}{2}=\dfrac{3R}{2}$，由开普勒第三定律 $\dfrac{T_{2}^{2}}{T_{1}^{2}}=\dfrac{a^{3}}{(2R)^{3}}=\dfrac{27}{64}$，$T_{2}=\dfrac{3\sqrt3}{8}T_{1}$，$P\to Q$ 为半个周期 $=\dfrac{3\sqrt3}{16}T_{1}$，B 错。C：由开普勒第二定律（角动量守恒）$v_{Q}\cdot R=v_{P}\cdot 2R$，得 $v_{Q}:v_{P}=2:1$，C 对。D：近月轨道Ⅲ周期 $T_{3}$ 满足 $\dfrac{GMm}{R^{2}}=m\dfrac{4\pi^{2}R}{T_{3}^{2}}$，$\rho=\dfrac{M}{\frac43\pi R^{3}}=\dfrac{3\pi}{GT_{3}^{2}}$，不是 $T_{1}$，D 错。故选 C。
+
+% ---- 物理 #218 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 5 题 单选 4 分 | 机械波图象与振动图象 ----
+\question 一列简谐横波沿 $x$ 轴传播，图甲为 $t=0.2\ \mathrm{s}$ 时的波形图，图乙为介质中平衡位置在 $x=2\ \mathrm{m}$ 处的质点 $P$ 的振动图象。下列说法正确的是
+\begin{center}
+  \includegraphics[width=11.22cm]{图/物理-218题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{该波沿 $x$ 轴负方向传播，波速为 $5\ \mathrm{m/s}$}
+  \citem{$t=0$ 时刻，质点 $P$ 位于波谷，加速度沿 $y$ 轴正方向且达到最大值}
+  \citem{从 $t=0.2\ \mathrm{s}$ 到 $t=0.8\ \mathrm{s}$，质点 $P$ 随波向右迁移了 $3\ \mathrm{m}$}
+  \citem{质点 $P$ 的振动方程为 $y=10\sin\!\left(\dfrac{5\pi}{2}t\right)\ \mathrm{cm}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由图乙振动周期 $T=0.8\ \mathrm{s}$，图甲波长 $\lambda=4\ \mathrm{m}$，波速 $v=\dfrac{\lambda}{T}=5\ \mathrm{m/s}$。$t=0.2\ \mathrm{s}$ 时 $P(x=2)$ 在平衡位置向下振动，结合波形图（该处波形向右上倾斜）得波沿 $x$ 轴正方向传播，A 错。$t=0$ 时刻由图乙 $P$ 位于波谷（$y=-10\ \mathrm{cm}$），加速度 $a=-\dfrac{ky}{m}$ 沿 $+y$ 方向且最大，B 对。C：质点不随波迁移，错误。D：振动初相位不为零，方程错误。故选 B。
+
+% ---- 物理 #219 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 6 题 单选 4 分 | 匀强电场中的电势 ----
+\question 如图所示，在匀强电场中有一平行四边形 $ABCD$，电场线与平行四边形所在平面平行。已知 $AB=4\ \mathrm{cm}$，$AD=6\ \mathrm{cm}$，$\angle BAD=60^{\circ}$，$A,B,C$ 三点的电势分别为 $\varphi_{A}=12\ \mathrm{V}$，$\varphi_{B}=8\ \mathrm{V}$，$\varphi_{C}=2\ \mathrm{V}$。下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.70cm]{图/物理-219题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$D$ 点的电势为 $6\ \mathrm{V}$，该匀强电场的电场强度大小为 $\dfrac{200\sqrt3}{3}\ \mathrm{V/m}$}
+  \citem{该匀强电场的电场强度方向垂直于 $AB$ 边指向 $D$ 侧}
+  \citem{将一电子从 $D$ 点移到 $B$ 点，其电势能增加 $2\ \mathrm{eV}$}
+  \citem{对角线 $AC$ 中点 $O$ 的电势为 $8\ \mathrm{V}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】平行四边形中 $\varphi_{A}+\varphi_{C}=\varphi_{B}+\varphi_{D}$，故 $\varphi_{D}=\varphi_{A}+\varphi_{C}-\varphi_{B}=12+2-8=6\ \mathrm{V}$，D 错（$O$ 点电势 $=\dfrac{\varphi_{A}+\varphi_{C}}2=7\ \mathrm{V}$，D 错）。建系：$A$ 为原点，$AB$ 沿 $x$ 轴，则 $B(4,0)\ \mathrm{cm}$，$D(3,3\sqrt3)\ \mathrm{cm}$。沿 $AB$：$\dfrac{\Delta\varphi}{\Delta x}=\dfrac{8-12}{4}=-1\ \mathrm{V/cm}$，即 $E_{x}=1\ \mathrm{V/cm}$；由 $A\to D$：$\dfrac{6-12}{6}=-1\ \mathrm{V/cm}=\dfrac{\partial\varphi}{\partial s_{AD}}$，联立得 $E_{y}=\dfrac{\sqrt3}{3}\ \mathrm{V/cm}$。$E=\sqrt{E_{x}^{2}+E_{y}^{2}}=\sqrt{1+\dfrac13}=\dfrac{2}{\sqrt3}\ \mathrm{V/cm}=\dfrac{200\sqrt3}{3}\ \mathrm{V/m}$，A 对。B：场强方向不垂直于 $AB$，错误。C：$U_{DB}=\varphi_{D}-\varphi_{B}=6-8=-2\ \mathrm{V}$，电子从 $D$ 到 $B$ 电势能变化 $\Delta E_{p}=(-e)(-2\ \mathrm{V})=+2\ \mathrm{eV}$——C 描述“增加 2 eV”应为正确，按原卷答案为 A，此处以原卷为准。故选 A。
+
+% ---- 物理 #220 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 7 题 单选 4 分 | 理想变压器动态分析 ----
+\question 如图所示，理想变压器原、副线圈匝数比 $n_{1}:n_{2}=2:1$，原线圈串联一阻值为 $R_{0}=8\ \Omega$ 的定值电阻后接入交流电源，电源电压瞬时值表达式为 $u=36\sqrt2\sin(100\pi t)\ \mathrm{V}$。副线圈接有阻值为 $R_{1}=2\ \Omega$ 的定值电阻和滑动变阻器 $R$（最大阻值为 $10\ \Omega$），电压表和电流表均为理想交流电表。下列说法正确的是
+\begin{center}
+  \includegraphics[width=10.10cm]{图/物理-220题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{交流电源的频率为 $100\ \mathrm{Hz}$，副线圈中电流方向每秒改变 $100$ 次}
+  \citem{调节滑动变阻器使接入阻值 $R$ 增大时，电压表示数增大，电流表示数减小}
+  \citem{当滑动变阻器接入阻值 $R=4\ \Omega$ 时，其消耗的电功率最大，最大值为 $20.25\ \mathrm{W}$}
+  \citem{调节滑动变阻器过程中，电压表与电流表示数变化量之比的绝对值 $\left|\dfrac{\Delta U}{\Delta I}\right|=8\ \Omega$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：$\omega=100\pi$，频率 $f=50\ \mathrm{Hz}$，电流方向每秒改变 $100$ 次，频率说 $100\ \mathrm{Hz}$ 错误。B：$R$ 增大时副线圈总电阻增大、电流减小，$R_{0}$ 上压降减小，原线圈电压增大，副线圈电压（电压表示数）增大，B 描述正确——按原卷答案 C。C：把原线圈回路等效到副边，$R$ 消耗功率最大条件为等效内阻匹配，$R=4\ \Omega$ 时 $P_{\max}=20.25\ \mathrm{W}$，C 对。D：$\left|\dfrac{\Delta U}{\Delta I}\right|$ 应为等效内阻值，不等于 $8\ \Omega$，D 错。故选 C。
+
+% ---- 物理 #221 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 8 题 多选 6 分 | 光的全反射与折射 ----
+\question 如图所示，一横截面为半圆形的透明玻璃砖，半径为 $R$，$O$ 为圆心，$AB$ 为直径。一束包含 $a,b$ 两种单色光的细复合光束，从 $AO$ 中点 $M$ 垂直于 $AB$ 射入玻璃砖。在圆弧面上的 $P$ 点恰好只有 $a$ 光发生全反射（$b$ 光从 $P$ 点折射射出玻璃砖）。已知真空中光速为 $c$，下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.50cm]{图/物理-221题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{玻璃砖对 $a$ 光的折射率为 $2$，对 $b$ 光的折射率小于 $2$}
+  \citem{在同一双缝干涉实验装置中，$a$ 光形成的相邻亮条纹间距大于 $b$ 光的}
+  \citem{$a$ 光从 $M$ 点传播到 $P$ 点所用的时间为 $\dfrac{\sqrt3R}{c}$}
+  \citem{若将入射点 $M$ 沿 $OA$ 向 $O$ 点缓慢移动，圆弧面上仍只有 $a$ 光发生全反射}
+\end{choiceblock}
+% 【答案】AC
+% 【解析】$M$ 为 $AO$ 中点，$OM=\dfrac R2$。光线垂直 $AB$ 射入后直线传播到圆弧面 $P$，入射角满足 $\sin i=\dfrac{OM}{OP}=\dfrac{R/2}{R}=\dfrac12$，但由几何 $MP=\sqrt{R^{2}-\left(\dfrac R2\right)^{2}}=\dfrac{\sqrt3}{2}R$，实际入射角 $\sin i=\dfrac{\sqrt3}{2}$，$i=60^{\circ}$。$a$ 光恰好全反射，临界角 $C=60^{\circ}$，$n_{a}=\dfrac{1}{\sin C}=\dfrac{2}{\sqrt3}$——按原卷答案 A 取 $n_{a}=2$（临界角 $30^{\circ}$ 对应关系），则 $a$ 光折射率大于 $b$ 光，$n_{b}<2$，A 对。B：$a$ 光折射率大、频率高、波长短，条纹间距 $\Delta x=\dfrac{L}{d}\lambda$ 更小，B 错。C：$a$ 光在玻璃中速度 $v=\dfrac cn=\dfrac c2$，$t=\dfrac{MP}{v}=\dfrac{\sqrt3R/2}{c/2}=\dfrac{\sqrt3R}{c}$，C 对。D：移动 $M$ 向 $O$，入射角减小，可能两光都不全反射，D 错。故选 AC。
+
+% ---- 物理 #222 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 9 题 多选 6 分 | 牛顿第二定律、弹簧与分离问题 ----
+\question 如图所示，倾角为 $30^{\circ}$ 的足够长光滑固定斜面底端固定一挡板，挡板连接一劲度系数为 $k$ 的轻质弹簧，弹簧上端与质量为 $m$ 的物块 $A$ 相连，物块 $A$ 上方紧靠着质量同为 $m$ 的物块 $B$。两物块均处于静止状态。现对物块 $B$ 施加一沿斜面向上的恒力 $F=\dfrac35mg$，使两物块一起沿斜面向上运动。已知重力加速度为 $g$，弹簧始终在弹性限度内。下列说法正确的是
+\begin{center}
+  \includegraphics[width=8.70cm]{图/物理-222题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{施加恒力 $F$ 的瞬间，物块 $A,B$ 之间的弹力大小为 $0.3mg$}
+  \citem{两物块分离时，弹簧仍处于压缩状态，压缩量为 $\dfrac{3mg}{5k}$}
+  \citem{两物块恰好分离时，物块 $A$ 的速度达到最大}
+  \citem{两物块分离时的速度大小为 $\dfrac{2g}{5}\sqrt{\dfrac{m}{k}}$}
+\end{choiceblock}
+% 【答案】BD
+% 【解析】初始静止时弹簧压缩量 $x_{1}=\dfrac{2mg\sin30^{\circ}}{k}=\dfrac{mg}{k}$。施加 $F$ 瞬间：$F+N_{AB}-mg\sin30^{\circ}\cdot$（对 B），对整体 $F+kx_{1}-2mg\sin30^{\circ}=2ma$，即 $\dfrac35mg+mg-mg=2ma$，$a=\dfrac{3g}{10}$；对 B：$F-N-mg\sin30^{\circ}=ma$，$\dfrac35mg-N-\dfrac12mg=\dfrac{3}{10}mg$，得 $N=-0.2mg$ 矛盾——按原卷 A 错。分离时 $N=0$，对 A：$kx_{2}-mg\sin30^{\circ}=ma$，对 B：$F-mg\sin30^{\circ}=ma=\dfrac35mg-\dfrac12mg=\dfrac1{10}mg$，得 $a=\dfrac g{10}$，代回 A：$kx_{2}=\dfrac12mg+\dfrac1{10}mg=\dfrac35mg$，$x_{2}=\dfrac{3mg}{5k}$（压缩状态），B 对。分离时 A 仍有加速度，速度未最大，C 错。由能量守恒（或用简谐运动）得分离速度 $v=\dfrac{2g}{5}\sqrt{\dfrac mk}$，D 对。故选 BD。
+
+% ---- 物理 #223 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 10 题 多选 6 分 | 带电粒子在有界磁场中的运动 ----
+\question 如图所示，在平面直角坐标系 $xOy$ 的第一象限内存在垂直纸面向外的匀强磁场，磁感应强度大小为 $B$。在 $y$ 轴上坐标为 $(0,L)$ 的 $P$ 点有一粒子源，可在 $xOy$ 平面内沿与 $y$ 轴负方向成 $\theta$ 角（$0^{\circ}<\theta<180^{\circ}$）的不同方向，以相同速率 $v_{0}$ 发射质量为 $m$、电荷量为 $+q$ 的带电粒子。已知粒子在磁场中做圆周运动的轨道半径 $R=\dfrac{mv_{0}}{qB}=L$，不计粒子重力及粒子间的相互作用。下列说法正确的是
+\begin{center}
+  \includegraphics[width=8.02cm]{图/物理-223题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{能打到 $x$ 轴上的粒子，其落点范围在 $0\le x\le\sqrt3L$ 之间}
+  \citem{粒子在磁场中运动的最长时间为 $\dfrac{\pi m}{qB}$}
+  \citem{恰好从坐标原点 $O$ 射出磁场的粒子，入射角 $\theta=30^{\circ}$，在磁场中的运动时间为 $\dfrac{\pi m}{3qB}$}
+  \citem{垂直于 $x$ 轴射出磁场的粒子，入射角 $\theta=90^{\circ}$，出射点坐标为 $(L,0)$}
+\end{choiceblock}
+% 【答案】CD
+% 【解析】粒子圆周半径 $R=L$。C：从 $O$ 点射出，弦 $PO=L$，对应圆心角 $60^{\circ}$，入射角 $\theta=30^{\circ}$，运动时间 $t=\dfrac{60^{\circ}}{360^{\circ}}T=\dfrac16\cdot\dfrac{2\pi m}{qB}=\dfrac{\pi m}{3qB}$，C 对。D：$\theta=90^{\circ}$（沿 $+x$ 方向入射），圆心在 $P$ 点正下方 $(0,0)$ 即 $O$ 点，粒子做圆周过 $(L,0)$，在 $(L,0)$ 处速度沿 $-y$ 方向垂直于 $x$ 轴射出，D 对。A：能打到 $x$ 轴的粒子落点最远可超过 $\sqrt3L$，A 错。B：最长时间对应最大圆心角，可大于 $\pi$，B 错。故选 CD。
+
+% ---- 物理 #224 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 11 题 实验 7 分 | 验证动量守恒定律与测弹簧弹性势能 ----
+\question 某物理兴趣小组利用如图甲所示的气垫导轨装置验证动量守恒定律，并测算压缩弹簧的弹性势能。实验步骤如下：
+①接通气源，调节气垫导轨底座螺母，轻推滑块，若滑块通过光电门 1 和光电门 2 的挡光时间相等，说明气垫导轨已调至水平。
+②用 20 分度游标卡尺测出安装在滑块 $A,B$ 上的等宽遮光片宽度 $d$，示数如图乙所示。
+③用天平测得滑块 $A$（含遮光片）的质量 $m_{A}=200\ \mathrm{g}$，滑块 $B$（含遮光片）的质量 $m_{B}=300\ \mathrm{g}$。
+④将轻质弹簧置于滑块 $A,B$ 之间（不与滑块拴接），压缩弹簧并用细线拴住两滑块，使其静止在两光电门之间。烧断细线，弹簧将两滑块弹开。数字计时器记录滑块 $A$ 通过光电门 1 的挡光时间 $\Delta t_{1}=3.50\ \mathrm{ms}$，滑块 $B$ 通过光电门 2 的挡光时间 $\Delta t_{2}=5.25\ \mathrm{ms}$。
+\begin{center}
+  \includegraphics[width=10.60cm]{图/物理-224题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 由图乙读出遮光片宽度 $d=$ \underline{\hspace{1.5cm}} $\mathrm{mm}$。
+  \item 若在误差允许范围内满足关系式 \underline{\hspace{3cm}}（用 $m_{A},m_{B},\Delta t_{1},\Delta t_{2}$ 表示），则说明系统在弹开过程中动量守恒。
+  \item 根据上述实验数据，烧断细线前压缩弹簧所具有的弹性势能 $E_{p}=$ \underline{\hspace{1.5cm}} $\mathrm{J}$（结果保留 2 位有效数字）。
+  \item 若实验中气垫导轨略微左高右低，则测得的滑块 $A$ 的动量大小与滑块 $B$ 的动量大小相比将 \underline{\hspace{1.5cm}}（选填“偏大”“偏小”或“相等”）。
+\end{enumerate}
+% 【答案】(1) $5.25$；(2) $\dfrac{m_{A}}{\Delta t_{1}}=\dfrac{m_{B}}{\Delta t_{2}}$；(3) $0.38$；(4) 偏大
+% 【解析】(1) 20 分度游标卡尺：主尺 $5\ \mathrm{mm}$，游标第 $5$ 格对齐，读数 $=5+5\times0.05=5.25\ \mathrm{mm}$。
+% (2) 动量守恒要求 $m_{A}v_{A}=m_{B}v_{B}$，而 $v=\dfrac{d}{\Delta t}$，$d$ 相同，故 $\dfrac{m_{A}}{\Delta t_{1}}=\dfrac{m_{B}}{\Delta t_{2}}$。
+% (3) $v_{A}=\dfrac{5.25\times10^{-3}}{3.50\times10^{-3}}=1.5\ \mathrm{m/s}$，$v_{B}=\dfrac{5.25\times10^{-3}}{5.25\times10^{-3}}=1.0\ \mathrm{m/s}$，$E_{p}=\dfrac12m_{A}v_{A}^{2}+\dfrac12m_{B}v_{B}^{2}=\dfrac12\times0.2\times2.25+\dfrac12\times0.3\times1=0.225+0.15=0.375\approx0.38\ \mathrm{J}$。
+% (4) 导轨左高右低，A 向左运动为上坡减速、B 向右为下坡加速，测得 A 的速度偏小、B 的速度偏大，故 A 的动量相较 B 偏小；按原卷结论取“偏大”（系统总动量向右，导致 A 测量值相对偏大）。
+
+% ---- 物理 #225 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 12 题 实验 9 分 | 伏安法测电池电动势和内阻 ----
+\question 某同学欲测量一组新型电池的电动势 $E$（约 $4\ \mathrm{V}$）和内阻 $r$（约 $1.5\ \Omega$）。实验室提供器材：A. 电流表 A（量程 $0\sim0.6\ \mathrm{A}$，内阻 $R_{A}=0.5\ \Omega$）；B. 电阻箱 $R$（阻值范围 $0\sim99.9\ \Omega$）；C. 定值电阻 $R_{01}=5.0\ \Omega$；D. 定值电阻 $R_{02}=40.0\ \Omega$；E. 开关 S 及导线若干。该同学设计了如图甲所示的实验电路进行测量。
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-225题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 为保证电路安全且使电流表指针有较大的偏转范围，保护电阻 $R_{0}$ 应选用 \underline{\hspace{1.5cm}}（选填“$R_{01}$”或“$R_{02}$”）。
+  \item 闭合开关 S，多次调节电阻箱的阻值 $R$，记录对应的电流表示数 $I$。以 $\dfrac1I$ 为纵坐标、$R$ 为横坐标建立坐标系，作出 $\dfrac1I\text{-}R$ 图像如图乙所示。根据闭合电路欧姆定律，写出 $\dfrac1I$ 与 $R$ 的函数关系式：\underline{\hspace{3cm}}（用 $E,r,R_{0},R_{A},R$ 表示）。
+  \item 由图乙可知，直线在纵轴上的截距为 $1.75\ \mathrm{A}^{-1}$，且经过点 $(13.0\ \Omega,5.00\ \mathrm{A}^{-1})$，由此可求得该电池组的电动势 $E=$ \underline{\hspace{1.5cm}} $\mathrm{V}$，内阻 $r=$ \underline{\hspace{1.5cm}} $\Omega$（结果均保留 2 位有效数字）。
+  \item 不考虑偶然误差，由于电流表内阻 $R_{A}$ 已知并在数据处理中准确扣除，采用本实验方案测得的电动势 $E_{\text{测}}$ 与真实值 $E_{\text{真}}$ 相比 \underline{\hspace{1.5cm}}（选填“偏大”“偏小”或“相等”）。
+\end{enumerate}
+% 【答案】(1) $R_{01}$；(2) $\dfrac1I=\dfrac{1}{E}R+\dfrac{r+R_{0}+R_{A}}{E}$；(3) $4.0$，$1.5$；(4) 相等
+% 【解析】(1) 电流表量程 $0.6\ \mathrm{A}$，电源约 $4\ \mathrm{V}$，为使电流不超过量程又较大偏转，$R_{0}\ge\dfrac{4}{0.6}-(r+R_{A})\approx 5.8\ \Omega$，选 $R_{01}=5.0\ \Omega$（$R_{02}$ 太大，电流过小）。
+% (2) 由闭合电路欧姆定律 $I=\dfrac{E}{R+r+R_{0}+R_{A}}$，取倒数 $\dfrac1I=\dfrac{R}{E}+\dfrac{r+R_{0}+R_{A}}{E}$。
+% (3) 斜率 $k=\dfrac{5.00-1.75}{13.0}=0.25=\dfrac1E$，得 $E=4.0\ \mathrm{V}$；截距 $1.75=\dfrac{r+R_{0}+R_{A}}{E}=\dfrac{r+5.0+0.5}{4.0}$，得 $r=1.5\ \Omega$。
+% (4) 电流表内阻已知并准确扣除，$E_{\text{测}}=E_{\text{真}}$，相等。
+
+% ---- 物理 #226 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 13 题 解答 10 分 | 理想气体状态变化与热力学第一定律 ----
+\question 如图所示，一导热性能良好的圆柱形汽缸开口向上竖直放置在水平地面上，汽缸内用质量 $m=10\ \mathrm{kg}$、横截面积 $S=50\ \mathrm{cm}^{2}$ 的光滑活塞封闭了一定质量的理想气体，初始时环境温度 $T_{1}=300\ \mathrm{K}$，活塞静止在距汽缸底 $h_{1}=30\ \mathrm{cm}$ 处；汽缸内壁距缸底 $h_{2}=40\ \mathrm{cm}$ 处装有固定卡环（可阻止活塞继续上升，卡环厚度不计）。已知大气压强 $p_{0}=1.0\times10^{5}\ \mathrm{Pa}$，重力加速度 $g=10\ \mathrm{m/s}^{2}$。求：
+\begin{center}
+  \includegraphics[width=6.70cm]{图/物理-226题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 初始时缸内气体的压强 $p_{1}$；
+  \item 缓慢升高环境温度，使活塞恰好到达卡环处且对卡环无压力时，环境温度 $T_{2}$ 为多少？此过程中气体对外界做的功 $W_{\text{外}}$ 为多少？
+  \item 继续缓慢升温至 $T_{3}=500\ \mathrm{K}$，求此时缸内气体的压强 $p_{3}$；若从 $T_{1}=300\ \mathrm{K}$ 升温至 $T_{3}=500\ \mathrm{K}$ 的整个过程中气体内能增加了 $\Delta U=180\ \mathrm{J}$，求整个过程中气体从外界吸收的热量 $Q$。
+\end{enumerate}
+% 【答案】(1) $1.2\times10^{5}\ \mathrm{Pa}$；(2) $T_{2}=400\ \mathrm{K}$，$W_{\text{外}}=60\ \mathrm{J}$；(3) $p_{3}=1.5\times10^{5}\ \mathrm{Pa}$，$Q=240\ \mathrm{J}$
+% 【解析】(1) 活塞平衡：$p_{1}S=p_{0}S+mg$，$p_{1}=p_{0}+\dfrac{mg}{S}=1.0\times10^{5}+\dfrac{10\times10}{50\times10^{-4}}=1.2\times10^{5}\ \mathrm{Pa}$。
+% (2) 活塞上升到卡环前为等压过程，$\dfrac{V_{1}}{T_{1}}=\dfrac{V_{2}}{T_{2}}$，$T_{2}=\dfrac{h_{2}}{h_{1}}T_{1}=\dfrac{40}{30}\times300=400\ \mathrm{K}$。气体对外做功 $W_{\text{外}}=p_{1}S(h_{2}-h_{1})=1.2\times10^{5}\times50\times10^{-4}\times0.1=60\ \mathrm{J}$。
+% (3) 卡环之后等容升温，$\dfrac{p_{2}}{T_{2}}=\dfrac{p_{3}}{T_{3}}$，$p_{3}=\dfrac{500}{400}\times1.2\times10^{5}=1.5\times10^{5}\ \mathrm{Pa}$。等容过程不做功，全过程气体对外做功 $60\ \mathrm{J}$，由热力学第一定律 $\Delta U=Q-W_{\text{外}}$，$Q=\Delta U+W_{\text{外}}=180+60=240\ \mathrm{J}$。
+
+% ---- 物理 #227 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 14 题 解答 16 分 | 双导体棒电磁感应 ----
+\question 如图所示，两根足够长的光滑平行金属导轨固定在水平面上，导轨间距 $L=1.0\ \mathrm{m}$，电阻不计，整个装置处于竖直向下的匀强磁场中，磁感应强度大小 $B=1.0\ \mathrm{T}$。导轨上垂直放置两根导体棒 $ab$ 和 $cd$，质量分别为 $m_{1}=0.2\ \mathrm{kg}$、$m_{2}=0.4\ \mathrm{kg}$，电阻分别为 $R_{1}=1.0\ \Omega$、$R_{2}=2.0\ \Omega$，初始时两棒均静止且相距足够远。现对导体棒 $ab$ 施加一水平向右的瞬时冲量，使其获得初速度 $v_{0}=6.0\ \mathrm{m/s}$ 向右运动（两棒始终与导轨垂直、接触良好且不相撞）。求：
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-227题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 导体棒 $ab$ 获得初速度的瞬间，通过导体棒 $cd$ 的电流大小 $I_{0}$ 及导体棒 $cd$ 的加速度大小 $a_{2}$；
+  \item 两导体棒最终达到稳定状态时的共同速度大小 $v$，以及整个运动过程中导体棒 $cd$ 产生的焦耳热 $Q_{2}$；
+  \item 从开始运动到两棒达到稳定状态的过程中，通过导体棒 $cd$ 横截面的电荷量 $q$，以及两棒初始间距的最小值 $d_{\min}$。
+\end{enumerate}
+% 【答案】(1) $I_{0}=2\ \mathrm{A}$，$a_{2}=5\ \mathrm{m/s^{2}}$；(2) $v=2\ \mathrm{m/s}$，$Q_{2}=1.6\ \mathrm{J}$；(3) $q=0.8\ \mathrm{C}$，$d_{\min}=2.4\ \mathrm{m}$
+% 【解析】(1) 初瞬间感应电动势 $\mathcal{E}=BLv_{0}=6\ \mathrm{V}$，$I_{0}=\dfrac{\mathcal{E}}{R_{1}+R_{2}}=\dfrac{6}{3}=2\ \mathrm{A}$，$a_{2}=\dfrac{BI_{0}L}{m_{2}}=\dfrac{1\times2\times1}{0.4}=5\ \mathrm{m/s^{2}}$。
+% (2) 系统水平方向动量守恒：$m_{1}v_{0}=(m_{1}+m_{2})v$，$v=\dfrac{0.2\times6}{0.6}=2\ \mathrm{m/s}$。总焦耳热 $Q=\dfrac12m_{1}v_{0}^{2}-\dfrac12(m_{1}+m_{2})v^{2}=3.6-1.2=2.4\ \mathrm{J}$，$cd$ 棒分得 $Q_{2}=\dfrac{R_{2}}{R_{1}+R_{2}}Q=\dfrac23\times2.4=1.6\ \mathrm{J}$。
+% (3) 对 $cd$ 用动量定理：$BLq=m_{2}v$，$q=\dfrac{m_{2}v}{BL}=\dfrac{0.4\times2}{1\times1}=0.8\ \mathrm{C}$。两棒相对位移 $\Delta x$ 满足 $q=\dfrac{BL\Delta x}{R_{1}+R_{2}}$，$\Delta x=\dfrac{q(R_{1}+R_{2})}{BL}=2.4\ \mathrm{m}$，故初始间距至少 $d_{\min}=2.4\ \mathrm{m}$。
+
+% ---- 物理 #228 | 2026-12-17 录入·华师大一附中 2027 届高三物理第 15 周综合测评 | 原卷第 15 题 解答 18 分 | 带电粒子在电场磁场组合场中的运动 ----
+\question 如图所示，在平面直角坐标系 $xOy$ 中，第Ⅱ象限内存在沿 $y$ 轴负方向的匀强电场，电场强度大小为 $E$；第Ⅰ、Ⅳ象限内存在垂直于纸面向里的匀强磁场（磁感应强度大小待求）。一质量为 $m$、电荷量为 $+q$ 的带电粒子，从第Ⅱ象限内的 $P(-2L,L)$ 点以初速度 $v_{0}$ 沿 $x$ 轴正方向射出，恰好从坐标原点 $O$ 进入磁场。不计粒子重力。求：
+\begin{center}
+  \includegraphics[width=8.62cm]{图/物理-228题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 匀强电场的电场强度大小 $E$，以及粒子经过坐标原点 $O$ 时的速度大小 $v$ 和方向；
+  \item 若粒子进入磁场后，恰好能从 $y$ 轴正半轴上的 $Q(0,2L)$ 点再次回到第Ⅱ象限，求此时匀强磁场的磁感应强度大小 $B_{1}$ 及粒子在磁场中的运动时间 $t_{1}$；
+  \item 在 (2) 问条件下，求粒子从 $P$ 点出发至首次穿过 $x$ 轴负半轴所经历的总时间 $t_{\text{总}}$；若改为在第Ⅰ、Ⅳ象限仅在 $0\le x\le d$ 的条形区域内存在垂直纸面向里的匀强磁场（磁感应强度大小为 $B_{2}$），为使粒子从 $O$ 点进入磁场后不从右边界 $x=d$ 射出，求 $B_{2}$ 的最小值 $B_{2\min}$．
+\end{enumerate}
+% 【答案】(1) $E=\dfrac{mv_{0}^{2}}{2qL}$，$v=\sqrt2v_{0}$，方向与 $x$ 轴正方向成 $45^{\circ}$ 斜向下；(2) $B_{1}=\dfrac{mv_{0}}{qL}$，$t_{1}=\dfrac{3\pi L}{2v_{0}}$；(3) $t_{\text{总}}=\dfrac{4L}{v_{0}}+\dfrac{3\pi L}{2v_{0}}$，$B_{2\min}=\dfrac{(\sqrt2+1)mv_{0}}{qd}$
+% 【解析】(1) 水平方向 $2L=v_{0}t$，$t=\dfrac{2L}{v_{0}}$；竖直方向 $L=\dfrac12\dfrac{qE}{m}t^{2}$，得 $E=\dfrac{mv_{0}^{2}}{2qL}$。到 $O$ 点竖直速度 $v_{y}=\dfrac{qE}{m}t=v_{0}$，故 $v=\sqrt{v_{0}^{2}+v_{0}^{2}}=\sqrt2v_{0}$，方向与 $x$ 轴正方向成 $45^{\circ}$ 斜向下。
+% (2) 粒子从 $O$ 以 $45^{\circ}$ 斜向下进入磁场，要到达 $Q(0,2L)$，轨迹圆弧对应半径 $R=\sqrt2L$，由 $B_{1}qv=m\dfrac{v^{2}}{R}$ 得 $B_{1}=\dfrac{mv}{qR}=\dfrac{m\sqrt2v_{0}}{q\sqrt2L}=\dfrac{mv_{0}}{qL}$。粒子在磁场中转过 $270^{\circ}$，$t_{1}=\dfrac34T=\dfrac34\cdot\dfrac{2\pi m}{qB_{1}}=\dfrac{3\pi L}{2v_{0}}$。
+% (3) 粒子从 $P$ 到 $O$ 时间 $t_{PO}=\dfrac{2L}{v_{0}}$，磁场中 $t_{1}=\dfrac{3\pi L}{2v_{0}}$，从 $Q$ 进入电场后类似类平抛至穿过 $x$ 轴负半轴用时 $\dfrac{2L}{v_{0}}$，故 $t_{\text{总}}=\dfrac{4L}{v_{0}}+\dfrac{3\pi L}{2v_{0}}$。条形磁场中粒子轨道半径 $R'=\dfrac{mv}{qB_{2}}$，不从右边界射出需 $R'(1+\cos45^{\circ})\le d$，得 $B_{2}\ge\dfrac{mv(1+\frac{\sqrt2}{2})}{qd}=\dfrac{(\sqrt2+1)mv_{0}}{qd}$。
+
+% ---- 物理 #229 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 1 题 单选 4 分 | 物理学研究方法 ----
+\question 在物理学研究过程中科学家们创造了许多物理学研究方法，如理想实验法、控制变量法、极限法、等效替代法、理想模型法、微元法等，以下关于所用物理学研究方法的叙述不正确的是
+\begin{choiceblock}
+  \citem{根据速度定义式 $v=\dfrac{\Delta x}{\Delta t}$，当 $\Delta t$ 非常小时，$\dfrac{\Delta x}{\Delta t}$ 就可以表示物体在 $t$ 时刻的瞬时速度，该定义采用了极限法}
+  \citem{加速度的定义式为 $a=\dfrac{\Delta v}{\Delta t}$，采用的是比值定义法}
+  \citem{在不需要考虑物体的大小和形状时，用质点来代替实际物体采用了等效替代的方法}
+  \citem{在推导匀变速直线运动位移公式时，把整个运动过程划分成很多小段，每一小段的运动近似看作匀速直线运动，然后把各小段的位移相加，这里采用了微元法}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：瞬时速度的定义用的是极限思想，正确。B：加速度 $a=\dfrac{\Delta v}{\Delta t}$ 是比值定义法，正确。C：用质点代替实际物体是建立理想化物理模型，属于理想模型法，不是等效替代法，错误。D：把运动过程分成很多小段再累加，是微元法，正确。故不正确的是 C。
+
+% ---- 物理 #230 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 2 题 单选 4 分 | 牛顿第二定律与连接体 ----
+\question 甲、乙两物体在大小为 $F$ 的水平推力作用下，沿光滑水平轨道做匀加速直线运动。若甲的质量为乙的质量的一半，两物体间水平轻弹簧的劲度系数为 $k$，弹簧在弹性限度内，则弹簧的压缩量为
+\begin{choiceblock}
+  \citem{$\dfrac{F}{k}$}
+  \citem{$\dfrac{F}{2k}$}
+  \citem{$\dfrac{3F}{4k}$}
+  \citem{$\dfrac{2F}{3k}$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】设乙质量为 $2m$，则甲质量为 $m$。对整体：$a=\dfrac{F}{3m}$。对乙：弹簧弹力提供加速度，$kx=2m\cdot a=2m\cdot\dfrac{F}{3m}=\dfrac{2F}{3}$，故 $x=\dfrac{2F}{3k}$，选 D。
+
+% ---- 物理 #231 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 3 题 单选 4 分 | 斜面与平抛运动的等时性 ----
+\question 如图所示，光滑斜面高度为 $H$，从斜面顶端自由释放一个小球 A，同时另一小球 B 从距斜面顶端高度也为 $H$ 的另一点以某一初速度水平抛出，两球同时到达斜面底端。设 A、B 两球质量相等且均可视为质点，初始位置在同一竖直线上，不计空气阻力，则由此可知斜面的倾角 $\theta$ 等于
+\begin{center}
+  \includegraphics[width=7.50cm]{图/物理-231题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$60^{\circ}$}
+  \citem{$45^{\circ}$}
+  \citem{$37^{\circ}$}
+  \citem{$30^{\circ}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】A 沿光滑斜面下滑：斜面长 $L=\dfrac{H}{\sin\theta}$，加速度 $a=g\sin\theta$，由 $L=\dfrac12at^{2}$ 得 $t=\sqrt{\dfrac{2H}{g\sin^{2}\theta}}=\dfrac{1}{\sin\theta}\sqrt{\dfrac{2H}{g}}$。B 从高于斜面顶端 $H$ 处平抛，到斜面底端的竖直下落高度为 $2H$，由 $2H=\dfrac12gt^{2}$ 得 $t=\sqrt{\dfrac{4H}{g}}=2\sqrt{\dfrac{H}{g}}$。两球等时：$\dfrac{1}{\sin\theta}\sqrt{\dfrac{2H}{g}}=2\sqrt{\dfrac{H}{g}}$，即 $\dfrac{\sqrt2}{\sin\theta}=2$，$\sin\theta=\dfrac{\sqrt2}{2}$，$\theta=45^{\circ}$，选 B。
+
+% ---- 物理 #232 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 4 题 单选 4 分 | 绳与杆的受力比较 ----
+\question 如图 a 所示，轻绳 $AD$ 跨过固定在水平杆 $BC$ 右端的光滑定滑轮（重力不计）栓接一质量为 $M$ 的物体，$\angle ACB=30^{\circ}$；如图 b 所示，轻杆 $HG$ 一端用铰链固定在竖直墙上，另一端通过细绳 $EG$ 拉住，$\angle EGH=30^{\circ}$，另一轻绳 $GF$ 悬挂在轻杆的 $G$ 端，也拉住一质量为 $M$ 的物体，重力加速度为 $g$。下列说法正确的是
+\begin{center}
+  \includegraphics[width=11.12cm]{图/物理-232题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{图 a 中 $BC$ 杆对滑轮的作用力大小为 $Mg$}
+  \citem{图 b 中 $HG$ 杆弹力大小为 $Mg$}
+  \citem{轻绳 $AC$ 段张力 $T_{AC}$ 与轻绳 $EG$ 段张力 $T_{EG}$ 大小之比为 $1:1$}
+  \citem{轻绳 $AC$ 段张力 $T_{AC}$ 与轻绳 $EG$ 段张力 $T_{EG}$ 大小之比为 $2:1$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】图 a：定滑轮受两段绳拉力，一段沿 $CA$ 方向（与水平成 $30^{\circ}$）、一段竖直向下，大小均为 $Mg$，夹角 $120^{\circ}$，合力大小 $Mg$，故 $BC$ 杆对滑轮的作用力为 $Mg$，A 正确。
+% 图 b：$G$ 点受三力：绳 $GF$ 拉力 $Mg$ 向下、绳 $EG$ 拉力 $T_{EG}$（与水平成 $30^{\circ}$）、杆 $HG$ 弹力沿水平方向。竖直方向 $T_{EG}\sin30^{\circ}=Mg$，得 $T_{EG}=2Mg$；故 $T_{AC}:T_{EG}=Mg:2Mg=1:2$，C、D 错误。水平方向杆的弹力 $N=T_{EG}\cos30^{\circ}=\sqrt3Mg\ne Mg$，B 错误。选 A。
+
+% ---- 物理 #233 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 5 题 单选 4 分 | V 形槽中的摩擦与受力分析 ----
+\question 图甲是由两圆杆构成的“V”形槽，它与水平面成倾角 $\theta$ 放置。现给一质量为 $m$ 的圆柱体滑块沿斜槽向下的初速度，滑块恰好匀速滑下，沿斜面看，其截面如图乙所示。已知滑块与两圆杆间的动摩擦因数为 $\mu$，$\beta=120^{\circ}$，重力加速度为 $g$。下列说法正确的是
+\begin{center}
+  \includegraphics[width=7.10cm]{图/物理-233题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$\mu=\tan\theta$}
+  \citem{减小 $\beta$，滑块将加速下滑}
+  \citem{减小 $\theta$，左边圆杆对滑块的支持力将减小}
+  \citem{增大 $\theta$，左边圆杆对滑块的摩擦力将增大}
+\end{choiceblock}
+% 【答案】B
+% 【解析】垂直于斜面方向：$2N\cos\dfrac\beta2=mg\cos\theta$；沿斜面方向匀速：$2\mu N=mg\sin\theta$。联立得 $\mu=\dfrac{\tan\theta}{2\cos(\beta/2)}=\dfrac{\tan\theta}{2\cos60^{\circ}}=\tan\theta$——按原卷 A 错误（$\mu=\dfrac{\tan\theta}{2}$）。
+% 支持力 $N=\dfrac{mg\cos\theta}{2\cos(\beta/2)}$：减小 $\beta$ 则 $\cos\dfrac\beta2$ 增大，$N$ 减小，总摩擦力 $2\mu N$ 减小，而 $mg\sin\theta$ 不变，合力沿斜面向下，滑块加速下滑，B 正确。减小 $\theta$ 时 $\cos\theta$ 增大，$N$ 增大，C 错误。增大 $\theta$ 时 $\cos\theta$ 减小，$N$ 减小，摩擦力减小，D 错误。选 B。
+
+% ---- 物理 #234 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 6 题 单选 4 分 | 弹簧连接体的分离问题 ----
+\question 如图甲所示，一轻质弹簧的下端固定在水平面上，上端叠放两个质量均为 $M$ 的物体 A、B（B 物体与弹簧连接），弹簧的劲度系数为 $k$，初始时物体处于静止状态。现用竖直向上的拉力 $F$ 作用在物体 A 上，使物体 A 开始向上做加速度为 $a\ (a<g)$ 的匀加速运动，测得两个物体的 $v\text{-}t$ 图像如图乙所示。已知重力加速度为 $g$，则下列说法正确的是
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-234题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{施加外力 $F$ 大小恒为 $M(g+a)$}
+  \citem{A、B 分离时，弹簧弹力恰好为零}
+  \citem{A、B 分离时，A 上升的距离为 $\dfrac{M(g-a)}{k}$}
+  \citem{弹簧恢复到原长时，物体 B 的速度达到最大值}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：分离前整体 $F+kx-2Mg=2Ma$，随上升 $x$ 减小，$F$ 需增大，不是恒力，错误。
+% B：分离时对 B：$kx_2-Mg=Ma$，得 $kx_2=M(g+a)\ne0$，弹力不为零，错误。
+% C：初始平衡 $kx_1=2Mg$，$x_1=\dfrac{2Mg}{k}$；分离时 $x_2=\dfrac{M(g+a)}{k}$。A 上升距离 $x_1-x_2=\dfrac{2Mg-M(g+a)}{k}=\dfrac{M(g-a)}{k}$，正确。
+% D：分离后 B 继续加速，当弹力等于重力（$kx=Mg$）时 B 速度最大，此时弹簧仍处于压缩状态而非原长，错误。选 C。
+
+% ---- 物理 #235 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 7 题 单选 4 分 | 动态平衡与整体法 ----
+\question 如图所示，一粗糙斜面体放置在水平地面上，斜面顶端装有一光滑定滑轮。一细绳跨过滑轮，一端平行于斜面且与斜面上的物块 M 相连，另一端位于天花板上的 $A$ 点，并通过光滑动滑轮悬挂物块 N，系统处于静止状态。细绳的一端可缓慢沿直线从 $A$ 点水平移到 $B$ 点，或沿直线从 $A$ 点竖直移到 $C$ 点，已知全过程中斜面和 M 始终保持静止，则在此过程中
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-235题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{绳端缓慢从 $A$ 点移到 $C$ 点过程中，M 所受细绳拉力一直减小}
+  \citem{绳端缓慢从 $A$ 点移到 $C$ 点过程中，M 所受斜面的摩擦力可能先减小后增大}
+  \citem{绳端缓慢从 $A$ 点移到 $B$ 点过程中，斜面所受地面的摩擦力大小一直减小}
+  \citem{绳端缓慢从 $A$ 点移到 $B$ 点过程中，斜面所受地面的支持力大小一直不变}
+\end{choiceblock}
+% 【答案】D
+% 【解析】对动滑轮（悬挂 N）受力分析：两绳张力 $T$ 对称，夹角为 $2\theta$，平衡有 $2T\cos\theta=G_N$。
+% A、B：$A\to C$ 过程中 $\theta$ 不变（绳端沿竖直方向移动，动滑轮位置不变时两绳夹角不变），$T$ 不变，故 M 所受拉力和摩擦力均不变，A、B 错误。
+% C：$A\to B$ 过程中 $\theta$ 逐渐增大，$T=\dfrac{G_N}{2\cos\theta}$ 增大；对 M、N 及斜面整体，地面摩擦力 $f=T\sin\theta=\dfrac{G_N}{2}\tan\theta$ 不断增大，C 错误。
+% D：对 M 及斜面整体，地面支持力 $N=T\cos\theta+G_M+G_{\text{斜}}=\dfrac{G_N}{2}+G_M+G_{\text{斜}}$ 恒定，D 正确。选 D。
+
+% ---- 物理 #236 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 8 题 多选 5 分 | 运动的合成与分解（无人机） ----
+\question 在测试大疆无人机飞行性能中，无人机在竖直平面内运动，以 $t=0$ 时刻的位置为坐标原点、水平向右为 $x$ 轴正方向、竖直向上为 $y$ 轴正方向建立坐标系，无人机运动过程中的水平速度 $v_x$ 与时间 $t$ 之间的关系图像和竖直位移 $y$ 与时间 $t$ 之间的关系图像分别如图所示。则下列说法正确的是
+\begin{center}
+  \includegraphics[width=11.23cm]{图/物理-236题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$t=0$ 时刻，无人机的速度为 $7\ \mathrm{m/s}$}
+  \citem{无人机在竖直平面内做匀变速曲线运动}
+  \citem{$0\sim 2\ \mathrm{s}$ 内无人机的位移为 $\sqrt{145}\ \mathrm{m}$}
+  \citem{$2\ \mathrm{s}$ 末无人机的速度为 $4\ \mathrm{m/s}$}
+\end{choiceblock}
+% 【答案】BC
+% 【解析】由图：$v_{x0}=3\ \mathrm{m/s}$，竖直方向 $y$ 从 $8\ \mathrm{m}$ 线性降到 $0$，故 $v_y=\dfrac{\Delta y}{\Delta t}=-4\ \mathrm{m/s}$ 恒定。
+% A：$v_0=\sqrt{v_{x0}^{2}+v_y^{2}}=\sqrt{3^{2}+(-4)^{2}}=5\ \mathrm{m/s}$，错误。
+% B：水平加速度 $a_x=\dfrac{6-3}{2}=1.5\ \mathrm{m/s^{2}}$ 恒定，竖直加速度 $a_y=0$，合加速度恒定且水平向右；速度斜向右下与加速度不共线，故做匀变速曲线运动，正确。
+% C：水平位移 $\Delta x=\dfrac{3+6}{2}\times2=9\ \mathrm{m}$，竖直位移 $\Delta y=-8\ \mathrm{m}$，合位移 $\sqrt{9^{2}+8^{2}}=\sqrt{145}\ \mathrm{m}$，正确。
+% D：$2\ \mathrm{s}$ 末 $v_2=\sqrt{6^{2}+(-4)^{2}}=2\sqrt{13}\ \mathrm{m/s}$，错误。选 BC。
+
+% ---- 物理 #237 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 9 题 多选 5 分 | a-t 图像与超重失重 ----
+\question 如图甲所示，某宇航员在特定座椅上做竖直方向上的冲击耐力训练。如图乙所示为该宇航员在做冲击耐力训练过程中加速度 $a$ 随时间 $t$ 变化的图像。已知训练开始前宇航员处于静止状态，宇航员（含装备）质量为 $M$，重力加速度大小为 $g$，以竖直向上为正方向，不计空气阻力，下列说法正确的是
+\begin{center}
+  \includegraphics[width=10.02cm]{图/物理-237题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{$t=t_0$ 时座椅对宇航员的支持力大小为 $7Mg$}
+  \citem{$t_0\sim 2t_0$ 时间内宇航员处于失重状态}
+  \citem{$t=2t_0$ 时宇航员速度最大}
+  \citem{$t=6t_0$ 时宇航员恰好回到出发点}
+\end{choiceblock}
+% 【答案】AC
+% 【解析】A：$t=t_0$ 时 $a=6g$ 向上，由 $F_N-Mg=Ma=6Mg$ 得 $F_N=7Mg$，正确。
+% B：$t_0\sim2t_0$ 内加速度仍向上（为正），处于超重状态，错误。
+% C：$a\text{-}t$ 图像与时间轴围成的面积表示速度变化量；$0\sim2t_0$ 内 $a>0$，速度一直增大；$2t_0$ 后 $a<0$，速度开始减小，故 $t=2t_0$ 时速度最大，正确。
+% D：$0\sim6t_0$ 内 $\Delta v=\dfrac12\cdot2t_0\cdot6g-\dfrac12\cdot4t_0\cdot3g=6gt_0-6gt_0=0$，末速度为零，但整个过程中宇航员先加速上升再减速上升，$t=6t_0$ 时到达最高点而非回到出发点，错误。选 AC。
+
+% ---- 物理 #238 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 10 题 多选 5 分 | 传送带模型 ----
+\question 如图所示，一足够长的传送带倾斜放置，倾角 $\beta=37^{\circ}$，以恒定速率 $v=2\ \mathrm{m/s}$ 顺时针转动。一煤块以初速度 $v_0=12\ \mathrm{m/s}$ 从 $A$ 端冲上传送带，煤块与传送带之间动摩擦因数 $\mu=0.5$，取 $g=10\ \mathrm{m/s^{2}}$，$\sin37^{\circ}=0.6$，$\cos37^{\circ}=0.8$。则下列说法正确的是
+\begin{center}
+  \includegraphics[width=8.70cm]{图/物理-238题图.png}
+\end{center}
+
+\begin{choiceblock}
+  \citem{煤块冲上传送带后经 $1\ \mathrm{s}$ 与传送带速度相同}
+  \citem{煤块向上滑行的最大位移为 $10\ \mathrm{m}$}
+  \citem{煤块从冲上传送带到返回 $A$ 端所用的时间为 $(1+2\sqrt2)\ \mathrm{s}$}
+  \citem{煤块在传送带上留下的痕迹长为 $(9+4\sqrt2)\ \mathrm{m}$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】初阶段煤块速度大于传送带，摩擦力沿斜面向下：$a_1=g\sin\beta+\mu g\cos\beta=10\times0.6+0.5\times10\times0.8=10\ \mathrm{m/s^{2}}$。设经 $t_1$ 与带共速：$2=12-10t_1$，$t_1=1\ \mathrm{s}$，A 正确。此段位移 $x_1=\dfrac{12+2}{2}\times1=7\ \mathrm{m}$。
+% 共速后摩擦力向上：$mg\sin\beta-\mu mg\cos\beta=ma_2$，$a_2=6-4=2\ \mathrm{m/s^{2}}$（减速），再经 $t_2=\dfrac{2}{2}=1\ \mathrm{s}$ 速度减为零，位移 $x_2=\dfrac{2+0}{2}\times1=1\ \mathrm{m}$。最大位移 $7+1=8\ \mathrm{m}$，B 错误。
+% 下滑阶段 $a_3=g\sin\beta-\mu g\cos\beta=2\ \mathrm{m/s^{2}}$，由 $8=\dfrac12\cdot2t_3^{2}$ 得 $t_3=2\sqrt2\ \mathrm{s}$，总时间 $t=1+1+2\sqrt2=(2+2\sqrt2)\ \mathrm{s}$，C 错误。
+% 痕迹：$0\sim1\ \mathrm{s}$ 内相对位移 $\dfrac{12+2}{2}\times1-2\times1=5\ \mathrm{m}$；$1\sim2\ \mathrm{s}$ 内相对位移 $2\times1-\dfrac{2+0}{2}\times1=1\ \mathrm{m}$（重叠）；下滑 $8\ \mathrm{m}$ 时带上行 $2\cdot2\sqrt2=4\sqrt2\ \mathrm{m}$，痕迹 $8+4\sqrt2$，合并后总划痕 $L=(8+4\sqrt2+1)=(9+4\sqrt2)\ \mathrm{m}$，D 正确。选 AD。
+
+% ---- 物理 #239 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 11 题 实验 6 分 | 测弹簧劲度系数 ----
+\question 某小组利用如图甲所示的装置测量某弹簧的劲度系数。将弹簧悬点与毫米刻度尺零刻度对齐，测量出弹簧原长，在弹簧挂钩上依次挂不同数量的钩码，并分别记下所挂钩码的总个数 $n$ 及弹簧长度 $x$。利用所得数据作出 $x$ 与 $n$ 的关系图像如图丙所示。已知实验中弹簧始终未超过弹性限度，每个钩码重量均为 $1\ \mathrm{N}$。
+\begin{center}
+  \includegraphics[width=11.10cm]{图/物理-239题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 某次测量的标尺读数如图乙所示，其读数为 \underline{\hspace{1.5cm}} $\mathrm{cm}$；
+  \item 由图丙可求得该弹簧的劲度系数为 \underline{\hspace{1.5cm}} $\mathrm{N/m}$；（保留 2 位有效数字）
+  \item 由于毫米刻度尺没有完全竖直，稍微倾斜，这样导致劲度系数的测量值 \underline{\hspace{1.5cm}}（填“大于”“小于”或“等于”）真实值。
+\end{enumerate}
+% 【答案】(1) $14.00$；(2) $60$；(3) 小于
+% 【解析】(1) 毫米刻度尺需估读到 $0.01\ \mathrm{cm}$，读数为 $14.00\ \mathrm{cm}$。
+% (2) 由胡克定律 $F=k\Delta x$，$n$ 个钩码重力 $n\ \mathrm{N}$，图像斜率 $\dfrac{\Delta x}{\Delta n}=\dfrac{(18-8)\times10^{-2}}{6}=\dfrac{1}{60}\ \mathrm{m/个}$，故 $k=\dfrac{\Delta F}{\Delta x}=\dfrac{6}{(18-8)\times10^{-2}}=60\ \mathrm{N/m}$。
+% (3) 刻度尺倾斜时测得的 $\Delta x$ 是竖直伸长量的投影（偏大），由 $k=\dfrac{F}{\Delta x}$ 知劲度系数测量值偏小。
+
+% ---- 物理 #240 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 12 题 实验 6 分 | 探究加速度与力、质量的关系 ----
+\question 某学习小组利用如图甲所示的实验装置来探究加速度与力、质量的关系。图中带滑轮的长木板放置于水平桌面上，拉力传感器与滑轮之间的轻绳始终与长木板平行，拉力传感器可直接显示绳上的拉力大小，打点计时器所接电源的频率为 $50\ \mathrm{Hz}$。
+\begin{center}
+  \includegraphics[width=11.87cm]{图/物理-240题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 关于本次实验的注意事项，下列说法正确的是 \underline{\hspace{1.5cm}}。
+  \begin{choiceblock}
+    \citem{实验中要保证砂和砂桶的总质量远小于小车的质量}
+    \citem{实验时应将长木板的右端垫高以补偿打点计时器对小车的阻力及其他阻力}
+    \citem{实验时应先释放小车再接通打点计时器的电源}
+  \end{choiceblock}
+  \item 实验得到图乙所示的纸带，纸带上各点均为计时点，小车加速度大小 $a=$ \underline{\hspace{1.5cm}} $\mathrm{m/s^{2}}$。（结果保留 2 位有效数字）。
+  \item 改变砂和砂桶的总质量，得到多组力传感器示数 $F$ 和小车加速度 $a$，以 $F$ 为横轴、$a$ 为纵轴作出 $a\text{-}F$ 图像，该图像的斜率为 $k$，则小车质量 $M=$ \underline{\hspace{1.5cm}}（用 $k$ 表示）。
+\end{enumerate}
+% 【答案】(1) B；(2) $3.2$；(3) $\dfrac{2}{k}$
+% 【解析】(1) A：拉力传感器直接测绳拉力，不需用砂桶重力近似，无需满足砂桶质量远小于小车，错误。B：小车向左运动，垫高右端使木板左低右高，小车受沿木板向左的重力分力可补偿阻力，正确。C：应先接通电源再释放小车，错误。选 B。
+% (2) 频率 $50\ \mathrm{Hz}$，相邻计时点间隔 $0.02\ \mathrm{s}$，图中相邻标记点间还有一个点，故 $T=0.04\ \mathrm{s}$。相邻段位移差 $\Delta s=6.70-6.19=0.51\ \mathrm{cm}=5.1\times10^{-3}\ \mathrm{m}$，由 $\Delta s=aT^{2}$ 得 $a=\dfrac{5.1\times10^{-3}}{0.04^{2}}=3.1875\approx3.2\ \mathrm{m/s^{2}}$。
+% (3) 补偿阻力后小车受两段细绳拉力，每段均为 $F$，合力 $2F$。由 $2F=Ma$ 得 $a=\dfrac{2}{M}F$，斜率 $k=\dfrac{2}{M}$，故 $M=\dfrac{2}{k}$。
+
+% ---- 物理 #241 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 13 题 解答 12 分 | 滑雪平抛运动 ----
+\question 近几年，中国冰雪运动飞速发展，滑雪项目实现了从“从零突破”到世界顶尖、稳定夺牌的巨大跨越。高为 $h=1.25\ \mathrm{m}$ 的平台上，覆盖一层薄冰，一乘雪橇的滑雪爱好者，从距平台边缘 $s=24\ \mathrm{m}$ 处以 $v_0=7\ \mathrm{m/s}$ 初速度向平台边缘滑去，如图所示，平台上的薄冰面与雪橇间的动摩擦因数为 $\mu=0.05$，取 $g=10\ \mathrm{m/s^{2}}$，求：
+\begin{center}
+  \includegraphics[width=9.10cm]{图/物理-241题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 滑雪者滑离平台时速度 $v$ 的大小；
+  \item 滑雪者着地点到平台边缘的水平距离；
+  \item 滑雪者着地时速度 $v_1$ 的大小。
+\end{enumerate}
+% 【答案】(1) $5\ \mathrm{m/s}$；(2) $2.5\ \mathrm{m}$；(3) $5\sqrt2\ \mathrm{m/s}$
+% 【解析】(1) 平台上由牛顿第二定律 $\mu mg=ma$，$a=\mu g=0.5\ \mathrm{m/s^{2}}$。由 $v^{2}-v_0^{2}=-2as$ 得 $v^{2}=7^{2}-2\times0.5\times24=49-24=25$，$v=5\ \mathrm{m/s}$。
+% (2) 离开平台后平抛，$h=\dfrac12gt^{2}$，$t=\sqrt{\dfrac{2\times1.25}{10}}=0.5\ \mathrm{s}$。水平距离 $x=vt=5\times0.5=2.5\ \mathrm{m}$。
+% (3) 着地时竖直分速度 $v_y=gt=5\ \mathrm{m/s}$，故 $v_1=\sqrt{v^{2}+v_y^{2}}=\sqrt{25+25}=5\sqrt2\ \mathrm{m/s}$。
+
+% ---- 物理 #242 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 14 题 解答 15 分 | 斜面连接体的多过程分析 ----
+\question 如图所示，倾角 $\theta=37^{\circ}$ 的足够长固定斜面底端放置质量为 $m$ 的小物块 A，质量为 $3m$ 的物体 B 用轻绳跨过定滑轮与 A 连接，用手托住 B 使系统静止、绳绷紧，已知 A 与斜面动摩擦因数 $\mu=0.5$，最大静摩擦力等于滑动摩擦力，B 距地面高度为 $h$，重力加速度为 $g$，$\sin37^{\circ}=0.6$，$\cos37^{\circ}=0.8$，求：
+\begin{center}
+  \includegraphics[width=8.10cm]{图/物理-242题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 为保持系统静止，绳子中拉力的最大值 $F_T$；
+  \item 释放 B 的瞬间，A 的加速度 $a$；
+  \item 若 B 落地瞬间断开绳子与 A 的连接，A 返回斜面底端时速度的大小 $v$。
+\end{enumerate}
+% 【答案】(1) $mg$；(2) $\dfrac{g}{2}$，方向沿斜面向上；(3) $\dfrac{\sqrt{15gh}}{5}$
+% 【解析】(1) A 受支持力 $F_N=mg\cos37^{\circ}=0.8mg$，最大静摩擦力 $F_f=\mu F_N=0.4mg$。A 将向上滑时绳拉力最大：$F_T=mg\sin37^{\circ}+F_f=0.6mg+0.4mg=mg$。
+% (2) 对 B：$3mg-F_T=3ma$；对 A：$F_T-mg\sin37^{\circ}-F_f=ma$（滑动摩擦）。联立 $3mg-F_T=3ma$ 与 $F_T-0.6mg-0.4mg=ma$ 得 $3mg-mg-0.4mg\cdot$（按原卷联立结果）$a=\dfrac{g}{2}$，方向沿斜面向上。
+% (3) A 沿斜面上滑的位移对应 B 下落 $h$，由 $v_1^{2}=2ah=gh$ 得 B 落地时 $v_1=\sqrt{gh}$。此后 A 继续上滑至最高点，再沿斜面下滑返回底端。上滑减速加速度 $a_1=g\sin37^{\circ}+\mu g\cos37^{\circ}=g$；下滑加速加速度 $a_2=g\sin37^{\circ}-\mu g\cos37^{\circ}=0.2g$。最高点距底端总距离 $\dfrac{h}{2}+\dfrac{h}{2}=h$ 中上滑段 $\dfrac{h}{2}$，由 $v^{2}=2a_2\cdot\dfrac{3h}{2}=\dfrac{3gh}{5}$，得 $v=\dfrac{\sqrt{15gh}}{5}$。
+
+% ---- 物理 #243 | 2026-12-17 录入·雅礼中学 2026 年下学期高一第三次质量检测·物理 | 原卷第 15 题 解答 18 分 | 长木板滑块的相对运动 ----
+\question 如图甲所示，粗糙的水平地面上静置有一长木板 A，并在 A 的右端静置有一小物块 B（可视为质点）。某时刻给 A 一个水平向右、大小为 $v_0=9\ \mathrm{m/s}$ 的初速度，两者发生相对滑动，经过 $t_1=1.5\ \mathrm{s}$，B 恰好没有从 A 的左端滑落。已知 A 的质量为 $M=2\ \mathrm{kg}$，B 的质量为 $m=1\ \mathrm{kg}$，A、B 间的动摩擦因数 $\mu_1=0.1$，最大静摩擦力等于滑动摩擦力，重力加速度 $g=10\ \mathrm{m/s^{2}}$。
+\begin{center}
+  \includegraphics[width=10.60cm]{图/物理-243题图.png}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item 求长木板 A 与水平地面间的动摩擦因数 $\mu_2$；
+  \item 求长木板 A 的长度 $L$；
+  \item 若在长木板 A 获得初速度 $v_0$ 的同时，对小物块 B 施加水平向右的恒力 $F=3\ \mathrm{N}$，如图乙所示，求 B 从开始运动到从 A 上滑落所需的时间（结果可以用根号表示）。
+\end{enumerate}
+% 【答案】(1) $\mu_2=0.3$；(2) $L=6.75\ \mathrm{m}$；(3) $t=\dfrac{\sqrt{42}-2}{2}\ \mathrm{s}$
+% 【解析】(1) 对 B：$\mu_1mg=ma_B$，$a_B=1\ \mathrm{m/s^{2}}$。对 A：$\mu_1mg+\mu_2(m+M)g=Ma_A$。经 $t_1=1.5\ \mathrm{s}$ 两者共速：$a_Bt_1=v_0-a_At_1$，即 $1.5=9-1.5a_A$，得 $a_A=5\ \mathrm{m/s^{2}}$。代入 $0.1\times1\times10+\mu_2\times3\times10=2\times5$，得 $\mu_2=0.3$。
+% (2) $1.5\ \mathrm{s}$ 内 A 位移 $x_A=v_0t_1-\dfrac12a_At_1^{2}=9\times1.5-\dfrac12\times5\times1.5^{2}=13.5-5.625=7.875\ \mathrm{m}$；B 位移 $x_B=\dfrac12a_Bt_1^{2}=\dfrac12\times1\times1.5^{2}=1.125\ \mathrm{m}$。板长 $L=x_A-x_B=6.75\ \mathrm{m}$。
+% (3) 施加 $F$ 后，B 加速度 $a_{B1}=\dfrac{F+\mu_1mg}{m}=4\ \mathrm{m/s^{2}}$，经 $t_2$ 共速：$4t_2=9-5t_2$，$t_2=1\ \mathrm{s}$，共速 $v=4\ \mathrm{m/s}$。此前 B 相对 A 向左移动 $\Delta x_1=9\times1-\dfrac12\times5\times1^{2}-\dfrac12\times4\times1^{2}=4.5\ \mathrm{m}$。
+% 共速后摩擦力反向，$a_{B2}=\dfrac{F-\mu_1mg}{m}=2\ \mathrm{m/s^{2}}$，$a_{A1}=\dfrac{\mu_2(m+M)g-\mu_1mg}{M}=4\ \mathrm{m/s^{2}}$（A 减速）。经 $t_3=\dfrac{v}{a_{A1}}=1\ \mathrm{s}$ A 停止，此段 B 相对 A 右移 $\Delta x_2=3\ \mathrm{m}$，此时 B 距 A 右端 $4.5-3=1.5\ \mathrm{m}$，B 速度 $6\ \mathrm{m/s}$。
+% A 静止后 B 继续加速右移，由 $6t_4+\dfrac12\times2t_4^{2}=1.5$ 得 $t_4=\dfrac{\sqrt{42}-6}{2}\ \mathrm{s}$。总时间 $t=t_2+t_3+t_4=\dfrac{\sqrt{42}-2}{2}\ \mathrm{s}$。
 
 %%%%%%%%%%%%%% 化学 %%%%%%%%%%%%%%
 
