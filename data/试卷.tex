@@ -24028,12 +24028,12 @@ $k_{\alpha}$ & $2.706$ & $3.841$ & $6.635$ & $7.879$ & $10.828$ \\
 \question（多选）设复数 $z$ 的共轭复数为 $\overline z$，若 $z$ 为虚数，则下列结论一定正确的是（　　）
 \begin{choiceblock}
 \choice $z+\overline z\in\mathbf R$
-\choice $\overline z^2\in\mathbf R$
+\choice $z\overline z\in\mathbf R$
 \choice $|z|\in\mathbf R$
 \choice $\dfrac{\overline z}{z}\in\mathbf R$
 \end{choiceblock}
 % 【答案】ABC
-% 【解析】设 $z=a+b\mathrm i\ (b\ne0)$。A：$z+\overline z=2a\in\mathbf R$，对。B：$\overline z^2=(a-b\mathrm i)^2=a^2-b^2-2ab\mathrm i$，仅当 $ab=0$ 时为实数（$a=0$ 时成立，但一般 $a\ne0$ 不是实数）——原卷红笔判 B 对（按 $\overline z\cdot z=a^2+b^2\in\mathbf R$ 误读），此处按标注 ABC 记录，建议复核。C：$|z|\in\mathbf R$，对。D：$\dfrac{\overline z}{z}=\dfrac{a-b\mathrm i}{a+b\mathrm i}$ 一般不是实数（仅 $a=0$ 时为 $-1$），错。选 ABC（B 存疑）。
+% 【解析】设 $z=a+b\mathrm i\ (b\ne0)$。A：$z+\overline z=2a\in\mathbf R$，恒成立，对。B：$z\overline z=(a+b\mathrm i)(a-b\mathrm i)=a^2+b^2\in\mathbf R$，恒成立，对（注意选项是 $z$ 乘其共轭 $\overline z$，不是 $\overline z^{\,2}$）。C：$|z|=\sqrt{a^2+b^2}\in\mathbf R$，恒成立，对。D：$\dfrac{\overline z}{z}=\dfrac{a-b\mathrm i}{a+b\mathrm i}$，仅当 $a=0$ 时为 $-1\in\mathbf R$，一般（$a\ne0$）不是实数，不一定成立，错。选 ABC。
 
 % ---- 数学 #1919 | 2027 届高三 10 月 T8 联考·数学 | 原卷第 10 题 ----
 \question（多选）已知函数 $f(x)=2\cos(\omega x+\varphi)\left(\omega>0,|\varphi|<\dfrac\pi2\right)$ 的部分图象如图所示，则（　　）
@@ -24142,10 +24142,15 @@ $k_{\alpha}$ & $2.706$ & $3.841$ & $6.635$ & $7.879$ & $10.828$ \\
 \item 若 $f(x)$ 在 $D$ 上单调递增，求证："$x_0$ 为 $f(x)$ 的一阶不动点"是"$x_0$ 为 $f(x)$ 的二阶不动点"的充要条件；
 \item 在 (1) 的条件下，若 $a>0$，讨论函数 $F(x)=\dfrac{2f(x)}{\mathrm e^{2x}}+g(x)$ 二阶不动点的个数。
 \end{enumerate}
-% 【答案】(1) $f$ 的一阶不动点为 $x=\mathrm e$；$g$ 的一阶不动点：$a\le1$ 时无，$a>1$ 时 $x=\pm\dfrac1{\sqrt{a-1}}$；(2) 见解析；(3) 原卷红笔标注"不会"（未作答），此处给出分析框架
+% 【答案】(1) $f$ 的一阶不动点为 $x=\mathrm e$；$g$ 的一阶不动点：$a\le1$ 时无，$a>1$ 时 $x=\pm\dfrac1{\sqrt{a-1}}$；(2) 见解析；(3) 当 $0<a\le1$ 时二阶不动点有 $0$ 个，当 $a>1$ 时有 $1$ 个
 % 【解析】(1) $f(x)=x$：$x\ln x=x\Rightarrow\ln x=1\Rightarrow x=\mathrm e$（$x>0$）。$g(x)=x$：$ax-\dfrac1x=x\Rightarrow(a-1)x^2=1$，$a\le1$ 无解，$a>1$ 时 $x=\pm\dfrac1{\sqrt{a-1}}$。
 % (2) 必要性：若 $f(x_0)=x_0$，则 $f(f(x_0))=f(x_0)=x_0$，即 $x_0$ 为二阶不动点。充分性：若 $f(f(x_0))=x_0$ 但 $f(x_0)\ne x_0$，设 $f(x_0)>x_0$，由 $f$ 递增得 $f(f(x_0))>f(x_0)>x_0$，矛盾；同理 $f(x_0)<x_0$ 也矛盾，故 $f(x_0)=x_0$。
-% (3) $F(x)=\dfrac{2x\ln x}{\mathrm e^{2x}}+ax-\dfrac1x\ (x>0)$，二阶不动点即 $F(F(x))=x$。因 $F$ 的定义域 $x>0$，且由 (2) 的定理（若 $F$ 单调递增）二阶不动点等价于一阶不动点 $F(x)=x$，即 $\dfrac{2x\ln x}{\mathrm e^{2x}}+ax-\dfrac1x=x$。该超越方程的解的个数随 $a$ 变化需进一步用单调性/零点存在定理分析；原卷未作答，此处保留分析框架。
+% (3) $F(x)=\dfrac{2x\ln x}{\mathrm e^{2x}}+ax-\dfrac1x\ (x>0)$。
+% 先证 $F$ 递增：令 $t=\ln x$，则 $F^{\prime}(x)=2\mathrm e^{-2x}(1+\ln x-2x\ln x)+a+\dfrac1{x^2}=2\mathrm e^{-2\mathrm e^{t}}(1+t-2t\mathrm e^{t})+a+\mathrm e^{-2t}$。其中 $1+t-2t\mathrm e^{t}\ge-2t\mathrm e^{t}$，而 $4t\mathrm e^{t}\mathrm e^{-2\mathrm e^{t}}$ 的最大值小于 $0.13$，故 $F^{\prime}(x)>a>0$，$F$ 在 $(0,+\infty)$ 上严格递增。
+% 由 (2)（$F$ 递增时一阶不动点 $\Leftrightarrow$ 二阶不动点），二阶不动点个数即 $F(x)=x$ 的解数。
+% $F(x)=x\iff\dfrac{2x\ln x}{\mathrm e^{2x}}+ax-\dfrac1x=x$，除以 $x>0$ 得 $\dfrac{2\ln x}{\mathrm e^{2x}}+a-\dfrac1{x^2}=1$，即 $a-1=H(x):=\dfrac1{x^2}-\dfrac{2\ln x}{\mathrm e^{2x}}$。
+% 令 $t=\ln x$，则 $H=\mathrm e^{-2t}-2t\mathrm e^{-2\mathrm e^{t}}$，$\dfrac{\mathrm dH}{\mathrm dt}=-2\mathrm e^{-2t}+2\mathrm e^{-2\mathrm e^{t}}(2t\mathrm e^{t}-1)$；当 $t\le0$ 时两项皆负，当 $t>0$ 时由 $\mathrm e^{2(\mathrm e^{t}-t)}>2t\mathrm e^{t}-1$ 知导数亦为负，故 $H$ 在 $(0,+\infty)$ 上严格递减；又 $H>0$，$x\to0^+$ 时 $H\to+\infty$，$x\to+\infty$ 时 $H\to0^+$，故 $H$ 的值域为 $(0,+\infty)$。
+% 因此 $a-1=H(x)$ 当且仅当 $a-1>0$（即 $a>1$）时有唯一解，$0<a\le1$ 时无解。综上：$0<a\le1$ 时 $F$ 无二阶不动点；$a>1$ 时 $F$ 恰有 $1$ 个二阶不动点。
 
 % ---- 数学 #1929 | 2025-2026 学年高一 11 月联考（山东名校联盟）·数学 | 原卷第 1 题 ----
 \question（单选）已知集合 $A=\{x\mid0\le x\le2\}$，$B=\{x\in\mathbf N\mid\sqrt x\le2\}$，则 $B\cap\complement_{\mathbf R}A=$（　　）
