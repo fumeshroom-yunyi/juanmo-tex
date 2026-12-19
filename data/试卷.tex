@@ -27734,6 +27734,1220 @@ P & a & b & \dfrac12
 % ② $m\ge 4$：$g$ 在 $[0,4]$ 上递减，$g_{\max}=g(0)=1$，$g_{\min}=g(4)=17-8m$，极差 $8m-16\le8$ 得 $m\le3$，矛盾，无解。
 % ③ $0<m<4$：$g_{\min}=g(m)=1-m^2$。当 $0<m\le2$ 时 $g_{\max}=g(4)=17-8m$，由 $17-8m-(1-m^2)\le8$ 得 $m^2-8m+8\le0$，解得 $4-2\sqrt2\le m\le4+2\sqrt2$，结合得 $4-2\sqrt2\le m\le2$；当 $2<m<4$ 时 $g_{\max}=g(0)=1$，由 $1-(1-m^2)\le8$ 得 $m^2\le8$，即 $m\le2\sqrt2$，结合得 $2<m\le2\sqrt2$。合并得 $m\in[4-2\sqrt2,2\sqrt2]$。
 
+% ========== 来源：高一数学学科阶段训练（三新联考） ==========
+% 原卷印刷标题：高一数学学科阶段训练（高一数学 第 1~4 页，共 4 页）
+% 作者：碳酸锂；抖音笔记 7 张图：01~04 为题目页（原卷第 1~19 题），05~07 为红笔手写答案与解答。
+% 说明：本卷共 19 小题（单选 8×5 + 多选 3×6 + 填空 3×5 + 解答 4 题 = 150 分），全部录入。
+%       号段 #2292~#2310，按原卷第 1~19 题顺序连续编号。
+%       答案来源：第 1~14 题取自主观题首页红笔答案汇总（第 14 题红笔由 (-∞,17/16) 订正为 (1,17/16)）；
+%       第 15~19 题取红笔手写解答，红笔未写全或写错处独立推导并在解析中注明。
+
+% ---- 数学 #2292 | 高一数学学科阶段训练（三新联考）| 原卷第 1 题 ----
+\question（单选）函数 $f(x)=\lg(x-2)+\dfrac{1}{\sqrt{3-x}}$ 的定义域是
+\begin{choiceblock}
+\choice $(2,3)$
+\choice $(2,3]$
+\choice $[2,3)$
+\choice $[2,3]$
+\end{choiceblock}
+% 【答案】A
+% 【解析】对数要求 $x-2>0\Rightarrow x>2$；根式在分母要求 $3-x>0\Rightarrow x<3$。取交集得 $2<x<3$，即定义域为 $(2,3)$，选 A。B 错在含 $x=3$（分母为零），C、D 错在含 $x=2$（对数真数为零）。
+
+% ---- 数学 #2293 | 高一数学学科阶段训练（三新联考）| 原卷第 2 题 ----
+\question（单选）下列函数在定义域上为减函数的是
+\begin{choiceblock}
+\choice $y=\dfrac{1}{x}$
+\choice $y=x^{\frac{1}{2}}$
+\choice $y=\left(\dfrac{1}{2}\right)^{-x}$
+\choice $y=\ln\dfrac{1}{x}$
+\end{choiceblock}
+% 【答案】D
+% 【解析】$y=\ln\frac1x=-\ln x$，定义域 $(0,+\infty)$，因 $\ln x$ 递增，故 $-\ln x$ 在其定义域上递减，选 D。A 中 $y=\frac1x$ 在 $(-\infty,0)$、$(0,+\infty)$ 上分别递减，但在整个定义域上不是减函数（如 $-1<1$ 而 $f(-1)=-1<f(1)=1$）；B 中 $x^{1/2}$ 递增；C 中 $(\frac12)^{-x}=2^x$ 递增。
+
+% ---- 数学 #2294 | 高一数学学科阶段训练（三新联考）| 原卷第 3 题 ----
+\question（单选）已知区间 $D=(0,+\infty)$，命题 $p$：函数 $f(x)=x^a$ 在 $D$ 上单调递增，命题 $q$：函数 $g(x)=\log_a x$ 在 $D$ 上单调递增，则命题 $p$ 是命题 $q$ 的
+\begin{choiceblock}
+\choice 充分不必要条件
+\choice 必要不充分条件
+\choice 充要条件
+\choice 既不充分也不必要条件
+\end{choiceblock}
+% 【答案】B
+% 【解析】$p$ 真 $\iff a>0$；$q$ 真 $\iff a>1$（对数的底需 $a>0$ 且 $a\ne1$，递增要求 $a>1$）。由 $a>1$ 可推出 $a>0$，故 $q\Rightarrow p$；但 $a>0$ 推不出 $a>1$（如 $a=\frac12$）。所以 $p$ 是 $q$ 的必要不充分条件，选 B。
+
+% ---- 数学 #2295 | 高一数学学科阶段训练（三新联考）| 原卷第 4 题 ----
+\question（单选）已知函数 $f(x)=\begin{cases}g(x),&x\geq 0,\\ \log_2(1-x),&x<0,\end{cases}$ 若 $f(x)$ 为奇函数，则 $g(3)$ 的值是
+\begin{choiceblock}
+\choice $1$
+\choice $-1$
+\choice $2$
+\choice $-2$
+\end{choiceblock}
+% 【答案】D
+% 【解析】因 $f$ 为奇函数，$f(3)=-f(-3)$。而 $-3<0$，$f(-3)=\log_2(1-(-3))=\log_2 4=2$，又 $3\geq0$ 时 $f(3)=g(3)$，故 $g(3)=-2$，选 D。
+
+% ---- 数学 #2296 | 高一数学学科阶段训练（三新联考）| 原卷第 5 题 ----
+\question（单选）已知集合 $A=\{e^{-\ln 2},\log_2 3,\lg 100\}$，集合 $B=\{x\mid x^2-6ax+5a^2<0,\ a>0\}$，若 $A\cap B=A$，则实数 $a$ 的取值范围是
+\begin{choiceblock}
+\choice $\left(\dfrac{1}{2},\dfrac{2}{3}\right)$
+\choice $\left[\dfrac{1}{2},\dfrac{2}{3}\right]$
+\choice $\left(\dfrac{2}{5},\dfrac{1}{2}\right)$
+\choice $\left[\dfrac{2}{5},\dfrac{1}{2}\right]$
+\end{choiceblock}
+% 【答案】C
+% 【解析】$e^{-\ln 2}=\frac12$，$\lg 100=2$，$\log_2 3\in(\frac12,2)$，故 $A=\{\frac12,\log_2 3,2\}$。由 $x^2-6ax+5a^2=(x-a)(x-5a)<0$ 且 $a>0$ 得 $B=(a,5a)$。$A\cap B=A\iff A\subseteq B$，需 $a<\frac12$ 且 $5a>2$，即 $\frac25<a<\frac12$，选 C。端点 $a=\frac25$ 时 $5a=2\notin B$，$a=\frac12$ 时 $a=\frac12\notin B$，均不取。
+
+% ---- 数学 #2297 | 高一数学学科阶段训练（三新联考）| 原卷第 6 题 ----
+\question（单选）已知 $\left(\dfrac{1}{2}\right)^a=3$，$\log_{16}3=b$，则 $8^{4b-a}=$
+\begin{choiceblock}
+\choice $36$
+\choice $64$
+\choice $216$
+\choice $729$
+\end{choiceblock}
+% 【答案】D
+% 【解析】由 $(\frac12)^a=3$ 得 $2^{-a}=3$，即 $2^a=\frac13$；由 $\log_{16}3=b$ 得 $16^b=3$，即 $2^{4b}=3$。于是 $8^{4b-a}=2^{3(4b-a)}=\dfrac{(2^{4b})^3}{(2^a)^3}=\dfrac{3^3}{(1/3)^3}=27\times 27=729$，选 D。
+
+% ---- 数学 #2298 | 高一数学学科阶段训练（三新联考）| 原卷第 7 题 ----
+\question（单选）2026 年，低空经济加速进入城市生活，某平台在商圈试点无人机送餐，测算得第 $x$ 单配送的综合成本（单位：元）为 $f(x)=2+16\times\left(\dfrac{4}{5}\right)^{x-1}$，其中固定调度与设备折旧成本为 $2$ 元，其余成本随航线复用和路径优化逐单下降，则综合成本首次低于 $3$ 元时的配送单数是（参考数据：$\lg 2\approx 0.3010$）
+\begin{choiceblock}
+\choice $12$
+\choice $13$
+\choice $14$
+\choice $15$
+\end{choiceblock}
+% 【答案】C
+% 【解析】令 $2+16(\frac45)^{x-1}<3$，得 $(\frac45)^{x-1}<\frac1{16}$。两边取常用对数：$(x-1)\lg\frac45<-\lg 16=-4\lg 2$。由 $\lg\frac45=\lg 4-\lg 5=2\lg 2-(1-\lg 2)=3\lg 2-1\approx -0.0969<0$，得 $x-1>\dfrac{-4\lg 2}{3\lg 2-1}\approx\dfrac{-1.2040}{-0.0969}\approx 12.4$，故 $x>13.4$，最小整数 $x=14$，选 C。
+
+% ---- 数学 #2299 | 高一数学学科阶段训练（三新联考）| 原卷第 8 题 ----
+\question（单选）已知不等式 $\ln\left(e^{2x}+ke^x+4\right)\geq x+\ln 2$ 对任意 $x\in(0,1)$ 恒成立，则实数 $k$ 的最小值是
+\begin{choiceblock}
+\choice $2$
+\choice $-2$
+\choice $2e$
+\choice $-2e$
+\end{choiceblock}
+% 【答案】B
+% 【解析】不等式等价于 $e^{2x}+ke^x+4\geq 2e^x$，即 $k\geq 2-e^x-4e^{-x}$ 在 $(0,1)$ 恒成立。令 $t=e^x\in(1,e)$，则 $k\geq 2-\left(t+\frac4t\right)$ 恒成立。因 $t+\frac4t\geq 4$（当 $t=2\in(1,e)$ 取等），故 $2-(t+\frac4t)\leq -2$，最大值为 $-2$，所以 $k\geq -2$，最小值 $-2$，选 B。
+
+% ---- 数学 #2300 | 高一数学学科阶段训练（三新联考）| 原卷第 9 题 ----
+\question（多选）已知 $a>b>0$，$c\in R$，则下列一定成立的是
+\begin{choiceblock}
+\choice $a+\dfrac{1}{a}>b+\dfrac{1}{b}$
+\choice $\log_2\left(\dfrac{b}{a}+\dfrac{a}{b}\right)>1$
+\choice $(a-c)^3>(b-c)^3$
+\choice $a^c>b^c$
+\end{choiceblock}
+% 【答案】BC
+% 【解析】B：因 $a\ne b$ 且均为正，$\frac ba+\frac ab>2\sqrt{\frac ba\cdot\frac ab}=2$，故 $\log_2(\frac ba+\frac ab)>\log_2 2=1$，成立。C：$y=t^3$ 在 $\mathbb R$ 上严格递增，$a>b\Rightarrow a-c>b-c\Rightarrow (a-c)^3>(b-c)^3$，成立。A 反例：$a=\frac12,b=\frac14$ 时 $a+\frac1a=2.5$，$b+\frac1b=4.25$，不成立。D 反例：取 $c=-1$，则 $a^{-1}<b^{-1}$，不成立。故选 BC。
+
+% ---- 数学 #2301 | 高一数学学科阶段训练（三新联考）| 原卷第 10 题 ----
+\question（多选）已知函数 $f(x)=\ln\left(e^{ax}+1\right)+bx$ 为偶函数，则实数 $a,b$ 的值可能分别是
+\begin{choiceblock}
+\choice $-1,0$
+\choice $2,-1$
+\choice $2,1$
+\choice $-2e,e$
+\end{choiceblock}
+% 【答案】BD
+% 【解析】$f(-x)=\ln(e^{-ax}+1)-bx=\ln\frac{e^{ax}+1}{e^{ax}}-bx=\ln(e^{ax}+1)-ax-bx$。由 $f(-x)=f(x)$ 得 $-ax-bx=bx$，即 $a=-2b$（$x$ 任意）。检验：B 中 $a=2,b=-1$，$-2b=2=a$，成立；D 中 $a=-2e,b=e$，$-2b=-2e=a$，成立。A 中 $-2b=0\ne-1$，C 中 $-2b=-2\ne 2$，均不成立。故选 BD。
+
+% ---- 数学 #2302 | 高一数学学科阶段训练（三新联考）| 原卷第 11 题 ----
+\question（多选）已知 $a>0,b>0$，对任意 $x\in(2a,+\infty)$，不等式 $\left(e^{x+b-2}-1\right)\cdot\ln(x-2a)\geq 0$ 恒成立，则下列说法正确的是
+\begin{choiceblock}
+\choice 当 $a=\dfrac{1}{4}$ 时，$b=\dfrac{1}{2}$
+\choice $a^2-b^2$ 的最大值为 $\dfrac{1}{4}$
+\choice $9^a+3^b$ 的最小值为 $2\sqrt{3}$
+\choice $\dfrac{2}{a}+\dfrac{a}{b}$ 的最小值为 $4+2\sqrt{2}$
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】记 $u=x-2a>0$。当 $0<u<1$（即 $2a<x<2a+1$）时 $\ln u<0$，需 $e^{x+b-2}-1\leq0\iff x\leq 2-b$；当 $u>1$（$x>2a+1$）时 $\ln u>0$，需 $x\geq 2-b$。要恒成立必须两个零点重合：$2a+1=2-b$，即 $2a+b=1$（$a\in(0,\frac12),b=1-2a$）。A：$a=\frac14\Rightarrow b=\frac12$，成立。B：$a^2-b^2=a^2-(1-2a)^2=-3a^2+4a-1$ 在 $(0,\frac12)$ 上递增，上确界为 $\frac14$ 但在 $a=\frac12$（此时 $b=0$）才取到，区间内取不到，故无最大值 $\frac14$，错误。C：$9^a+3^b=3^{2a}+3^{1-2a}\geq 2\sqrt{3^{2a}\cdot 3^{1-2a}}=2\sqrt3$，当 $a=\frac14$ 取等，成立。D：在 $2a+b=1$ 下 $\frac2a+\frac ab\geq 4+2\sqrt2$（当 $a=\frac{4-\sqrt2}{7},b=\frac{2\sqrt2-1}{7}$ 取等），成立。故选 ACD。
+
+% ---- 数学 #2303 | 高一数学学科阶段训练（三新联考）| 原卷第 12 题 ----
+\question（填空）已知幂函数 $f(x)=ax^b$ 的图象过点 $(4,8)$，则 $a+b=$________。
+% 【答案】$\dfrac{5}{2}$
+% 【解析】幂函数要求系数 $a=1$，故 $f(x)=x^b$。过点 $(4,8)$ 得 $4^b=8$，即 $2^{2b}=2^3$，$b=\frac32$。所以 $a+b=1+\frac32=\frac52$。
+
+% ---- 数学 #2304 | 高一数学学科阶段训练（三新联考）| 原卷第 13 题 ----
+\question（填空）已知函数 $f(x)=\begin{cases}\ln(x+a),&x>0,\\ \left(\dfrac{1}{e}\right)^x-a,&x\leq 0,\end{cases}$ 在 $R$ 上存在最小值，则实数 $a$ 的取值范围是________。
+% 【答案】$[1,+\infty)$
+% 【解析】当 $x\leq0$ 时 $(\frac1e)^x=e^{-x}\geq 1$ 且递减，最小值在 $x=0$ 取到，为 $1-a$。当 $x>0$ 时需 $a>0$（否则 $\ln(x+a)$ 在 $x\to0^+$ 无定义/趋于 $-\infty$），此时 $\ln(x+a)$ 递增，下确界为 $\ln a$（取不到）。要使全局最小值存在，需这个下确界不小于已取到的 $1-a$，即 $\ln a\geq 1-a\iff \ln a+a-1\geq0$。令 $h(a)=\ln a+a-1$，$h(1)=0$ 且 $h$ 递增，故 $a\geq1$。答案 $[1,+\infty)$。
+
+% ---- 数学 #2305 | 高一数学学科阶段训练（三新联考）| 原卷第 14 题 ----
+\question（填空）已知函数 $f(x)=\log_2 x$，方程 $f(x+1)-2f(x+t)=2$ 总存在两个互不相同的实数解，则实数 $t$ 的取值范围为________。
+% 【答案】$\left(1,\dfrac{17}{16}\right)$
+% 【解析】方程化为 $\log_2(x+1)=2+2\log_2(x+t)=\log_2\bigl(4(x+t)^2\bigr)$，故 $x+1=4(x+t)^2$（需 $x+1>0,x+t>0$）。令 $u=x+t>0$，则 $x=u-t$，代入得 $4u^2-u+(t-1)=0$。需关于 $u$ 有两个不等正根：$\Delta=1-16(t-1)=17-16t>0\Rightarrow t<\frac{17}{16}$；两根之积 $\frac{t-1}{4}>0\Rightarrow t>1$；两根之和 $\frac14>0$ 自动满足。且由方程 $u-t+1=4u^2>0$ 保证 $x+1>0$。故 $t\in(1,\frac{17}{16})$。（红笔答案由 $(-∞,\frac{17}{16})$ 订正为此。）
+
+% ---- 数学 #2306 | 高一数学学科阶段训练（三新联考）| 原卷第 15 题 ----
+\question（本小题满分 13 分）已知幂函数 $f(x)=(m^2-m-5)x^{m-1}$ 在 $(0,+\infty)$ 上单调递增。
+\begin{enumerate}
+\item 求实数 $m$ 的值；
+\item 若 $n f(x)+x>4n+2$ 对任意 $x\in(0,1)$ 恒成立，求实数 $n$ 的取值范围。
+\end{enumerate}
+% 【答案】(1) $m=3$；(2) $n\in\left(-\infty,-\dfrac12\right]$
+% 【解析】(1) 幂函数要求 $m^2-m-5=1$，即 $m^2-m-6=0$，得 $m=3$ 或 $m=-2$；又在 $(0,+\infty)$ 上递增需指数 $m-1>0$，即 $m>1$，故 $m=3$，此时 $f(x)=x^2$。(2) 条件为 $nx^2+x-4n-2>0$ 对 $x\in(0,1)$ 恒成立。因式分解得 $nx^2+x-4n-2=(x-2)\bigl[n(x+2)+1\bigr]$。因 $x\in(0,1)$ 时 $x-2<0$，故需 $n(x+2)+1<0$，即 $n<-\dfrac{1}{x+2}$ 对所有 $x\in(0,1)$ 成立。而 $-\frac1{x+2}$ 在 $(0,1)$ 上递增，下确界为 $x\to0^+$ 时的 $-\frac12$（取不到），故须 $n\leq-\frac12$。验证 $n=-\frac12$ 时原式 $=\frac{x(2-x)}2>0$ 成立。（红笔此问作答被划去扣分，此处独立推导得正确结果。）
+
+% ---- 数学 #2307 | 高一数学学科阶段训练（三新联考）| 原卷第 16 题 ----
+\question（本小题满分 15 分）已知 $f(x)=ax^2-2x+a\ (a\in R)$。
+\begin{enumerate}
+\item 若函数 $g(x)=\sqrt{f(x)}$ 的值域为 $[0,+\infty)$，求实数 $a$ 的取值范围；
+\item 设函数 $h(x)=\lg\left[f(x)\right]$，若 $h(x)$ 在 $\left(0,\dfrac12\right]$ 上单调递减，求实数 $a$ 的取值范围。
+\end{enumerate}
+% 【答案】(1) $a\in[0,1]$；(2) $a\in\left(\dfrac{4}{5},2\right]$
+% 【解析】(1) $a=0$ 时 $f(x)=-2x$，在 $x\leq0$ 上 $f$ 取遍 $[0,+\infty)$，$\sqrt f$ 值域为 $[0,+\infty)$，成立；$a>0$ 时抛物线开口向上、无上界，需最小值 $f(\frac1a)=a-\frac1a\leq0\Rightarrow 0<a\leq1$；$a<0$ 时开口向下、有上界，$\sqrt f$ 值域不能到 $+\infty$，舍去。综上 $a\in[0,1]$。(2) 需 $f(x)>0$ 且 $f$ 在 $(0,\frac12]$ 上递减（因 $\lg$ 递增）。$a\leq0$ 时 $f(0)=a\leq0$，在 $x\to0^+$ 附近 $f<0$，舍去；$a>0$ 时对称轴 $x=\frac1a$，递减要求 $\frac1a\geq\frac12\Rightarrow a\leq2$，且需 $f(\frac12)=\frac a4-1+a=\frac{5a}{4}-1>0\Rightarrow a>\frac45$。综上 $a\in(\frac45,2]$。（红笔此问答案被划去扣分，此处独立推导得正确结果。）
+
+% ---- 数学 #2308 | 高一数学学科阶段训练（三新联考）| 原卷第 17 题 ----
+\question（本小题满分 15 分）已知定义在 $R$ 上的函数 $f(x)$，对任意 $x,y\in R$，都有 $f(x+y)+f(x-y)=2f(x)f(y)$，且 $f(x)$ 在区间 $[0,2]$ 上单调递减，$f(1)=\dfrac12$。
+\begin{enumerate}
+\item 求 $f(2)$ 的值；
+\item 证明：$f(x)$ 为偶函数；
+\item 当 $x\in[-2,1]$ 时，解不等式 $-\dfrac12\leq f(2^x)\leq\dfrac{\sqrt3}{2}$。
+\end{enumerate}
+% 【答案】(1) $f(2)=-\dfrac12$；(2) 见解析；(3) $x\in[-1,1]$
+% 【解析】(1) 取 $x=1,y=0$ 得 $2f(1)=2f(1)f(0)$，由 $f(1)=\frac12\ne0$ 得 $f(0)=1$；取 $x=y=1$ 得 $f(2)+f(0)=2f(1)^2=\frac12$，故 $f(2)=\frac12-1=-\frac12$。(2) 取 $x=0$ 得 $f(y)+f(-y)=2f(0)f(y)=2f(y)$，故 $f(-y)=f(y)$，$f$ 为偶函数。(3) 先求关键点：取 $x=y=\frac12$ 得 $f(1)+f(0)=2f(\frac12)^2\Rightarrow \frac12+1=2f(\frac12)^2\Rightarrow f(\frac12)=\frac{\sqrt3}{2}$（因 $f$ 在 $[0,2]$ 递减且 $f(\frac12)>f(1)>0$，取正值）。$f$ 偶且在 $[0,2]$ 递减，$f(2)=-\frac12$，$f(\frac12)=\frac{\sqrt3}{2}$。令 $t=2^x\in[\frac14,2]$：由 $f(t)\geq-\frac12=f(2)$ 且递减，自动成立（$t\leq2$）；由 $f(t)\leq\frac{\sqrt3}{2}=f(\frac12)$ 且递减，需 $t\geq\frac12$，即 $2^x\geq\frac12\Rightarrow x\geq-1$。结合 $x\in[-2,1]$ 得 $x\in[-1,1]$。（红笔此问仅写出 $x\leq1$、未用上界，此处补全推导。）
+
+% ---- 数学 #2309 | 高一数学学科阶段训练（三新联考）| 原卷第 18 题 ----
+\question（本小题满分 17 分）已知定义在 $R$ 上的函数 $f(x)$ 为偶函数，$g(x)$ 为奇函数，且满足 $f(x)+g(x)=2^{x+1}$。
+\begin{enumerate}
+\item 求 $f(x),g(x)$ 的解析式；
+\item 若 $f(2x)>a\,g(x)$ 在 $x\in(1,+\infty)$ 上恒成立，求实数 $a$ 的取值范围；
+\item 设函数 $F(x)=\dfrac{g(x)}{f(x)}$，解关于 $x$ 的不等式 $F(1-2\log_2 x)+F(3\log_2 x-1)+\log_2 x\leq 0$。
+\end{enumerate}
+% 【答案】(1) $f(x)=2^x+2^{-x},\ g(x)=2^x-2^{-x}$；(2) $a\leq\dfrac{17}{6}$；(3) $x\in(0,1]$
+% 【解析】(1) 以 $-x$ 代 $x$ 得 $f(x)-g(x)=2^{-x+1}$，与原式联立：$f(x)=\frac{2^{x+1}+2^{-x+1}}2=2^x+2^{-x}$，$g(x)=\frac{2^{x+1}-2^{-x+1}}2=2^x-2^{-x}$。(2) $f(2x)=2^{2x}+2^{-2x}=(2^x-2^{-x})^2+2$。令 $t=g(x)=2^x-2^{-x}$，$x>1$ 时 $t>\frac32$，不等式化为 $t^2+2>at\iff a<t+\frac2t$。函数 $y=t+\frac2t$ 在 $(\sqrt2,+\infty)$ 递增，故在 $(\frac32,+\infty)$ 上下确界为 $\frac32+\frac43=\frac{17}{6}$（取不到），从而 $a\leq\frac{17}{6}$。(3) $F(x)=\frac{2^x-2^{-x}}{2^x+2^{-x}}=\frac{2^{2x}-1}{2^{2x}+1}$，为奇函数且严格递增。令 $H(t)=F(t)+t$，则 $H$ 为奇函数且严格递增。设 $u=\log_2 x$（$x>0$），原不等式两边注意 $(1-2u)+(3u-1)=u$，化为 $H(1-2u)+H(3u-1)\leq0\iff H(1-2u)\leq -H(3u-1)=H(1-3u)\iff 1-2u\leq 1-3u\iff u\leq0\iff 0<x\leq1$。（红笔此问未写出解答，此处独立推导。）
+
+% ---- 数学 #2310 | 高一数学学科阶段训练（三新联考）| 原卷第 19 题 ----
+\question（本小题满分 17 分）已知函数 $f(x)$ 的定义域为 $R$，设 $a\in R$，对非空实数集 $A\subseteq R$，记 $\Gamma(A)=\{f(x)\mid x\in A\}$，$2a-A=\{2a-x\mid x\in A\}$。若对任意非空实数集 $A\subseteq R$，都有 $\Gamma(A)=\Gamma(2a-A)$，则称函数 $f(x)$ 具有“$a-$对称性质”。
+\begin{enumerate}
+\item 判断函数 $f_1(x)=x^2+1$ 与 $f_2(x)=2^x$ 是否具有“$a-$对称性质”，若具有，求出所有满足条件的实数 $a$ 的值；
+\item 证明：函数 $f(x)$ 具有“$a-$对称性质”的充要条件是 $f(a+x)=f(a-x)$ 对任意 $x\in R$ 恒成立；
+\item 已知函数 $g(x)$ 具有“$0-$对称性质”，且当 $x\geq0$ 时，$g(x)=x^2-2x+3$。设函数 $h(x)=b^x-b^{-x}\ (b>1)$。若对任意 $x_1\in[-1,2]$，都存在 $x_2\in[0,\log_b(b^2+1)]$，使得 $g(x_1)\leq h(x_2)$，求实数 $b$ 的取值范围。
+\end{enumerate}
+% 【答案】(1) $f_1$ 具有，$a=0$；$f_2$ 不具有；(2) 见解析；(3) $b\geq\sqrt{\dfrac{1+\sqrt{13}}{2}}$
+% 【解析】(1) 取单点集 $A=\{x\}$ 知需 $f(x)=f(2a-x)$。对 $f_1(x)=x^2+1$，$a=0$ 时 $f_1(-x)=f_1(x)$，成立；若 $a\ne0$，由 $x^2=(2a-x)^2$ 仅得 $x=a$，不能对所有 $x$ 成立，故只有 $a=0$。对 $f_2(x)=2^x$，由 $2^x=2^{2a-x}$ 仅得 $x=a$，不能对所有 $x$ 成立，故 $f_2$ 不具有。(2) 充分性：若 $f(a+x)=f(a-x)$ 即 $f(x)=f(2a-x)$，则 $\Gamma(2a-A)=\{f(2a-x)\mid x\in A\}=\{f(x)\mid x\in A\}=\Gamma(A)$。必要性：取 $A=\{a+x\}$，则 $2a-A=\{a-x\}$，由 $\Gamma(A)=\Gamma(2a-A)$ 得单元素集合相等，即 $f(a+x)=f(a-x)$。(3) $g$ 具“$0-$对称性质”即 $g$ 为偶函数；当 $x<0$ 时 $g(x)=g(-x)=x^2+2x+3$。$g$ 在 $[-1,2]$ 上最大值为 $g(0)=g(2)=3$。$h(x)=b^x-b^{-x}$ 递增，在 $[0,\log_b(b^2+1)]$ 上最大值为 $h(\log_b(b^2+1))=(b^2+1)-\dfrac1{b^2+1}$。条件等价于 $3\leq (b^2+1)-\dfrac1{b^2+1}$。令 $t=b^2+1>2$，则 $3\leq t-\frac1t\iff t^2-3t-1\geq0\iff t\geq\frac{3+\sqrt{13}}2$，故 $b^2\geq\frac{1+\sqrt{13}}2$，即 $b\geq\sqrt{\frac{1+\sqrt{13}}2}$。
+
+% ========== 来源：2026届"皖南八校"高三第一次大联考 数学 ==========
+% 原卷印刷标题：2026届"皖南八校"高三第一次大联考（数学试题 第 1~8 页，共 8 页）；页眉命题范围：集合与逻辑、不等式、函数与导数、三角函数、解三角形。
+% 作者：渝宝；抖音笔记 8 张图：01~03 为题目页（原卷第 1~11 题），04~08 为带详细解析的答案页（含第 12~19 题）。
+% 说明：本卷共 19 小题（单选 8×5 + 多选 3×6 + 填空 3×5 + 解答 4 题 = 150 分），全部录入。
+%       号段 #2311~#2329，按原卷第 1~19 题顺序连续编号。
+%       答案与解析来源：全部取自卷面印刷的【答案】【解析】（答案页），未自推。
+%       题图：仅原卷第 7 题含几何图形（二倍角"终极优雅"无字证明图），按 R24 自绘，见 draw_note55.py。
+%       注：任务描述称"第三次联考"，卷面实际印刷为"第一次大联考"，此处以卷面为准。
+
+% ---- 数学 #2311 | 2026届"皖南八校"高三第一次大联考 | 原卷第 1 题 ----
+\question（单选）已知命题 $p:\forall x>0$, 总有 $x(x+2)>2$, 则命题 $p$ 的否定为
+\begin{choiceblock}
+\choice $\exists x_0>0$, 使得 $x_0(x_0+2)\leqslant 2$
+\choice $\exists x_0\leqslant 0$, 使得 $x_0(x_0+2)\leqslant 2$
+\choice $\forall x>0$, 总有 $x(x+2)\leqslant 2$
+\choice $\forall x\leqslant 0$, 总有 $x(x+2)\leqslant 2$
+\end{choiceblock}
+% 【答案】A
+% 【解析】全称命题的否定规则为：全称命题 $p:\forall x\in M,p(x)$, 其否定 $\neg p:\exists x_0\in M,\neg p(x_0)$。故命题 $p$ 的否定是 $\exists x_0>0$, 使得 $x_0(x_0+2)\leqslant 2$, 选 A。
+
+% ---- 数学 #2312 | 2026届"皖南八校"高三第一次大联考 | 原卷第 2 题 ----
+\question（单选）已知全集为 $R$, 集合 $A=\{x\mid -\sqrt{2}\leqslant x\leqslant\sqrt{2}\}$, 集合 $B=\{x\mid x^2-4>0\}$, 则下列关系正确的是
+\begin{choiceblock}
+\choice $A\subseteq B$
+\choice $B\subseteq A$
+\choice $\complement_R A\subseteq B$
+\choice $A\subseteq\complement_R B$
+\end{choiceblock}
+% 【答案】D
+% 【解析】$A=[-\sqrt{2},\sqrt{2}]$, $B=\{x\mid x^2-4>0\}=(-\infty,-2)\cup(2,+\infty)$, $\complement_R A=(-\infty,-\sqrt{2})\cup(\sqrt{2},+\infty)$, $\complement_R B=[-2,2]$。因 $[-\sqrt{2},\sqrt{2}]\subseteq[-2,2]$, 故 $A\subseteq\complement_R B$, 选 D。
+
+% ---- 数学 #2313 | 2026届"皖南八校"高三第一次大联考 | 原卷第 3 题 ----
+\question（单选）若直线 $y=\dfrac{x}{\mathrm{e}}+a$ 与曲线 $y=\ln x+1$ 相切, 则实数 $a$ 的值为
+\begin{choiceblock}
+\choice $0$
+\choice $1$
+\choice $\dfrac{1}{\mathrm{e}}$
+\choice $\mathrm{e}$
+\end{choiceblock}
+% 【答案】B
+% 【解析】由 $y=\ln x+1$ 得 $y'=\dfrac1x$。设切点 $(x_0,y_0)$, 由相切得 $\dfrac1{x_0}=\dfrac1{\mathrm{e}}$, 故 $x_0=\mathrm{e}$, 代入得 $\dfrac{\mathrm{e}}{\mathrm{e}}+a=\ln\mathrm{e}+1$, 即 $a=1$, 选 B。
+
+% ---- 数学 #2314 | 2026届"皖南八校"高三第一次大联考 | 原卷第 4 题 ----
+\question（单选）在 $\triangle ABC$ 中, 角 $A,B,C$ 的对边分别是 $a,b,c$。若 $a=7$, $b=8$, $\cos C=\dfrac{13}{14}$, 则 $A=$
+\begin{choiceblock}
+\choice $\dfrac{\pi}{6}$
+\choice $\dfrac{\pi}{4}$
+\choice $\dfrac{\pi}{3}$
+\choice $\dfrac{\pi}{2}$
+\end{choiceblock}
+% 【答案】C
+% 【解析】由余弦定理 $c^2=a^2+b^2-2ab\cos C=49+64-2\times7\times8\times\dfrac{13}{14}=9$, 故 $c=3$。于是 $\cos A=\dfrac{b^2+c^2-a^2}{2bc}=\dfrac{64+9-49}{2\times8\times3}=\dfrac12$, 又 $0<A<\pi$, 故 $A=\dfrac{\pi}{3}$, 选 C。
+
+% ---- 数学 #2315 | 2026届"皖南八校"高三第一次大联考 | 原卷第 5 题 ----
+\question（单选）已知点 $\left(\dfrac12,\dfrac18\right)$ 在幂函数 $f(x)=x^\alpha$ 的图象上, 则函数 $h(x)=f(x)+\lg x-18$ 的零点所在区间为
+\begin{choiceblock}
+\choice $(1.5,2)$
+\choice $(2,2.5)$
+\choice $(2.5,3)$
+\choice $(3,3.5)$
+\end{choiceblock}
+% 【答案】C
+% 【解析】由 $\left(\dfrac12\right)^\alpha=\dfrac18$ 得 $\alpha=3$, 故 $f(x)=x^3$, $h(x)=x^3+\lg x-18$。$y=\lg x$ 与 $y=x^3$ 在 $(0,+\infty)$ 上都递增, 故 $h(x)$ 在 $(0,+\infty)$ 上单调递增。$h(2.5)=\lg 2.5+(2.5)^3-18=\lg 2.5-2.375<0$（$\lg 2.5<1$）; $h(3)=\lg 3+3^3-18=\lg 3+9>0$。由单调性与零点存在定理, 零点在 $(2.5,3)$, 选 C。
+
+% ---- 数学 #2316 | 2026届"皖南八校"高三第一次大联考 | 原卷第 6 题 ----
+\question（单选）设 $y=f(x)$ 是定义在 $R$ 上的函数, 若 $y=f(x)+x^2$ 是奇函数, $y=f(x)+2^x$ 是偶函数, 则 $f(-1)$ 的值为
+\begin{choiceblock}
+\choice $-\dfrac14$
+\choice $-\dfrac74$
+\choice $\dfrac14$
+\choice $\dfrac74$
+\end{choiceblock}
+% 【答案】A
+% 【解析】由奇函数得 $f(-1)+1=-[f(1)+1]$, 由偶函数得 $f(-1)+2^{-1}=f(1)+2$, 即 $\begin{cases}f(-1)+1=-1-f(1),\\ f(-1)+\frac12=f(1)+2.\end{cases}$ 两式相加消去 $f(1)$：$2f(-1)+\dfrac32=1$, 解得 $f(-1)=-\dfrac14$, 选 A。
+
+% ---- 数学 #2317 | 2026届"皖南八校"高三第一次大联考 | 原卷第 7 题 ----
+\question（单选）数学家威廉·邓纳姆认为"终极优雅"是"无言的证明", 即通过一个直观、精巧的图示就能完整传达数学定理的证明。如图所示正是数学家所达到的"终极优雅", 该图（四边形 $ABCD$ 为矩形）完美地展示并证明了正弦和余弦的二倍角公式, 通过推导可知 $\dfrac{DE}{AB}=$
+\begin{choiceblock}
+\choice $\sin x$
+\choice $\tan x$
+\choice $\tan^2 x-1$
+\choice $1-\tan^2 x$
+\end{choiceblock}
+\begin{center}
+  \includegraphics[width=8.10cm]{图/数学-2317题图.png}
+\end{center}
+% 【答案】D
+% 【解析】$\angle DEA=2x$, 在 $\triangle ADE$ 中得 $DE=\cos 2x$（取 $AE=1$）; 又易知 $\dfrac{AB}{AF}=\dfrac{AF}{AE}=\cos x$, 得 $AB=\cos^2 x$。故 $\dfrac{DE}{AB}=\dfrac{\cos 2x}{\cos^2 x}=\dfrac{\cos^2x-\sin^2x}{\cos^2x}=1-\tan^2 x$, 选 D。
+
+% ---- 数学 #2318 | 2026届"皖南八校"高三第一次大联考 | 原卷第 8 题 ----
+\question（单选）已知关于 $x$ 的不等式 $a\leqslant 2ax|x-b|\leqslant b$, 其中 $a\neq 0$, 且 $b>0$, 若该不等式的解集为 $\{x\mid a\leqslant x\leqslant 2b\}$, 则 $b$ 的值为
+\begin{choiceblock}
+\choice $\dfrac12$
+\choice $1$
+\choice $\sqrt{2}$
+\choice $2$
+\end{choiceblock}
+% 【答案】A
+% 【解析】令 $f(x)=2ax|x-b|=\begin{cases}2ax(x-b),&x\geqslant b,\\ -2ax(x-b),&x<b.\end{cases}$ 要使 $a\leqslant f(x)\leqslant b$ 的解集为 $\{x\mid a\leqslant x\leqslant 2b\}$：当 $a<0$ 时（如图 1）, 需 $\begin{cases}f(a)=b,\\ f(2b)=a,\end{cases}$ 即 $\begin{cases}-2a^2(a-b)=b,\\ 2a\cdot 2b(2b-b)=a,\end{cases}$ 由第二式 $4ab^2=a$ 且 $a\neq0$ 得 $b^2=\dfrac14$, 又 $b>0$, 故 $b=\dfrac12$; 当 $a>0$ 时（如图 2）, 无法满足解集为 $\{x\mid a\leqslant x\leqslant 2b\}$, 舍去。故选 A。
+
+% ---- 数学 #2319 | 2026届"皖南八校"高三第一次大联考 | 原卷第 9 题 ----
+\question（多选）若 $a,b\in R$, 则 "$a^3<b^3$" 的一个充分不必要条件是
+\begin{choiceblock}
+\choice $a<b$
+\choice $\sqrt{b-a}>1$
+\choice $a^2<b^2$
+\choice $0<\dfrac1b<\dfrac1a$
+\end{choiceblock}
+% 【答案】BD
+% 【解析】$a^3<b^3\iff a<b$, 故 "$a<b$" 是充要条件, A 错误。由 $\sqrt{b-a}>1$ 得 $b>a+1>a$, 能推出 $a<b$, 反之不成立, 故 B 是充分不必要条件, 正确。若 $a=1,b=-2$, $a^2<b^2$ 但 $a^3<b^3$ 不成立, 充分性不成立; 若 $a=-2,b=-1$, $a^3<b^3$ 但 $a^2<b^2$ 不成立, 必要性不成立, 故 C 既不充分也不必要, 错误。$0<\dfrac1b<\dfrac1a\iff 0<a<b$, 能推出 $a^3<b^3$, 反之不成立, 故 D 是充分不必要条件, 正确。选 BD。
+
+% ---- 数学 #2320 | 2026届"皖南八校"高三第一次大联考 | 原卷第 10 题 ----
+\question（多选）已知函数 $f(x)=\sin(2x+\varphi)$ 是偶函数, 设函数 $g(x)=\sin(2x+\varphi)+\sin(2x+2\varphi)$, 则下列说法正确的是
+\begin{choiceblock}
+\choice $\varphi=\dfrac{\pi}{2}+k\pi\ (k\in Z)$
+\choice $f(x)$ 在区间 $\left(0,\dfrac{\pi}{8}\right)$ 上单调递增
+\choice $g(x)$ 的值域是 $[-\sqrt{2},\sqrt{2}]$
+\choice $g(x)$ 在区间 $\left(-\dfrac{\pi}{8},\dfrac{\pi}{8}\right)$ 上单调递减
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：$f(x)$ 为偶函数, 图象关于 $y$ 轴对称, 故 $2\times0+\varphi=\dfrac\pi2+k\pi$, 即 $\varphi=\dfrac\pi2+k\pi\ (k\in Z)$, 正确。B：$f(x)=\sin\left(2x+\dfrac\pi2+k\pi\right)$, 当 $k=2m$ 时 $f(x)=\cos 2x$, 当 $k=2m+1$ 时 $f(x)=-\cos 2x$, 故 $f(x)$ 在 $\left(0,\dfrac\pi8\right)$ 上可能递增也可能递减, 错误。C：由 A 得 $g(x)=\sin\left(2x+\dfrac\pi2+k\pi\right)+\sin(2x+\pi+2k\pi)=\pm\cos 2x\mp\sin 2x$, 故值域为 $[-\sqrt2,\sqrt2]$, 正确。D：$g(x)=\pm(\cos 2x-\sin 2x)$, 可化为 $\pm\sqrt2\cos\left(2x+\dfrac\pi4\right)$ 型, 在 $\left(-\dfrac\pi8,\dfrac\pi8\right)$ 上单调递减, 正确。选 ACD。
+
+% ---- 数学 #2321 | 2026届"皖南八校"高三第一次大联考 | 原卷第 11 题 ----
+\question（多选）已知正实数 $a,b,c$ 满足 $a^2+b^2+ab=4$, $b^2+3c^2=\dfrac13a^2+c^2+ac=1$, 则下列选项正确的是
+\begin{choiceblock}
+\choice $ab>\dfrac43$
+\choice $b+\sqrt3c<\sqrt2$
+\choice $a=6c$
+\choice $ab+2bc+ac=2$
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】A：由 $4=a^2+b^2+ab\geqslant 2ab+ab=3ab$ 得 $ab\leqslant\dfrac43$, 当且仅当 $a=b=\dfrac{2\sqrt3}{3}$ 时取等; 代入 $b^2+3c^2=1$ 得 $\dfrac43+3c^2=1$ 无解, 故等号不成立, $ab<\dfrac43$, A 错误。B：由 $b^2+3c^2=1\geqslant\dfrac{(b+\sqrt3c)^2}{2}$ 得 $b+\sqrt3c\leqslant\sqrt2$, 等号需 $b=\sqrt3c$, 结合条件验证不能同时成立, 故 $b+\sqrt3c<\sqrt2$, B 正确。C、D：由 $a^2+b^2+ab=4$（可写作 $a^2+b^2-2ab\cos120^\circ=4$）, $b^2+3c^2=1$, $\dfrac13a^2+c^2+ac=1$（即 $a^2+3c^2+3ac=3$）, 构造几何图形（余弦定理模型）, 可推得 $a=6c$ 与 $ab+2bc+ac=2$, C、D 正确。选 BCD。
+
+% ---- 数学 #2322 | 2026届"皖南八校"高三第一次大联考 | 原卷第 12 题 ----
+\question（填空）已知 $x,y$ 均为正数, 满足 $\dfrac1x+\dfrac4y=1$, 则 $4x+y$ 的最小值为 ______。
+% 【答案】16
+% 【解析】$4x+y=(4x+y)\left(\dfrac1x+\dfrac4y\right)=4+\dfrac{16x}{y}+\dfrac{y}{x}+4=8+\dfrac{16x}{y}+\dfrac{y}{x}\geqslant 8+2\sqrt{\dfrac{16x}{y}\cdot\dfrac{y}{x}}=8+8=16$, 当且仅当 $\dfrac{16x}{y}=\dfrac{y}{x}$ 即 $y=4x$, 结合 $\dfrac1x+\dfrac4y=1$ 得 $x=2,y=8$ 时取等。故最小值为 16。
+
+% ---- 数学 #2323 | 2026届"皖南八校"高三第一次大联考 | 原卷第 13 题 ----
+\question（填空）已知角 $\alpha$ 满足 $(\sin15^\circ-\cos15^\circ)\sin\alpha=(\sin15^\circ+\cos15^\circ)\cos\alpha$, 则 $\tan\alpha=$ ______。
+% 【答案】$-\sqrt3$
+% 【解析】易知 $\sin15^\circ-\cos15^\circ\neq0$, 故 $\tan\alpha=\dfrac{\sin15^\circ+\cos15^\circ}{\sin15^\circ-\cos15^\circ}=\dfrac{\tan15^\circ+1}{\tan15^\circ-1}=-\dfrac{\tan15^\circ+\tan45^\circ}{1-\tan45^\circ\tan15^\circ}=-\tan(15^\circ+45^\circ)=-\tan60^\circ=-\sqrt3$。
+
+% ---- 数学 #2324 | 2026届"皖南八校"高三第一次大联考 | 原卷第 14 题 ----
+\question（填空）已知点 $P(x,y)$ 满足 $\mathrm{e}^{2x-y-1}-\ln(2x-y)\leqslant 1$, $Q$ 是函数 $y=2\mathrm{e}^x$ 图象上任意一点, 则 $|PQ|$ 的最小值为 ______。
+% 【答案】$\dfrac{3\sqrt5}{5}$
+% 【解析】设 $2x-y=t\ (t>0)$, 不等式化为 $\mathrm{e}^{t-1}-\ln t-1\leqslant0$。令 $f(t)=\mathrm{e}^{t-1}-\ln t-1$, $f'(t)=\mathrm{e}^{t-1}-\dfrac1t$, 知 $f(t)\geqslant f(1)=0$, 故只有 $t=1$, 即点 $P$ 满足 $2x-y=1$。设与 $y=2\mathrm{e}^x$ 相切且与 $2x-y-1=0$ 平行的切线：由 $y'=2\mathrm{e}^x=2$ 得切点横坐标 $x=0$, 切点为 $(0,2)$。该点到直线 $2x-y-1=0$ 的距离 $d=\dfrac{|2\times0-2-1|}{\sqrt{2^2+(-1)^2}}=\dfrac{3}{\sqrt5}=\dfrac{3\sqrt5}{5}$, 即 $|PQ|$ 的最小值为 $\dfrac{3\sqrt5}{5}$。
+
+% ---- 数学 #2325 | 2026届"皖南八校"高三第一次大联考 | 原卷第 15 题 ----
+\question（本小题满分 13 分）已知函数 $f(x)=2^{2x^2-mx+1}\ (m>0)$ 的最小值为 $\dfrac12$。
+\begin{enumerate}
+\item 求 $m$ 的值;
+\item 已知正实数 $a,b,c$ 均不等于 $1$, 且 $\log_b a,\log_c a$ 是方程 $f(x)=1$ 的两个根, 求 $\log_a bc$ 的值。
+\end{enumerate}
+% 【答案】(1) $m=4$; (2) $\log_a bc=4$
+% 【解析】(1) $f(x)=2^{2\left(x-\frac m4\right)^2-\frac{m^2}{8}+1}$, 当 $x=\dfrac m4$ 时取最小值 $2^{-\frac{m^2}{8}+1}=\dfrac12=2^{-1}$, 得 $-\dfrac{m^2}{8}+1=-1$, $m^2=16$, 又 $m>0$, 故 $m=4$。
+% (2) 由 $f(x)=1$ 得 $2x^2-4x+1=0$, 两根为 $\log_b a,\log_c a$, 故 $\log_b a+\log_c a=2$, $\log_b a\cdot\log_c a=\dfrac12$。于是 $\dfrac1{\log_a b}+\dfrac1{\log_a c}=2$, 即 $\log_a c+\log_a b=2\log_a b\log_a c=2\times2=4$, 故 $\log_a bc=\log_a b+\log_a c=4$。
+
+% ---- 数学 #2326 | 2026届"皖南八校"高三第一次大联考 | 原卷第 16 题 ----
+\question（本小题满分 15 分）已知函数 $f(x)=\sqrt6\sin\dfrac{\omega x}{2}\cos\dfrac{\omega x}{2}+\dfrac{\sqrt2}{2}\cos\omega x\ (\omega>0)$ 的最小正周期为 $\pi$。
+\begin{enumerate}
+\item 求 $\omega$ 的值及函数 $f(x)$ 的对称中心;
+\item 将函数 $f(x)$ 的图象向右平移 $\dfrac{5\pi}{24}$ 个单位长度后, 再将所得图象上所有点的横坐标变为原来的 $2$ 倍, 得到函数 $g(x)$ 的图象, 求函数 $y=g(x)+\sin 2x$ 在 $[0,\pi]$ 上的最小值。
+\end{enumerate}
+% 【答案】(1) $\omega=2$, 对称中心为 $\left(\dfrac{k\pi}{2}-\dfrac{\pi}{12},0\right)\ (k\in Z)$; (2) 最小值为 $-1$
+% 【解析】(1) $f(x)=\dfrac{\sqrt6}{2}\sin\omega x+\dfrac{\sqrt2}{2}\cos\omega x=\sqrt2\sin\left(\omega x+\dfrac\pi6\right)$。最小正周期 $\dfrac{2\pi}{\omega}=\pi$, 故 $\omega=2$, $f(x)=\sqrt2\sin\left(2x+\dfrac\pi6\right)$。令 $2x+\dfrac\pi6=k\pi\ (k\in Z)$, 得 $x=\dfrac{k\pi}{2}-\dfrac\pi{12}$, 故对称中心为 $\left(\dfrac{k\pi}{2}-\dfrac\pi{12},0\right)\ (k\in Z)$。
+% (2) 右移 $\dfrac{5\pi}{24}$ 得 $y=\sqrt2\sin\left(2\left(x-\dfrac{5\pi}{24}\right)+\dfrac\pi6\right)=\sqrt2\sin\left(2x-\dfrac\pi4\right)$; 横坐标变为原来 $2$ 倍得 $g(x)=\sqrt2\sin\left(x-\dfrac\pi4\right)$。故 $y=\sqrt2\sin\left(x-\dfrac\pi4\right)+\sin2x=\sin x-\cos x+2\sin x\cos x=\sin x-\cos x+1-(\sin x-\cos x)^2$。令 $t=\sin x-\cos x=\sqrt2\sin\left(x-\dfrac\pi4\right)$, $x\in[0,\pi]$ 时 $t\in[-1,\sqrt2]$, 则 $y=-t^2+t+1=-\left(t-\dfrac12\right)^2+\dfrac54$。当 $t=-1$ 时取最小值 $y=-1-1+1=-1$。
+
+% ---- 数学 #2327 | 2026届"皖南八校"高三第一次大联考 | 原卷第 17 题 ----
+\question（本小题满分 15 分）已知函数 $f(x)=a\mathrm{e}^x-\mathrm{e}^{-x}-(a+1)x-1\ (a\in R)$。
+\begin{enumerate}
+\item 当 $a=0$ 时, 求函数 $f(x)$ 的最大值;
+\item 当 $a>0$ 时, 讨论函数 $f(x)$ 的单调性;
+\item 若函数 $f(x)$ 的图象关于点 $(0,t)$ 中心对称, 求实数 $t$ 的值。
+\end{enumerate}
+% 【答案】(1) 最大值为 $-2$; (2) 当 $a\in(0,1)$ 时, $f(x)$ 在 $(-\infty,0)$, $(-\ln a,+\infty)$ 上单调递增, 在 $(0,-\ln a)$ 上单调递减; 当 $a=1$ 时, $f(x)$ 在 $R$ 上单调递增; 当 $a\in(1,+\infty)$ 时, $f(x)$ 在 $(-\infty,-\ln a)$, $(0,+\infty)$ 上单调递增, 在 $(-\ln a,0)$ 上单调递减; (3) $t=-1$
+% 【解析】(1) 当 $a=0$ 时, $f(x)=-\dfrac1{\mathrm{e}^x}-x-1$, $f'(x)=\dfrac1{\mathrm{e}^x}-1$。当 $x<0$ 时 $f'(x)>0$, $f(x)$ 递增; 当 $x>0$ 时 $f'(x)<0$, $f(x)$ 递减。故 $f(x)$ 在 $x=0$ 处取最大值 $f(0)=-2$。
+% (2) $f'(x)=a\mathrm{e}^x+\dfrac1{\mathrm{e}^x}-(a+1)=\dfrac{(a\mathrm{e}^x-1)(\mathrm{e}^x-1)}{\mathrm{e}^x}$, 令 $f'(x)=0$ 得 $x=0$ 或 $x=-\ln a$。当 $a\in(0,1)$ 时 $-\ln a>0$, $f'(x)>0$ 得 $x<0$ 或 $x>-\ln a$, $f'(x)<0$ 得 $0<x<-\ln a$, 故在 $(-\infty,0)$, $(-\ln a,+\infty)$ 递增, 在 $(0,-\ln a)$ 递减; 当 $a=1$ 时 $f'(x)\geqslant0$, $f(x)$ 在 $R$ 上递增; 当 $a>1$ 时 $-\ln a<0$, $f'(x)>0$ 得 $x<-\ln a$ 或 $x>0$, $f'(x)<0$ 得 $-\ln a<x<0$, 故在 $(-\infty,-\ln a)$, $(0,+\infty)$ 递增, 在 $(-\ln a,0)$ 递减。
+% (3) $y=f(x)-t$ 定义域为 $R$ 且关于 $(0,0)$ 中心对称, 则 $f(0)-t=0$, 即 $t=a-2$, 且 $y=f(x)-t$ 为奇函数, 故 $f(-x)+f(x)-2t=0$。整理得 $\dfrac{a-1}{\mathrm{e}^x}+(a-1)\mathrm{e}^x-2-2t=0$, 代入 $t=a-2$ 得 $(a-1)\left(\dfrac1{\mathrm{e}^x}+\mathrm{e}^x-2\right)=0$。因 $\dfrac1{\mathrm{e}^x}+\mathrm{e}^x-2\geqslant0$ 且不恒为 $0$, 故 $a-1=0$, 即 $a=1$, 从而 $t=a-2=-1$。
+
+% ---- 数学 #2328 | 2026届"皖南八校"高三第一次大联考 | 原卷第 18 题 ----
+\question（本小题满分 17 分）在 $\triangle ABC$ 中, 角 $A,B,C$ 的对边分别为 $a,b,c$, 满足 $2a\cos B=b+2c$, 点 $D$ 是 $BC$ 上的一动点, 且 $AD=1$。
+\begin{enumerate}
+\item 求角 $A$ 的大小;
+\item 若 $AD$ 为 $BC$ 边上的高, 且 $a=\dfrac{\sqrt6}{2}c$, 求 $\triangle ABC$ 的面积;
+\item 若 $AD$ 为 $\angle BAC$ 的角平分线, 求 $2a\sin A+3b\sin B+3c\sin C$ 的最小值。
+\end{enumerate}
+% 【答案】(1) $A=\dfrac{2\pi}{3}$; (2) $S_{\triangle ABC}=\dfrac{3+\sqrt3}{2}$; (3) 最小值为 $12$
+% 【解析】(1) 由正弦定理, $2\sin A\cos B=\sin B+2\sin C$。又 $\sin C=\sin(A+B)=\sin A\cos B+\cos A\sin B$, 代入得 $\sin B+2\sin B\cos A=0$, 因 $\sin B>0$, 故 $\cos A=-\dfrac12$, 又 $A\in(0,\pi)$, 得 $A=\dfrac{2\pi}{3}$。
+% (2) 由 $S_{\triangle ABC}=\dfrac12bc\sin A=\dfrac12 a\cdot AD$ 得 $a=\dfrac{\sqrt3}{2}bc$; 又 $a=\dfrac{\sqrt6}{2}c$, 故 $b=\sqrt2$。由余弦定理 $a^2=b^2+c^2-2bc\cos A=b^2+c^2+bc=2+\dfrac23a^2+\dfrac{2\sqrt3}{3}a$, 化简得 $a^2-2\sqrt3a-6=0$, 解得 $a=3+\sqrt3$。故 $S_{\triangle ABC}=\dfrac12a\cdot AD=\dfrac{3+\sqrt3}{2}$。
+% (3) $AD$ 为角平分线且 $AD=1$, $A=\dfrac{2\pi}{3}$, 由 $S_{\triangle ABC}=S_{\triangle ABD}+S_{\triangle ADC}$ 得 $\dfrac12bc\sin\dfrac{2\pi}{3}=\dfrac12c\sin\dfrac\pi3+\dfrac12b\sin\dfrac\pi3$, 即 $bc=b+c\geqslant2\sqrt{bc}$, 故 $bc\geqslant4$, 当且仅当 $b=c=2$ 时取等。又 $2a\sin A+3b\sin B+3c\sin C=2a\sin A+\dfrac{3(b^2+c^2)}{a}\sin A\geqslant2a\sin A+\dfrac{3\cdot2bc}{a}\sin A\geqslant 2a\sin A+\dfrac{24}{a}\sin A\geqslant2\sqrt{2a\sin A\cdot\dfrac{24}{a}\sin A}=2\sqrt{48\sin^2A}=2\sqrt{48\times\dfrac34}=12$, 当 $a=2\sqrt3$, $b=c=2$ 时取等。故最小值为 12。
+
+% ---- 数学 #2329 | 2026届"皖南八校"高三第一次大联考 | 原卷第 19 题 ----
+\question（本小题满分 17 分）已知函数 $f(x)=\sin x$, $f'(x)$ 为函数 $f(x)$ 的导函数。
+\begin{enumerate}
+\item 证明: $f'(2x)-f'(4x)=2f(x)f(3x)$;
+\item 若函数 $g(x)=f(x)-\dfrac{x}{\mathrm{e}^x}$, 请判断 $y=g(x)$ 在区间 $(-\pi,\pi)$ 上的零点个数, 并说明理由;
+\item 若函数 $h_n(x)=\dfrac{f[(2n-1)x]}{2n+1}\ (n\in N^*)$, 证明: 当 $x\in(0,\pi)$ 时, $f(x)+\sum\limits_{i=1}^{n}h_i(x)>0$。
+\end{enumerate}
+% 【答案】(1) 证明见解析; (2) 零点个数为 $2$; (3) 证明见解析
+% 【解析】(1) $f'(x)=\cos x$。$f'(2x)-f'(4x)=\cos2x-\cos4x=\cos(3x-x)-\cos(3x+x)=2\sin x\sin3x=2f(x)f(3x)$, 得证。
+% (2) $g(x)=\sin x-\dfrac{x}{\mathrm{e}^x}$, $g(0)=0$, $g'(x)=\cos x+\dfrac{x-1}{\mathrm{e}^x}$。设 $h(x)=\cos x+\dfrac{x-1}{\mathrm{e}^x}$, 则 $h'(x)=-\sin x+\dfrac{2-x}{\mathrm{e}^x}$。当 $x\in(-\pi,0)$ 时 $\dfrac{2-x}{\mathrm{e}^x}>0$, $-\sin x>0$, 故 $h'(x)>0$, $g'(x)$ 递增, 所以 $g'(x)<g'(0)=1-1=0$, $g(x)$ 在 $(-\pi,0)$ 上递减, $g(x)>g(0)=0$, 无零点。当 $x\in(0,\pi)$ 时, $g(x)=\dfrac{1}{\mathrm{e}^x}(\mathrm{e}^x\sin x-x)$, 设 $F(x)=\mathrm{e}^x\sin x-x$, $F'(x)=\mathrm{e}^x(\sin x+\cos x)-1$; 设 $k(x)=\mathrm{e}^x(\sin x+\cos x)-1$, $k'(x)=2\mathrm{e}^x\cos x$, 故 $k(x)$ 在 $\left(0,\dfrac\pi2\right)$ 递增、在 $\left(\dfrac\pi2,\pi\right)$ 递减, 且 $k(0)=0$, $k\left(\dfrac\pi2\right)=\mathrm{e}^{\pi/2}-1>0$, $k(\pi)=-\mathrm{e}^\pi-1<0$, 故存在 $x_0\in\left(\dfrac\pi2,\pi\right)$ 使 $k(x_0)=0$, $F(x)$ 在 $(0,x_0)$ 递增、在 $(x_0,\pi)$ 递减。由 $F(0)=0$ 得 $F(x_0)>0$, 又 $F(\pi)=-\pi<0$, 故 $F(x)$ 在 $(x_0,\pi)$ 有 1 个零点, 即 $g(x)$ 在 $(0,\pi)$ 有 1 个零点。综上, $g(x)$ 在 $(-\pi,\pi)$ 内的零点个数为 $2$（$x=0$ 及 $(0,\pi)$ 内一个）。
+% (3) 令 $H(x)=f(x)+\sum\limits_{i=1}^n h_i(x)=\sin x+\dfrac{\sin x}{3}+\dfrac{\sin3x}{5}+\cdots+\dfrac{\sin[(2n-1)x]}{2n+1}$。利用 (1) 的裂项关系 $\cos2kx-\cos(2k+2)x=2\sin x\sin(2k+1)x$, 可得 $2\sin x\cdot H(x)=\dfrac{4}{3}(1-\cos2x)+\dfrac{\cos2x-\cos4x}{5}+\cdots+\dfrac{\cos(2n-2)x-\cos2nx}{2n+1}$, 整理为常数减若干 $\cos$ 项之和, 其最小值在各项 $\cos$ 取 $1$ 时为 $0$, 且等号不能同时取得, 故 $2\sin x\cdot H(x)>0$。当 $x\in(0,\pi)$ 时 $2\sin x>0$, 故 $H(x)>0$, 即 $f(x)+\sum\limits_{i=1}^n h_i(x)>0$, 得证。
+
+% ---- 数学 #2330 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第1题 ----
+\question（单选）样本相关系数$r$可以反映两个随机变量之间的线性相关程度，以下是四组数据的相关系数值，则线性相关最强的一组是
+\begin{choiceblock}
+\choice $r_1=-0.95$
+\choice $r_2=-0.15$
+\choice $r_3=0.55$
+\choice $r_4=0.85$
+\end{choiceblock}
+% 【答案】A
+% 【解析】线性相关程度的强弱由$|r|$衡量，$|r|$越接近1越强。四组中$|r_1|=0.95$最大，故选A。
+
+% ---- 数学 #2331 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第2题 ----
+\question（单选）设集合$A=\{x\in\mathbf{R}\mid x^2=x\}$，$B=\{x\in\mathbf{R}\mid 3^x+x=1\}$，则$A\cap B=$
+\begin{choiceblock}
+\choice $\varnothing$
+\choice $\{0\}$
+\choice $\{1\}$
+\choice $\{0,1\}$
+\end{choiceblock}
+% 【答案】B
+% 【解析】$A=\{0,1\}$。$y=3^x+x$在$\mathbf{R}$上严格递增，且$x=0$时$3^0+0=1$，故方程$3^x+x=1$仅有解$x=0$，即$B=\{0\}$，所以$A\cap B=\{0\}$。
+
+% ---- 数学 #2332 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第3题 ----
+\question（单选）已知向量$\vec a$与$\vec b$的夹角为$60^\circ$，且$|\vec a|=2$，$|\vec b|=1$，则$\vec b\cdot(\vec a-\vec b)=$
+\begin{choiceblock}
+\choice $0$
+\choice $1$
+\choice $2$
+\choice $3$
+\end{choiceblock}
+% 【答案】A
+% 【解析】$\vec b\cdot(\vec a-\vec b)=\vec a\cdot\vec b-|\vec b|^2=|\vec a||\vec b|\cos60^\circ-1=2\times1\times\frac12-1=0$。
+
+% ---- 数学 #2333 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第4题 ----
+\question（单选）设$O$为坐标原点，点$P(4,y_0)$在抛物线$C:y^2=2px\ (p>0)$上，若点$P$到$C$的准线的距离为6，则$|OP|=$
+\begin{choiceblock}
+\choice $2\sqrt3$
+\choice $4\sqrt3$
+\choice $2\sqrt2$
+\choice $4\sqrt2$
+\end{choiceblock}
+% 【答案】B
+% 【解析】抛物线$y^2=2px$的准线为$x=-\frac p2$，点$P$到准线的距离为$4+\frac p2=6$，解得$p=4$。代入得$y_0^2=2\times4\times4=32$，故$|OP|=\sqrt{4^2+32}=\sqrt{48}=4\sqrt3$。
+
+% ---- 数学 #2334 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第5题 ----
+\question（单选）已知点$P(3,4)$在角$\alpha$的终边上，将$\alpha$的终边绕原点$O$逆时针旋转$\frac{\pi}{2}$得到角$\beta$，则$\cos2\beta=$
+\begin{choiceblock}
+\choice $\frac45$
+\choice $-\frac45$
+\choice $\frac7{25}$
+\choice $-\frac7{25}$
+\end{choiceblock}
+% 【答案】C
+% 【解析】由$P(3,4)$得$\sin\alpha=\frac45,\ \cos\alpha=\frac35$。$\beta=\alpha+\frac\pi2$，故$\cos\beta=-\sin\alpha=-\frac45$，于是$\cos2\beta=2\cos^2\beta-1=2\times\frac{16}{25}-1=\frac7{25}$。
+
+% ---- 数学 #2335 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第6题 ----
+\question（单选）下列函数中，既是偶函数又在区间$(0,+\infty)$上单调递增的是
+\begin{choiceblock}
+\choice $f(x)=-x^2$
+\choice $f(x)=2^x-2^{-x}$
+\choice $f(x)=\frac1x$
+\choice $f(x)=\ln|x|$
+\end{choiceblock}
+% 【答案】D
+% 【解析】A是偶函数但在$(0,+\infty)$上递减；B、C均为奇函数；D中$f(-x)=\ln|-x|=\ln|x|$为偶函数，且$x>0$时$f(x)=\ln x$单调递增，故选D。
+
+% ---- 数学 #2336 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第7题 ----
+\question（单选）《九章算术》是中国古代的数学名著，书中有"粟米问题"。现有9人分粟米，每人所得粟米质量（单位：铢）从小到大构成数列$\{a_n\}$，该数列的前3项成等差数列，后7项成等比数列，且$a_1=1$，$a_2+a_3=5$，$a_4+a_5=18$，则这9人所得粟米质量和的铢数为
+\begin{choiceblock}
+\choice $281$
+\choice $284$
+\choice $381$
+\choice $384$
+\end{choiceblock}
+% 【答案】D
+% 【解析】前3项成等差：$2a_2=a_1+a_3=1+a_3$，又$a_2+a_3=5$，得$a_2=2,a_3=3$。后7项成等比，设公比$q$，则$a_4=3q,a_5=3q^2$，由$3q+3q^2=18$得$q^2+q-6=0$，$q=2$（递增舍去负根）。后7项和$=\frac{3(1-2^7)}{1-2}=381$，故总和$=1+2+381=384$。
+
+% ---- 数学 #2337 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第8题 ----
+\question（单选）设函数$f(x)=\sin(\omega x+\varphi)$，其中$\omega>0,\ \varphi\in\mathbf{R}$，若存在常数$A\ (A<0)$使对任意的实数$x$都有$f(x+A)=Af(x)$，则$\omega$的最小值为
+\begin{choiceblock}
+\choice $2\pi$
+\choice $\frac{3\pi}{2}$
+\choice $\pi$
+\choice $\frac\pi2$
+\end{choiceblock}
+% 【答案】C
+% 【解析】由$|f(x+A)|=|A||f(x)|$及$f$的有界性得$|A|=1$，又$A<0$，故$A=-1$。于是$f(x-1)=-f(x)$，即$\sin(\omega x-\omega+\varphi)=\sin(\omega x+\varphi+\pi)$，得$\omega=-\pi+2k\pi\ (k\in\mathbf{Z})$，即$\omega=\pi+2m\pi$。结合$\omega>0$，最小正值为$\pi$。
+
+% ---- 数学 #2338 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第9题 ----
+\question（多选）已知复数$z_1=1+\mathrm i$，$z_2=3-2\mathrm i$，则
+\begin{choiceblock}
+\choice $\overline{z_1}=-1-\mathrm i$
+\choice 在复平面内$z_1$对应的点在第一象限
+\choice $|3z_1-z_2|=5$
+\choice $\frac{z_2}{z_1}=\frac12-\frac52\mathrm i$
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】A：$\overline{z_1}=1-\mathrm i\neq-1-\mathrm i$，错误；B：$z_1$对应点$(1,1)$在第一象限，正确；C：$3z_1-z_2=3+3\mathrm i-(3-2\mathrm i)=5\mathrm i$，$|5\mathrm i|=5$，正确；D：$\frac{z_2}{z_1}=\frac{(3-2\mathrm i)(1-\mathrm i)}{(1+\mathrm i)(1-\mathrm i)}=\frac{1-5\mathrm i}{2}=\frac12-\frac52\mathrm i$，正确。
+
+% ---- 数学 #2339 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第10题 ----
+\question（多选）如图，在直三棱柱$ABC-A_1B_1C_1$中，$AB=AC=AA_1=2$，$AB\perp AC$，点$P,Q,M,N$分别是$BB_1,CC_1,AA_1,BC$的中点，则
+\begin{choiceblock}
+\choice $P,Q,M,N$四点共面
+\choice 线段$BC_1$为直三棱柱$ABC-A_1B_1C_1$外接球的直径
+\choice 三棱锥$P-A_1QN$的体积为$\frac23$
+\choice 异面直线$MN$与$AC$所成角为$\frac\pi6$
+\end{choiceblock}
+\begin{center}
+  \includegraphics[width=8.10cm]{图/数学-2339题图.png}
+\end{center}
+% 【答案】BC
+% 【解析】以$A$为原点，$AB,AC,AA_1$分别为$x,y,z$轴建立空间直角坐标系，则$A(0,0,0),B(2,0,0),C(0,2,0),A_1(0,0,2),B_1(2,0,2),C_1(0,2,2)$，且$P(2,0,1),Q(0,2,1),M(0,0,1),N(1,1,0)$。A：$P,Q,M$均在平面$z=1$上，而$N$的$z=0$，四点不共面，错误。B：$BC_1$中点为$(1,1,1)$，恰为外接球球心，且$|BC_1|=2\sqrt3=2R$，正确。C：$\overrightarrow{A_1P}=(2,0,-1),\overrightarrow{A_1Q}=(0,2,-1),\overrightarrow{A_1N}=(1,1,-2)$，混合积为$-4$，故$V=\frac{|-4|}{6}=\frac23$，正确。D：$\overrightarrow{MN}=(1,1,-1)$，$\overrightarrow{AC}=(0,2,0)$，$\cos\theta=\frac{1}{\sqrt3}\neq\cos\frac\pi6$，错误。
+
+% ---- 数学 #2340 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第11题 ----
+\question（多选）在无穷数列$\{a_n\}$中，$a_{n+1}=f(a_n)\ (n\in\mathbf{N}^*)$，则下列选项正确的是
+\begin{choiceblock}
+\choice 若$f(x)=x+1$，$a_1=1$，则数列$\{a_n\}$的前$n$项和$S_n=\frac{n^2+n}{2}$
+\choice 若$f(x)=x+\frac{1}{2\pi}\sin(2\pi x)$，当$a_1=\sqrt2$时，$\{a_n\}$为递减数列
+\choice 若$f(x)=\frac{4x}{x+2}$，$a_1=1$，则数列$\{a_n\}$为递增数列，且满足$a_n<2$
+\choice 若$f(x)=3-\frac2x$，$\exists a_1$，使得集合$\{n\mid a_n<2,\ n\in\mathbf{N}^*\}$中有有限个元素
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：$a_{n+1}=a_n+1,a_1=1$，故$a_n=n$，$S_n=\frac{n(n+1)}2$，正确。B：$a_{n+1}-a_n=\frac{1}{2\pi}\sin(2\pi a_n)$，取$a_1=\sqrt2$，$\sin(2\sqrt2\pi)=\sin(2\sqrt2\pi-2\pi)>0$，故$a_2>a_1$，不是递减数列，错误。C：$a_{n+1}=\frac{4a_n}{a_n+2}$，由$a_1=1\in(0,2)$及$a_{n+1}-a_n=\frac{a_n(2-a_n)}{a_n+2}>0$、$a_{n+1}<2$（归纳）知递增且恒小于2，正确。D：取$a_1=\frac12$，则$a_2=-1,a_3=5$；当$x>2$时$f(x)=3-\frac2x>2$，故从$n=3$起$a_n>2$，集合$\{n\mid a_n<2\}=\{1,2\}$为有限集，正确。
+
+% ---- 数学 #2341 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第12题 ----
+\question（填空）双曲线$x^2-2y^2=1$的焦距为\underline{\hspace{2cm}}。
+% 【答案】$\sqrt6$
+% 【解析】化为标准式$\frac{x^2}{1}-\frac{y^2}{1/2}=1$，$a^2=1,b^2=\frac12$，故$c^2=a^2+b^2=\frac32$，$c=\frac{\sqrt6}{2}$，焦距$2c=\sqrt6$。
+
+% ---- 数学 #2342 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第13题 ----
+\question（填空）函数$f(x)=t\mathrm e^{x-1}+\ln\frac tx\ge1$在$x\in(0,+\infty)$上恒成立，则实数$t$的取值范围为\underline{\hspace{2cm}}。
+% 【答案】$[1,+\infty)$
+% 【解析】由$\ln\frac tx$有意义得$t>0$。取$x=1$得$t+\ln t\ge1$，而$\varphi(t)=t+\ln t$递增且$\varphi(1)=1$，故$t\ge1$。反之当$t\ge1$时，$t\mathrm e^{x-1}+\ln t-\ln x=(t-1)\mathrm e^{x-1}+(\mathrm e^{x-1}-\ln x)+\ln t\ge(t-1)\mathrm e^{x-1}+1+\ln t\ge1$（因$\mathrm e^{x-1}-\ln x\ge1$，等号在$x=1$处取得），恒成立。故$t\in[1,+\infty)$。
+
+% ---- 数学 #2343 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第14题 ----
+\question（填空）如图，在正八边形$ABCDEFGH$中，若初始时小球在顶点$A$处，每轮抛掷一枚质地均匀的正方体骰子，根据掷出的点数$k\ (k=1,2,3,4,5,6)$，沿顺时针方向依次将小球移动$k$步（一步只能移动到下一个顶点），经过三轮，球回到顶点$A$处的概率是\underline{\hspace{2cm}}。
+\begin{center}
+  \includegraphics[width=7.10cm]{图/数学-2343题图.png}
+\end{center}
+% 【答案】$\frac18$
+% 【解析】设三次点数$k_1,k_2,k_3$，总和$S\in[3,18]$。回到$A$需$S$为8的倍数，故$S=8$或$S=16$。$S=8$时正整数解共$\mathrm C_7^2=21$组（无一超过6）；$S=16$时令$k_i=7-y_i$，则$y_1+y_2+y_3=5$，正整数解共$\mathrm C_4^2=6$组。有利结果$21+6=27$，总数$6^3=216$，概率$=\frac{27}{216}=\frac18$。
+
+% ---- 数学 #2344 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第15题 ----
+\question（本小题满分13分）在$\triangle ABC$中，$\sin\frac C2=\frac{\sqrt5}{5}$，$BC=1$，$AC=5$。
+\begin{enumerate}
+\item 求线段$AB$的长；
+\item 若点$D$为边$AB$的中点，求中线$CD$的长。
+\end{enumerate}
+% 【答案】(1) $AB=2\sqrt5$；(2) $CD=2\sqrt2$
+% 【解析】(1) $\cos C=1-2\sin^2\frac C2=1-\frac25=\frac35$。由余弦定理$AB^2=AC^2+BC^2-2AC\cdot BC\cos C=25+1-2\times5\times1\times\frac35=20$，故$AB=2\sqrt5$。(2) $\overrightarrow{CD}=\frac12(\overrightarrow{CA}+\overrightarrow{CB})$，故$|CD|^2=\frac14(25+1+2\times5\times1\times\frac35)=8$，得$CD=2\sqrt2$。
+
+% ---- 数学 #2345 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第16题 ----
+\question（本小题满分15分）如图所示，在直三棱柱$ABC-A_1B_1C_1$中，$AC=2CC_1=4\sqrt3$，$BC=4$，$AC\perp BC$，$D$为棱$A_1C_1$的中点，点$E$为在$AB$上一动点。
+\begin{enumerate}
+\item 若$A_1E\parallel$平面$BCD$，求$\frac{AE}{AB}$的值；
+\item 若点$E$为$AB$的中点，求平面$A_1EC$与平面$BCC_1B_1$夹角的余弦值。
+\end{enumerate}
+\begin{center}
+  \includegraphics[width=8.10cm]{图/数学-2345题图.png}
+\end{center}
+% 【答案】(1) $\frac{AE}{AB}=\frac12$；(2) $\frac{\sqrt2}{4}$
+% 【解析】以$C$为原点，$\overrightarrow{CA},\overrightarrow{CB},\overrightarrow{CC_1}$方向分别为$x,y,z$轴建立空间直角坐标系：$C(0,0,0),A(4\sqrt3,0,0),B(0,4,0),C_1(0,0,2\sqrt3),A_1(4\sqrt3,0,2\sqrt3),B_1(0,4,2\sqrt3),D(2\sqrt3,0,2\sqrt3)$。(1) 设$\frac{AE}{AB}=\lambda$，则$E(4\sqrt3(1-\lambda),4\lambda,0)$，$\overrightarrow{A_1E}=(-4\sqrt3\lambda,4\lambda,-2\sqrt3)$。平面$BCD$的法向量可取$\vec n=(1,0,-1)$，由$\overrightarrow{A_1E}\cdot\vec n=0$得$-4\sqrt3\lambda+2\sqrt3=0$，$\lambda=\frac12$。(2) $E(2\sqrt3,2,0)$，平面$A_1EC$的法向量$\vec n_1=(-\sqrt3,3,2\sqrt3)$，平面$BCC_1B_1$的法向量$\vec n_2=(1,0,0)$，故夹角余弦为$\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1||\vec n_2|}=\frac{\sqrt3}{\sqrt{3+9+12}}=\frac{\sqrt2}{4}$。
+
+% ---- 数学 #2346 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第17题 ----
+\question（本小题满分15分）某通信系统传输信号0或1，设一次发送的真实信号为1的概率为$p$，为0的概率为$1-p$。若真实信号为1，单次接收正确为1的概率为$0.8$；若真实信号为0，单次被误收为1的概率为$0.1$，各次接收相互独立。
+\begin{enumerate}
+\item 若$p=\frac35$，从开始发送的真实信号中随机抽取5个，记其中真实信号为1的个数为$X$，求$E(X)$与$D(X)$；
+\item 若系统采用"三次多数译码"规则：同一真实信号连续发送三次，若三次接收结果中1出现次数不少于2，则最终译码为1；否则最终译码为0。在一次实验中，共传输900个信号，其中112个最终译码为1，用频率估计概率：
+  \begin{enumerate}
+  \item 求$p$的估计值；
+  \item 在(i)的$p$估计下，若某个信号最终译码为1，求其真实信号为1的概率。
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $E(X)=3,\ D(X)=\frac65$；(2)(i) $p=\frac19$；(ii) $\frac45$
+% 【解析】(1) $X\sim B(5,\frac35)$，$E(X)=5\times\frac35=3$，$D(X)=5\times\frac35\times\frac25=\frac65$。(2)(i) 记$B$为"最终译码为1"，$A$为"真实信号为1"。$P(B|A)=\mathrm C_3^2(0.8)^2(0.2)+(0.8)^3=0.896$，$P(B|\overline A)=\mathrm C_3^2(0.1)^2(0.9)+(0.1)^3=0.028$。由全概率公式$0.896p+0.028(1-p)=\frac{112}{900}=\frac{28}{225}$，解得$p=\frac19$。(ii) 由贝叶斯公式$P(A|B)=\frac{\frac19\times0.896}{28/225}=\frac45$。
+
+% ---- 数学 #2347 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第18题 ----
+\question（本小题满分17分）已知动圆过定点$C_1(-1,0)$，且与圆$C_2:(x-1)^2+y^2=16$相内切，记动圆圆心的轨迹为曲线$\Gamma$。
+\begin{enumerate}
+\item 求曲线$\Gamma$的方程；
+\item 经过点$Q(0,-2)$的直线$l$与曲线$\Gamma$相切，求切点$P$的坐标；
+\item 已知$M(a,b)$为曲线$\Gamma$上一点，求关于$a,b$的表达式$\frac{\left|\frac a3+b+2\right|}{\sqrt{a^2+(b+2)^2}}$的取值范围。
+\end{enumerate}
+% 【答案】(1) $\frac{x^2}{4}+\frac{y^2}{3}=1$；(2) $P(1,-\frac32)$或$(-1,-\frac32)$；(3) $\left[\frac{\sqrt5}{15},\frac{\sqrt{10}}3\right]$
+% 【解析】(1) 设动圆圆心$M$、半径$r$，则$r=|MC_1|$，由内切得$|MC_2|=4-r$，故$|MC_1|+|MC_2|=4>|C_1C_2|=2$，轨迹为椭圆，$2a=4,\ c=1,\ b^2=3$，方程$\frac{x^2}{4}+\frac{y^2}{3}=1$。(2) 设切点$P(x_0,y_0)$，切线$\frac{x_0x}{4}+\frac{y_0y}{3}=1$，代入$Q(0,-2)$得$-\frac{2y_0}{3}=1$，$y_0=-\frac32$；再代入椭圆得$x_0^2=1$，故$P(\pm1,-\frac32)$。(3) 记直线$l':\frac x3+y+2=0$，$d$为$M$到$l'$的距离，则所求式$=\frac{\sqrt{10}}3\cdot\frac d{|MQ|}=\frac{\sqrt{10}}3\sin\theta$，其中$\theta$为$MQ$与$l'$所成角，$\theta\in[0,\frac\pi2]$。当$M=(-1,-\frac32)$（切点）时$\frac d{|MQ|}=\frac{\sqrt2}{10}$最小，故最小值$\frac{\sqrt{10}}3\cdot\frac{\sqrt2}{10}=\frac{\sqrt5}{15}$；当$MQ\perp l'$时$\sin\theta=1$，最大值$\frac{\sqrt{10}}3$。故范围为$\left[\frac{\sqrt5}{15},\frac{\sqrt{10}}3\right]$。
+
+% ---- 数学 #2348 | 皖南八校2027届高三12月教学质量检测·数学 | 原卷第19题 ----
+\question（本小题满分17分）已知函数$f(x)=\mathrm e^x-kx$，$k\in\mathbf{R}$。
+\begin{enumerate}
+\item 讨论$f(x)$的单调性；
+\item 若$f(x)\ge1$在$x\in[0,+\infty)$时恒成立，求实数$k$的取值范围；
+\item 若$k>0$时，$F(x)=[f(x)]+\ln[kx]$，其中$[x]$代表不超过$x$的最大整数，如$[4.8]=4,\ [-0.3]=-1$：
+  \begin{enumerate}
+  \item 求$F(x)$的定义域$I$；
+  \item 当$x_1,x_2\in I$，若$x_1<x_2$，都有$F(x_1)\le F(x_2)$，求实数$k$的取值范围。
+  \end{enumerate}
+\end{enumerate}
+% 【答案】(1) $k\le0$时在$\mathbf{R}$上单调递增；$k>0$时$(-\infty,\ln k)$递减、$(\ln k,+\infty)$递增；(2) $k\le1$；(3)(i) $I=[\frac1k,+\infty)$；(ii) $0<k\le\mathrm e$
+% 【解析】(1) $f'(x)=\mathrm e^x-k$。$k\le0$时$f'(x)>0$恒成立；$k>0$时$f'(x)<0\iff x<\ln k$。(2) $f(0)=1$。若$k\le1$，$\ln k\le0$，$f$在$[0,+\infty)$上递增，$f(x)\ge1$；若$k>1$，$f$在$(0,\ln k)$上递减，$f(\ln k)=k-k\ln k<1$，不合。故$k\le1$。(3)(i) $\ln[kx]$要求$[kx]\ge1$，即$kx\ge1$，故$I=[\frac1k,+\infty)$。(ii) $\ln[kx]$在$I$上不减，只需$[f(x)]$不减。当$0<k\le\mathrm e$时可证$0<f(\frac1k)<1$，且$f(\ln k)=k(1-\ln k)\ge0$，故在$[\frac1k,\ln k]$上$0\le f(x)<1$、$[f(x)]=0$；在$[\ln k,+\infty)$上$f$递增，$[f(x)]$不减，故$F$不减。当$k>\mathrm e$时，$f$在$[\frac1k,1]$上递减，$f(\frac1k)>0$而$f(1)=\mathrm e-k<0$，存在$x_0\in(\frac1k,1)$使$f(x_0)=0$；取$y>x_0$充分接近$x_0$使$[ky]=[kx_0]$，则$F(y)=-1+\ln[kx_0]<F(x_0)=\ln[kx_0]$，矛盾。综上$k\in(0,\mathrm e]$。
+
+% ---- 数学 #2349 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 1 题 ----
+\question（单选）“$\tan\theta>0$”是“角$\theta$为第一象限角”的
+\begin{choiceblock}
+\choice 充分不必要条件
+\choice 必要不充分条件
+\choice 充要条件
+\choice 既不充分也不必要条件
+\end{choiceblock}
+% 【答案】B
+% 【解析】若$\theta$是第一象限角，则$\tan\theta>0$，充分性成立（即“第一象限角$\Rightarrow\tan\theta>0$”）；反之$\tan\theta>0$时$\theta$还可能在第三象限，如$\theta=\frac{5\pi}{4}$，故不能推出$\theta$为第一象限角。因此“$\tan\theta>0$”是“$\theta$为第一象限角”的必要不充分条件，选B。
+
+% ---- 数学 #2350 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 2 题 ----
+\question（单选）若全集$U=\mathbf{R}$，集合$A=\{x\mid -2<x<1\}$，$B=\{x\mid -1<x<2\}$，则图中阴影部分表示的集合为
+\begin{center}
+  \includegraphics[width=5.87cm]{图/数学-2350题图.png}
+\end{center}
+\begin{choiceblock}
+\choice $\{x\mid -2<x\leqslant 1\}$
+\choice $\{x\mid 1<x<2\}$
+\choice $\{x\mid -2<x\leqslant -1\}$
+\choice $\{x\mid -1<x\leqslant 1\}$
+\end{choiceblock}
+% 【答案】C
+% 【解析】阴影部分在$A$内且不在$B$内，表示$A\cap(\complement_U B)$。$\complement_U B=\{x\mid x\leqslant-1\text{ 或 }x\geqslant2\}$，故$A\cap(\complement_U B)=(-2,1)\cap\big((-\infty,-1]\cup[2,+\infty)\big)=(-2,-1]$，即$\{x\mid -2<x\leqslant-1\}$，选C。A为集合$A$本身，B为$B\setminus A$，D为$A\cap B$，均不符。
+
+% ---- 数学 #2351 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 3 题 ----
+\question（单选）一个扇形的弧长和面积都为$\pi$，则这个扇形的圆心角的弧度数为
+\begin{choiceblock}
+\choice $\dfrac{\pi}{2}$
+\choice $\pi$
+\choice $\dfrac{4\pi}{3}$
+\choice $\dfrac{3\pi}{2}$
+\end{choiceblock}
+% 【答案】A
+% 【解析】设半径$r$，圆心角弧度数$\alpha$。由弧长$l=r\alpha=\pi$，面积$S=\frac12 r^2\alpha=\frac12 r\cdot(r\alpha)=\frac12 r l=\frac{\pi r}{2}=\pi$，得$r=2$。于是$\alpha=\dfrac{l}{r}=\dfrac{\pi}{2}$，选A。
+
+% ---- 数学 #2352 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 4 题 ----
+\question（单选）已知幂函数$f(x)=x^{\frac14}$，则关于$x$的不等式$f(2x)>f(1-x)$的解集为
+\begin{choiceblock}
+\choice $\left[0,\dfrac13\right)$
+\choice $\left(\dfrac13,1\right]$
+\choice $\left(\dfrac13,1\right)$
+\choice $\left(\dfrac13,+\infty\right)$
+\end{choiceblock}
+% 【答案】B
+% 【解析】$f(x)=x^{1/4}$的定义域为$[0,+\infty)$，且在定义域上单调递增。故$f(2x)>f(1-x)$等价于$2x>1-x\geqslant0$，解得$x>\frac13$且$x\leqslant1$，即解集为$\left(\frac13,1\right]$，选B。注意必须保证$1-x\geqslant0$，故排除D；端点$x=1$时$1-x=0$有意义且不等式成立，故排除C。
+
+% ---- 数学 #2353 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 5 题 ----
+\question（单选）已知实数$a>0$，$b>0$，且$ab=a+b+3$，则$a+b$的取值范围是
+\begin{choiceblock}
+\choice $[2,+\infty)$
+\choice $(0,+\infty)$
+\choice $(0,6]$
+\choice $[6,+\infty)$
+\end{choiceblock}
+% 【答案】D
+% 【解析】令$s=a+b>0$，则$ab=s+3$。由基本不等式$s^2=(a+b)^2\geqslant4ab=4(s+3)$，即$s^2-4s-12\geqslant0$，$(s-6)(s+2)\geqslant0$，结合$s>0$得$s\geqslant6$。当$a=b=3$时$ab=9=a+b+3$，等号可取。故$a+b\in[6,+\infty)$，选D。
+
+% ---- 数学 #2354 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 6 题 ----
+\question（单选）声强级$L_I$（单位：分贝）由公式$L_I=10\lg\left(\dfrac{I}{10^{-12}}\right)$给出，其中$I$为声强（单位：$\mathrm{W/m^2}$）。已知平时正常人交谈时的声强级约为$60$分贝，若闹市中的声强为平时正常人交谈时的声强的$500$倍，则闹市中的声强级约为（参考数据：$\lg 2\approx0.3$）
+\begin{choiceblock}
+\choice $83$分贝
+\choice $87$分贝
+\choice $93$分贝
+\choice $97$分贝
+\end{choiceblock}
+% 【答案】B
+% 【解析】设交谈声强为$I_0$，则$60=10\lg\dfrac{I_0}{10^{-12}}$。闹市声强$I=500I_0$，故$L_I=10\lg\dfrac{500I_0}{10^{-12}}=10\lg500+10\lg\dfrac{I_0}{10^{-12}}=10\lg500+60$。$\lg500=\lg5+2=(1-\lg2)+2=3-0.3=2.7$，所以$L_I=10\times2.7+60=87$分贝，选B。
+
+% ---- 数学 #2355 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 7 题 ----
+\question（单选）已知实数$m,n$满足$3^m=5^n-2^n$，则
+\begin{choiceblock}
+\choice $m\geqslant1$
+\choice $n\geqslant1$
+\choice $(m-1)(n-1)\leqslant0$
+\choice $(m-1)(n-1)\geqslant0$
+\end{choiceblock}
+% 【答案】D
+% 【解析】由$3^m>0$得$5^n>2^n$，故$n>0$。$n=1$时$5-2=3$，得$m=1$。考察$\left(\frac53\right)^n-\left(\frac23\right)^n$：在$n>0$上单调递增且$n=1$时取值为$1$，故$n>1$时$5^n-2^n>3^n$，即$3^m>3^n$，$m>n>1$；$0<n<1$时$5^n-2^n<3^n$，$m<n<1$。综上$m,n$同在$1$的一侧（或同为$1$），故$(m-1)(n-1)\geqslant0$，选D。A、B反例：取$n=\frac12$，则$3^m=\sqrt5-\sqrt2\approx0.82<1$，$m<0<1$。
+
+% ---- 数学 #2356 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 8 题 ----
+\question（单选）已知函数$f(x)=\begin{cases}-x^2-2x+3,&x\leqslant1,\\ |\log_2(x-1)|,&x>1,\end{cases}$若存在四个不相等的实数$x_1,x_2,x_3,x_4$（$x_1<x_2<x_3<x_4$）使得$f(x_1)=f(x_2)=f(x_3)=f(x_4)$，则$x_1+x_2+4x_3+x_4$的取值范围是
+\begin{choiceblock}
+\choice $\left(8,\dfrac{77}{4}\right)$
+\choice $\left[8,\dfrac{77}{4}\right)$
+\choice $\left[7,\dfrac{77}{4}\right)$
+\choice $\left(7,\dfrac{77}{4}\right)$
+\end{choiceblock}
+% 【答案】C
+% 【解析】设共同值为$t$。在$x\leqslant1$上$f(x)=-(x+1)^2+4$，关于$x=-1$对称，当$0<t<4$时有两根$x_1,x_2$满足$x_1+x_2=-2$。在$x>1$上$|\log_2(x-1)|=t$有两根$x=1+2^t$与$x=1+2^{-t}$，故$x_3=1+2^{-t}$，$x_4=1+2^t$。于是$x_1+x_2+4x_3+x_4=-2+4(1+2^{-t})+(1+2^t)=3+2^t+4\cdot2^{-t}$。令$u=2^t\in(1,16)$，则表达式$=3+u+\frac4u\geqslant3+4=7$（$u=2$即$t=1$时取等）；又$u\to16$时趋于$3+16+\frac14=\frac{77}{4}$（不取到），且函数先减后增，故取值范围为$\left[7,\frac{77}{4}\right)$，选C。
+
+% ---- 数学 #2357 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 9 题 ----
+\question（多选）若$a>b>0$，且$a\neq1$，$b\neq1$，则下列结论正确的是
+\begin{choiceblock}
+\choice $\log_{\frac12}a<\log_{\frac12}b$
+\choice $a^{-2}>b^{-2}$
+\choice $\log_a\dfrac12>\log_b\dfrac12$
+\choice $2^{a-b}>1$
+\end{choiceblock}
+% 【答案】AD
+% 【解析】A：底数$\frac12\in(0,1)$，$\log_{\frac12}x$单调递减，$a>b\Rightarrow\log_{\frac12}a<\log_{\frac12}b$，正确。B：$a>b>0\Rightarrow a^2>b^2\Rightarrow a^{-2}<b^{-2}$，错误。C：取$a=2,b=\frac12$，$\log_2\frac12=-1$，$\log_{1/2}\frac12=1$，$-1>1$不成立，错误。D：$a-b>0\Rightarrow2^{a-b}>2^0=1$，正确。故选AD。
+
+% ---- 数学 #2358 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 10 题 ----
+\question（多选）有同学根据高中数学人教A版必修第一册第87页第13题得到结论：函数$y=f(x)$的图象关于点$P(a,b)$成中心对称图形的充要条件是$y=f(x+a)-b$是奇函数；函数$y=f(x)$的图象关于直线$x=a$成轴对称图形的充要条件是$y=f(x+a)$是偶函数。结合上面结论及推导过程，则下列命题正确的是
+\begin{choiceblock}
+\choice 若函数$y=f(x+1)-2$的图象关于点$(1,0)$成中心对称，则函数$y=f(x)$的图象关于点$(2,2)$成中心对称
+\choice 若函数$f(x+2)$是偶函数，则$f(x+2)=f(-x-2)$
+\choice 若偶函数$f(x)$满足$f(x+1)+f(1-x)=2$，则$f(x+4)=f(x)$
+\choice 函数$f(x)=x^3-3x^2+x$的图象关于点$(1,-1)$成中心对称
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：记$g(x)=f(x+1)-2$，$g$关于$(1,0)$中心对称$\Rightarrow g(x+1)=f(x+2)-2$为奇函数$\Rightarrow f$关于$(2,2)$中心对称，正确。B：$f(x+2)$为偶函数$\Rightarrow f(x+2)=f(-x+2)$，而非$f(-x-2)$，错误。C：$f$为偶函数且$f(x+1)+f(1-x)=2$，由偶性$f(1-x)=f(x-1)$，得$f(x+1)=2-f(x-1)$，故$f(x+3)=2-f(x+1)=f(x-1)$，即$f(x+4)=f(x)$，正确。D：$f(x+1)=x^3-2x-1$，故$f(x+1)+1=x^3-2x$为奇函数，即$f$关于$(1,-1)$中心对称，正确。故选ACD。
+
+% ---- 数学 #2359 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 11 题 ----
+\question（多选）设$x\in\mathbf{R}$，将不超过$x$的最大整数记作$[x]$，如$[-3.5]=-4$，$[2.1]=2$，称函数$f(x)=[x]$为取整函数，也称为高斯函数。则下列说法正确的是
+\begin{choiceblock}
+\choice $[a+b]\leqslant[a]+[b]$
+\choice 方程$(\lg x)^2-[\lg x]-2=0$的解集中只有三个元素
+\choice 点集$P=\{(x,y)\mid [x]^2+[y]^2=1\}$所表示的平面区域的面积是$4$
+\choice $[x]+\left[x+\dfrac1n\right]+\left[x+\dfrac2n\right]+\cdots+\left[x+\dfrac{n-1}{n}\right]=[nx]\ (n\in\mathbf{N}^*)$
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】A：恒有$[a]+[b]\leqslant[a+b]$，如$a=b=0.5$时$[1]=1>[0.5]+[0.5]=0$，错误。B：令$t=\lg x$，$n=[t]$，则$t^2=n+2$，$t=\pm\sqrt{n+2}$且需$[t]=n$。逐一检验得$n=1:t=\sqrt3$；$n=2:t=2$；$n=-1:t=-1$，共三个解，正确。C：$[x],[y]\in\mathbf{Z}$且$[x]^2+[y]^2=1$只能是$(\pm1,0),(0,\pm1)$，对应四个单位正方形，每个面积$1$，总面积$4$，正确。D：这是Hermite恒等式，正确。故选BCD。
+
+% ---- 数学 #2360 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 12 题 ----
+\question（填空）若$x\log_9 4=1$，则$2^x+2^{-x}=$________。
+% 【答案】$\dfrac{10}{3}$
+% 【解析】$\log_9 4=\log_3 2$，故$x\log_3 2=1$，得$x=\dfrac{1}{\log_3 2}=\log_2 3$。于是$2^x=2^{\log_2 3}=3$，$2^{-x}=\dfrac13$，所以$2^x+2^{-x}=3+\frac13=\frac{10}{3}$。
+
+% ---- 数学 #2361 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 13 题 ----
+\question（填空）已知函数$f(x)$为定义在$\mathbf{R}$上的偶函数，$\forall x_1,x_2\in[0,+\infty)$，都有$\dfrac{f(x_2)-f(x_1)}{x_2-x_1}>2(x_1+x_2)$（$x_1\neq x_2$），且$f(1)=2$，则不等式$f(x)>2x^2$的解集为________。
+% 【答案】$(-\infty,-1)\cup(1,+\infty)$
+% 【解析】注意$2(x_1+x_2)=\dfrac{2x_2^2-2x_1^2}{x_2-x_1}$，故条件化为$\dfrac{[f(x_2)-2x_2^2]-[f(x_1)-2x_1^2]}{x_2-x_1}>0$，即$g(x)=f(x)-2x^2$在$[0,+\infty)$上严格递增，且$g(1)=f(1)-2=0$。又$f$偶、$2x^2$偶，故$g$为偶函数。$f(x)>2x^2\iff g(x)>0=g(1)\iff |x|>1$，解集为$(-\infty,-1)\cup(1,+\infty)$。
+
+% ---- 数学 #2362 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 14 题 ----
+\question（填空）记$\min\{x,y,z\}$表示$x,y,z$中最小的数。设$a>0$，$b>0$，则$\min\left\{a,\dfrac1b,\dfrac6a+3b\right\}$的最大值为________。
+% 【答案】$3$
+% 【解析】设$m=\min\left\{a,\frac1b,\frac6a+3b\right\}$。取$a=3$，$b=\frac13$，则$a=3$，$\frac1b=3$，$\frac6a+3b=2+1=3$，此时$m=3$，说明最大值不小于$3$。另一方面若三项均大于$3$，则$a>3$，$\frac1b>3\Rightarrow b<\frac13$，于是$\frac6a+3b<2+1=3$，矛盾，故$m\leqslant3$。综上最大值为$3$。
+
+% ---- 数学 #2363 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 15 题 ----
+\question（本小题满分13分）
+\begin{enumerate}
+\item 计算：$\log_2 9\times\log_3 4+(\lg 2)^2+\lg 2\times\lg 5+\lg 5$；
+\item 已知$\sin\alpha=3\cos\alpha$，求$\dfrac{\sin\alpha+2\cos\alpha}{2\sin\alpha-\cos\alpha}$和$\sin\alpha\cos\alpha$的值。
+\end{enumerate}
+% 【答案】(1) $5$；(2) $\dfrac{\sin\alpha+2\cos\alpha}{2\sin\alpha-\cos\alpha}=1$，$\sin\alpha\cos\alpha=\dfrac{3}{10}$
+% 【解析】(1) $\log_2 9\times\log_3 4=2\log_2 3\times2\log_3 2=4$；$(\lg2)^2+\lg2\lg5+\lg5=\lg2(\lg2+\lg5)+\lg5=\lg2\cdot\lg10+\lg5=\lg2+\lg5=\lg10=1$。故原式$=4+1=5$。
+(2) 由$\sin\alpha=3\cos\alpha$得$\tan\alpha=3$。分子分母同除以$\cos\alpha$：$\dfrac{\sin\alpha+2\cos\alpha}{2\sin\alpha-\cos\alpha}=\dfrac{\tan\alpha+2}{2\tan\alpha-1}=\dfrac{3+2}{6-1}=1$。又$\sin\alpha\cos\alpha=\dfrac{\sin\alpha\cos\alpha}{\sin^2\alpha+\cos^2\alpha}=\dfrac{\tan\alpha}{\tan^2\alpha+1}=\dfrac{3}{10}$。
+
+% ---- 数学 #2364 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 16 题 ----
+\question（本小题满分15分）已知关于$x$的不等式$2kx^2+kx-1\leqslant0$。
+\begin{enumerate}
+\item 若该不等式对一切实数$x$恒成立，求实数$k$的取值范围；
+\item 若该不等式在区间$[1,2]$上有解，求实数$k$的取值范围。
+\end{enumerate}
+% 【答案】(1) $[-8,0]$；(2) $\left(-\infty,\dfrac13\right]$
+% 【解析】(1) 当$k=0$时不等式为$-1\leqslant0$，恒成立。当$k\neq0$时需开口向下且判别式非正：$2k<0$且$\Delta=k^2+8k\leqslant0$，即$k<0$且$-8\leqslant k\leqslant0$，得$-8\leqslant k<0$。合并得$k\in[-8,0]$。
+(2) 在$[1,2]$上$2x^2+x>0$，不等式等价于$k\leqslant\dfrac{1}{2x^2+x}$。要存在$x\in[1,2]$使之成立，只需$k\leqslant\max\limits_{x\in[1,2]}\dfrac{1}{2x^2+x}$。因$2x^2+x$在$[1,2]$上递增，最小值为$3$，故最大值为$\frac13$，即$k\leqslant\frac13$（$k\leqslant0$时显然满足），所以$k\in\left(-\infty,\frac13\right]$。
+
+% ---- 数学 #2365 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 17 题 ----
+\question（本小题满分15分）某患者按医嘱服用一种口服药，服用后前$2$小时，每毫升血液中的含药量$y$（微克）与时间$t$（小时）呈线性增加；服用$2$小时后，每毫升血液中的含药量$y$（微克）与时间$t$（小时）呈指数衰减，函数关系式为$y=16\times\left(\dfrac12\right)^{t-a}$，如图所示。
+\begin{center}
+  \includegraphics[width=8.99cm]{图/数学-2365题图.png}
+\end{center}
+\begin{enumerate}
+\item 求患者服用一次该口服药后每毫升血液中的含药量$y$关于时间$t$的函数关系式$f(t)$；
+\item 据测定，每毫升血液中的含药量不少于$2$微克时治疗疾病有效。
+\begin{enumerate}
+\item 求服用一次该口服药后治疗疾病有效的时间长度；
+\item 若第一次服用该口服药$4$小时后开始第二次服药，请写出第一次服用该口服药后每毫升血液中的含药量$y$关于时间$t$的函数关系式$g(t)$，并判断两次服用该口服药后治疗疾病有效的时间长度能否达到$8$小时？
+\end{enumerate}
+\end{enumerate}
+% 【答案】(1) $f(t)=\begin{cases}8t,&0\leqslant t\leqslant2,\\16\left(\frac12\right)^{t-2},&t>2.\end{cases}$；(2)(i) $\dfrac{19}{4}$小时；(ii) $g(t)$见解析，能达到$8$小时（有效时间约为$5+\log_2 17-\frac14\approx8.84$小时）
+% 【解析】(1) 由图象$t=2$时$y=16$，代入$16\left(\frac12\right)^{2-a}=16$得$a=2$。前$2$小时过$(0,0)$与$(2,16)$的直线为$y=8t$，故$f(t)=8t\ (0\leqslant t\leqslant2)$，$f(t)=16\left(\frac12\right)^{t-2}\ (t>2)$。
+(2)(i) 由$8t\geqslant2$得$t\geqslant\frac14$；由$16\left(\frac12\right)^{t-2}\geqslant2$得$\left(\frac12\right)^{t-2}\geqslant\frac18$，即$t-2\leqslant3$，$t\leqslant5$。故有效区间为$\left[\frac14,5\right]$，长度为$5-\frac14=\frac{19}{4}$小时。
+(ii) 第二次服药在$t=4$，故$g(t)=f(t)+f(t-4)$。当$4\leqslant t\leqslant6$时，$g(t)=16\left(\frac12\right)^{t-2}+8(t-4)$；当$t>6$时，$g(t)=16\left(\frac12\right)^{t-2}+16\left(\frac12\right)^{t-6}=17\left(\frac12\right)^{t-6}$（且$t<4$时$g(t)=f(t)$）。有效性从$t=\frac14$起持续；$t>6$时由$17\left(\frac12\right)^{t-6}\geqslant2$得$2^{t-6}\leqslant\frac{17}{2}$，$t\leqslant6+\log_2\frac{17}{2}=5+\log_2 17\approx9.09$。有效总时长约$9.09-0.25\approx8.84>8$小时，故能达到$8$小时。
+
+% ---- 数学 #2366 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 18 题 ----
+\question（本小题满分17分）已知函数$f(x)=1-\dfrac{2a}{3^x+a}\ (a>0)$。
+\begin{enumerate}
+\item 若函数$f(x)$是奇函数，请求出实数$a$的值，并判断此时$f(x)$的单调性（无需证明）；
+\item 若函数$f(x)$在区间$[m,n]$上的值域是$\left[-\dfrac{1}{3^m},-\dfrac{1}{3^n}\right]$，求实数$a$的取值范围；
+\item 若对任意$p,q,r\in[0,1]$，以$f(p),f(q),f(r)$为三边长均能构成三角形，求实数$a$的取值范围。
+\end{enumerate}
+% 【答案】(1) $a=1$，$f(x)$在$\mathbf{R}$上单调递增；(2) $a>3+2\sqrt2$；(3) $0<a<2\sqrt3-3$
+% 【解析】(1) $f(0)=1-\frac{2a}{1+a}=0\Rightarrow a=1$，此时$f(x)=\frac{3^x-1}{3^x+1}=1-\frac{2}{3^x+1}$在$\mathbf{R}$上单调递增，且$f(-x)=-f(x)$，符合。
+(2) $f(x)=\frac{3^x-a}{3^x+a}$在$\mathbf{R}$上递增，故值域条件等价于方程$f(x)=-\frac{1}{3^x}$有两个不同实根$m<n$。令$P=3^x>0$，得$P^2+(1-a)P+a=0$需有两个不同正根：判别式$\Delta=(1-a)^2-4a=a^2-6a+1>0$，两根和$a-1>0$，两根积$a>0$。由$a>1$及$a^2-6a+1>0$（根为$3\pm2\sqrt2$）得$a>3+2\sqrt2$。
+(3) $f$在$[0,1]$上递增，需$f(x)>0$恒成立且$2f(0)>f(1)$。$f(0)=\frac{1-a}{1+a}>0\Rightarrow a<1$；$2\cdot\frac{1-a}{1+a}>\frac{3-a}{3+a}\Rightarrow a^2+6a-3<0\Rightarrow -3-2\sqrt3<a<-3+2\sqrt3$。结合$a>0$得$0<a<2\sqrt3-3$。
+
+% ---- 数学 #2367 | 炎德英才·长郡二十校高一12月质量检测数学（A卷） | 原卷第 19 题 ----
+\question（本小题满分17分）在高中数学人教A版必修第一册第92页《探究与发现》中我们探究了函数$y=x+\dfrac1x$的图象与性质，其实函数$y=x+\dfrac1x$是函数$y=ax+\dfrac{b}{x}\ (ab\neq0)$的一种特殊情况。函数$y=ax+\dfrac{b}{x}\ (ab>0)$的大致图象如图1所示，函数$y=ax+\dfrac{b}{x}\ (ab<0)$的大致图象如图2所示。
+\begin{center}
+  \includegraphics[width=8.88cm]{图/数学-2367题图.png}
+\end{center}
+请根据图象及你发现的函数$y=ax+\dfrac{b}{x}\ (ab\neq0)$的其他性质解决下面问题：
+\begin{enumerate}
+\item 请讨论函数$f(x)=x+\dfrac4x$在区间$(0,+\infty)$上的单调性，并用定义法证明；
+\item 已知函数$g(x)=\dfrac{e^x}{2}-\dfrac{t}{e^x}$，对任意$x_1,x_2\in[1,2]$，且$x_1\neq x_2$，$\big(|g(x_1)|-|g(x_2)|\big)(x_1-x_2)>0$恒成立，求实数$t$的取值范围；
+\item 若存在实数$m$，使得对任意$x\in[1,4]$都有$|x^2+mx+n|\leqslant2x$，求实数$n$的取值范围。
+\end{enumerate}
+% 【答案】(1) 在$(0,2)$上单调递减，在$(2,+\infty)$上单调递增；(2) $-\dfrac{e^2}{2}\leqslant t\leqslant\dfrac{e^2}{2}$；(3) $-\dfrac43\leqslant n\leqslant9$
+% 【解析】(1) 任取$0<x_1<x_2$，$f(x_2)-f(x_1)=(x_2-x_1)+\frac4{x_2}-\frac4{x_1}=(x_2-x_1)\left(1-\frac{4}{x_1x_2}\right)=\frac{(x_2-x_1)(x_1x_2-4)}{x_1x_2}$。当$0<x_1<x_2\leqslant2$时$x_1x_2<4$，$f(x_2)<f(x_1)$，递减；当$2\leqslant x_1<x_2$时$x_1x_2>4$，$f(x_2)>f(x_1)$，递增。故在$(0,2)$递减、$(2,+\infty)$递增。
+(2) 令$u=e^x\in[e,e^2]$，$g=\frac u2-\frac tu$。条件表明$|g|$在$[1,2]$上严格递增（等价于在$[e,e^2]$上关于$u$递增）。若$t<0$，则$g=\frac u2+\frac{|t|}{u}>0$，$g'=\frac12-\frac{|t|}{u^2}\geqslant0$需$|t|\leqslant\frac{e^2}{2}$，即$t\geqslant-\frac{e^2}{2}$；若$t\geqslant0$，$g'>0$恒成立，$g$递增，只需$g(e)=\frac e2-\frac te\geqslant0$即$t\leqslant\frac{e^2}{2}$（若$t>\frac{e^2}{2}$则$g$在区间内变号，$|g|$先减后增，不合）。综上$-\frac{e^2}{2}\leqslant t\leqslant\frac{e^2}{2}$。
+(3) 由$x>0$，不等式等价于$-2\leqslant x+\frac nx+m\leqslant2$对一切$x\in[1,4]$成立，即函数$W(x)=x+\frac nx$在$[1,4]$上的最大值与最小值之差不超过$4$。当$n\leqslant0$时$W$递增，$W(4)-W(1)=3-\frac{3n}{4}\leqslant4\Rightarrow n\geqslant-\frac43$；当$0<n\leqslant1$时$\sqrt n\leqslant1$，$W$递增，差值$3-\frac{3n}{4}<4$恒成立；当$1<n\leqslant4$时最小值$2\sqrt n$，最大值$4+\frac n4$，$4+\frac n4-2\sqrt n\leqslant4\Rightarrow\sqrt n\leqslant8$恒成立；当$4<n<16$时最大值$1+n$，$1+n-2\sqrt n=(\sqrt n-1)^2\leqslant4\Rightarrow n\leqslant9$；当$n\geqslant16$时$W$递减，差值$\frac{3n}{4}-3\leqslant4\Rightarrow n\leqslant\frac{28}{3}<16$，无解。综上$-\frac43\leqslant n\leqslant9$。
+
+% ========== 来源：陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学（19 题）==========
+
+% ---- 数学 #2368 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 1 题 单选 ----
+\question（单选）已知$a,b\in\mathbf{R}$，则$\log_3 a>\log_3 b$是“$\left(\dfrac12\right)^a<\left(\dfrac12\right)^b$”的
+\begin{choiceblock}
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】A
+% 【解析】由$\log_3 a>\log_3 b$得$a>b>0$，此时由$y=\left(\frac12\right)^x$单调递减得$\left(\frac12\right)^a<\left(\frac12\right)^b$，故充分性成立；反之，由$\left(\frac12\right)^a<\left(\frac12\right)^b$只能得到$a>b$，$a,b$不一定为正数（如$a=1,b=-1$时$\log_3 b$无意义），故必要性不成立。选 A。
+
+% ---- 数学 #2369 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 2 题 单选 ----
+\question（单选）函数$f(x)=\ln x-\dfrac1x$的零点所在的大致区间是
+\begin{choiceblock}
+  \citem{$\left(\dfrac1e,1\right)$}
+  \citem{$(1,2)$}
+  \citem{$(2,e)$}
+  \citem{$(2,3)$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】$f(x)$在$(0,+\infty)$上连续，且$y=\ln x$与$y=-\dfrac1x$均在$(0,+\infty)$上单调递增，故$f(x)$单调递增。又$f(1)=-1<0$，$f(2)=\ln2-\dfrac12>0$（因$\ln2>\ln\sqrt{\mathrm e}=\dfrac12$），由零点存在定理知零点在$(1,2)$内。选 B。
+
+% ---- 数学 #2370 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 3 题 单选 ----
+\question（单选）对于$a>0$且$a\neq1$，$M>0$，$N>0$，$m,n$是正整数且$m>1$，则下列说法中：①$a^{-\frac52}=\sqrt{a^{-5}}$；②$\sqrt[3]{a^3}+\sqrt[4]{(1-a)^4}=1$；③$\log_a\sqrt[m]{M^n}=\dfrac nm\log_a M$；④$\log_a M\cdot\log_a N=\log_a(M+N)$，正确的个数是
+\begin{choiceblock}
+  \citem{$4$}
+  \citem{$3$}
+  \citem{$2$}
+  \citem{$1$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】①右边$=\sqrt{a^{-5}}=a^{-\frac52}=$左边，正确；②左边$=a+|1-a|$，当$0<a<1$时等于$1$，当$a\ge1$时等于$2a-1$，不恒为$1$，错误；③左边$=\log_a M^{\frac nm}=\dfrac nm\log_a M$，正确；④对数乘法没有这样的运算法则（正确法则是$\log_a M+\log_a N=\log_a(MN)$），错误。正确的说法共 2 个，选 C。
+
+% ---- 数学 #2371 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 4 题 单选 ----
+\question（单选）若函数$f(x)=\log_a x\ (a>0,\ a\neq1)$的反函数的图象过点$(1,3)$，则$f(27)=$
+\begin{choiceblock}
+  \citem{$-1$}
+  \citem{$1$}
+  \citem{$2$}
+  \citem{$3$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$f(x)$的反函数为$y=a^x$，其图象过点$(1,3)$，故$a^1=3$，即$a=3$。所以$f(27)=\log_3 27=3$。选 D。
+
+% ---- 数学 #2372 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 5 题 单选 ----
+\question（单选）已知$a,b\in\mathbf{R}$，函数$y=a^{-|x|}$与$y=x^a$，$y=x^b$，$y=c^x$的图象如图所示，则
+\begin{center}
+  \includegraphics[width=6.99cm]{图/数学-2372题图.png}
+\end{center}
+\begin{choiceblock}
+  \citem{$0<a<1<b$}
+  \citem{$a>1$且$b>1$}
+  \citem{$0<a<1$且$0<b<1$}
+  \citem{$0<b<1<a$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】在$y=a^{-|x|}$中，当$a>1$时$0<\dfrac1a<1$，$y=\left(\dfrac1a\right)^{|x|}$的图象关于$y$轴对称，在$x=0$处取得最大值$1$，向两侧递减趋于$0$，与已知图象一致；当$0<a<1$时$\dfrac1a>1$，图象在$[0,+\infty)$上递增，与已知图象不符，故$a>1$。对于$y=x^b$：$b>1$时在$(0,+\infty)$上单调递增且图象下凸；$b=1$时为直线$y=x$；$0<b<1$时图象上凸。已知$y=x^b$的图象单调递增且下凸，故$b>1$。综上$a>1$且$b>1$，选 B。
+
+% ---- 数学 #2373 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 6 题 单选 ----
+\question（单选）若$\ln a+\ln b=1$，则$4^a\cdot 8^b$的最小值为
+\begin{choiceblock}
+  \citem{$2\sqrt{6\mathrm e}$}
+  \citem{$4^{\sqrt{6\mathrm e}}$}
+  \citem{$2^{\sqrt{6\mathrm e}}$}
+  \citem{$2^{6\mathrm e}$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】由$\ln a+\ln b=1$得$a>0,b>0$且$ab=\mathrm e$。$4^a\cdot 8^b=2^{2a}\cdot 2^{3b}=2^{2a+3b}$。由基本不等式$2a+3b\ge2\sqrt{6ab}=2\sqrt{6\mathrm e}$，当且仅当$2a=3b$，即$a=\dfrac{\sqrt{6\mathrm e}}2$，$b=\dfrac{\sqrt{6\mathrm e}}3$时取等号。故原式$\ge2^{2\sqrt{6\mathrm e}}=4^{\sqrt{6\mathrm e}}$，最小值为$4^{\sqrt{6\mathrm e}}$。选 B。
+
+% ---- 数学 #2374 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 7 题 单选 ----
+\question（单选）已知$a=\left(\dfrac23\right)^{\frac12}$，$b=\left(\dfrac13\right)^{\frac12}$，$c=\log_{\frac23}\dfrac12$，则
+\begin{choiceblock}
+  \citem{$a<b<c$}
+  \citem{$c<a<b$}
+  \citem{$b<a<c$}
+  \citem{$c<b<a$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】因为$y=x^{\frac12}$在$[0,+\infty)$上单调递增，且$0<\dfrac13<\dfrac23<1$，所以$0<\left(\dfrac13\right)^{\frac12}<\left(\dfrac23\right)^{\frac12}<1^{\frac12}=1$，即$0<b<a<1$。又$y=\log_{\frac23}x$在$(0,+\infty)$上单调递减，且$0<\dfrac12<\dfrac23$，所以$c=\log_{\frac23}\dfrac12>\log_{\frac23}\dfrac23=1$。综上$b<a<c$，选 C。
+
+% ---- 数学 #2375 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 8 题 单选 ----
+\question（单选）已知指数函数$f(x)$的图象过点$P\left(\dfrac12,\dfrac{\sqrt2}2\right)$，$g(x)=\begin{cases}\log_2(x+2),&x\ge0,\\ f(-x)+1,&x<0,\end{cases}$则
+\begin{choiceblock}
+  \citem{$f(x)=2^x$}
+  \citem{$g(x)$的值域为$(1,+\infty)$}
+  \citem{不等式$g(x)<2$的解集为$(-\infty,0)\cup(0,2)$}
+  \citem{若关于$x$的方程$g(x)=a\ (a\in\mathbf{R})$恰有两个解，则$a$的取值范围为$(1,2)$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】设$f(x)=a^x\ (a>0,a\neq1)$，由$f\left(\dfrac12\right)=\sqrt a=\dfrac{\sqrt2}2$得$a=\dfrac12$，故$f(x)=\left(\dfrac12\right)^x$，A 错误。当$x\ge0$时$\log_2(x+2)\ge1$；当$x<0$时$-x>0$，$g(x)=\left(\dfrac12\right)^{-x}+1=2^x+1\in(1,2)$。故值域为$[1,+\infty)$，B 错误。解$g(x)<2$：$x\ge0$时$\log_2(x+2)<2\Rightarrow0\le x<2$；$x<0$时$2^x+1<2\Rightarrow x<0$。解集为$(-\infty,2)$，C 错误。方程解数：$x\ge0$时$g$取遍$[1,+\infty)$，每个$a\ge1$恰有一解$x=2^a-2$；$x<0$时$g$取遍$(1,2)$，当$1<a<2$时恰有一解$x=\log_2(a-1)$。所以当$1<a<2$时恰有两解，D 正确。选 D。
+
+% ---- 数学 #2376 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 9 题 多选 ----
+\question（多选）下列函数中是偶函数，且在$(0,+\infty)$上单调递增的是
+\begin{choiceblock}
+  \citem{$y=x^3$}
+  \citem{$y=x^{\frac23}$}
+  \citem{$y=x^2+|x|$}
+  \citem{$y=\log_2|x|$}
+\end{choiceblock}
+% 【答案】BCD
+% 【解析】A：$y=x^3$为奇函数，排除。B：$y=x^{\frac23}=\sqrt[3]{x^2}=|x|^{\frac23}$，定义域$\mathbf{R}$，为偶函数；在$(0,+\infty)$上$y=x^{\frac23}$递增，符合。C：定义域$\mathbf{R}$，$f(-x)=x^2+|x|=f(x)$为偶函数；在$(0,+\infty)$上$y=x^2+|x|=x^2+x$递增，符合。D：定义域$\{x\mid x\neq0\}$，关于原点对称，$y=\log_2|x|$为偶函数；在$(0,+\infty)$上$y=\log_2x$递增，符合。选 BCD。
+
+% ---- 数学 #2377 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 10 题 多选 ----
+\question（多选）下列说法正确的有
+\begin{choiceblock}
+  \citem{若函数$f(x)$的定义域为$[0,2]$，则函数$f(2x)$的定义域为$[0,1]$}
+  \citem{$y=\left(\dfrac12\right)^{-x^2+1}$的最大值为$\dfrac12$}
+  \citem{函数$f(x)=2^{x(x-a)}$在区间$(0,1)$上单调递减，则$a$的取值范围是$[2,+\infty)$}
+  \citem{$f(x)=\log_2(x^2-4x-5)$的递减区间是$(-\infty,2)$}
+\end{choiceblock}
+% 【答案】AC
+% 【解析】A：由$0\le2x\le2$得$0\le x\le1$，定义域为$[0,1]$，正确。B：$y=2^{x^2-1}$，因$x^2\ge0$，故$y\ge2^{-1}=\dfrac12$，最小值为$\dfrac12$，无最大值，错误。C：令$u=x(x-a)=x^2-ax$，其图象开口向上，对称轴为$x=\dfrac a2$。$y=2^u$递增，要使$f(x)$在$(0,1)$上递减，需$u$在$(0,1)$上递减，即$\dfrac a2\ge1$，得$a\ge2$，正确。D：定义域需$x^2-4x-5>0$，即$x<-1$或$x>5$；内层函数在$(-\infty,2)$上递减，结合定义域得递减区间为$(-\infty,-1)$，错误。选 AC。
+
+% ---- 数学 #2378 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 11 题 多选 ----
+\question（多选）已知函数$f_1(x)=2^x$，$f_2(x)=2x+1$，$g_1(x)=\log_a x\ (a>1)$，$g_2(x)=kx\ (k>0)$，则下列结论正确的是
+\begin{choiceblock}
+  \citem{函数$f_1(x)$和$f_2(x)$的图象可能有两个交点}
+  \citem{$\exists x_0\in\mathbf{R}$，当$x>x_0$时，恒有$g_1(x)>g_2(x)$}
+  \citem{当$a=2$时，$\forall x\in(0,+\infty)$，$f_1(x)>g_1(x)$}
+  \citem{当$a=\dfrac1k$时，方程$g_1(x)=g_2(x)$有解}
+\end{choiceblock}
+% 【答案】ACD
+% 【解析】A：令$h(x)=2^x-2x-1$，$h(0)=0$，$h(2)=4-5=-1<0$，$h(3)=8-7=1>0$，故在$(2,3)$内还有一个零点，加上$x=0$共两个交点，正确。B：$\log_a x$增长慢于一次函数$kx$，当$x$充分大时必有$\log_a x<kx$，故不存在这样的$x_0$，错误。C：当$a=2$时，$x>0$时$2^x>\log_2x$恒成立（$x\ge1$时$2^x\ge2>\log_2x$；$0<x<1$时$2^x>1>0>\log_2x$），正确。D：$a=\dfrac1k>1$，$g_1(1/k)=g_2(1/k)=1$，即$x=\dfrac1k$是方程的解，正确。选 ACD。
+
+% ---- 数学 #2379 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 12 题 填空 ----
+\question（填空）已知函数$y=\log_a(x+3)-2\ (a>0\text{ 且 }a\neq1)$的图象恒过定点坐标________。
+% 【答案】$(-2,-2)$
+% 【解析】令真数$x+3=1$，得$x=-2$，此时$y=\log_a1-2=-2$，与$a$无关。故定点坐标为$(-2,-2)$。
+
+% ---- 数学 #2380 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 13 题 填空 ----
+\question（填空）已知函数$f(x)=\begin{cases}\mathrm e^{-x},&x\le0,\\ -x^2-2x+1,&x>0,\end{cases}$若$f(a-1)\ge f(-a)$，则实数$a$的取值范围是________。
+% 【答案】$\left(-\infty,\dfrac12\right]$
+% 【解析】当$x\le0$时，$f(x)=\mathrm e^{-x}$单调递减，值域$[1,+\infty)$；当$x>0$时，$f(x)=-(x+1)^2+2$单调递减，值域$(-\infty,1)$；且$f(0)=1$。故$f(x)$在$\mathbf R$上单调递减，$f(a-1)\ge f(-a)\iff a-1\le-a\iff a\le\dfrac12$。取值范围为$\left(-\infty,\dfrac12\right]$。
+
+% ---- 数学 #2381 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 14 题 填空 ----
+\question（填空）如图，对数函数$f(x)=\log_a x\ (a>1)$图象上的点$A$与$x$轴上的点$B(1,0)$和$C$构成以$BC$为斜边的等腰直角三角形，若$\triangle ABC$与右侧的$\triangle ECD$相似，$\triangle ECD$的直角顶点$E$在函数$f(x)$的图象上，顶点$C,D$在$x$轴上，且两个三角形的相似比为$1:2$，则$a=$________。
+\begin{center}
+  \includegraphics[width=9.18cm]{图/数学-2381题图.png}
+\end{center}
+% 【答案】$\sqrt3$
+% 【解析】设$A(x_1,y_1)$，$E(x_2,y_2)$，$y_1,y_2>0$。因为$\triangle ABC$是以$BC$为斜边的等腰直角三角形，所以$C(2x_1-1,0)$，且$y_1=x_1-1$。又$\triangle ABC$与$\triangle ECD$相似比为$1:2$，而$C$为公共点，$CD$在$x$轴上，故$E$为$CD$中点正上方，$x_2=2x_1-1+2(x_1-1)=4x_1-3$，$y_2=2(x_1-1)=2y_1$。由$A,E$在$y=\log_a x$上得$y_1=\log_a x_1$，$y_2=\log_a x_2$，于是$\log_a x_2=2\log_a x_1=\log_a x_1^2$，即$x_2=x_1^2$。所以$x_1^2=4x_1-3$，$x_1^2-4x_1+3=0$，解得$x_1=1$（舍，此时$y_1=0$，不能构成三角形）或$x_1=3$。故$y_1=3-1=2$，即$\log_a3=2$，$a^2=3$，又$a>1$，所以$a=\sqrt3$。
+
+% ---- 数学 #2382 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 15 题 解答 ----
+\question 已知$a\in\mathbf R$，全集$U=\mathbf R$，集合$A=\left\{x\ \middle|\ \dfrac14<2^{x-a}\le8\right\}$，函数$y=\sqrt{\log_{\frac12}(3x-2)}$的定义域为$B$。
+\begin{enumerate}
+\item 当$a=2$时，求$A\cap\complement_{\mathbf R}B$；
+\item 若$x\in A$是$x\in B$成立的必要条件，求$a$的取值范围。
+\end{enumerate}
+% 【答案】(1) $\left(0,\dfrac23\right]\cup(1,5]$；(2) $\left[-2,\dfrac83\right]$
+% 【解析】先求$B$：由$\log_{\frac12}(3x-2)\ge0=\log_{\frac12}1$及$3x-2>0$，得$0<3x-2\le1$，即$\dfrac23<x\le1$，故$B=\left(\dfrac23,1\right]$，$\complement_{\mathbf R}B=\left(-\infty,\dfrac23\right]\cup(1,+\infty)$。由$\dfrac14<2^{x-a}\le8$得$2^{-2}<2^{x-a}\le2^3$，所以$-2<x-a\le3$，即$A=(a-2,a+3]$。
+(1) 当$a=2$时，$A=(0,5]$，故$A\cap\complement_{\mathbf R}B=(0,5]\cap\left[\left(-\infty,\dfrac23\right]\cup(1,+\infty)\right]=\left(0,\dfrac23\right]\cup(1,5]$。
+(2) 因为$x\in A$是$x\in B$成立的必要条件，所以$B\subseteq A$。于是$\begin{cases}a-2\le\dfrac23,\\ a+3\ge1,\end{cases}$解得$-2\le a\le\dfrac83$。所以$a$的取值范围是$\left[-2,\dfrac83\right]$。
+
+% ---- 数学 #2383 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 16 题 解答 ----
+\question 已知幂函数$f(x)=(m^2-6m+10)x^{-n^2+4n}\ (n>1,\ n\in\mathbf Z,\ m\in\mathbf R)$的图象关于$y$轴对称，且在$(0,+\infty)$上单调递增。
+\begin{enumerate}
+\item 求$m$和$n$的值；
+\item 若$s=-\dfrac m3$，$t=-\dfrac n2$，求满足不等式$(2a-3)^s<(a-1)^t$的$a$的取值范围。
+\end{enumerate}
+% 【答案】(1) $m=3$，$n=2$；(2) $\left(1,\dfrac32\right)\cup(2,+\infty)$
+% 【解析】(1) 由$f(x)$为幂函数得$m^2-6m+10=1$，即$(m-3)^2=0$，解得$m=3$。由$f(x)$在$(0,+\infty)$上单调递增得$-n^2+4n>0$，即$0<n<4$；又$n>1$且$n\in\mathbf Z$，故$n=2$或$n=3$。当$n=3$时$f(x)=x^3$为奇函数，图象关于原点对称，不符；当$n=2$时$f(x)=x^4$为偶函数，图象关于$y$轴对称，符合。故$m=3$，$n=2$。
+(2) 由(1)得$s=-\dfrac m3=-1$，$t=-\dfrac n2=-1$。不等式$(2a-3)^{-1}<(a-1)^{-1}$，即$\dfrac{1}{2a-3}<\dfrac{1}{a-1}$，移项得$\dfrac{1}{2a-3}-\dfrac{1}{a-1}<0$，通分得$\dfrac{(a-1)-(2a-3)}{(2a-3)(a-1)}<0$，即$\dfrac{2-a}{(2a-3)(a-1)}<0$，等价于$\dfrac{a-2}{(a-1)(2a-3)}>0$。由数轴标根法（三个零点$1,\dfrac32,2$）得$a\in\left(1,\dfrac32\right)\cup(2,+\infty)$。
+
+% ---- 数学 #2384 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 17 题 解答 ----
+\question 已知正数$a,b$满足$a^b=b^a$，$b=2a$。设函数$f(x)=|\log_{(a+1)}x|$。
+\begin{enumerate}
+\item 求$a,b$；
+\item 若实数$m,n\ (m<n)$满足$f(m)=f(n)$，且$f(x)$在区间$[m^2,n]$上的最大值为$2$，求$m,n$。
+\end{enumerate}
+% 【答案】(1) $a=2$，$b=4$；(2) $m=\dfrac13$，$n=3$
+% 【解析】(1) 将$b=2a$代入$a^b=b^a$得$a^{2a}=(2a)^a$。因为$a>0$，两边取$a$次方根得$a^2=2a$，又$a>0$，故$a=2$，$b=2a=4$。
+(2) 由(1)知$f(x)=|\log_3x|$。由$f(m)=f(n)$且$m<n$，得$0<m<1<n$，且$\log_3 m=-\log_3 n$，即$\log_3(mn)=0$，所以$mn=1$。因为$0<m^2<m<1<n$，所以$f(x)$在$[m^2,1]$上递减、在$[1,n]$上递增，且$f(m^2)=|\log_3m^2|=2|\log_3m|=2\log_3n>\log_3n=f(n)$，故$f(x)$在$[m^2,n]$上的最大值为$f(m^2)=2\log_3n=2$，得$\log_3n=1$，$n=3$，从而$m=\dfrac13$。
+
+% ---- 数学 #2385 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 18 题 解答 ----
+\question 已知函数$f(x)=\mathrm e^{2x}+(t+1)\mathrm e^x+t$。
+\begin{enumerate}
+\item 当$t=-\mathrm e$时，求不等式$f(x)\ge0$的解集；
+\item 若对任意$x\in\mathbf R$，不等式$f(x)<\mathrm e^x(\mathrm e^x+1)+\dfrac{1}{\mathrm e^x+1}-4$恒成立，求$t$的最大值；
+\item 对于函数$g(x)$，若$\forall a,b,c\in\mathbf R$，$g(a),g(b),g(c)$为某一三角形的三边长，则称$g(x)$为“可构造三角形函数”。已知函数$g(x)=\dfrac{f(x)}{(\mathrm e^x+1)^2}$是“可构造三角形函数”，求实数$t$的取值范围。
+\end{enumerate}
+% 【答案】(1) $[1,+\infty)$；(2) $-3$；(3) $\left[\dfrac12,2\right]$
+% 【解析】$f(x)=\mathrm e^{2x}+(t+1)\mathrm e^x+t=(\mathrm e^x+1)(\mathrm e^x+t)$，故$g(x)=\dfrac{\mathrm e^x+t}{\mathrm e^x+1}$。
+(1) 当$t=-\mathrm e$时，$f(x)=(\mathrm e^x+1)(\mathrm e^x-\mathrm e)$。因为$\mathrm e^x+1>0$，所以$f(x)\ge0\iff\mathrm e^x\ge\mathrm e\iff x\ge1$，解集为$[1,+\infty)$。
+(2) 不等式化为$\mathrm e^{2x}+(t+1)\mathrm e^x+t<\mathrm e^{2x}+\mathrm e^x+\dfrac1{\mathrm e^x+1}-4$，即$t(\mathrm e^x+1)<\dfrac1{\mathrm e^x+1}-4$，故$t<\dfrac1{(\mathrm e^x+1)^2}-\dfrac4{\mathrm e^x+1}$。令$u=\dfrac1{\mathrm e^x+1}$，则$u\in(0,1)$，右边$h(u)=u^2-4u=(u-2)^2-4$在$(0,1)$上单调递减，值域为$(-3,0)$。要使$t<h(u)$对一切$u\in(0,1)$恒成立，只需$t\le-3$，故$t$的最大值为$-3$。
+(3) $g(x)=\dfrac{\mathrm e^x+t}{\mathrm e^x+1}>0$对一切$x\in\mathbf R$恒成立。当$x\to-\infty$时$\mathrm e^x\to0$，需$t\ge0$。于是$g(x)=1+\dfrac{t-1}{\mathrm e^x+1}$，在$\mathbf R$上单调，其值域为$(t,1)$（$t<1$时递增）或$(1,t)$（$t>1$时递减）或$g(x)\equiv1$（$t=1$）。$g(x)$为“可构造三角形函数”等价于值域中任意三个数都能构成三角形，即$2\inf g\ge\sup g$：当$t=1$时，三边均为$1$，显然成立；当$t\neq1$时，需$2\min\{t,1\}\ge\max\{t,1\}$，解得$\dfrac12\le t\le2$且$t\neq1$。综上$t\in\left[\dfrac12,2\right]$。
+
+% ---- 数学 #2386 | 陕西省西安市西北工业大学附属中学2025—2026学年高一上学期第二次月考·数学 | 原卷第 19 题 解答 ----
+\question 已知函数$f(x)$和$g(x)$的定义域分别为$D_1$和$D_2$，若对任意$x_0\in D_1$，恰好存在$n$个不同的实数$x_1,x_2,\cdots,x_n\in D_2$，使得$g(x_i)=f(x_0)$（其中$i=1,2,\cdots,n$，$n\in\mathbf N^*$），则称$g(x)$为$f(x)$的“$n$重覆盖函数”。
+\begin{enumerate}
+\item 试判断$g(x)=|x|$是否为$f(x)=x^2-1$的“2重覆盖函数”？请说明理由；
+\item 当$a\ge0$时，若$g(x)=\begin{cases}ax^2+(2a-3)x+1,&-2\le x\le1,\\ x-1,&x>1\end{cases}$为$f(x)=\log_2\dfrac{2^x+2}{2^x+1}$的“2重覆盖函数”，求实数$a$的取值范围；
+\item 函数$[x]$表示不超过$x$的最大整数，如$[1.2]=1$，$[2]=2$，$[-1.2]=-2$，$h(x)=ax-[ax]$，$x\in[0,2)$。若$h(x)$为$f(x)=\dfrac{x}{x^2+1}$，$x\in[0,+\infty)$的“2025重覆盖函数”，求正实数$a$的取值范围。
+\end{enumerate}
+% 【答案】(1) 不是，理由见解析；(2) $\left[0,\dfrac23\right]$；(3) $\left[\dfrac{4049}{4},\dfrac{2025}{2}\right]$
+% 【解析】(1) 不是。取$x_0=0$，则$f(0)=-1$，而方程$|x|=-1$无实数解，即不存在$2$个不同的实数$x_1,x_2$使$g(x_i)=f(0)$，故$g(x)=|x|$不是$f(x)=x^2-1$的“2重覆盖函数”。
+(2) $f(x)=\log_2\dfrac{2^x+2}{2^x+1}=\log_2\left(1+\dfrac1{2^x+1}\right)$在$\mathbf R$上单调递减，其值域为$(0,\log_23)$。对$x>1$，$g(x)=x-1$单调递增且取遍$(0,+\infty)$，故对任意$y\in(0,\log_23)$，$g(x)=y$在$(1,+\infty)$上恰有一解，于是需在$[-2,1]$上也恰有一解。令$q(x)=ax^2+(2a-3)x+1\ (x\in[-2,1])$，则$q(-2)=7>\log_23$，$q(0)=1\in(0,\log_23)$，$q(1)=3a-2$。若$0\le a\le\dfrac23$，则$q(x)$的对称轴$x=\dfrac{3-2a}{2a}>1$（$a=0$时为直线$y=-3x+1$），$q(x)$在$[-2,1]$上单调递减，且$q(1)=3a-2\le0$，所以$q(x)$在$[-2,1]$上从$7$递减到$3a-2\le0$，对任意$y\in(0,\log_23)$恰取一次，符合题意。若$a>\dfrac23$：当$\dfrac23<a\le\dfrac34$时，$q(x)$在$[-2,1]$上单调递减，且$q(1)=3a-2\le\dfrac14<\log_23$，故$y\in\left(\max\{0,3a-2\},\log_23\right)$在$[-2,1]$上无解；当$a>\dfrac34$时，$q(x)$在$[-2,1]$上先减后增，若最小值$q(x_{\min})>0$，则$y\in(0,q(x_{\min}))$在$[-2,1]$上无解；若$q(x_{\min})\le0$，则$y\in\left(\max\{0,q(1)\},\log_23\right)$在$[-2,1]$上有两个解。均不符合。综上$a\in\left[0,\dfrac23\right]$。
+(3) 对$x\ge0$，$f(x)=\dfrac{x}{x^2+1}$，$f(0)=0$，$x>0$时$f(x)=\dfrac1{x+\frac1x}\in\left(0,\dfrac12\right]$，且$f(x)$的值域为$\left[0,\dfrac12\right]$。于是对任意$y\in\left[0,\dfrac12\right]$，方程$h(x)=y$在$[0,2)$上恰有$2025$个解。由$h(x)=\{ax\}$，$ax=k+y\ (k\in\mathbf Z)$，$x=\dfrac{k+y}{a}\in[0,2)$，等价于$0\le k+y<2a$。记$2a=n+r\ (n\in\mathbf N,\ 0\le r<1)$。当$r=0$时：$y=0$对应的整数$k=0,1,\cdots,n-1$共$n$个，$y\in\left(0,\dfrac12\right]$对应的整数$k=0,1,\cdots,n-1$也共$n$个，故需$n=2025$，即$2a=2025$。当$r>0$时：$y=0$对应的整数$k=0,1,\cdots,n$共$n+1$个，需$n+1=2025$，即$n=2024$；对$y\in\left(0,\dfrac12\right]$，若$r-y\ge0$则解的个数为$n+1=2025$，若$r-y<0$则解的个数为$n=2024$，故需$r\ge\dfrac12$（此时对一切$y\in\left(0,\dfrac12\right]$都有$r-y\ge0$）。于是$2a\in[2024.5,2025)$。合并得$2a\in\left[\dfrac{4049}{2},2025\right]$，即$a\in\left[\dfrac{4049}{4},\dfrac{2025}{2}\right]$。
+
+% ========== 来源：抖音「高二上期12月月考·数学」（成都，2025级，无答案，解析为补解）==========
+
+% ---- 数学 #2387 | 高二上期12月月考·数学（成都） | 原卷第 1 题 单选 ----
+\question（单选）已知$m\in\mathbf R$，则“$m=-6$”是“直线$(m+2)x-(m-2)y+2=0$与直线$3x+my-1=0$平行”的
+\begin{choiceblock}
+  \citem{充分不必要条件}
+  \citem{必要不充分条件}
+  \citem{充要条件}
+  \citem{既不充分也不必要条件}
+\end{choiceblock}
+% 【答案】A
+% 【解析】两直线平行需$(m+2)m-3(m-2)=0$且不重合，即$m^2+5m-6=0$，解得$m=-6$或$m=1$。当$m=-6$时两直线为$-4x+8y+2=0$与$3x-6y-1=0$，系数成比例且常数项不成比例，平行；当$m=1$时两直线为$3x+y+2=0$与$3x+y-1=0$，也平行。故“$m=-6$”能推出平行，反之不一定，为充分不必要条件。选 A。
+
+% ---- 数学 #2388 | 高二上期12月月考·数学（成都） | 原卷第 2 题 单选 ----
+\question（单选）下列说法不正确的是
+\begin{choiceblock}
+  \citem{若两条不同直线$l,m$的方向向量分别为$\boldsymbol v_1,\boldsymbol v_2$，则$l\parallel m\Leftrightarrow\boldsymbol v_1\parallel\boldsymbol v_2$}
+  \citem{若$\{\overrightarrow{OA},\overrightarrow{OB},\overrightarrow{OC}\}$是空间向量的一组基底，且$\overrightarrow{OD}=\dfrac13\overrightarrow{OA}+\dfrac13\overrightarrow{OB}+\dfrac13\overrightarrow{OC}$，则点$D$在平面$ABC$内，且$D$为$\triangle ABC$的重心}
+  \citem{若$\{\boldsymbol a,\boldsymbol b,\boldsymbol c\}$是空间向量的一组基底，则$\{\boldsymbol a+\boldsymbol b,2\boldsymbol c,\boldsymbol a+\boldsymbol b+\boldsymbol c\}$也是空间向量的一组基底}
+  \citem{若空间向量$\boldsymbol a,\boldsymbol b,\boldsymbol c$共面，则存在不全为$0$的实数$x,y,z$使$x\boldsymbol a+y\boldsymbol b+z\boldsymbol c=\boldsymbol 0$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】A：不同直线的方向向量平行等价于两直线平行，正确。B：系数之和$\frac13+\frac13+\frac13=1$，故$D,A,B,C$共面，即$D$在平面$ABC$内，且为重心，正确。C：因为$\boldsymbol a+\boldsymbol b+\boldsymbol c=(\boldsymbol a+\boldsymbol b)+\dfrac12(2\boldsymbol c)$，三个向量线性相关，不能作为基底，不正确。D：三个向量共面即线性相关，存在不全为$0$的实数$x,y,z$使$x\boldsymbol a+y\boldsymbol b+z\boldsymbol c=\boldsymbol 0$，正确。选 C。
+
+% ---- 数学 #2389 | 高二上期12月月考·数学（成都） | 原卷第 3 题 单选 ----
+\question（单选）已知椭圆中心在原点，焦点$F_1,F_2$在$x$轴上，离心率为$\dfrac12$，过$F_1$的直线$l$交椭圆于$A,B$两点，且$\triangle ABF_2$的周长为$16$，则椭圆的标准方程为
+\begin{choiceblock}
+  \citem{$\dfrac{x^2}{8}+\dfrac{y^2}{4}=1$}
+  \citem{$\dfrac{x^2}{16}+\dfrac{y^2}{4}=1$}
+  \citem{$\dfrac{x^2}{16}+\dfrac{y^2}{8}=1$}
+  \citem{$\dfrac{x^2}{16}+\dfrac{y^2}{12}=1$}
+\end{choiceblock}
+% 【答案】D
+% 【解析】$\triangle ABF_2$的周长为$|AB|+|AF_2|+|BF_2|=(|AF_1|+|BF_1|)+|AF_2|+|BF_2|=(|AF_1|+|AF_2|)+(|BF_1|+|BF_2|)=2a+2a=4a=16$，故$a=4$。又$e=\dfrac ca=\dfrac12$，故$c=2$，$b^2=a^2-c^2=16-4=12$。椭圆标准方程为$\dfrac{x^2}{16}+\dfrac{y^2}{12}=1$。选 D。
+
+% ---- 数学 #2390 | 高二上期12月月考·数学（成都） | 原卷第 4 题 单选 ----
+\question（单选）已知圆$C:x^2+y^2+4x-8y+12=0$，过点$P(-4,-2)$作圆$C$的切线$PA,PB$，切点分别为$A,B$，则$\triangle ABC$的面积为
+\begin{choiceblock}
+  \citem{$\dfrac45$}
+  \citem{$\dfrac85$}
+  \citem{$\dfrac{16}5$}
+  \citem{$\dfrac{32}5$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】圆$C:(x+2)^2+(y-4)^2=8$，圆心$C(-2,4)$，半径$r=2\sqrt2$。$|PC|^2=(-4+2)^2+(-2-4)^2=40$，切线长$|PA|=|PB|=\sqrt{|PC|^2-r^2}=\sqrt{32}=4\sqrt2$。设$\angle APC=\theta$，则$\sin\theta=\dfrac r{|PC|}=\dfrac{2\sqrt2}{\sqrt{40}}=\dfrac1{\sqrt5}$，$\cos\theta=\dfrac{|PA|}{|PC|}=\dfrac{4\sqrt2}{\sqrt{40}}=\dfrac2{\sqrt5}$，$\sin\angle APB=\sin2\theta=2\sin\theta\cos\theta=\dfrac45$。四边形$PACB$的面积为$|PA|\cdot r=16$，$\triangle PAB$的面积为$\dfrac12|PA||PB|\sin\angle APB=\dfrac12\cdot32\cdot\dfrac45=\dfrac{64}5$，故$S_{\triangle ABC}=16-\dfrac{64}5=\dfrac{16}5$。选 C。
+
+% ---- 数学 #2391 | 高二上期12月月考·数学（成都） | 原卷第 5 题 单选 ----
+\question（单选）有两个箱子，红箱中有$3$个红球和$2$个白球，白箱中有$2$个红球和$3$个白球。先从红箱中随机取出一球，若是红球，则第二次从红箱中取出一球，若是白球，则第二次从白箱中取出一球，如此进行，每次取出后均放回。则第三次取出红球的概率为
+\begin{choiceblock}
+  \citem{$\dfrac{63}{125}$}
+  \citem{$\dfrac{51}{125}$}
+  \citem{$\dfrac{39}{125}$}
+  \citem{$\dfrac{36}{125}$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】从红箱取到红球的概率为$\dfrac35$，从白箱取到红球的概率为$\dfrac25$，且取完某色球后下一次所取箱子的颜色就是该球的颜色。记第$n$次取到红球的概率为$p_n$，则$p_1=\dfrac35$，$p_2=p_1\cdot\dfrac35+(1-p_1)\cdot\dfrac25=\dfrac35\cdot\dfrac35+\dfrac25\cdot\dfrac25=\dfrac{13}{25}$，$p_3=p_2\cdot\dfrac35+(1-p_2)\cdot\dfrac25=\dfrac{13}{25}\cdot\dfrac35+\dfrac{12}{25}\cdot\dfrac25=\dfrac{63}{125}$。选 A。
+
+% ---- 数学 #2392 | 高二上期12月月考·数学（成都） | 原卷第 6 题 单选 ----
+\question（单选）已知椭圆$C_1$与双曲线$C_2$有共同的焦点$F_1,F_2$，离心率分别为$e_1,e_2$，点$P$为椭圆$C_1$与双曲线$C_2$在第一象限的公共点，且$\angle F_1PF_2=\dfrac{\pi}{3}$。若$e_2\in[\sqrt3,+\infty)$，则$e_1$的取值范围是
+\begin{choiceblock}
+  \citem{$\left[\dfrac{\sqrt3}3,\dfrac34\right)$}
+  \citem{$\left(\dfrac12,\dfrac{\sqrt3}3\right]$}
+  \citem{$\left(0,\dfrac{\sqrt3}3\right]$}
+  \citem{$\left(0,\dfrac12\right]$}
+\end{choiceblock}
+% 【答案】B
+% 【解析】设共同焦距为$2c$，$|PF_1|=r_1,|PF_2|=r_2$。对椭圆$r_1+r_2=2a_1=\dfrac{2c}{e_1}$；对双曲线$|r_1-r_2|=2a_2=\dfrac{2c}{e_2}$。在$\triangle PF_1F_2$中由余弦定理：$(2c)^2=r_1^2+r_2^2-r_1r_2$。记$S=r_1+r_2,D=|r_1-r_2|$，则$r_1^2+r_2^2=\dfrac{S^2+D^2}2$，$r_1r_2=\dfrac{S^2-D^2}4$，代入得$4c^2=\dfrac{S^2+3D^2}4$，即$S^2+3D^2=16c^2$。于是$\dfrac{4c^2}{e_1^2}+\dfrac{12c^2}{e_2^2}=16c^2$，即$\dfrac1{e_1^2}+\dfrac3{e_2^2}=4$，故$e_1^2=\dfrac1{4-\frac3{e_2^2}}$。由$e_2\ge\sqrt3$得$0<\dfrac1{e_2^2}\le\dfrac13$，所以$4-\dfrac3{e_2^2}\in[3,4)$，从而$e_1^2\in\left(\dfrac14,\dfrac13\right]$，$e_1\in\left(\dfrac12,\dfrac{\sqrt3}3\right]$。选 B。
+
+% ---- 数学 #2393 | 高二上期12月月考·数学（成都） | 原卷第 7 题 单选 ----
+\question（单选）在棱长为$1$的正四面体$ABCD$中，点$N$满足$\overrightarrow{DN}=\lambda\overrightarrow{DA}+(1-\lambda)\overrightarrow{DC}\ (\lambda\in\mathbf R)$，点$M$满足$\overrightarrow{AM}=x\overrightarrow{AB}+y\overrightarrow{AC}+(1-x-y)\overrightarrow{AD}\ (x,y\in\mathbf R)$。当$|\overrightarrow{AM}|$和$|\overrightarrow{DN}|$的长度都为最小时，$\overrightarrow{AM}\cdot\overrightarrow{AN}$的值是
+\begin{choiceblock}
+  \citem{$\dfrac13$}
+  \citem{$-\dfrac13$}
+  \citem{$\dfrac23$}
+  \citem{$-\dfrac23$}
+\end{choiceblock}
+% 【答案】A
+% 【解析】$\overrightarrow{DN}=\lambda\overrightarrow{DA}+(1-\lambda)\overrightarrow{DC}$说明$N$在直线$AC$上；$|\overrightarrow{DN}|$最小即$DN\perp AC$，正四面体中垂足为$AC$中点，故$N$为$AC$中点，$\overrightarrow{AN}=\dfrac12\overrightarrow{AC}$。$\overrightarrow{AM}=x\overrightarrow{AB}+y\overrightarrow{AC}+(1-x-y)\overrightarrow{AD}$说明$M$在平面$BCD$内；$|\overrightarrow{AM}|$最小即$AM\perp$平面$BCD$，$M$为$\triangle BCD$的中心。记$\boldsymbol b=\overrightarrow{AB},\boldsymbol c=\overrightarrow{AC},\boldsymbol d=\overrightarrow{AD}$，则$|\boldsymbol b|=|\boldsymbol c|=|\boldsymbol d|=1$，$\boldsymbol b\cdot\boldsymbol c=\boldsymbol b\cdot\boldsymbol d=\boldsymbol c\cdot\boldsymbol d=\dfrac12$。$\overrightarrow{AM}=\dfrac13(\boldsymbol b+\boldsymbol c+\boldsymbol d)$，$\overrightarrow{AN}=\dfrac12\boldsymbol c$，故$\overrightarrow{AM}\cdot\overrightarrow{AN}=\dfrac16(\boldsymbol b\cdot\boldsymbol c+\boldsymbol c^2+\boldsymbol d\cdot\boldsymbol c)=\dfrac16\left(\dfrac12+1+\dfrac12\right)=\dfrac13$。选 A。
+
+% ---- 数学 #2394 | 高二上期12月月考·数学（成都） | 原卷第 8 题 单选 ----
+\question（单选）已知双曲线$\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\ (a>0,b>0)$，过其右焦点$F$作渐近线的垂线，垂足为$B$，延长$FB$交另一条渐近线于点$A$。已知$O$为原点，且$|OA|=\dfrac53a$，则$|AF|=$
+\begin{choiceblock}
+  \citem{$4a$}
+  \citem{$\dfrac{11a}3$}
+  \citem{$\dfrac{10a}3$}
+  \citem{$3a$}
+\end{choiceblock}
+% 【答案】C
+% 【解析】设$\dfrac ba=r$，则$c=a\sqrt{1+r^2}$。取两渐近线$rx-y=0$与$rx+y=0$，$F(c,0)$。过$F$作$rx-y=0$的垂线，垂足$B$：$|OB|=a$，$|BF|=b=ra$。设$A=F+t(r,-1)$（参数以$a$为单位），代入$rx+y=0$得$t=\dfrac{rc}{1-r^2}$（$r\neq1$）。由$|OA|=\dfrac53a$，算得$r=2$（$r=\frac12$时对应$A$在$FB$反向延长线上，不合“延长$FB$”）。当$r=2$时，$c=\sqrt5a$，$t=\dfrac{2\sqrt5}{1-4}=-\dfrac{2\sqrt5}3$，$A\left(-\dfrac{\sqrt5}3a,\dfrac{2\sqrt5}3a\right)$，$|OA|=\sqrt{\dfrac59+\dfrac{20}9}a=\dfrac53a$，符合。$|AF|=|t|\cdot\sqrt{1+r^2}\,a=\dfrac{2\sqrt5}3\cdot\sqrt5\,a=\dfrac{10a}3$。选 C。
+
+% ---- 数学 #2395 | 高二上期12月月考·数学（成都） | 原卷第 9 题 多选 ----
+\question（多选）连续抛掷一枚质地均匀的骰子两次，记录每次的点数。设事件$A=$“第一次出现$3$点”，$B=$“第二次的点数小于$5$点”，$C=$“两次点数之和为奇数”，$D=$“两次点数之和为$10$”，则下列说法正确的有
+\begin{choiceblock}
+  \citem{$A$与$B$不互斥且相互独立}
+  \citem{$A$与$D$互斥且不相互独立}
+  \citem{$B$与$C$不互斥且相互独立}
+  \citem{$B$与$D$互斥且不相互独立}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】基本事件共$36$个。$P(A)=\dfrac6{36}=\dfrac16$，$P(B)=\dfrac{4\times6}{36}=\dfrac23$，$P(C)=\dfrac{18}{36}=\dfrac12$，$P(D)=\dfrac3{36}=\dfrac1{12}$。A：$A\cap B$为第一次$3$点且第二次为$1,2,3,4$点，共$4$个，不互斥；$P(AB)=\dfrac4{36}=\dfrac19=\dfrac16\cdot\dfrac23=P(A)P(B)$，独立，正确。B：$A\cap D$要求第一次$3$点且和为$10$，不可能，互斥；$P(AD)=0\neq P(A)P(D)$，不独立，正确。C：$B\cap C$为第二次为$1,2,3,4$点且两数奇偶性不同，共$3\times4=12$个，不互斥；$P(BC)=\dfrac{12}{36}=\dfrac13=\dfrac23\cdot\dfrac12=P(B)P(C)$，独立，正确。D：$B\cap D$含$(6,4)$，不互斥；$P(BD)=\dfrac1{36}\neq P(B)P(D)$，故D错误。选 ABC。
+
+% ---- 数学 #2396 | 高二上期12月月考·数学（成都） | 原卷第 10 题 多选 ----
+\question（多选）直四棱柱$ABCD-A_1B_1C_1D_1$的底面是边长为$2$的正方形，$CC_1=t$，点$Q$是棱$CC_1$的中点，点$P$在底面$ABCD$内运动（包括边界），则下列说法正确的有
+\begin{center}
+  \includegraphics[width=6.70cm]{图/数学-2396题图.png}
+\end{center}
+\begin{choiceblock}
+  \citem{存在点$P$使得$A_1P\parallel$平面$BCC_1B_1$}
+  \citem{当$t=2$时，存在点$P$使得直线$A_1P$与平面$ABCD$所成的角为$\dfrac\pi6$}
+  \citem{当$t=2$时，满足$A_1P\perp PQ$的点$P$有且仅有两个}
+  \citem{当$t=\dfrac{2\sqrt3}3$时，满足$A_1P\perp PQ$的点$P$的轨迹长度为$\dfrac{4\sqrt3\pi}9$}
+\end{choiceblock}
+% 【答案】AD
+% 【解析】建系：$D(0,0,0)$，$A(2,0,0)$，$B(2,2,0)$，$C(0,2,0)$，$A_1(2,0,t)$，$Q(0,2,\dfrac t2)$，设$P(x,y,0)$，$x,y\in[0,2]$。
+A：平面$BCC_1B_1$即$y=2$。当$P$在$AD$上（$y=0$）时，$\overrightarrow{A_1P}=(x-2,0,-t)$的$y$分量为$0$，且$A_1\notin$平面$BCC_1B_1$，故$A_1P\parallel$平面$BCC_1B_1$，正确。
+B：$t=2$时$\overrightarrow{A_1P}=(x-2,y,-2)$，设直线与底面所成角为$\theta$，则$\sin\theta=\dfrac{2}{\sqrt{(x-2)^2+y^2+4}}$。$(x-2)^2+y^2$在$[0,2]^2$上的最大值为$8$（在$(0,2)$处），故$\sin\theta\ge\dfrac2{\sqrt{12}}=\dfrac1{\sqrt3}>\dfrac12$（$\theta$最小为$\arcsin\dfrac1{\sqrt3}>30^\circ$），不可能为$\dfrac\pi6$，错误。
+C：$t=2$时$\overrightarrow{A_1P}=(x-2,y,-2)$，$\overrightarrow{PQ}=(-x,2-y,1)$，由$A_1P\perp PQ$得$-x^2+2x+2y-y^2-2=0$，即$(x-1)^2+(y-1)^2=0$，只有$P(1,1)$一个点，错误。
+D：$t=\dfrac{2\sqrt3}3$时，由$\overrightarrow{A_1P}\cdot\overrightarrow{PQ}=0$得$(x-1)^2+(y-1)^2=2-\dfrac{t^2}2=\dfrac43$，圆心$(1,1)$、半径$\dfrac2{\sqrt3}>1$，圆超出正方形边界。圆与边$x=2$交于$(2,1\pm\dfrac1{\sqrt3})$，与边$y=2$交于$(1\pm\dfrac1{\sqrt3},2)$，这两交点对圆心的圆心角分别为$30^\circ$与$60^\circ$，故位于正方形内靠近顶点$(2,2)$的那段弧的圆心角为$30^\circ$；四个角各有一段圆心角$\dfrac\pi6$的弧，总圆心角为$4\times\dfrac\pi6=\dfrac{2\pi}3$，轨迹长度为$\dfrac2{\sqrt3}\cdot\dfrac{2\pi}3=\dfrac{4\sqrt3\pi}9$，正确。选 AD。
+
+% ---- 数学 #2397 | 高二上期12月月考·数学（成都） | 原卷第 11 题 多选 ----
+\question（多选）设抛物线$C:x^2=4y$的焦点为$F$，准线为$l_1$。过$F$的直线$l$交抛物线$C$于$A,B$两点，弦$AB$的中点为$M$，过点$A,B,M$分别作准线$l_1$的垂线，垂足分别为$A_1,B_1,N$，则
+\begin{center}
+  \includegraphics[width=9.18cm]{图/数学-2397题图.png}
+\end{center}
+\begin{choiceblock}
+  \citem{以$AB$为直径的圆与$l_1$相切于点$N$}
+  \citem{$NF\perp AB$}
+  \citem{$\dfrac1{|FA|}+\dfrac1{|FB|}=1$}
+  \citem{$\dfrac{|NF|^2}4+\dfrac{16}{|AB|}$的最小值为$8$}
+\end{choiceblock}
+% 【答案】ABC
+% 【解析】设$l:y=kx+1$，$A(x_1,y_1),B(x_2,y_2)$。代入$x^2=4y$得$x^2-4kx-4=0$，故$x_1+x_2=4k$，$x_1x_2=-4$，$y_1y_2=\dfrac{(x_1x_2)^2}{16}=1$，$y_1+y_2=4k^2+2$。则$M(2k,2k^2+1)$，$N(2k,-1)$，$|AB|=y_1+y_2+2=4(k^2+1)$。
+A：以$AB$为直径的圆圆心为$M$，半径为$\dfrac{|AB|}2=2(k^2+1)$；$M$到$l_1:y=-1$的距离为$(2k^2+1)+1=2(k^2+1)$，等于半径，且垂足为$N$，故与$l_1$相切于$N$，正确。
+B：$\overrightarrow{NF}=(-2k,2)$，$\overrightarrow{AB}$的方向向量可取$(1,k)$，点积$-2k+2k=0$，故$NF\perp AB$，正确。
+C：$|FA|=y_1+1$，$|FB|=y_2+1$，$\dfrac1{|FA|}+\dfrac1{|FB|}=\dfrac{y_1+y_2+2}{y_1y_2+y_1+y_2+1}=\dfrac{4k^2+4}{1+4k^2+2+1}=1$，正确。
+D：$|NF|^2=4k^2+4$，故$\dfrac{|NF|^2}4+\dfrac{16}{|AB|}=(k^2+1)+\dfrac4{k^2+1}\ge4$，当且仅当$k^2+1=2$即$k=\pm1$时取等号，最小值为$4$，不是$8$，错误。选 ABC。
+
+% ---- 数学 #2398 | 高二上期12月月考·数学（成都） | 原卷第 12 题 填空 ----
+\question（填空）如图，已知电路中有$4$个开关，每个开关独立工作，且闭合的概率为$\dfrac12$，则灯亮的概率为________。
+\begin{center}
+  \includegraphics[width=6.50cm]{图/数学-2398题图.png}
+\end{center}
+% 【答案】$\dfrac{13}{16}$
+% 【解析】灯不亮当且仅当三条并联支路都断开：支路$C,D$至少一个断开（概率$1-\dfrac12\cdot\dfrac12=\dfrac34$），$A$断开（概率$\dfrac12$），$B$断开（概率$\dfrac12$）。各开关独立，故灯不亮的概率为$\dfrac34\cdot\dfrac12\cdot\dfrac12=\dfrac3{16}$，灯亮的概率为$1-\dfrac3{16}=\dfrac{13}{16}$。
+
+% ---- 数学 #2399 | 高二上期12月月考·数学（成都） | 原卷第 13 题 填空 ----
+\question（填空）在平行六面体$ABCD-A_1B_1C_1D_1$中，以顶点$A$为端点的三条棱$AB,AD,AA_1$两两夹角都为$60^\circ$，且$AB=2$，$AD=1$，$AA_1=2$，$M,N$分别为$BB_1,B_1C_1$的中点，则异面直线$MN$与$AC$所成角的余弦值为________。
+% 【答案】$\dfrac57$
+% 【解析】记$\boldsymbol b=\overrightarrow{AB},\boldsymbol d=\overrightarrow{AD},\boldsymbol a=\overrightarrow{AA_1}$，则$|\boldsymbol b|=|\boldsymbol a|=2,|\boldsymbol d|=1$，$\boldsymbol b\cdot\boldsymbol d=1$，$\boldsymbol b\cdot\boldsymbol a=2$，$\boldsymbol d\cdot\boldsymbol a=1$。$\overrightarrow{AC}=\boldsymbol b+\boldsymbol d$，$|\overrightarrow{AC}|^2=4+1+2=7$。$\overrightarrow{AM}=\boldsymbol b+\dfrac12\boldsymbol a$，$\overrightarrow{AN}=\boldsymbol a+\boldsymbol b+\dfrac12\boldsymbol d$，故$\overrightarrow{MN}=\dfrac12(\boldsymbol a+\boldsymbol d)$，$|\overrightarrow{MN}|^2=\dfrac14(4+2+1)=\dfrac74$。$\overrightarrow{MN}\cdot\overrightarrow{AC}=\dfrac12(\boldsymbol a\cdot\boldsymbol b+\boldsymbol a\cdot\boldsymbol d+\boldsymbol d\cdot\boldsymbol b+\boldsymbol d^2)=\dfrac12(2+1+1+1)=\dfrac52$。故$|\cos\langle\overrightarrow{MN},\overrightarrow{AC}\rangle|=\dfrac{\frac52}{\frac{\sqrt7}2\cdot\sqrt7}=\dfrac57$。
+
+% ---- 数学 #2400 | 高二上期12月月考·数学（成都） | 原卷第 14 题 填空 ----
+\question（填空）已知点$P(x_0,f(x_0))$与直线$l:kx-y+b=0$，则点$P$到直线$l$的距离$d=\dfrac{|kx_0-f(x_0)+b|}{\sqrt{1+k^2}}$。请参考该公式。求出$|x+3-\sqrt{1-x^2}|+|2t-3+2\sqrt{1-t^2}|\ (x,t\in\mathbf R)$的最小值为________。
+% 【答案】$6-3\sqrt2$
+% 【解析】第一项：令$x\in[-1,1]$，则$x+3-\sqrt{1-x^2}=\sqrt2\cdot\dfrac{x-\sqrt{1-x^2}+3}{\sqrt2}$，表示半圆$y=\sqrt{1-x^2}$上的点$(x,\sqrt{1-x^2})$到直线$x-y+3=0$的距离的$\sqrt2$倍。记$g(x)=x+3-\sqrt{1-x^2}$，$g'(x)=1+\dfrac{x}{\sqrt{1-x^2}}$，令$g'(x)=0$得$x=-\dfrac1{\sqrt2}$，此时$g$取最小值$3-\sqrt2>0$，故第一项的最小值为$3-\sqrt2$。第二项：记$h(t)=2t-3+2\sqrt{1-t^2}$，$t\in[-1,1]$，则$h(t)=2\left(t+\sqrt{1-t^2}\right)-3\le2\sqrt2-3<0$，故$|h(t)|=3-2t-2\sqrt{1-t^2}$，当$t=\dfrac1{\sqrt2}$时取最小值$3-2\sqrt2$。两项相互独立，故原式最小值为$(3-\sqrt2)+(3-2\sqrt2)=6-3\sqrt2$。
+
+% ---- 数学 #2401 | 高二上期12月月考·数学（成都） | 原卷第 15 题 解答 ----
+\question 某公司招聘员工，需经过笔试和面试两个环节，每个环节只有“合格”“不合格”两种结果，两个环节都合格才能被录取。现有甲、乙、丙三人参加招聘，他们笔试合格的概率分别为$\dfrac45,\dfrac23,\dfrac34$，面试合格的概率分别为$\dfrac12,\dfrac23,\dfrac35$，所有考试是否合格相互之间没有影响。
+\begin{enumerate}
+\item 假设甲、乙、丙三人都同时参加了笔试和面试，谁被录取的可能性最大？
+\item 当甲、乙、丙三人都参加了笔试和面试之后，不考虑其它因素，求三人中至少有一人被录取的概率。
+\end{enumerate}
+% 【答案】(1) 丙被录取的可能性最大；(2) $\dfrac{49}{60}$
+% 【解析】三人被录取的概率分别为：$P_甲=\dfrac45\times\dfrac12=\dfrac25$，$P_乙=\dfrac23\times\dfrac23=\dfrac49$，$P_丙=\dfrac34\times\dfrac35=\dfrac9{20}$。比较：$\dfrac25=\dfrac{36}{90}$，$\dfrac49=\dfrac{40}{90}$，$\dfrac9{20}=\dfrac{40.5}{90}$，故$P_丙>P_乙>P_甲$，丙被录取的可能性最大。
+(2) 三人都未被录取的概率为$\left(1-\dfrac25\right)\left(1-\dfrac49\right)\left(1-\dfrac9{20}\right)=\dfrac35\cdot\dfrac59\cdot\dfrac{11}{20}=\dfrac{11}{60}$，故至少有一人被录取的概率为$1-\dfrac{11}{60}=\dfrac{49}{60}$。
+
+% ---- 数学 #2402 | 高二上期12月月考·数学（成都） | 原卷第 16 题 解答 ----
+\question 已知圆$C$的圆心在直线$y=2x-3$上，且与$x$轴相交于点$M(2,0)$和$N(4,0)$。
+\begin{enumerate}
+\item 求圆$C$的标准方程；
+\item 过点$P(1,-1)$的直线$l$与圆$C$交于$A,B$两点，且$|AB|=2\sqrt6$，求直线$l$的方程。
+\end{enumerate}
+% 【答案】(1) $(x-3)^2+(y-3)^2=10$；(2) $x=1$或$3x-4y-7=0$
+% 【解析】(1) 圆心在$MN$的垂直平分线$x=3$上，代入$y=2x-3$得圆心$C(3,3)$。半径$r=|CM|=\sqrt{(3-2)^2+3^2}=\sqrt{10}$，圆的标准方程为$(x-3)^2+(y-3)^2=10$。
+(2) 由$|AB|=2\sqrt6$得圆心$C$到直线$l$的距离$d=\sqrt{r^2-\left(\dfrac{|AB|}2\right)^2}=\sqrt{10-6}=2$。①当$l$的斜率不存在时，$l:x=1$，$C$到$l$的距离为$2$，符合；②当$l$的斜率存在时，设$l:y+1=k(x-1)$，即$kx-y-k-1=0$，则$\dfrac{|3k-3-k-1|}{\sqrt{k^2+1}}=2$，即$|k-2|=\sqrt{k^2+1}$，两边平方得$k^2-4k+4=k^2+1$，解得$k=\dfrac34$，$l:3x-4y-7=0$。综上，直线$l$的方程为$x=1$或$3x-4y-7=0$。
+
+% ---- 数学 #2403 | 高二上期12月月考·数学（成都） | 原卷第 17 题 解答 ----
+\question 已知总体分为$2$层，通过分层随机抽样，各层抽取的样本量、样本平均数和样本方差分别为：$n_1,\bar x,s_1^2$；$n_2,\bar y,s_2^2$。记总样本的平均数为$\bar\omega$，样本方差为$s^2$。
+\begin{enumerate}
+\item 试证明：$s^2=\dfrac1{n_1+n_2}\left\{n_1\left[s_1^2+(\bar x-\bar\omega)^2\right]+n_2\left[s_2^2+(\bar y-\bar\omega)^2\right]\right\}$；
+\item 在对某高中$1500$名高三年级学生的身高的调查中，采用按学生性别比例分配的分层随机抽样抽取$100$人，已知这$1500$名高三年级学生中男生有$900$人，且抽取的样本中男生的平均数和方差分别为$170\text{ cm}$和$12$，女生的平均数和方差分别为$160\text{ cm}$和$38$。试用（1）证明的公式估计高三年级全体学生身高的方差。
+\end{enumerate}
+% 【答案】(1) 证明见解析；(2) $46.4$
+% 【解析】(1) 设第一层第$i$个样本为$x_i\ (i=1,2,\cdots,n_1)$，第二层第$j$个样本为$y_j\ (j=1,2,\cdots,n_2)$，则$\bar\omega=\dfrac{n_1\bar x+n_2\bar y}{n_1+n_2}$。由$\sum_{i=1}^{n_1}(x_i-\bar x)=0$，$\sum_{j=1}^{n_2}(y_j-\bar y)=0$，得$\sum_{i=1}^{n_1}(x_i-\bar\omega)^2=\sum_{i=1}^{n_1}\left[(x_i-\bar x)+(\bar x-\bar\omega)\right]^2=n_1s_1^2+n_1(\bar x-\bar\omega)^2$；同理$\sum_{j=1}^{n_2}(y_j-\bar\omega)^2=n_2s_2^2+n_2(\bar y-\bar\omega)^2$。而总样本方差$s^2=\dfrac1{n_1+n_2}\left[\sum_{i=1}^{n_1}(x_i-\bar\omega)^2+\sum_{j=1}^{n_2}(y_j-\bar\omega)^2\right]$，代入即得所证等式。
+(2) 由男生$900$人、女生$600$人，按比例抽取$100$人，得$n_1=60,n_2=40$，$\bar x=170,s_1^2=12,\bar y=160,s_2^2=38$。$\bar\omega=\dfrac{60\times170+40\times160}{100}=166$。故$s^2=\dfrac1{100}\left\{60\left[12+(170-166)^2\right]+40\left[38+(160-166)^2\right]\right\}=\dfrac{60\times28+40\times74}{100}=\dfrac{1680+2960}{100}=46.4$。所以估计全体学生身高的方差为$46.4$。
+
+% ---- 数学 #2404 | 高二上期12月月考·数学（成都） | 原卷第 18 题 解答 ----
+\question 如图，在三棱锥$P-ABC$中，$AB=AD=BD=CD=1$，$PA=2$，$PA\perp$平面$ABC$，$M$为棱$PC$上的动点。
+\begin{center}
+  \includegraphics[width=6.50cm]{图/数学-2404题图.png}
+\end{center}
+\begin{enumerate}
+\item 若$M$为棱$PC$的中点，求证：$MD\parallel$平面$PBA$；
+\item 若$PM=3MC$，求直线$AB$与平面$AMD$所成角的正弦值；
+\item 若$\overrightarrow{AM}$与$\overrightarrow{PB}$所成角的余弦值为$-\dfrac{4\sqrt{155}}{155}$，求二面角$D-AM-P$的余弦值。
+\end{enumerate}
+% 【答案】(1) 证明见解析；(2) $\dfrac{2\sqrt{129}}{43}$；(3) $-\dfrac{2\sqrt{129}}{43}$
+% 【解析】由图$D$在$BC$上，又$BD=CD=1$，故$D$为$BC$中点，$BC=2$。由$AB=AD=BD=1$知$\triangle ABD$为等边三角形，$\angle ADB=60^\circ$，从而$\angle ADC=120^\circ$，在$\triangle ADC$中$AD=DC=1$，得$AC=\sqrt3$。于是$AB^2+AC^2=BC^2$，$AB\perp AC$。以$A$为原点，$\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AP}$的方向分别为$x,y,z$轴正方向建系，则$A(0,0,0)$，$B(1,0,0)$，$C(0,\sqrt3,0)$，$P(0,0,2)$，$D\left(\dfrac12,\dfrac{\sqrt3}2,0\right)$。
+(1) 当$M$为$PC$中点时，$M\left(0,\dfrac{\sqrt3}2,1\right)$，$\overrightarrow{MD}=\left(\dfrac12,0,-1\right)$。平面$PBA$即$xOz$平面（$y=0$），$\overrightarrow{MD}\cdot(0,1,0)=0$，故$\overrightarrow{MD}$与平面$PBA$平行；又$M\notin$平面$PBA$，所以$MD\parallel$平面$PBA$。
+(2) 由$PM=3MC$得$M=\left(0,\dfrac{3\sqrt3}4,\dfrac12\right)$。$\overrightarrow{AD}=\left(\dfrac12,\dfrac{\sqrt3}2,0\right)$，$\overrightarrow{AM}=\left(0,\dfrac{3\sqrt3}4,\dfrac12\right)$。设平面$AMD$的法向量为$\boldsymbol n=(x,y,z)$，则$\boldsymbol n\cdot\overrightarrow{AD}=\dfrac12x+\dfrac{\sqrt3}2y=0$，$\boldsymbol n\cdot\overrightarrow{AM}=\dfrac{3\sqrt3}4y+\dfrac12z=0$，取$\boldsymbol n=(2\sqrt3,-2,3\sqrt3)$。$\overrightarrow{AB}=(1,0,0)$，设$AB$与平面$AMD$所成角为$\theta$，则$\sin\theta=\dfrac{|\overrightarrow{AB}\cdot\boldsymbol n|}{|\overrightarrow{AB}||\boldsymbol n|}=\dfrac{2\sqrt3}{\sqrt{12+4+27}}=\dfrac{2\sqrt3}{\sqrt{43}}=\dfrac{2\sqrt{129}}{43}$。
+(3) 设$\overrightarrow{AM}=\left(0,\sqrt3 s,2-2s\right)\ (0\le s\le1)$，$\overrightarrow{PB}=(1,0,-2)$，则$\cos\langle\overrightarrow{AM},\overrightarrow{PB}\rangle=\dfrac{-4(1-s)}{\sqrt5\sqrt{3s^2+4(1-s)^2}}=-\dfrac4{\sqrt{155}}$，化简得$31(1-s)^2=3s^2+4(1-s)^2$，即$27(1-s)^2=3s^2$，$3(1-s)=s$（$s\in[0,1]$），解得$s=\dfrac34$，即$M\left(0,\dfrac{3\sqrt3}4,\dfrac12\right)$。由(2)知平面$AMD$的法向量$\boldsymbol n_1=(2\sqrt3,-2,3\sqrt3)$；平面$AMP$的法向量可取$\boldsymbol n_2=(1,0,0)$（平面$AMP$即$yOz$平面）。设二面角$D-AM-P$的大小为$\varphi$，结合图形为钝角，$\cos\varphi=-\dfrac{|\boldsymbol n_1\cdot\boldsymbol n_2|}{|\boldsymbol n_1||\boldsymbol n_2|}=-\dfrac{2\sqrt3}{\sqrt{43}}=-\dfrac{2\sqrt{129}}{43}$。
+
+% ---- 数学 #2405 | 高二上期12月月考·数学（成都） | 原卷第 19 题 解答 ----
+\question 已知椭圆$C:/dfrac{x^2}{a^2}+/dfrac{y^2}{b^2}=1/ (a>b>0)$，离心率为$\dfrac12$，$A_1,A_2$分别为椭圆$C$的左、右顶点，过焦点且垂直于$x$轴的直线被椭圆$C$截得的线段长为$3$。
+\begin{enumerate}
+\item 求椭圆$C$的标准方程；
+\item 当直线$m$过椭圆$C$的左焦点$F_1$以及上顶点$P$时，直线$m$与椭圆$C$交于另一点$Q$，求此时的弦长$|PQ|$；
+\item 设直线$l$过点$A_1$，且与$x$轴垂直，$M,N$为直线$l$上关于$x$轴对称的两点，直线$A_2M$与椭圆$C$相交于异于$A_2$的点$D$，直线$DN$与$x$轴的交点为$E$，当$\triangle MA_2N$与$\triangle MEN$的面积之差取得最大值时，求直线$A_2M$的方程。
+\end{enumerate}
+% 【答案】(1) $\dfrac{x^2}4+\dfrac{y^2}3=1$；(2) $\dfrac{16}5$；(3) $\sqrt6x+2y-2\sqrt6=0$（若$M$在$x$轴下方则为$\sqrt6x-2y-2\sqrt6=0$）
+% 【解析】(1) 由$e=\dfrac ca=\dfrac12$得$a=2c$，$b^2=a^2-c^2=3c^2$。过焦点且垂直于$x$轴的弦长为$\dfrac{2b^2}a=\dfrac{6c^2}{2c}=3c=3$，故$c=1$，$a=2$，$b^2=3$，椭圆$C:/dfrac{x^2}4+/dfrac{y^2}3=1$。
+(2) $F_1(-1,0)$，$P(0,\sqrt3)$，直线$m:y=\sqrt3(x+1)$。代入椭圆得$x^2+4(x+1)^2=4$，即$5x^2+8x=0$，解得$x=0$（点$P$）或$x=-\dfrac85$，故$Q\left(-\dfrac85,-\dfrac{3\sqrt3}5\right)$。$|PQ|=\sqrt{\left(\dfrac85\right)^2+\left(\dfrac{8\sqrt3}5\right)^2}=\dfrac{16}5$。
+(3) 由题意$A_1(-2,0)$，$A_2(2,0)$，直线$l:x=-2$。设$M(-2,4u)$，$N(-2,-4u)\ (u>0)$，则$|MN|=8u$，直线$A_2M:y=-u(x-2)$。代入椭圆$x^2+4y^2=12$得$(3+4u^2)x^2-16u^2x+16u^2-12=0$，其一根为$x=2$，故$x_D=\dfrac{8u^2-6}{3+4u^2}$，$y_D=-u(x_D-2)=\dfrac{12u}{3+4u^2}$。直线$DN$的斜率为$\dfrac{y_D+4u}{x_D+2}=\dfrac{3+2u^2}{2u}$，令$y=0$得$x_E+2=\dfrac{4u}{\frac{3+2u^2}{2u}}=\dfrac{8u^2}{3+2u^2}$。于是$S_{\triangle MA_2N}=\dfrac12\cdot8u\cdot4=16u$，$S_{\triangle MEN}=\dfrac12\cdot8u\cdot(x_E+2)=\dfrac{32u^3}{3+2u^2}$，面积之差$S=16u-\dfrac{32u^3}{3+2u^2}=\dfrac{48u}{3+2u^2}=\dfrac{48}{\frac3u+2u}$，由基本不等式$\dfrac3u+2u\ge2\sqrt6$，当且仅当$u^2=\dfrac32$即$u=\dfrac{\sqrt6}2$时取等号，$S$取得最大值$4\sqrt6$。此时直线$A_2M$的斜率为$-\dfrac{\sqrt6}2$，方程为$y=-\dfrac{\sqrt6}2(x-2)$，即$\sqrt6x+2y-2\sqrt6=0$。
+
 %%%%%%%%%%%%%% 物理 %%%%%%%%%%%%%%
 
 % ========== 来源：2026-2027学年高三10月宿城一中·物理（15 题）==========
@@ -33512,6 +34726,18 @@ D.\enspace 两包裹加速度之差逐渐增大\par
 \end{center}
 % 【答案】(1) $i=\dfrac{2\pi nB_0rv}{R}$；(2) $P=\dfrac{F_0^2R}{8\pi^2n^2B_0^2r^2}$；(3) $I_F=\left|\dfrac{4\pi^2n^2B_0^2r^2A}{R}-\dfrac{mF_0R}{4\pi^2n^2B_0^2r^2}\right|$
 % 【解析】(1) 每匝导线长 $2\pi r$，速度与辐向磁场、导线三者互相垂直，感应电动势 $\mathcal E=nB_0(2\pi r)v$，故 $i=\frac{2\pi nB_0rv}{R}$。(2) 安培力 $F_A=nB_0i(2\pi r)=\frac{4\pi^2n^2B_0^2r^2}{R}v\equiv kv$，方向总与速度反向，$k=\frac{4\pi^2n^2B_0^2r^2}{R}$。设角频率 $\omega$，在 $x=0$ 处 $a=0$，外力与安培力平衡，$F_0=kv_{max}=kA\omega$。简谐运动 $\langle v^2\rangle=\frac{(A\omega)^2}{2}$，故安培力平均功率（绝对值）$P=k\langle v^2\rangle=\frac12k(A\omega)^2=\frac{F_0^2}{2k}=\frac{F_0^2R}{8\pi^2n^2B_0^2r^2}$（安培力做负功，功率为 $-P$）。(3) 从 $x=0$（$v=A\omega$）向右到 $x=A$（$v=0$）：$\Delta p=-mA\omega$，安培力冲量 $I_A=\int(-kv)\mathrm dt=-k\int_0^A\mathrm dx=-kA$，由动量定理 $I_F=\Delta p-I_A=kA-mA\omega$。代入 $k=\frac{4\pi^2n^2B_0^2r^2}{R}$、$\omega=\frac{F_0}{kA}=\frac{F_0R}{4\pi^2n^2B_0^2r^2A}$，得 $I_F=\left|\frac{4\pi^2n^2B_0^2r^2A}{R}-\frac{mF_0R}{4\pi^2n^2B_0^2r^2}\right|$。
+
+% ---- 物理 #306 | 带电小球在水平匀强电场中的摆动·等效最低点 | 单题（用户供图） ----
+\question（本小题满分 $16$ 分）如图所示，用一根长为 $L$ 的绝缘细绳（不可拉伸），一端固定在 $O$ 点，另一端悬挂质量为 $m$、带电荷量为 $+q$ 的小球。整个装置置于水平向右的匀强电场 $E$ 中。小球静止时，细绳与竖直方向夹角恰为 $30^\circ$。现将小球拉至细绳水平向左伸直的位置 $A$，此时绳刚好绷紧，由静止释放。重力加速度为 $g$，不计空气阻力。求小球第一次运动到等效最低点 $D$ 时的速度大小。
+\begin{center}
+  \includegraphics[width=10.17cm]{图/物理-306题图.png}
+\end{center}
+% 【答案】$v=\sqrt{2\sqrt3\,gL}$
+% 【解析】小球静止时受力平衡：绳沿 $OD$ 方向，重力 $mg$ 竖直向下、电场力 $qE$ 水平向右，由 $\tan30^\circ=\dfrac{qE}{mg}$ 得 $qE=\dfrac{mg}{\sqrt3}$。
+% 重力与电场力的合力（等效重力）大小 $F=\sqrt{(mg)^2+(qE)^2}=\sqrt{m^2g^2+\dfrac{m^2g^2}{3}}=\dfrac{2mg}{\sqrt3}$，其方向恰与竖直方向成 $30^\circ$ 向右下方，即等效最低点 $D$ 所在方向——所以 $D$ 不是几何最低点，这是本题最易错之处。
+% 从 $A$（水平向左，绳长 $L$）到 $D$（绳与竖直方向成 $30^\circ$ 偏右下方），小球的水平位移 $\Delta x=L\sin30^\circ-(-L)=\dfrac{3L}{2}$（向右），竖直下降 $\Delta h=L\cos30^\circ=\dfrac{\sqrt3L}{2}$。
+% 由动能定理：$mg\Delta h+qE\Delta x=\dfrac12mv^2-0$，即 $mg\cdot\dfrac{\sqrt3L}{2}+\dfrac{mg}{\sqrt3}\cdot\dfrac{3L}{2}=\dfrac{\sqrt3}{2}mgL+\dfrac{\sqrt3}{2}mgL=\sqrt3\,mgL=\dfrac12mv^2$。
+% 解得 $v=\sqrt{2\sqrt3\,gL}$。（等价地用等效重力场：$F=\dfrac{2mg}{\sqrt3}$，自 $A$ 到 $D$ 沿等效重力方向的位移使等效重力做功 $F\cdot\dfrac{3L}{2}\cdot\cos30^\circ\cdot\dfrac{2}{\sqrt3}=\sqrt3\,mgL$，结果相同。）
 
 %%%%%%%%%%%%%% 化学 %%%%%%%%%%%%%%
 
