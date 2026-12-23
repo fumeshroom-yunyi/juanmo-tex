@@ -13,7 +13,7 @@
 \end{figure}
 ```
 
-- **试卷题图另按一条口径**：题图 PNG 与主 `.tex` **放在同一文件夹**，直接 `\includegraphics[width=6cm]{001.png}`——只写文件名，不建 `图/` 子目录、不配 `\graphicspath`（`SKILL.md` R14）；复刻卷/录库题图自绘、新卷资料库选题可沿用归档题图、外部题库题自绘（R24），不用 `trim` 截取原卷图。上面的 `\graphicspath{{figures/}}` 只用于论文、报告这类图多的项目。
+- **试卷题图另按一条口径**：题图 PNG 与主 `.tex` **放在同一文件夹**，直接 `\includegraphics[width=6cm]{001.png}`——只写文件名，不建 `图/` 子目录、不配 `\graphicspath`（`SKILL.md` R14）；数学等及自绘口径下复刻卷/录库题图自绘、新卷资料库选题可沿用归档题图、外部题库题自绘，不用 `trim` 截取原卷图；**物理/化学/生物按用户当次说明可截取原图里的题图，可用 `trim=… clip`**（R24）。上面的 `\graphicspath{{figures/}}` 只用于论文、报告这类图多的项目。
 - 矢量图用 PDF（TikZ、Inkscape、matplotlib 导出），位图用 PNG/JPG。
 - 不要用 EPS，除非走 `latex → dvips` 老流程。
 - 只写宽度时保持宽高比；需要裁剪用 `trim=left bottom right top, clip`。
