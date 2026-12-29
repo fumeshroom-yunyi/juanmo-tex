@@ -2,9 +2,10 @@
 
 函数图象、圆锥曲线、立体几何等题图由本技能自己画，不向用户索图，也不截取原图。骨架是
 `templates/plot-figure.py`（`function` / `conic` / `solid` 三类已调通），复制到工作文件夹的 `build/` 里改参数。
-**适用范围（R24/R27，先按学科分流、再按来源）**：**物理、化学、生物**题图按 R27 分级（A/B 用 sculta 简化
+**适用范围（R24/R27/R28，先按学科分流、再按来源）**：**物理、化学、生物**题图按 R27 分级（A/B 用 sculta 简化
 重绘、C 裁原图，见下文「物化生 sculta 取舍与模板化画法」）；用户明确指定时覆盖默认，C 类或用户要求截取时
-走裁图口径（只裁该题图、不整页贴），不走本流程。
+走裁图口径（只裁该题图、不整页贴），不走本流程。**化学流程图与简单化学图形例外（R28）**：直接用 TikZ 内联
+写在 `.tex` 里，不走 sculta、不出 PNG（见下文「化学流程图与简单化学图形（TikZ，R28）」）。
 **数学、英语，以及物化生中用户要求自绘时**：**复刻原卷、题录入资料库**时题图一律自绘；**新出卷**从外部在线题库（网站/脚本）
 或学科网连接器取来的题、以及自编题，题图同样依据题干条件与原图（原卷图、题库图、连接器图）重绘，
 原图只当读数依据；**从资料库（`试卷.tex` + `图`）选题的，直接沿用其归档题图**，不走本流程。
@@ -182,6 +183,39 @@ python3.15 -m pip install numpy matplotlib
 **验收口径**：关键标注齐全、连接/比例正确、印刷清晰、不影响解题；「像不像原图」只作次要指标。结构清单
 「图」列写「分级：A/B/C + 策略」（如 `分级：A 自绘：电路图`、`分级：C 原裁：第 5 题图`），交付摘要注明
 哪些图是 sculta 重绘、哪些是原裁。图宽、图号仍按上文（`width=…cm`、R6 照原号、R11 新卷不标号）。
+
+### 化学流程图与简单化学图形（TikZ，R28）
+
+**范围**：化学流程图（工业流程、实验流程、物质转化/框图流程）和简单的化学图形（简单实验装置、仪器连接
+简图、原电池/电解池简图、试管/烧杯/漏斗等仪器简图、简单结构式与分子球棍简图）。这几类图**直接用 TikZ
+内联写在 `.tex` 里**，不走 sculta、不出 PNG；复刻卷、录库题、新出卷的化学题都适用，覆盖 R27 对这几类图
+的默认。复杂写实图（工业设备实景、显微照片、复杂三维分子模型、复杂背景装饰图）仍按 R27 走 C 类裁原图。
+
+```latex
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\tikzset{
+  chembox/.style={draw, minimum width=16mm, minimum height=7mm, align=center, font=\small},
+  chemarrow/.style={-{Stealth[length=2mm]}, thick},
+  cond/.style={font=\footnotesize},
+}
+\begin{tikzpicture}[node distance=9mm and 12mm]
+  \node[chembox] (a) {海水};
+  \node[chembox, right=of a] (b) {浓缩};
+  \node[chembox, right=of b] (c) {提溴};
+  \draw[chemarrow] (a) -- (b);
+  \draw[chemarrow] (b) -- node[cond, above] {$\mathrm{Cl_2}$} (c);
+\end{tikzpicture}
+```
+
+- 图元样式集中在 `\tikzset`（流程框、箭头、条件标注三类统一），全卷线宽一致（`thick`/`semithick`）；
+  图宽用 `scale` / `minimum width` 控到版心内，不写 `\resizebox` 硬缩。
+- 反应条件写在箭头上/下（`node[above]{...}`），连接符号同 R18（有机物→箭头，无机可逆 ⇌），条件不挤成下标。
+- 节点内化学式用数学下标 `$\mathrm{H_2SO_4}$` 或 `\ce{}`（需 `mhchem`），不手写 Unicode 下标。
+- 装置图只画仪器轮廓与连接关系：导管、试管、烧杯、漏斗用 `--`/`rounded corners` 拼，关键标注用 `node`；
+  不画阴影、渐变、纹理。
+- 多幅图按 R11 标 (1)(2)；复刻卷图号按 R6 照原号、由 LaTeX 排在图下，不画进 TikZ 图内。
+- 节点超过 ~30 个或需要写实细节的图，改按 R27 走 sculta 或 C 类裁原图，不在 TikZ 里硬堆。
 
 ## 第三步：逐张自查（不合格就重画）
 
