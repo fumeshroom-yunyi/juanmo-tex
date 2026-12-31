@@ -12,7 +12,7 @@ description: |
   报告、beamer 等通用 LaTeX 任务。交付方式是直接写进用户工作文件夹里的 .tex 并编译验证，
   不在对话里贴源码。Trigger on: LaTeX, TeX, XeLaTeX, .tex, 试卷, 出卷, 复刻试卷, 答题卡,
   选择题, 选项排版, 完形填空, 七选五, 评分标准, 答案解析, 中文排版, 公式, 三线表, TikZ,
-  pgfplots, 参考文献, beamer, 题图, matplotlib, 圆锥曲线, 立体几何, 三陶题库, santao,
+  pgfplots, 参考文献, beamer, 题图, matplotlib, 圆锥曲线, 立体几何,
   资料库归档, 试卷.tex. Do not use for Typst (.typ).
 description_zh: "中文 LaTeX 出卷技能：复刻原卷、按考点出新卷、改题与版式调整、写答案与解析、做答题卡，数学等题图自绘、物化生题图按学科分图类固定分流不再逐题询问：物理实验题截原图、有物体的 sculta 画 3D、函数图像 Python、其余 TikZ，生物全部截原图，化学装置图 sculta 画 3D 截高清图、现象图截原图、其余一律 TikZ 代码画，编译验证后交付。"
 description_en: "LaTeX exam-paper skill for Chinese high schools: recreate a paper from photos or scans, compose a new paper from a syllabus scope, revise questions and layout, write answer keys and rubrics, build answer sheets, and draw figures. Every delivery is compiled and verified."
@@ -33,8 +33,7 @@ description_en: "LaTeX exam-paper skill for Chinese high schools: recreate a pap
 2. **金标准是编译通过 + 版面对得上**：写完必编译，必出预览图逐页看；没编译验证过的稿子不算完成。
 3. **铁律是硬约束**：§3 的各条铁律不为“方便”让步；与工作流细节冲突时以铁律为准。
 4. **「资料库」= 本地 `D:\latex\juanmo-tex\data`**（`试卷.tex` + `图/`）：题库录入、选题、归档都在这，
-   满 100 题才推 GitHub（R16/R20/R21/R26）；不再写 WorkBuddy 云资料库。R17 的 logo 素材
-   同样取自本地 `D:\latex\三陶logo\三陶教育.png`（3508×2481），不再走云资料库。
+   满 100 题才推 GitHub（R16/R20/R21/R26）；不再写 WorkBuddy 云资料库。
 
 ## 2 开工三步
 
@@ -111,7 +110,7 @@ ls -la "<工作文件夹>"
 数学新出卷顺序锁定：**① 命题规划表 → ② matplotlib 逐张出图 → ③ 逐张自查 → ④ 写 TeX**。
 需要图的题（函数图象、圆锥曲线、立体几何）由本技能自己画，PNG 直接写进 `.tex` 所在文件夹。
 **不交“待画图参数单”让用户画、不停下等回传、不用 TikZ 或占位图顶替**，也不交缺图版。
-物理/化学/生物/英语新卷不走这条，按 §5 B5 正常写。**复刻卷、录入资料库的题，以及三陶/学科网取来的题，题图同样按这四步自绘（R24）；从资料库选题的直接沿用归档题图。物化生不走本条，题图按 R24 分学科、分图类固定分流，不再逐题询问。**
+物理/化学/生物/英语新卷不走这条，按 §5 B5 正常写。**复刻卷、录入资料库的题，以及外部在线题库/学科网取来的题，题图同样按这四步自绘（R24）；从资料库选题的直接沿用归档题图。物化生不走本条，题图按 R24 分学科、分图类固定分流，不再逐题询问。**
 → 参数与画法见 `references/plot-figure.md`
 
 ### R8 分值只标到题型层
@@ -186,15 +185,6 @@ ls -la "<工作文件夹>"
 工作文件夹里的 `.tex`/`.pdf`/题图照旧保留（原始分辨率图也留在这里）。英语按语篇计题、不收听力。
 归档失败必须明说卡在哪一步。→ 六步流程、骨架、批量整理见 `references/archive.md`
 
-### R17 新出卷每页左上角放三陶 logo
-
-按考点命制的**新卷**，**每一页**左上角放「三陶教育」logo，走页眉，卷首标题仍居中；**复刻卷不加**，
-改卷、答题卡也不加。**素材固定取自本地 `D:\latex\三陶logo\三陶教育.png`**
-（3508×2481，白底带 slogan「让教育回归教育」；同目录另有 `.ai` 与白色版等，默认只用这一张），
-复制一份到工作文件夹、与 `.tex` 同级，`.tex` 里写裸文件名（已有就复用，不重复拷、不写绝对路径），
-**必须裁白边**：`trim=99.3pt 204.8pt 67.7pt 196.3pt, clip, height=0.95cm`
-（不裁几乎看不见），并给 `\headheight=1.5cm`、`\headsep=0.5cm`。→ 完整代码见 `references/new-exam.md`
-
 ### R18 化学方程式一律用 TeX 代码编写，连接符号按有无有机物分流
 
 **化学方程式（无机、有机）与化学式一样，一律用 TeX 代码写进 `.tex`（R29）**：反应物、生成物、配平系数、
@@ -205,17 +195,6 @@ ls -la "<工作文件夹>"
 条件写在符号上方（`\xrightarrow[下]{上}`、`\xlongequal`、`\xrightleftharpoons`，或 `\stackrel{条件}{=}`），
 不要挤成下标。同一份卷子的题目页、答案页、解析写法必须一致。CO、CO₂、碳酸盐、碳单质按无机处理。
 复刻卷照原卷抄，只有原卷明显不规范时才改正并说明改了哪几处。**化学式的 TeX 写法见 R29。**
-
-### R19 新出卷先到三陶AI题库取题
-
-按考点/章节去 `scripts/santao.py` 捞真题（`check` / `books` / `chapters` / `list`），
-整卷至少七成来自题库，题库里确实没有合适的才自编。题库只有题干、选项、答案，**没有解析**，解析自己写；
-题干是菁优网 HTML，转成 LaTeX 前要自己换 `\frac`/`\sqrt`/`^{}`；带图的题把题库原图下到 `build/`
-当读数参照（临时文件，不进交付、不写进 `.tex`），数学/英语按 R24 自绘成题图，不能把下载图直接当题图；
-物化生按 R24 分学科、分图类固定分流执行，不再逐题询问。
-**按范围卡，不按教材版本卡**——考点对得上就能用，出处是教科版还是人教A版不影响。取不到就明说再自编，
-不许编 id 冒充题库题。**从学科网连接器取题同理**：数学/英语带图的题一律按 R24 自绘，连接器返回的原图只当
-读数参照，不得直接入卷；物化生按 R24 分学科、分图类固定分流执行，不再逐题询问。→ 命令、凭证、限制见 `references/santao.md`
 
 ### R20 / R21 题库同步：先录本地 `data`，距上次推送累计满 100 题才推 GitHub
 
@@ -296,7 +275,7 @@ GitHub Release（R25）**。不许静默跳过、不许谎报已同步。
 - **新出卷按题目来源分流**：
   - 从**资料库**（`试卷.tex` + `图` 文件夹）选取的题：对应题图**可以直接拿来用**——把
     `图/<科目>-<序号>题图.png` 复制到工作文件夹（可改按三位题号命名，R14 裸文件名引用），不必重画；
-  - 从**三陶AI题库网站/脚本**或**学科网连接器**取来的题：题图必须自绘，外部原图/下载图只当读数参照，
+  - 从**外部在线题库**或**学科网连接器**取来的题：题图必须自绘，外部原图/下载图只当读数参照，
     不得截取，也不得把外部图直接当题图；
   - 自编题：自绘。
 
@@ -336,9 +315,8 @@ GitHub Release**；与批次一一对应——不满 100 题只写本地 `data` 
 - **推送方式**：走 GitHub REST API + `~/.workbuddy/.juanmo-gh.json` 的 token 直连，或 git 带
   `GIT_SSL_NO_VERIFY=true` 推送（`~/.workbuddy/juanmo-sync` 是废弃坏壳，别用；git remote 里嵌的 PAT
   已失效且常报 502）。别用 tarball/codeload（慢网会卡死）。
-- **去品牌硬约束**：推到 GitHub 的任何内容（README / SKILL.md / CHANGELOG / Release 正文）**不得出现「三陶」字样**。
-  本地工作版 SKILL.md（含 R17 logo、R19 取题与取题脚本引用）**不是公开版**，不许原样上传；公开版以 `D:\latex\juanmo-tex/skills/juanmo-tex/`
-  当前内容为准。推送前对拟发内容做 `三陶` 计数复核，必须为 0。
+- **去品牌硬约束**：推到 GitHub 的任何内容（README / SKILL.md / CHANGELOG / Release 正文）**不得出现品牌字样**。
+  推送前对拟发内容做品牌词计数复核，必须为 0。
 - → 完整命令与流程见 `references/archive.md` §6
 
 ### R27 sculta 画 3D 截高清图：执行细则
@@ -477,22 +455,22 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 ### B2 卷头与骨架
 
-先放 logo（R17，代码与裁白边参数见 `references/new-exam.md`），再落骨架、写卷名与题型标题。
+先落骨架、写卷名与题型标题。
 先出「题型—题数—分值—总分」合计与知识点分布，确认后再逐题写。
 
 ### B3 取题与命题规划
 
-取题渠道有三个：**资料库**（`试卷.tex` + `图`，直接沿用归档题图）、**三陶AI题库**（R19）、
+取题渠道有三个：**资料库**（`试卷.tex` + `图`，直接沿用归档题图）、**外部在线题库**、
 **学科网连接器**；后两者带图的题按 R24 定口径（数学等自绘；物化生按学科、图类固定分流，不再逐题询问）。
 取完候选再出规划表：
 
 | 题号 | 题型 | 分值 | 考点 | 难度系数 | 构造手法 | 预计得分率 | 图 | 答案要点 |
 
-要求与难度基准见 `references/new-exam.md` §3—§4（难度写数值不写“易/中/难”、构造手法用白名单名、
+要求与难度基准见 `references/new-exam.md` §2—§3（难度写数值不写“易/中/难”、构造手法用白名单名、
 图列按 R24 写：`无` / `自绘：<类型>` / `资料库：<科目>-<序号>题图.png` / `原裁：<定位>`，物化生按学科、
 图类固定分流直接写画法——物理实验题 `原裁`、物体 `sculta 3D 截高清图`、函数图像 `Python 函数图像`、其余 `TikZ：<类型>`；
 生物一律 `原裁`；化学装置图 `sculta 3D 装置图`、现象图 `原裁`、其余 `TikZ：<流程图/简图>`——不再逐题询问；
-三陶、学科网来的原图只当参照，物化生按分流落画法；
+外部在线题库、学科网来的原图只当参照，物化生按分流落画法；
 每题标来源、先确认再写题）。
 
 ### B4 数学卷：自绘题图
@@ -512,11 +490,11 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 另起一页写 `\section*{参考答案}`，每题「答案 → 【解析】」两段（R2）；写完在标题上方加
 `【难度自评】` 三行（难题占比、构造手法数量、压轴末问得分率），不达标按 R13 回改。
-→ 排版细则见 `references/new-exam.md` §5
+→ 排版细则见 `references/new-exam.md` §4
 
 ### B7 收尾
 
-编译验证 → 清理 → 归档（§8）。新出卷还要报一句「每页页眉已放三陶 logo」。
+编译验证 → 清理 → 归档（§8）。
 
 ### B8 非试卷任务（通用 LaTeX）
 
@@ -532,7 +510,7 @@ magick montage original-01.png build/preview/page-001.png -tile 2x1 -geometry +1
 
 - **图源（R24，先按学科分流、再按来源）**：**数学、英语**：**复刻卷、录库题**一律自绘（R7/R24），
   依据题干条件与原图重画，原图只当读数依据；**新卷**从资料库选题的，对应题图直接沿用资料库 `图`
-  文件夹的归档图（复制到工作文件夹、按 R14 命名，不重画）；从三陶网站/脚本或学科网连接器取来的题，
+  文件夹的归档图（复制到工作文件夹、按 R14 命名，不重画）；从外部在线题库或学科网连接器取来的题，
   题图一律自绘。**不允许截取原图里的图**——不裁剪、不截图、不整页贴，没有白名单例外；照片、显微图、
   地图、历史统计图也画成示意图/矢量图并保留关键标注与数据。
   **物理**：按图类固定分流——实验题截原图、有物体的 sculta 画 3D（R27）、函数图像类 Python、
@@ -593,7 +571,6 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 - [ ] **数学题图按示例口径**：立体几何画前已逐句读清题干、图上点线关系与题干逐条对得上，字母斜体外侧、
       体内点/中点先画黑点再标字母、实粗虚细；坐标轴/函数图象 `x` 在右端右下、`y` 在顶端左上、`O` 在原点左下，
       曲线比轴粗、轴上截距/零点直接标数值不加点、无网格刻度（R24、`references/plot-figure.md`）。
-- [ ] 新出卷每页左上角有 logo、没压正文；复刻卷没有 logo（R17）。
 - [ ] **化学方程式一律 TeX 代码编写，有机用 `\rightarrow`、无机用 `=` / `\rightleftharpoons`，无纯文本或
       Unicode 箭头/可逆符号（R18）**；**无机、有机化学式全部用 TeX 代码编写，无纯文本与 Unicode 上下标（R29）**；
       不等式的取等号验过（R23）。
@@ -606,7 +583,7 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 ## 8 交付与归档
 
 **交付**：主 `.tex` 路径（多文件时说明主文件与 `\input` 关系）、PDF 路径与页数、改动摘要、
-编译结果（OK / 0 error / 剩余 Overfull 及原因）、归档结果、新出卷加 logo 一句。
+编译结果（OK / 0 error / 剩余 Overfull 及原因）、归档结果。
 交付摘要里列出自绘题图（题号 + 文件名），沿用资料库的题图注明来源编号；物化生按 R24 分流报画法与文件名
 （物理：实验题原裁 / 物体 sculta 3D / 函数图像 Python / 其余 TikZ；生物：全部原裁；
 化学：装置图 sculta 3D / 现象图原裁 / 其余 TikZ），
@@ -626,9 +603,8 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 需要什么 | 去哪 |
 | --- | --- |
 | 试卷排版细则、最小骨架、卷型蓝图、页眉密封线、答案页、FAQ | `references/exam.md` |
-| 新出卷：logo 代码、8 问清单、规划表、难度白名单、答案页 | `references/new-exam.md` |
+| 新出卷：8 问清单、规划表、难度白名单、答案页 | `references/new-exam.md` |
 | 题图规则与自绘画法（复刻、录库、外部题库题通用；数学题图先读题干与示例标注样式；物化生按学科、图类固定分流，见 R24）：参数单、数学题图标注样式、三类画法、化学流程图与简图（TikZ，R28）、物化生 sculta 取舍与模板化、自查清单、常见坑 | `references/plot-figure.md` |
-| 三陶AI题库取题：命令、凭证、HTML 转换、图落地 | `references/santao.md` |
 | 资料库归档、`试卷.tex` 骨架、英语语篇、GitHub 同步与 Release | `references/archive.md` |
 | 宏包选择、加载顺序与冲突 | `references/packages.md` |
 | 编译报错、缺字、引用/文献问题 | `references/troubleshooting.md` |
@@ -636,16 +612,16 @@ python <skill>/scripts/pdfpreview.py build/exam.pdf --pages 1-4 --dpi 110
 | 图表、公式、TikZ、pgfplots、代码块 | `references/graphics.md` |
 | 页眉页脚、目录、附录、拆分文档、修订 | `references/recipes.md` |
 | 模板 | `templates/`：`exam-zh.tex`（数学，含 `choiceblock`）、`exam-en.tex`（英语，含 `\clozerow`）、`article-zh.tex`、`beamer-zh.tex`、`standalone-tikz.tex`、`plot-figure.py`（出图骨架） |
-| 脚本 | `scripts/texbuild.py`（编译，`--engine/--outdir/--shell-escape/--clean/--json`）、`scripts/logscan.py`（读日志，`--context/--json`）、`scripts/pdfpreview.py`（转 PNG，`--pages/--dpi/--width`）、`scripts/santao.py`（题库） |
+| 脚本 | `scripts/texbuild.py`（编译，`--engine/--outdir/--shell-escape/--clean/--json`）、`scripts/logscan.py`（读日志，`--context/--json`）、`scripts/pdfpreview.py`（转 PNG，`--pages/--dpi/--width`） |
 
 脚本路径相对本文件目录，workspace 里可直接写 `~/.workbuddy/skills/juanmo-tex/scripts/…`。
 
 ## 10 边界
 
 - 不擅自安装 TeX 发行版或宏包；缺包时报告 `kpsewhich` 结果并给 `tlmgr install <pkg>`。
-- 不联网抓模板/文献，除非用户明确要求；例外：三陶AI题库取题（R19）是新出卷的固定动作。
+- 不联网抓模板/文献，除非用户明确要求。
 - 不修改系统字体或全局 TeX 配置。
-- 不截取原图（仅限数学/英语自绘口径下）：复刻卷、录库题、三陶/学科网题图一律
+- 不截取原图（仅限数学/英语自绘口径下）：复刻卷、录库题、外部在线题库/学科网题图一律
   依据题干条件与原图自绘，外部原图只当读数参照；资料库选题可直接沿用其归档题图。**物化生按 R24
   分学科、图类固定分流，不再逐题询问：物理实验题截原图、物体图 sculta 画 3D 截高清图、函数图像
   Python 自绘、其余 TikZ；生物全部截原图；化学装置图 sculta 3D、现象图截原图、其余 TikZ
