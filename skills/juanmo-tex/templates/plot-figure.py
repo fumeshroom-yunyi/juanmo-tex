@@ -20,11 +20,18 @@ python3.15 → python3 → python 顺序试，取第一个能 import 成功的�
 1. 图宽 = 最终印刷宽度（cm），字号固定 10.5pt（五号）。插图时按脚本末尾打印的
    width 1:1 放入，图内文字与卷面文字同大，不靠 TeX 缩放。
 2. 400 dpi、白底、无边框、无网格；bbox_inches="tight" 自动裁白边。
-3. 中文用宋体（SimSun），数学用 mathtext `$...$`（CM 字体），一个 text 里不要把
-   中文和公式混排，分两句写。
+3. 中文用宋体（SimSun），数学用 mathtext `$...$`（STIX / Times 风格：斜体字母、正体数字）；一个 text
+   里不要把中文和公式混排，分两句写。
 4. 函数图、圆锥曲线一律 `set_aspect("equal")`，否则椭圆会画圆、抛物线会变形。
 5. 立体几何不用 mplot3d，用斜二测投影把三维点压成二维点手画：虚实线、折角、
-   字母位置都可控，和教辅的画法一致。
+   字母位置都可控，和教辅的画法一致。**画前先逐句读清题干**（点、线、垂直/平行/中点
+   关系、要证的结论、要连的辅助线），按题干画，不照原图临摹。
+6. 标注样式（与题图示例一致）：
+   - 立体几何字母斜体外侧：P 左上、A 左下、B 右下、C 右侧，被遮挡/体内顶点（D）放点右上方；
+     体内点/中点（E、O）先画实心小黑点，E 在点右上、O 在点正下方标字母；
+     可见棱粗实线、不可见棱与辅助线细虚线，粗细对比明显。
+   - 坐标轴与函数图象：x 轴右端箭头右下方标 x，y 轴顶端箭头左上方标 y，原点左下方标 O；
+     曲线比坐标轴粗；与轴的交点/截距直接标数值（如 $-1$、$3$）在轴下方，不加黑点。
 """
 
 import sys
@@ -39,7 +46,7 @@ import numpy as np
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["SimSun", "Songti SC", "Noto Serif CJK SC", "DejaVu Serif"],
-    "mathtext.fontset": "cm",
+    "mathtext.fontset": "stix",  # Times 风格：斜体字母、正体数字，与题图示例一致
     "axes.unicode_minus": False,
     "font.size": 10.5,
     "figure.facecolor": "white",
@@ -81,14 +88,17 @@ def draw_axes(ax, xlim, ylim, xlabel="$x$", ylabel="$y$", origin="$O$"):
                  mutation_scale=7)
     if y0 < 0 < y1:
         ax.annotate("", xy=(x1, 0), xytext=(x0, 0), arrowprops=arrow)
-        ax.annotate(xlabel, xy=(x1, 0), xytext=(3, 2), textcoords="offset points",
-                    ha="left", va="bottom")
+        # x 标在右端箭头右下方（示例口径）
+        ax.annotate(xlabel, xy=(x1, 0), xytext=(2, -3), textcoords="offset points",
+                    ha="left", va="top")
     if x0 < 0 < x1:
         ax.annotate("", xy=(0, y1), xytext=(0, y0), arrowprops=arrow)
-        ax.annotate(ylabel, xy=(0, y1), xytext=(2, 3), textcoords="offset points",
-                    ha="left", va="bottom")
+        # y 标在顶端箭头左上方（示例口径）
+        ax.annotate(ylabel, xy=(0, y1), xytext=(-3, 2), textcoords="offset points",
+                    ha="right", va="bottom")
     if origin:
-        ax.annotate(origin, xy=(0, 0), xytext=(-5, -4), textcoords="offset points",
+        # O 标在原点左下方（示例口径）
+        ax.annotate(origin, xy=(0, 0), xytext=(-3, -3), textcoords="offset points",
                     ha="right", va="top")
 
 
@@ -120,9 +130,11 @@ def fig_function(path, width_cm=6.4):
 
     f = lambda t: t ** 3 - 3 * t
     x = np.linspace(-2.02, 2.02, 800)
-    ax.plot(x, f(x), color="black", lw=1.2, solid_capstyle="round")
+    ax.plot(x, f(x), color="black", lw=1.6, solid_capstyle="round")
 
-    # 关键点：极值点、零点、交点，按题干需要挑，别一个不落全标
+    # 与坐标轴的交点/零点直接标数值、不加黑点（示例口径）：
+    # label(ax, (-1, 0), "$-1$", (0, -4), va="top")
+    # 需要字母的关键点：先 dot() 再 label()，字母外偏不压曲线
     for name, p, off in [("$A$", (-1, 2), (-6, 6)),
                          ("$B$", (1, -2), (7, -2))]:
         dot(ax, p)
@@ -140,7 +152,7 @@ def fig_conic(path, width_cm=8.8):
     draw_axes(ax, xlim, ylim)
 
     t = np.linspace(0, 2 * np.pi, 720)
-    ax.plot(a * np.cos(t), b * np.sin(t), color="black", lw=1.2)
+    ax.plot(a * np.cos(t), b * np.sin(t), color="black", lw=1.5)
 
     # 直线 l: y = k(x - x0)，与椭圆联立求交点，不要拿眼睛估坐标
     k, x0 = 1.0, c
@@ -181,9 +193,9 @@ def edge(ax, P, Q, dashed=False):
     x = [P[0], Q[0]]
     y = [P[1], Q[1]]
     if dashed:
-        ax.plot(x, y, color="black", lw=0.9, ls=DASH, zorder=1)
+        ax.plot(x, y, color="black", lw=0.85, ls=DASH, zorder=1)
     else:
-        ax.plot(x, y, color="black", lw=1.1, solid_capstyle="round", zorder=3)
+        ax.plot(x, y, color="black", lw=1.5, solid_capstyle="round", zorder=3)
 
 
 def right_angle(ax, O, U, V, size=0.16):
@@ -229,12 +241,19 @@ def fig_solid(path, width_cm=6.0):
     # 直角：PO ⊥ 底面，标在 O 处（沿 OA 与 OP）
     right_angle(ax, O, A, P)
 
-    # 字母位置按“离开棱线”排：D、E 贴左棱，改成右对齐往外放，避免压线
-    for name, q, off, ha in [("$A$", A, (-7, -8), "center"), ("$B$", B, (9, -5), "left"),
-                             ("$C$", C, (9, 4), "left"), ("$D$", D, (-2, 3), "right"),
-                             ("$P$", P, (0, 10), "center"), ("$O$", O, (8, -11), "left"),
-                             ("$E$", E, (-5, 3), "right")]:
-        label(ax, q, name, off, ha=ha)
+    # 体内点 / 中点先画实心黑点，再标字母（E 在点右上、O 在点正下）
+    dot(ax, E)
+    dot(ax, O)
+
+    # 字母位置按示例口径：P 左上、A 左下、B 右下、C 右侧、D 放点右上方；不压线不压点
+    for name, q, off, ha, va in [("$A$", A, (-3, -7), "right", "top"),
+                                 ("$B$", B, (4, -7), "left", "top"),
+                                 ("$C$", C, (7, 1), "left", "center"),
+                                 ("$D$", D, (5, 4), "left", "bottom"),
+                                 ("$P$", P, (-4, 4), "right", "bottom"),
+                                 ("$O$", O, (0, -8), "center", "top"),
+                                 ("$E$", E, (5, 3), "left", "bottom")]:
+        label(ax, q, name, off, ha=ha, va=va)
 
     save(fig, path)
 
